@@ -295,6 +295,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - Dark outline on the digits so they read over the stands, the lava and the sky.
    - **Tests:** the color at 350, 410, 470, 530, 700, 900, 1,134 and one value between each pair; the counter's last value equals the play's distance for 20 random homers. **Show the owner** stills at about 300, 450, 550 and 700+ ft (use the rig to force long ones) next to the reference.
 
+60. **FYI, not a build order yet: "Asking for a rating" added at the end of `port/NOTIFICATIONS.md`.** The owner asked for a plan for rating prompts, rewards and how they tie to pop-ups after good games. The short of it: **no reward for rating, ever** (store rules), Apple's own prompt only, at most three asks a year, asked on the results screen after a win with a highlight, never over a celebration and never by push notification. Build it when the results screen and saves exist; until then nothing to do.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
