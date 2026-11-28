@@ -552,6 +552,30 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **Hips 3 cm high on your RAZOR (0.886 against 0.856):** small, but it is a real difference; it is probably the body's scale (you size to the leg length) or the hips track. Worth a look, not a hunt.
    - **So the numbers do not explain what the owner sees.** I am asking him which hitters and which moment (waiting, loading, after the swing). Until he answers, leave it. If you want to get ahead of it: print where the feet, hips and head land ON SCREEN (percent of width and height) for RAZOR from the batting camera in your build, and capture the same from the prototype in a browser at 440 x 956; if the world numbers match and the screen numbers do not, it is the camera (height, pitch, lens or the safe-area offset), not the hitter.
 
+93. **The hitter in the box, again, from the owner: "It's partly about where they're at in the box, so it might be how the box is drawn, but it's also likely the camera." Work both through with the numbers below. Your world numbers for the feet match (item 92), so the answer is in what lands on the SCREEN.** I measured the prototype at your capture size, 440 x 956 (aspect 0.46), RAZOR waiting on a pitch, default camera (STRIKE ZONE: position (0, 1.3, 2.9), looking at (0, 0.95, −18), lens 68). Percent of screen width, percent of screen height from the top:
+
+     | Point | Prototype on screen |
+     |---|---|
+     | Strike zone, bottom-left corner | 34.5%, 69.1% |
+     | Strike zone, top-right corner | 65.5%, 52.6% |
+     | Plate, front-left corner | 38.7%, 79.4% |
+     | Plate, front-right corner | 61.3%, 79.4% |
+     | Plate, back point | 50.0%, 84.4% |
+     | His box, front inside corner | 34.5%, 73.9% |
+     | His box, back inside corner | 20.5%, 96.8% |
+     | Head joint | 9.1%, 45.5% |
+     | Lead (bottom) hand | 17.7%, 48.7% |
+     | Top hand | 12.1%, 46.9% |
+     | Front foot, ankle / toe | 9.2%, 76.0% / 16.5%, 78.7% |
+     | Back foot, ankle / toe | 0.3%, 82.0% / 6.7%, 86.9% |
+
+   - **What I read off your `Proof/B/batting_ready_unity.jpg` with a grid (by eye, so confirm with real numbers):** your zone matches (36 to 64%, 52.7 to 69.5%); your box's front line matches (about 74%); **your plate's front edge looks about 2% of the screen lower** (about 81 to 82% against 79.4%); and **your hitter's head is at about 17% across and 43% down, against 9.1% and 45.5%, while his hands are at about 10 to 12% across.** In the prototype the HANDS are nearer the plate than the head (17.7% against 9.1%); in yours it is the other way round. That is a different upper-body pose or turn (his head and shoulders out over the plate, or the body turned on its vertical axis), and it is exactly the kind of thing that makes a man look like he is standing somewhere else even when his feet are right. His feet cannot be seen at all in your picture: they are behind the AIM stick.
+   - **Line of inquiry 1, the box as drawn:** print the screen positions of the plate's three corners and the box's two inside corners in your build and put them in the table beside mine. If the plate's front edge really is 2% low while the box lines match, the plate art is still off (too near the camera by about 5 cm, or drawn a different size). Check the chalk's line width too: 0.10 m in the prototype; thick near lines exaggerate where the box begins. And check nothing draws the box's front line twice (yours has a long white line running left from the box's front corner in that picture: in the prototype the foul line starts from the box's front OUTSIDE corner and runs away from the plate, not across in front of the hitter).
+   - **Line of inquiry 2, the camera and the body:** print the same twelve points for RAZOR. If the zone and the box agree with mine but the head, hands and feet do not, the camera is fine and it is the body: compare world positions of head (prototype x −0.718, y 1.422, z +0.080 toward the catcher), hands (lead x −0.543, y 1.299, z +0.207; top x −0.603, y 1.362, z +0.344) and hips (x −0.841, y 0.856, z +0.101) in the standard stance, at the same moment of the idle loop. Suspects: the body's facing (yaw) in the stance, the idle clip's time or blend with the load, the "lean to the aimed height" being applied while he waits, the head-clear tip of the bat pushing his hands, your 3 cm of extra hip height (scale). If everything is shifted together, it is the camera: check its height (1.3), its look-at height (0.95), the lens (68 upright at this aspect) and whether the picture is offset by the safe area or the lefty slide being applied to a righty.
+   - **A trap in the reference you have been using:** the owner's phone screenshots of the PROTOTYPE are taken inside the claude.ai app frame, so the game picture there is about 921 x 1760 (aspect 0.52), wider than your full-screen 0.46. The lens is clamped at 68 in both, so heights agree but **everything is spread differently across the width**: at 0.52 his head sits near 16% across, at 0.46 near 9%. Matching his x positions to that screenshot moves him toward the plate. Compare against the table above (0.46) or capture the prototype yourself at your own size.
+   - **Also, the AIM stick hides his feet entirely** at this aspect (in the prototype his back foot is at the screen's left edge and the front toe is at 16.5%, 78.7%, inside the ring's area too). The owner judges where he stands from his feet and the chalk. Say whether your stick is more opaque than the prototype's (ours is a dark see-through disc: the feet and chalk show through it).
+   - **Proof:** the table with your column filled in, for RAZOR and for one crouched hitter; and one overlay picture: your frame at 50% over a prototype frame captured at 440 x 956. Move nothing until the table says what is off.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
