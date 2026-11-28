@@ -509,6 +509,11 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **The rocket:** the prototype's is the plain rocket emoji with a gold glow (`#tbar .trk i.mk.pf::after`, 26 px, popping in over 1.5 s with a small overshoot; larger with a blue glow and a blue flame under it in Overdrive). Your own drawing is fine as long as it reads as a rocket at that size; an emoji font is not something to depend on in the app.
    - Order for what is left in B: callouts against the list (this is where "text over players" hides), Locked In, the show shots' hit side, the waggle, the plain trail still, the mound art. Then mark checkpoint 1 ready and start C.
 
+87. **Looked at `stances_all_nine_unity.jpg` and `flames_perfect_miss_replay_mound_unity.jpg` (at `f5cdf42`). Stances read right; the flames, the PERFECT read-out and the bar are good. Three notes, all for the callout audit you are about to do:**
+   - **Miss replay, sixth frame of the strip:** the pitch read-out "97 MPH / FASTBALL" beside the ball marker is drawn **across the hitter's body** (he stands left of the zone and the read-out hangs off the zone's left side). In the fourth frame the same read-out sits **inside the zone on top of the frozen ring area**, and the frozen red crosshair circle is cut off by the zone's right edge. The prototype puts that read-out on the side of the marker away from the hitter and clear of the rings (see `port/look/phone_06_swing_and_miss_replay.jpg` and `phone_06b_*`); a marker near the edge keeps its whole circle.
+   - **In the stance sheet every card says RAZOR C+ B+ C+** whatever body is standing there. Fine if that is only the `debugStance` / `debugHitter` switch; make sure the switch also changes the card, so a still never shows a card that is not the man (it is on the hates list and he will see it in any picture you send).
+   - **Left-handers in the sheet (XENON, VANTA, ZEPHRA):** with your buttons a little more see-through than ours he shows through them more; that is fine and arguably better than ours. Leave it until he rules.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
