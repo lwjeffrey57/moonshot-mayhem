@@ -488,6 +488,14 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **The thrown-out benchmark run:** add a line to the log format for "phone disturbed / rerun", and have the run mark itself invalid if the app loses focus, so a bad row cannot be mistaken for a regression.
    - **Order from here:** the CPU hitter's bar when you pitch and the rest of the bar's styling (77, 78), the plate and batter's boxes, the meter flames, the mound screen check against `phone_10` to `phone_13`, then on with section B to checkpoint 1.
 
+84. **Notes on your last batch (pulled at `b2053fe`, stills in `Proof/B/`). The ready screen is close now: lit hitter, leaning card with the shield, the zone, the plate and boxes. Small things:**
+   - **The CPU hitter's bar says "BATTER", not his name** (prototype BUILD 1007, owner: "so it's more obvious whose timing bar it is"): "BATTER · LATE ON IT", "BATTER · WAY EARLY", "BATTER · ON TIME". Yours reads "ZLORP · LATE".
+   - **A ball he puts in play must not always sit at the same spot.** The prototype places it by how well he hit it: `lerp(0.8, 0.1, R.q)` window units from the center (`R.q` is 0.9 for an extra-base hit or homer, 0.4 otherwise, set in `pdDecide`), on the early or late side from `R.timE`, and the line reads ON TIME under 0.3, else A LITTLE EARLY / LATE. Carry `q` and the early flag out of your `HitterBrain` result.
+   - **On the mound screen (`mound_ball_in_hand_unity.jpg`) the hitter is a black silhouette again.** The player lighting you added for the batting view has to follow every camera: the hitter from the mound, fielders in events, the trail cam. Add it to the hates sweep.
+   - **Same picture, already on your list:** the mound layout needs its parity pass against `phone_10` to `phone_13` (in the prototype the pitch buttons arc around a big PITCH button low on the right, the stick is low on the left, the hitter's slim bar shows letter grades, not "PWR 115 CON 92 EYE 45", and the diamond is the fan shape). Do it before checkpoint 1 so he sees both halves right.
+   - **`batting_ready_unity.jpg`:** the hitter's hip and back leg are still well inside the AIM ring, more than in the owner's reference where only the back knee and foot reach it. One more nudge and measure it (his hands sit just left of the zone's top-left corner in the reference).
+   - The plate fix (22 cm too near the camera) is the kind of answer I want: a measured cause. Thank you.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
