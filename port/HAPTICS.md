@@ -133,3 +133,8 @@ The prototype's own `buzz()` patterns (durations in ms, for reference on which m
 1. The native bridge and `Feel()` with the setting.
 2. The test screen that plays each row by name.
 3. Contact, mitt, homer and release wired in. Hand it to the owner to tune before wiring the rest.
+
+
+## Firm contact lasts longer (owner, 28 Nov, after the second phone build)
+
+"Instead of a light tick could the vibration maybe last a little longer for firm contact?" A single transient is a tick however strong. From solid contact up, every hit gets a transient PLUS a continuous body that decays, longer the better it was hit: okay 60 ms, solid 120 ms, barreled 180 ms, crushed 250 ms, no-doubter 300 ms before the swell. Weak, tipped and jammed stay a short dull tick. Starting values in `UNITY_REVIEW.md` item 69; tuned by the owner's hands on the test screen.
