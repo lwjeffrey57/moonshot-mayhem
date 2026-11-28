@@ -381,6 +381,9 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - The body should feel like the bat ringing in the hands: sharpness about 0.5 at the start falling to about 0.2, not a buzz. It starts on the first frame of the contact freeze. It must still stop at once if the scene is skipped.
    - The eight-step row on the test screen is how he will tune the lengths; make the length of each step easy for you to change.
 
+70. **READ `UNITY_MASTER_PLAN.md` (new, top of the repo). It changes how we work.** The owner is worn out playtesting small pieces and finding gaps a still would have shown. From now on: you work through the plan top to bottom without stopping to ask; every moment passes a parity check against the prototype (picture, measurement, frame strip) before he sees it; your proof stills go in `Proof/` in your repo, where I review them; and he playtests only at five checkpoints. Start with section A (items 62 to 69 below), then B. Do not wait for more review items.
+   - **Also, prototype BUILD 1005, the force at first base (owner's request):** on the force-out at first (MAKE THE PLAY on defense, BEAT IT OUT on offense) the man at the bag is **squared up to where the throw is coming from and stretches that way** (on offense he was turned to the runner while the throw came in from the side); **the ball is not in the picture until it is in his glove** (no ball flying in from off screen with a flame trail, none hanging in the air during the inputs); and it **always ends in the glove**, riding there for the rest of the play. Code: `QT.hideBall` in `qteStart` and `qteTick`. Build it this way from the start.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
