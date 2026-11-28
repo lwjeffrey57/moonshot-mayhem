@@ -10,6 +10,8 @@ This file is the work order. It replaces "wait for the next review item". `UNITY
 2. **You are your own first playtester.** Nothing reaches the owner until it has passed the parity check in the next section. Every gap he found in builds U1128.08xx to 11xx (fat trails, ball twice the size, the missing circle, the white-out flash, the old landing ring, text on top of text, the wrong swing clip) was visible in a side-by-side still or a simple on-screen measurement. Find those yourself.
 3. **Proof goes in the repo, not to the owner.** Save your stills for each section in `Proof/<section>/` (small JPEGs, next to the prototype's reference picture for the same moment) and commit them. The web session reviews them by pulling your repo and answers in `UNITY_REVIEW.md`. The owner looks at a phone build only at a checkpoint.
 
+**The prototype outranks the paperwork.** If a review item, a spec or this plan disagrees with what the prototype's picture or code shows, build what the prototype shows and report the disagreement. (This has already cost a round: the web session told you three times to remove the strike zone's dark backing and nine-box grid, which the prototype has.) The only things that outrank the prototype are the owner's own later words, quoted in `UNITY_REVIEW.md`.
+
 ## The parity check (do this for every screen, camera, effect and moment)
 
 For each moment you build:
