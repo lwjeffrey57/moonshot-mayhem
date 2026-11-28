@@ -460,6 +460,19 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - Log the row again after each fix so the before and after sit together.
    - Still owed, in this order: the plate and batter's boxes (send me a still of them from the batting camera and from above with the wireframe if you cannot find why they read as stripes), the eight other hitters against the reference, the hates sweep (item 76), the iPad shapes (item 74), the meter flames, then items 77 to 79.
 
+81. **Chasing: contact on a pitch out of the zone is much weaker than contact in the zone, unless the hitter has a perk for it (owner: make sure you have this).** Your `Contact.cs` already carries the math (`StrikeZone.Chase`, lines around 141, 264, 287); this item is to confirm it end to end and make sure the player SEES and FEELS it. From `tryContact` in `index.html`:
+   - **How far he chased:** `chase` = distance of the pitch outside the zone's edge / 0.16 m, from 0 (in the zone) to 1 (16 cm or more off the plate).
+   - **What it costs, all at once:**
+     - the bat ring and power core shrink: radius x (1 − 0.3 x chase);
+     - **contact quality x (1 − 0.8 x chase)**: a ball chased a full 16 cm keeps a fifth of its quality however well it was timed and aimed;
+     - **exit speed x (1 − 0.45 x chase)** on top of that;
+     - the launch is bent toward where the pitch was: −16 degrees x chase on a pitch below the zone (beaten into the ground), +20 degrees x chase on one above it (popped up); the spray is pushed 14 degrees x chase toward the side it was off the plate; launch clamped −25 to 70;
+     - no bloop on a hard chase (chase 0.6 and up), no topspin sinker, **never PERFECT and never the rocket** when chase is over 0.3.
+   - **What the player is told:** over 0.3 the call is **CHASED!** in red (`#ff4d2e`) in place of the timing words, the read-out's quality word is **CHASED** (level 1, the weakest look), and the "where the barrel met it" word is CHASED in the bad color. It must feel like the weakest step on the haptic ladder (the dull tick), never a firm hit.
+   - **The perk that helps:** XENON's BAD-BALL HITTER: on a pitch out of the zone his contact ring and power core are **22% bigger** (`perkOn(b,'XENON') && !pitch.inZone ? 1.22 : 1`), so he squares up balls others cannot reach. Note what it does and does not do in the prototype today: it makes the bad ball easier to get the barrel on; **it does not remove the quality and exit-speed costs above.** If the owner wants bad-ball hitters to also keep more of their exit speed, that is a rule change he will make in the prototype first; do not add it yourself. Any future perk of this kind hangs on the same hook.
+   - **Tests (add if missing):** the same swing, same timing and aim relative to the ball, on a pitch at the zone's edge and at 4, 8, 12 and 16 cm off it in each of the four directions: ring radius, quality, exit speed, launch and spray shifts as above; the CHASED call from 0.3; PERFECT impossible over 0.3; XENON's ring x 1.22 out of the zone and x 1 in it. And over 500 random at-bats: average exit speed on chased contact is far below in-zone contact (print both).
+   - On the mound side the same idea is in `pdDecide` (a hitter who chases mostly comes up empty); that is already part of your `HitterBrain` check.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
