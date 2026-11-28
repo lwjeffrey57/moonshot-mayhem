@@ -329,6 +329,9 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - (f) **Variety check:** over 200 simulated well-hit balls toward the walls, count how many die at the foot, kick back more than 10 ft, run along the wall, and meet the wall in each third of its height. Send the counts; I will run the same on the prototype for comparison.
    - Do not tune any of the bounce numbers. If something looks wrong on screen with the right numbers, tell me what you see.
 
+65. **Crosshair outline (owner, comparing the prototype's batting screen with U1128.0958): give the white crosshair a thin but sharp black outline.** The white plus at the center of the aim rings gets a crisp dark edge all the way round, about 1 px at phone scale (no blur, no glow, no soft shadow), so it reads over the red core, the blue Overdrive fill and a bright ball alike. Keep the plus the same size and weight; the outline goes outside it. This is a request for your build; the prototype's crosshair has no outline today.
+   - **Also in his Unity screenshot (my eyes, not his words), all the same rule, text never covers text, players or controls:** "GOOD EYE!" is drawn across the top edge of the batter's eye and under the "1-0" chip; the "80 MPH / CHANGEUP" read-out sits on the bottom-left corner of the strike zone and over the AIM label; the hitter (GORMAK) stands on top of the AIM stick. Compare with the prototype's screen in the same state (`port/look/phone_03`, `phone_06b`) for where each of those belongs.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
