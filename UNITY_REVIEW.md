@@ -286,6 +286,15 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - Same check for the trail in the normal flight view and for pitches: send the owner one still of each next to the prototype's (`phone_07`, `phone_08`, `phone_05`).
    - The 313 FT read-out beside the exit speed and the feet riding above the ball: in your still I see only the chip in the bar. The big counter riding above the ball (`PORT_SPEC_SHOW.md` section 6) is the signature part; say whether it is in.
 
+59. **The feet counter on the trail cam is missing (owner, on U1128.0958: "I haven't seen the ft counter on ball trail cam or the number getting redder like we have it"). Build it now, with the trail fix in item 58. It is one of the signature moments.** Spec: `PORT_SPEC_SHOW.md` section 6. Code: `dftDom()` and the `#dft` rules in `index.html`. Picture: `port/look/phone_16_trail_cam_flame_trail_three_moments.jpg` (the white 120 / 199 / 281 FT riding above the ball).
+   - **Where:** big italic numbers with a small "FT" after them, centered on the ball's screen position and lifted **11% of the screen height above it**. Keep its center at least 70 px from the left and right edges and between 14% and 80% of the screen height (so it stays under the top bar). It follows the ball every frame.
+   - **When:** only on a homer shown with the trail cam, from 0.3 s into the flight, while the ball is visible. Hidden when paused. Not on the orbit shot.
+   - **The number runs up live:** final distance x (ground distance traveled so far / total ground distance), whole feet. **The instant the ball touches down it shows the final distance, exactly the number in the HOME RUN call.** The two must never disagree.
+   - **It heats up like a damage counter.** Color by the number shown, straight-line between these stops (feet: R, G, B): 0 and 350: 255,255,255 (white) · 410: 255,229,59 (yellow) · 470: 255,138,30 (orange) · 530: 255,42,30 (red) · 700: 214,18,26 · 900: 150,8,18 · 1,134: 92,0,8 (deep blood red).
+   - **From 530 ft it is on fire:** it grows and shakes with flame behind it, by a strength k = clamp((feet - 530) / 600, 0, 1) (the `fire` class and `--fk` in the style sheet give the exact size, shake and glow; copy those).
+   - Dark outline on the digits so they read over the stands, the lava and the sky.
+   - **Tests:** the color at 350, 410, 470, 530, 700, 900, 1,134 and one value between each pair; the counter's last value equals the play's distance for 20 random homers. **Show the owner** stills at about 300, 450, 550 and 700+ ft (use the rig to force long ones) next to the reference.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
