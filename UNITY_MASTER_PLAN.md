@@ -47,7 +47,7 @@ For each moment you build:
 
 | Decision | Default until he says otherwise |
 |---|---|
-| Wall paint A / B / C | A (navy and gold) |
+| Wall paint | DECIDED: B, the prototype's green with a gold cap, with the ad boards and distance markers (item 89) |
 | Lefties and the swing buttons | match the prototype |
 | XENON's stance | the standard `idle` |
 | Roster beyond Comets and Krakens, cups, card versions, trophies, seasons | not built; `port/ROSTER_DRAFT.md` is a draft. Build players as data so a big roster is a table |
