@@ -1232,9 +1232,9 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
       <div class="mfoot"><button id="mprof" type="button">PROFILE</button><button id="mtro" type="button">TROPHIES</button><button id="mset" type="button">SETTINGS</button></div>
       </div>
     </div>
-    <div id="ldbar" data-t="LOADING" role="progressbar" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
+    <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1009</div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1010</div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -4481,12 +4481,23 @@ function pcIntro(){if(S.pcI)return;S.pcI=true;pitcherModel();const P=S.pName;
 const pcWalk=()=>S.state==='pchange'&&S.pcW&&now-S.t<S.pcW; // the outgoing pitcher is still walking off
 // Starting before the player models have arrived left an empty batter's box and skipped the first walk-up, so Play Ball waits for them.
 function startGame(){
-  if(MX.loading){if(!MX.pendingStart){MX.pendingStart=true;$('start').textContent='LOADING PLAYERS…';setTimeout(()=>{if(MX.pendingStart)playersDone();},90000);}return;}
+  if(MX.loading||MX.pdW||ldN<LD_TOTAL)return; /* NOTHING STARTS A GAME UNTIL THE LOAD IS TRULY DONE: a tap on the loading screen used to get in while bodies were still being built */
   newGame();
 }
 // loading bar on the title screen: one step per file fetched, the last for building the hitter
-let ldN=0;const LD_TOTAL=8;function loadStep(done){setTimeout(()=>{try{homeUI();}catch(e){}},0);ldN=done?LD_TOTAL:Math.min(LD_TOTAL-1,ldN+1);if(!MX.pendingStart){const st=$('start');st.textContent=ldN>=LD_TOTAL?'PLAY BALL':'LOADING…';st.classList.toggle('ldg',ldN<LD_TOTAL);}
-  const b=$('ldbar');if(!b)return;b.firstElementChild.style.width=(ldN/LD_TOTAL*100)+'%';b.classList.toggle('done',ldN>=LD_TOTAL);$('ldbar').dataset.t=ldN>=LD_TOTAL?'LOADING':'LOADING: '+Math.round(ldN/LD_TOTAL*100)+'%';}
+let ldN=0;const LD_TOTAL=8;
+// THE LOADING BAR TELLS THE TIME: it fills against how long the last load on this device took (remembered), holds short of full until the
+// work is really finished, then runs to 100% and hands straight over to the main menu. No PLAY BALL button on the loading screen.
+let LD_T0=performance.now(),LD_EST=8000,ldP=0,ldEnded=false,ldFirst=true;try{const v=+localStorage.getItem('mm_ldms');if(v>1500&&v<60000)LD_EST=v;}catch(e){}
+function ldShow(p){ldP=Math.max(ldP,p);const b=$('ldbar');if(!b)return;b.firstElementChild.style.width=ldP+'%';b.dataset.t='LOADING: '+Math.round(ldP)+'%';b.setAttribute('aria-valuenow',Math.round(ldP));}
+function ldTick(){if(ldEnded)return;const t=performance.now()-LD_T0,x=t/LD_EST;let p=x<1?94*x:94+5*(1-Math.exp(-(x-1)*1.5));if(MX.loading)p=Math.min(p,72); /* (the files have not all arrived yet) */ldShow(p);
+  if(t>90000){MX.loading=false;if(MX.pdW)playersDone();else ldEnd();return;} /* long stop: never leave anyone on the loading screen */
+  setTimeout(ldTick,120);}
+function ldEnd(){if(ldEnded)return;ldEnded=true;if(ldFirst){ldFirst=false;try{localStorage.setItem('mm_ldms',Math.round(performance.now()-LD_T0));}catch(e){}}ldShow(100);setTimeout(()=>loadStep(1),420);}
+function loadStep(done){setTimeout(()=>{try{homeUI();}catch(e){}},0);if(!done&&ldEnded){ldEnded=false;ldP=0;LD_T0=performance.now();setTimeout(ldTick,0);} /* (players switched: a fresh load) */
+  ldN=done?LD_TOTAL:Math.min(LD_TOTAL-1,ldN+1);{const st=$('start');st.textContent=ldN>=LD_TOTAL?'PLAY BALL':'LOADING…';st.classList.toggle('ldg',ldN<LD_TOTAL);}
+  const b=$('ldbar');if(!b)return;b.classList.toggle('done',ldN>=LD_TOTAL);}
+setTimeout(ldTick,0);
 // WARM-UP: everything that is normally built or compiled the first time it is needed (the lasers, the Moon seen from orbit, every effect's
 // shader) is done once while the title screen is up, so the first homer, the first Overdrive and the first orbit shot do not stutter.
 // PROPS MADE IN TRIPO (a light tower and a video board): small GLB files, one mesh and one 1024 px texture each, read by a tiny reader
@@ -4556,8 +4567,8 @@ let warmed=false;function warmUp(){if(warmed)return;if(S.state!=='title'&&S.stat
 const LOAD_MAX=40000; /* the loading screen stays up until every body is built, or this long at most. It was ten seconds, and the phone reports showed bodies left over at that point being unpacked in the middle of games; seventeen gives a phone room to finish. A fast machine still gets PLAY BALL the moment the work is done. */
 function playersDone(){if(MX.pdW){MX.pdT=-1e9;return;} /* (called again while it is waiting: the long-stop timer. Let it through now) */MX.pdW=true;MX.pdT=performance.now();setTimeout(warmUp,1800);setTimeout(propsLoad,2500);MX.loading=false;
   // ONE LOADING SCREEN: the rocket stays up until the whole roster and the park are built (ten seconds at the very most), and only then does PLAY BALL appear. No second wait after pressing it.
-  const fin=()=>{MX.pdW=false;loadStep(1);if(MX.pendingStart){MX.pendingStart=false;$('start').textContent='PLAY BALL';$('start').classList.remove('ldg');newGame();}};
-  const w=()=>{const e=performance.now()-MX.pdT;let busy=true;try{busy=e<3200||!MX.prepBusy||MX.prepBusy();}catch(x){busy=false;}if(!busy&&SC.got<SC.need&&e<SC_MAX)busy=true;if(!busy||e>LOAD_MAX||S.state!=='title'){fin();return;}try{const p=Math.min(99,88+e/LOAD_MAX*11),b=$('ldbar');if(b){b.firstElementChild.style.width=p+'%';$('ldbar').dataset.t='LOADING: '+Math.round(p)+'%';}}catch(x){}setTimeout(w,150);};w();}
+  const fin=()=>{MX.pdW=false;ldEnd();};
+  const w=()=>{const e=performance.now()-MX.pdT;let busy=true;try{busy=e<3200||!MX.prepBusy||MX.prepBusy();}catch(x){busy=false;}if(!busy&&SC.got<SC.need&&e<SC_MAX)busy=true;if(!busy||e>LOAD_MAX||S.state!=='title'){fin();return;}setTimeout(w,150);};w();}
 // ── A goal for every game, set from how this player has been doing, and a grade when the ninth out is made.
 let STATS={g:0,runs:0,hits:0,hrs:0,longest:0};try{STATS=Object.assign(STATS,JSON.parse(localStorage.getItem('mm_stats')||'{}'));}catch(e){}
 function pickGoal(){const g=STATS.g,avg=k=>g?STATS[k]/g:0,plural=(n,w)=>n+' '+w+(n===1?'':'S');
@@ -6847,7 +6858,7 @@ function hsUI(v,sp,done,st){try{hsBuild();const l=lvOf(XP),a=lvBase(l),b=lvBase(
   $('hobjt').textContent=sp.text;$('hobjbar').style.width=(done?Math.max(34,st/3*100):0)+'%';$('hobjs').textContent=done?'DONE TODAY '+'★'.repeat(st)+'☆'.repeat(3-st):(v.n>0?'🔥 '+v.n+' DAY STREAK · PLAY TODAY':'NEW EVERY DAY · ABOUT 90 SECONDS');
   const nx=CEL_LADDER.find(c=>CEL_LV[c[0]]>l);$('hnextn').textContent=nx?nx[1]:'ALL UNLOCKED';$('hnextl').textContent=nx?'CELEBRATION · LV '+CEL_LV[nx[0]]:got+' / '+BADGES.length+' TROPHIES';
   $('hcrest').textContent='C';hsSync();}catch(e){}}
-function homeUI(){const T0=$('title'),ready=!MX.loading&&!MX.pdW&&!$('start').classList.contains('ldg');const home=gamesPlayed>0&&ready;T0.classList.toggle('home',home);if(!home)T0.classList.remove('set');
+function homeUI(){const T0=$('title'),ready=!MX.loading&&!MX.pdW&&!$('start').classList.contains('ldg');const home=ready; /* the loading screen always hands over to the main menu, a first-time player included */T0.classList.toggle('home',home);if(!home)T0.classList.remove('set');
   const z=streakLoad(),v=streakView(z),sp=dailySpec(),done=v.state==='done',st=z.stars[dayStr()]|0;
   try{let got=0;try{got=BADGES.filter(b=>bdgGot[b[0]]).length;}catch(e){}$('mpname').textContent=PNAME+' \u00B7 LV '+lvOf(XP);$('mpinfo').textContent=(v.n>0?'\uD83D\uDD25 '+v.n+' \u00B7 ':'')+'\uD83C\uDFC6 '+got+'/'+BADGES.length;}catch(e){}
   try{const t=squadOvr();$('msqinfo').textContent='TEAM '+t;}catch(e){}
