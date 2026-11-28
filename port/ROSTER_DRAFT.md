@@ -139,6 +139,43 @@ Today: 21 bodies the owner approved. The Comets and Krakens use nearly all of th
 - **Every body's source and license** on the cleared list (already a launch rule). The body files sit in a public repo today; whether that is allowed under each source's terms is unverified.
 - **Proposed perks are ideas, not rules.** Each needs a number and a playtest before it is real.
 
+## Card versions (owner's idea, 28 Nov)
+
+One player, several cards, each a moment in his career. More cards from the same bodies, and a reason to keep chasing a player you already have.
+
+| Version | What it is | Ratings | Perk |
+|---|---|---|---|
+| **Rookie** | His first year | Lowest; his best tool already shows | None, or a weak form |
+| **Prime** | His normal card | Today's numbers | His signature perk |
+| **MVP Year / Cup Hero** | His best season or biggest moment | Highest, usually a tier up | A stronger form of the perk |
+| **Veteran** (later) | Late career | Legs and power down, contact and smarts up | A different, craftier perk |
+
+**First pass on the nine Comets (PWR / CON / SPD = overall). Proposed, not played:**
+
+| Player | Rookie | Prime (in game) | MVP Year |
+|---|---|---|---|
+| RAZOR | 0.90 / 1.01 / 0.98 = **73** Bronze | 1.00 / 1.05 / 1.00 = **80** Gold | 1.09 / 1.11 / 1.03 = **88** Diamond |
+| VREL | 1.02 / 0.90 / 1.00 = **74** Bronze | 1.06 / 1.00 / 1.02 = **81** Gold | 1.12 / 1.09 / 1.05 = **89** Diamond |
+| XENON | 0.86 / 1.08 / 1.12 = **78** Silver | 0.96 / 1.12 / 1.14 = **85** Diamond | 1.05 / 1.18 / 1.17 = **93** Ruby |
+| BRICKHOUSE | 1.12 / 0.72 / 0.76 = **73** Bronze | 1.16 / 0.82 / 0.78 = **75** Silver | 1.22 / 0.91 / 0.81 = **80** Gold |
+| DRAAK | 1.06 / 0.85 / 0.93 = **72** Bronze | 1.10 / 0.95 / 0.95 = **79** Silver | 1.16 / 1.04 / 0.98 = **87** Diamond |
+| VANTA | 0.92 / 1.04 / 1.08 = **78** Silver | 1.02 / 1.08 / 1.10 = **85** Diamond | 1.11 / 1.14 / 1.13 = **93** Ruby |
+| ZEPHRA | 0.85 / 1.03 / 1.17 = **76** Silver | 0.94 / 1.10 / 1.15 = **83** Gold | 1.02 / 1.17 / 1.19 = **91** Ruby |
+| CRASH | 1.08 / 0.83 / 0.79 = **71** Bronze | 1.12 / 0.93 / 0.81 = **77** Silver | 1.18 / 1.02 / 0.84 = **84** Gold |
+| GORMAK | 0.88 / 1.00 / 1.02 = **73** Bronze | 0.98 / 1.04 / 1.04 = **80** Gold | 1.07 / 1.10 / 1.07 = **88** Diamond |
+
+Rules: one version of a player in a lineup at a time; career stats belong to the player, not the card; same body with different card art, border and one piece of gear; versions are earned by playing, never a paid random pull.
+
+## Progress that never runs out (owner's idea, 28 Nov)
+
+The aim: every game played and every win pays something, forever.
+
+- **Player level (XP), no cap.** Every game gives XP; a win, a homer, a strikeout, a won event give more. Each level pays a small reward; milestone levels pay a card.
+- **Prestige.** At the top of a level track you can start it over for a badge, a border or a title that shows you have been around it once (twice, ten times). Nothing earned is taken away.
+- **Per-player XP.** Using a hitter or an arm levels HIS card toward his next version (Rookie to Prime to MVP Year).
+- **An earned coin** (name to be chosen) from games, wins, challenges and cups, spent on cards and looks you pick yourself from a shop that shows exactly what you get.
+- **Hard rules (already the owner's):** the coin is earned by playing and is never sold for real money; no random paid pulls; clear prices; everything decided on the server once there is one (a device save can be edited, so XP and coins on the device alone are for fun, not for leaderboards or trading).
+
 ## Long-term play (so nobody "finishes" the game)
 
 - **Never reset the collection.** If seasons come, they reset the race (rank, reward track, leaderboards), never players, career stats or trophies.
