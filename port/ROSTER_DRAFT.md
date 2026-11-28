@@ -1,0 +1,153 @@
+# Launch roster: first draft (28 Nov)
+
+**Status: a draft for the owner to mark up. Nothing here is built. Do not port any of it until he says so.**
+Everything marked "(in game)" exists in the prototype today with these exact numbers. Everything else is proposed, and its ratings are a first pass that has not been played or balanced.
+
+## What the roster has to do
+
+Players are the stars of the show, and we have no real ones. So each one has to earn attention on his own:
+
+1. **He plays differently in your hands.** One thing only he does (his signature perk), and one clear hole.
+2. **You know him on sight.** Body shape, stance, walk-up, celebration. One thing you would recognize in silhouette.
+3. **He has a story with you.** His career line in your games, his big moments, the arm who owns him.
+4. **He has attitude.** One line, a rival, a habit.
+5. **Every club has an identity** you feel when you play them, and **every league has a legend** everybody wants.
+
+## The ladder (owner's idea: cups as leagues)
+
+| League | Cup | Difficulty | At launch? |
+|---|---|---|---|
+| **Lunar League** | Lunar Cup | Rookie to Pro | Yes: four clubs, one park |
+| Galactic League | Galactic Cup | All-Star | Named and teased; first big update |
+| Intergalactic League | Intergalactic Cup | Legend | Later |
+
+Long-term play (seasons, daily and weekly challenges, per-player goals) is a separate section at the end. How players are unlocked is **not decided** (owner, 28 Nov).
+
+## The Lunar League: four clubs
+
+| Club | Identity | How it feels to face them | Colors (proposed) |
+|---|---|---|---|
+| **COMETS** (yours) | Balanced, the good guys | n/a | Navy and orange (in game) |
+| **KRAKENS** | Bruisers and heels: power, plunk you, brawl | You get hit, you get mad | White and teal (in game) |
+| **DUSTERS** (new) | Speed and contact, pests | Nothing leaves the park, but nobody makes an out | Rust and sand |
+| **PHANTOMS** (new) | Pitching and trickery, light bats | You scratch for one run against filthy arms | Black and violet |
+
+Ratings run from about 0.85 (poor) to 1.17 (elite), as in the game. Overall and tier come from the game's own formula (`port/TIERS_AND_OVERALLS.md`).
+
+### COMETS hitters
+
+| Player | Bats | PWR | CON | SPD | Overall | Role | Signature perk | Hook |
+|---|---|---|---|---|---|---|---|---|
+| RAZOR | R | 1.00 | 1.05 | 1.00 | **80** Gold | Pure hitter, captain | PROFESSIONAL HITTER (in game) | The face of the club. Never gives an at-bat away. |
+| VREL | R | 1.06 | 1.00 | 1.02 | **81** Gold | Low-ball slugger | LOW BALL HITTER (in game) | Alien import, deep crouch, golfs balls at his shoes. |
+| XENON | L | 0.96 | 1.12 | 1.14 | **85** Diamond | Bad-ball table-setter | BAD-BALL HITTER (in game) | Swings at everything and somehow hits it. |
+| BRICKHOUSE | R | 1.16 | 0.82 | 0.78 | **75** Silver | Cleanup masher | LIGHT TOWER POWER (in game) | Biggest man in the league. Homer or a breeze. |
+| DRAAK | R | 1.10 | 0.95 | 0.95 | **79** Silver | Hothead | BAD INTENTIONS (in game) | Plunk him and pay for it. Starts the brawls. |
+| VANTA | L | 1.02 | 1.08 | 1.10 | **85** Diamond | Opposite-field artist | OPPO TACO (in game) | Smooth lefty who lives on the other-way gap. |
+| ZEPHRA | L | 0.94 | 1.10 | 1.15 | **83** Gold | Burner | BURNER (in game) | Fastest player on the Moon. Bunts for doubles. |
+| CRASH | R | 1.12 | 0.93 | 0.81 | **77** Silver | Catcher, field general | FIELD GENERAL (in game) | Runs the pitching staff; built like a lander. |
+| GORMAK | R | 0.98 | 1.04 | 1.04 | **80** Gold | Super-sub | PINCH HITTER (in game) | Comes off the bench hot. |
+
+Starting nine averages **81**.
+
+
+**Comets arms (in game):** ACE (balanced righty, BULLDOG, SCOUTING REPORT), BLAZE (power righty, HIGH HEAT), SOUTHPAW (lefty, big curve, UNCLE CHARLIE), DOC (control, PAINTER), VIPER (lefty slider, WIPEOUT). These read as nicknames; each wants a real name behind it for his card (for example "ACE" is what the park calls him).
+
+**What the Comets are missing:** nobody above Diamond. A club needs one star the player is proud of. Options: lift one Comet into Ruby through play (a card that levels up), or accept that the Comets are the scrappy club and the Rubies are elsewhere, waiting to be earned.
+
+### KRAKENS hitters
+
+| Player | Bats | PWR | CON | SPD | Overall | Role | Signature perk | Hook |
+|---|---|---|---|---|---|---|---|---|
+| ZLORP | R | 1.15 | 0.92 | 0.95 | **80** Gold | Mistake hitter | MISTAKE CRUSHER (in game) | Miss middle and it leaves the Moon. |
+| XANDU | R | 0.90 | 1.10 | 1.00 | **78** Silver | Leadoff eye | GOOD EYE (in game) | Will not chase. Works every count full. |
+| M'NAR | R | 1.05 | 1.00 | 0.95 | **79** Silver | Two-strike pest | TWO-STRIKE FIGHTER (in game) | Fouls off your best pitch for fun. |
+| KORVO | R | 1.20 | 0.85 | 0.88 | **77** Silver | Fastball hunter | DEAD-RED (in game) | The most raw power in the league. Cannot hit a curve. |
+| SKARR | R | 0.95 | 1.05 | 0.98 | **77** Silver | Rally bat | RALLY BAT (in game) | Quiet until men are on, then a different hitter. |
+| NYXA | R | 0.85 | 1.15 | 1.12 | **81** Gold | Slap hitter | SLAP HITTER (in game) | Puts everything in play. The Krakens' pest. |
+| ARKON | R | 1.10 | 0.96 | 0.90 | **78** Silver | Shortstop, enforcer | PROPOSED: HEADHUNTER'S FRIEND: after a Kraken plunks you, his next at-bat has a bigger power core | Team captain. The one who squares up in the brawl. |
+| TODD | R | 0.92 | 1.00 | 1.02 | **74** Bronze | Second base, glove | PROPOSED: VACUUM: a step more range in the field | The only Kraken with a human name. Nobody asks. |
+| LIV | L | 0.98 | 1.06 | 1.08 | **82** Gold | Center field | PROPOSED: WALL CRAWLER: robs homers a little more often | Takes extra bases away and smiles about it. |
+| EDDIE | R | 1.04 | 0.90 | 0.84 | **71** Bronze | Catcher | PROPOSED: FRAMER: borderline pitches go the Krakens' way a bit more | Talks to every hitter. Never stops. |
+
+Starting nine averages **78**.
+
+
+The first six are the Krakens you pitch to today. ARKON, TODD, LIV and EDDIE are today's fielders with no bat ratings yet; the numbers above are proposed.
+
+**Kraken arms (in game, as bullpen bodies):** MAC, CARLOS, LEE (lefty), BRAXX, MALGOR (lefty). Proposed identity: MALGOR is the closer and the league's villain, the arm who throws at people.
+
+### DUSTERS hitters
+
+| Player | Bats | PWR | CON | SPD | Overall | Role | Signature perk | Hook |
+|---|---|---|---|---|---|---|---|---|
+| PIP | L | 1.08 | 1.17 | 1.10 | **92** Ruby | THE LEGEND | SMALL ZONE: his strike zone is a third smaller; pitchers have to come to him | Half the size of anyone else and the best hitter alive. The one everybody wants. |
+| SKEETER | R | 0.86 | 1.08 | 1.20 | **80** Gold | Leadoff, base thief | GREEN LIGHT: GO offers come up more often and he wins close races | Fastest feet in the league, and he will tell you. |
+| DUNE | L | 0.95 | 1.10 | 1.06 | **82** Gold | Gap hitter | GAP TO GAP: liners in the alleys carry to the wall more often | Doubles machine. Never hits one out, never needs to. |
+| TUMBLE | R | 0.90 | 1.04 | 1.12 | **78** Silver | Hustle guy | DIRT DOG: hard to double up; breaks up two | Uniform is filthy by the second inning. |
+| MAVIS | R | 1.04 | 1.06 | 0.98 | **82** Gold | Clutch veteran | LATE AND CLOSE: bigger contact ring from the last inning on when tied or behind | Twenty years in the league. Seen every pitch. |
+| GRIT | R | 1.00 | 0.98 | 0.96 | **76** Silver | Catcher | FOUL IT OFF: two-strike fouls come easier | Wears every pitch count down. |
+| LUCKY | L | 0.92 | 1.02 | 1.04 | **76** Silver | Bloop specialist | BLEEDER: weak contact finds grass a little more often | Nobody has ever seen him hit a ball hard. Hits .320. |
+| BOLT | R | 0.98 | 0.94 | 1.16 | **78** Silver | Speed off the bench | PINCH RUNNER: comes in with a free extra-base try | All legs. |
+| NUGGET | R | 1.12 | 0.88 | 0.86 | **74** Bronze | The one big bat | PAY DIRT: his squared-up fly balls carry further at home | The Dusters' only real power. Strikes out a ton. |
+
+Starting nine averages **80**.
+
+
+**Dusters arms (proposed):** FLINT (soft-tossing lefty who never walks anyone), PEBBLE (sidearm sinker, ground balls all day), HAZE (junkballer: eephus and knuckler). No hard throwers: you get pitches to hit, the trouble is their bats and legs.
+
+**PIP is the league's legend:** the smallest player in the game and the best pure hitter. He is the answer to "which card does everybody want".
+
+### PHANTOMS hitters
+
+| Player | Bats | PWR | CON | SPD | Overall | Role | Signature perk | Hook |
+|---|---|---|---|---|---|---|---|---|
+| WRAITH | L | 1.06 | 1.04 | 1.06 | **84** Gold | The one real bat | FADE: his foul balls with two strikes do not count toward the pitcher's Heat | Nobody has seen under the mask. |
+| HEX | R | 0.96 | 1.02 | 1.00 | **77** Silver | Shortstop | JINX: the hitter after him sees a slightly bigger ring if he reaches | Superstitious. Draws on the dirt before every pitch. |
+| MURMUR | R | 0.90 | 1.06 | 1.02 | **76** Silver | Slap and run | QUIET BAT: bunts and soft contact are harder to field cleanly | Never says a word. |
+| SHADE | L | 1.02 | 0.94 | 0.98 | **75** Silver | Left field | NIGHT GAME: better in the last inning | Plays better the darker it gets. |
+| ECHO | R | 0.94 | 1.00 | 1.04 | **76** Silver | Second base | REPEAT: after a hit, his next swing's timing window is a touch wider | Hits come in pairs. |
+| VEIL | R | 0.98 | 0.96 | 0.94 | **74** Bronze | Catcher, pitch caller | GAME CALLER: the Phantoms' arms lose Heat slower with him behind the plate | The brains of the staff. |
+| OMEN | R | 1.10 | 0.86 | 0.88 | **73** Bronze | All-or-nothing | BAD MOON: one swing a game at full power, chosen by the count 3-1 | Either a homer or a strikeout. Usually the second. |
+| NOX | L | 0.88 | 0.98 | 1.08 | **73** Bronze | Center field glove | SHADOW: a step more range in the field | Light bat, catches everything. |
+| GLOOM | R | 0.92 | 0.92 | 0.90 | **68** Bronze | Bottom of the order | NONE (role player) | The worst hitter in the league and proud of it. |
+
+Starting nine averages **75**.
+
+**Phantoms arms (proposed, and the reason to fear this club):**
+- **SPECTER**, the ace. Ruby. Throws the GHOST BALL better than anyone. The best arm in the Lunar League and the final boss of a Phantoms game.
+- **WHISPER**, lefty, changes speeds, nothing over 85.
+- **JINX**, wild flamethrower. Either strikes out the side or walks it.
+
+## Looks: how to get from 21 bodies to a full league without spending much
+
+Today: 21 bodies the owner approved. The Comets and Krakens use nearly all of them. The two new clubs need about 24 more looks. Four ways, cheapest first:
+
+1. **A kit, not new bodies (recommended for depth).** Three or four base builds (small, average, big, lanky) on the one skeleton every clip already fits, plus swappable heads or helmets, shoulder and chest pieces, and club colors. One base body can become ten players. Cheapest to render too: shared skeleton, shared textures.
+2. **Scale and proportion.** The same body scaled (PIP at two-thirds height, NUGGET wide) reads as a new player for free. The swing is already measured per body, so the code handles it.
+3. **Recolor and retexture** existing bodies for role players. Fine for the bottom of an order, not for stars.
+4. **New unique bodies for stars only** (PIP, SPECTER, MALGOR, WRAITH, SKEETER). Generated or bought, then rigged to the same skeleton. Cost and license must be checked body by body.
+
+**Rule of thumb:** every star gets a body nobody else has; role players come from the kit.
+
+**Fix in the current roster:** RAZOR, XENON and DRAAK wear similar armor. Each needs one thing of his own (helmet shape, a color, a shoulder piece).
+
+## What needs checking before any of this ships
+
+- **Names.** Every club, player and league name gets a lawyer's check. Two flags of my own: **"Krakens"** is close to a real professional hockey club's name, and **"Comets"** was a real professional basketball club. Different sport and generic words, but a lawyer should say so, not me.
+- **No resemblance** to real players in name, number and look together.
+- **Every body's source and license** on the cleared list (already a launch rule). The body files sit in a public repo today; whether that is allowed under each source's terms is unverified.
+- **Proposed perks are ideas, not rules.** Each needs a number and a playtest before it is real.
+
+## Long-term play (so nobody "finishes" the game)
+
+- **Never reset the collection.** If seasons come, they reset the race (rank, reward track, leaderboards), never players, career stats or trophies.
+- **Things that do not run out:** daily and weekly challenges, Gauntlet and Derby leaderboards, harder tiers of each cup, per-player goals (50 homers with BRICKHOUSE changes his card), and later head-to-head.
+- **Seasons need accounts, a server and a steady supply of new content.** After launch, not at it.
+
+## Open questions for the owner
+
+1. Four clubs for the Lunar League, and are DUSTERS and PHANTOMS the right two?
+2. Should the Comets have their own Ruby, or are Rubies only on other clubs?
+3. How are players unlocked (undecided)?
+4. Which five or six players get unique new bodies first?
