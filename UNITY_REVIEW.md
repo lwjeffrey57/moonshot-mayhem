@@ -409,6 +409,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - Order from back to front: field, dark backing, grid, green fill and red fill, rings, white frame, crosshair, ball.
    - **Why this happened, and the rule from now on (added to `UNITY_MASTER_PLAN.md`): when my words disagree with the prototype's picture or code, the prototype wins.** Build what the picture shows and tell me my item is wrong. I wrote those three lines from an old note in the history ("keep the strike zone clear") that the owner later reversed, without looking at the picture.
 
+74. **iPad: plan for it from now (owner).** New "iPad" section at the end of `port/DEVICES_AND_PERFORMANCE.md` and one line in the master plan's standing rules. Nothing to build today beyond the habit: every screen laid out from the safe area and aspect ratio, checked at an iPad shape (3:4 and 4:3) as well as the phone, with an iPad-shaped still in each section's proof. Controls stay thumb-sized and in the bottom corners; extra width shows more park. Tell me which of your existing screens already break at 3:4.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---

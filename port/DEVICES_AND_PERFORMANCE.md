@@ -55,3 +55,18 @@ Same phone and same Mac throughout, so this is a baseline for those two machines
 4. **Memory:** the Mac has 8 GB and the editor is heavy; keep imports lean. Older iPhones have 3–4 GB: watch texture sizes (the browser build uses small JPEG textures, about 100–300 KB each).
 5. **Heat and battery:** not measured in the browser. Measure a 15-minute session on the phone at 120 fps; offer a 60 fps setting.
 6. **Keep the reporting idea:** a small frame-time recorder in development builds (average fps, share of slow frames, worst frames and what was on screen) so the owner's playtests keep producing numbers. Local only until there is a server (`port/SECURITY_AND_LAUNCH.md`).
+
+
+## iPad (owner, 28 Nov): plan for it from now, ship it at or soon after launch
+
+- **Why:** some players will prefer a tablet, and Apple's reviewers commonly test iPhone apps on an iPad. An iPhone-only app is allowed, but it still has to run properly on an iPad in the scaled iPhone mode; one that crashes or has a broken layout there can be rejected. (Check the current App Store Review Guidelines before submitting; this note is from memory.)
+- **What it costs if planned now:** little. What it costs if bolted on later: a second layout pass over every screen.
+- **Rules for the build, starting now:**
+  - Lay out every screen from the safe area and the aspect ratio, never from fixed phone pixels. Test at three shapes: tall phone (about 9:19.5), small phone (9:16) and iPad (3:4 upright, 4:3 on its side).
+  - On a wider screen the play area gets wider; controls stay thumb-sized in physical terms (do not scale buttons up with the screen) and stay within thumb reach of the bottom corners. The PC layout (`pc_*` pictures) is the closest reference for a wide screen.
+  - Upright stays the lead on phones. On iPad support both upright and on its side unless the owner says otherwise.
+  - Camera framing: the strike zone, pitcher and hitter keep the same relationship; extra width shows more park, it does not shrink the zone.
+  - Text sizes from physical size, not screen fraction, so nothing is giant on a 13-inch screen.
+  - Performance and memory: the iPad draws many more pixels. Include an iPad-shaped run in the benchmark when a device is available; until then it is unverified.
+- **Store:** one universal app (iPhone and iPad together) is the usual choice: one purchase history, one set of saves. iPad screenshots are then required for the listing.
+- **Not decided:** whether iPad ships on day one or in the first update. Either way, nothing built from here on may assume a phone-shaped screen.

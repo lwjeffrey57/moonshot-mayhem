@@ -26,6 +26,7 @@ For each moment you build:
 ## Standing rules (the owner's, checked on every still)
 
 - Phone first, portrait. Then PC.
+- **Any screen shape.** Lay out from the safe area and aspect ratio, never fixed phone pixels: tall phone, small phone, and iPad (3:4 upright, 4:3 on its side). The owner wants an iPad version; see "iPad" in `port/DEVICES_AND_PERFORMANCE.md`. Add an iPad-shaped still to each section's proof.
 - Text and callouts never cover players, controls, the ball or other text. Long names shrink.
 - Nothing sits under a thumb except a control. The hitter never covers the AIM stick or the swing buttons.
 - The ball is the clearest thing on screen and the same apparent size in every view: a batted ball far from the camera is **0.37% of screen height**. No lens change during a ball in play.
