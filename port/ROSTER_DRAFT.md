@@ -176,6 +176,19 @@ The aim: every game played and every win pays something, forever.
 - **An earned coin** (name to be chosen) from games, wins, challenges and cups, spent on cards and looks you pick yourself from a shop that shows exactly what you get.
 - **Hard rules (already the owner's):** the coin is earned by playing and is never sold for real money; no random paid pulls; clear prices; everything decided on the server once there is one (a device save can be edited, so XP and coins on the device alone are for fun, not for leaderboards or trading).
 
+## The trophy room (owner's idea, 28 Nov)
+
+A collection of player statues, each one a player frozen in a signature pose on a base, with his name and a short blurb. You turn it, zoom it, and read about him. It is the collecting and lore side of the game, separate from the cards you play with.
+
+- **What a trophy shows:** the player's real body in one pose taken from a clip we already have (a stance, a bat flip, a taunt, a dive, a wind-up), on a base in his tier's metal (bronze, silver, gold, diamond, ruby), with his name, club, how you earned it, a count like "23 of 120", and two or three lines of lore.
+- **The lore is already started:** every Comet has about ten one-liners in the game today (the walk-up facts). The trophy room is where all of them can be read.
+- **More than players:** parks, the batter's eye, the lava cove, famous moments ("the 1,104-footer"), mascots, gear, the Juice pitches. These are cheap to make and give the room variety.
+- **Several trophies per player:** one per card version (Rookie, Prime, MVP Year) and one or two for feats with him, each in a different pose. Same body, new pose: almost free.
+- **How they are earned (proposal):** by doing things, not by buying. Beat a player, hit milestones with a player, win a cup, finish a challenge, find a rare event (hit the batter's eye, win a brawl, a 700-footer). Some from the earned coin in a shop that shows exactly what you get.
+- **Why it helps the long game:** a visible count that is never quite finished, a reason to try every mode and every player, and new trophies are the easiest thing to add each season.
+- **Make it ours:** the room, the bases and the layout get their own design (a clubhouse case on the Moon, a museum under the stands). The collecting idea is common; the look must not copy another game's.
+- **Cost:** poses and bodies exist. New work is the viewer screen, the base, the lighting, the earn rules and the writing. Unity work, after the core game.
+
 ## Long-term play (so nobody "finishes" the game)
 
 - **Never reset the collection.** If seasons come, they reset the race (rank, reward track, leaderboards), never players, career stats or trophies.
