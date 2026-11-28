@@ -155,3 +155,32 @@ A home run does not vanish at the wall. It is seen **arriving somewhere**. The f
 - Cost: this is a handful of bounds checked against one point. If it shows up in the frame time at all, something is wrong.
 
 **Tests:** fire homers at each prop, each face of the scoreboard, each light tower's mast and head, the batter's eye, both poles and the back rail; in every case the ball is deflected and never appears on the far side. A ball passing just below a tower's lamps and just beside a prop's corner is not deflected.
+
+
+## Hang times and wall bounces are part of the hitting feel (owner, 28 Nov)
+
+His words: follow how our current hang times work; "we've gotten the low line drives off the wall down pretty good in our version"; the bounces off the walls at different exit speeds and launch angles "are a part of the hitting feel, especially for balls driven in Triples Alley". Measured table: `port/data/hang_times_and_wall_bounces.md` (100 flights).
+
+**Hang time**
+- A flight is recorded once at contact, 120 points a second, and **played back at exactly real time**: one second of the record is one second on screen. The only time changes are the contact freeze and slow motion at the bat (`TIMING.md`). Never speed up, slow down, ease or "smooth" a ball in the air or on the ground; never shorten a long fly or stretch a liner.
+- What it should feel like (plain physics, no spin): a 95 mph liner at 8 degrees is down in 1.3 s at about 165 ft; 95 mph at 20 degrees hangs 2.8 s and lands near 300 ft; 95 mph at 28 degrees hangs 3.7 s; an 85 mph fly at 38 degrees hangs 4.4 s. Liners are quick and flat, flies give the outfielder time: the fielders' rules (`hangK`, `HANG_CATCH` 4.2 s at the wall) are built on those times, so if the hang time is off the defense is wrong too.
+- The camera must let the player watch the whole arc and the landing. Do not cut away before the ball lands or meets the wall.
+
+**Low line drives off the wall (the part the owner says we have right)**
+- Well-struck balls toward a tall wall are often turned into hard low liners that reach the wall on the fly or on one hop, at varying heights up it ("wall ropes", `tryContact` and the launch rules already ported). Keep the mix: some bang off the bottom third, some half-way up, some just under the top.
+- A liner that reaches the wall on the fly gets there fast (115 mph at 20 degrees to left-center: on the wall in 3.1 s, 8 ft up) and comes off it sharply.
+
+**How a ball comes off each surface (the rules, from `simulate()`)**
+- **The outfield wall:** the part of its speed going into the wall is turned around and reduced (velocity loses 1.35 x its into-the-wall part, then everything is multiplied by 0.7). So: a ball that hits square comes back at roughly a quarter of the speed it arrived with; a ball that hits at a glancing angle keeps most of its speed and **runs along the wall**. It keeps its up-or-down motion (scaled 0.7), so a rising liner pops up off the wall and a sinking one dives to the foot of it.
+- **Where it ends up:** the ball is put back just inside the wall where it hit and then flies and bounces as an ordinary ball: typically 4 to 13 ft back from the wall on the first touch, then rolling. A hard, high carom kicks further back toward the infield (a double); a soft one dies at the foot of the wall (a possible triple while the fielder goes to get it).
+- **Triples Alley (right-center):** the fence there is two straight walls meeting at a deep corner (420 ft), not a curve, and a ball comes off each wall's TRUE FACE. So the same liner caroms differently on either side of the corner: off the center-field side it kicks toward right, off the Arcade side it kicks back toward center, and a ball into the corner can rattle. That unpredictability is the point of the alley; do not round the corner or average the two faces.
+- **The walls down the lines:** livelier and deader at once (loses 1.45 x the into-the-wall part, then x 0.6): a ball down the line kicks off the side wall back toward fair ground and slows a lot.
+- **The ground:** a bounce keeps 42% of its height speed and 80% of its forward speed (a chopper's first bounce is bigger: 45% and 84%); below a small speed it stops bouncing and rolls, slowing steadily (5.5 m/s lost per second) until it stops. Rarely it takes a MOON HOP.
+- **Top of the wall:** a ball within 0.4 m under the top can catch it and hop over (half the time): OFF THE TOP OF THE WALL, a homer. A ball that bounced in play and then clears the wall is a ground-rule double.
+- **The batter's eye, light towers, foul poles, seats, patio rail:** each has its own numbers in `simulate()` and in the sections below; none is hollow.
+
+**What the player must see**
+- The ball visibly meets the wall where the wall is drawn, changes direction that same frame, and the carom is followed until the fielder has it: no ball stopping short of the wall, sinking into it, or sliding along it without a bounce.
+- The sound and the feel of the hit on the wall (the thud, the haptic) at the frame it meets it, scaled by how hard it hit.
+- The outfielder plays the carom, not the spot where the ball first hit: he goes to where the recorded ball is going.
+- Variety: over a few games the player should see balls die at the foot of the wall, kick back hard, run along it, pop up off it, and rattle in the alley corner.

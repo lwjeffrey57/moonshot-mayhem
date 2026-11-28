@@ -319,6 +319,16 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **The glow around the ball:** in your pop-up still the ball has a soft halo wider than the ball. The prototype's batted ball has no halo unless it is a hot one (`ballGlow`), and then it is tight. Check that too.
    - **Proof for the owner:** the same three plays (pop-up, fly ball to the outfield, grounder) from his camera, with the measured percentage written on each.
 
+64. **Hang times and how balls come off the walls: the owner calls these part of the hitting feel. New section at the end of `port/BALL_FLIGHT.md` and a measured table, `port/data/hang_times_and_wall_bounces.md` (100 flights from the prototype's `simulate()`).** His words: "make sure other Claude follows how our current hang times work. We've gotten the low line drives off the wall down pretty good in our version. Make sure it understands what we want to see regarding how balls bounce off the walls when hit at different exit velos, launch angles. The bounces are a part of the hitting feel, especially for balls driven in Triples Alley."
+   - Your `BallFlight` is `simulate()` line for line and passes the recorded cases, so the numbers should already agree. **This item is about what the player sees and feels, which the tests do not check.** Do these and answer each:
+   - (a) **Reproduce the table from your port** (same 100 launches, no spin, luck pinned to 0.75) and diff it against mine. Any row that differs is a bug to chase before anything else.
+   - (b) **Playback at true time:** confirm a recorded second is a second on screen for the whole flight, the carom and the roll, with only the contact freeze and slow motion at the bat changing time. Say if any camera or easing shortens or stretches what is seen.
+   - (c) **The carom is watched:** on a ball off the wall, the camera stays on it through the hit, the kick back and the first bounce, until the fielder has it. Thud and haptic on the frame it meets the wall, scaled by speed into the wall.
+   - (d) **Triples Alley:** the two straight walls and their true faces (`fenceN`) are in your `FenceR` / normal code; show it. Fire liners (100 to 115 mph, 10 to 20 degrees) at +8, +10, +12 and +14 degrees and send stills or a short description of where each kicks: they must go different ways either side of the corner.
+   - (e) **Fielders play the carom:** the outfielder runs to where the recorded ball is going after the wall, not to the spot on the wall.
+   - (f) **Variety check:** over 200 simulated well-hit balls toward the walls, count how many die at the foot, kick back more than 10 ft, run along the wall, and meet the wall in each third of its height. Send the counts; I will run the same on the prototype for comparison.
+   - Do not tune any of the bounce numbers. If something looks wrong on screen with the right numbers, tell me what you see.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
