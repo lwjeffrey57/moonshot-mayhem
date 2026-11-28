@@ -43,3 +43,8 @@ This is a checklist for an engineer, not legal advice. Before launch the owner s
 ## How to report
 
 When any work touches accounts, network, purchases, saves or a new package, say so in the report under a "Security" line: what was added, what it can reach, what was checked and what was not.
+
+
+## Daily login rewards (added to the launch plan 28 Nov)
+
+Design in `port/DAILY_REWARDS.md`. For launch: a 7-day gift card kept on the phone, cosmetic or small gifts only, the whole week visible (no random pulls), nothing sold, nothing tied to ratings or to notification permission. A player can fake the phone's clock; that is accepted while gifts are personal. When accounts arrive the server decides the day and grants anything other players can see.

@@ -82,7 +82,7 @@ In the build order given there: playing surface, walls and distances, stands and
 Every sound at its moment, the crowd system, organ and claps, Overdrive heartbeat and muffling, the limiter. All audio is placeholder and not cleared for release: keep the list. The full haptic table.
 
 ### I. Modes and the shell (`port/13-modes.md`, `port/ACHIEVEMENTS.md`, `port/TIERS_AND_OVERALLS.md`, `port/NOTIFICATIONS.md`)
-Title screen, Play Ball, Gauntlet, Derby, Daily Challenge, practice, My Squad with the cards and portraits (rendered once in the editor, never on the phone), achievements (the 149 in the table, no invented ones), settings, saves (device saves are for convenience only).
+Title screen, Play Ball, Gauntlet, Derby, Daily Challenge, the streak and the daily login reward (`port/DAILY_REWARDS.md`: design only until the owner approves it; leave a place for a "today" panel on the title screen), practice, My Squad with the cards and portraits (rendered once in the editor, never on the phone), achievements (the 149 in the table, no invented ones), settings, saves (device saves are for convenience only).
 
 ### J. Launch groundwork (`port/SECURITY_AND_LAUNCH.md`, `port/DEVICES_AND_PERFORMANCE.md`)
 Strip rig switches and debug menus from release builds, the written list of network calls and stored data, the asset and license list, performance on older phones. Accounts, server, purchases and notifications are designed there but **not built without the owner's go-ahead**.

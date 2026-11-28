@@ -44,3 +44,5 @@ Use: before porting a system, read its file end to end and treat every bold line
 - `ROSTER_DRAFT.md`: first draft of the launch roster, leagues and long-term play (owner is marking it up; not a build order).
 
 - `WHAT_THE_OWNER_HATES.md`: everything the owner has already had to report, grouped. Check every still and scene against it.
+
+- `DAILY_REWARDS.md`: design for a daily login reward (a 7-day gift card that never resets, separate from the streak). Not built.

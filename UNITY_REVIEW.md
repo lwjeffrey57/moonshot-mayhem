@@ -531,6 +531,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **Rules:** lettering keeps its proportions on the curved wall (no stretched text); markers and boards never overlap or get cut by a wall end; sharp from the batter's box on the phone (a texture big enough, mipmaps, no shimmer); it is still one mesh the ball bounces off exactly where it is drawn; from behind and above it must not read as paper.
    - **Proof:** the batting view beside the owner's phone reference, a straight-on still of each gap, and one from the trail cam passing over the wall.
 
+90. **FYI, nothing to build yet: `port/DAILY_REWARDS.md` (new).** The owner asked for a daily login reward in the design and launch plan. It is a 7-day gift card on the title screen that never resets if a day is missed, separate from the streak, one tap to collect, never in the way of PLAY BALL, nothing random and nothing sold. It belongs to section I. For now only this: when you lay out the title screen, leave room for a small "today" panel (the streak's flame and count, and today's gift).
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
