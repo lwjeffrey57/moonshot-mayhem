@@ -392,6 +392,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **Still open from 65:** the three text overlaps (GOOD EYE! over the batter's eye, the pitch read-out on the zone's corner, the hitter on the AIM stick) and a still of the crosshair edge. They belong to section B of the master plan; do them there with the rest of the batting screen.
    - Your stills are going to the owner. From here put them in `Proof/` in your repo so I can check them and he does not have to.
 
+72p. **Added to `UNITY_MASTER_PLAN.md` at the owner's request: "Performance on the iPhone: measure it every build".** A hands-free 90-second benchmark in debug builds, the numbers pulled off the phone over the cable (no network), a row per build in `Proof/perf/LOG.md`, a Performance line in every report, and regressions fixed before the next section. Tell the owner plainly what you can and cannot measure from the Mac (he asked "if it can do that"): if `devicectl` cannot copy the file off the phone, or you cannot launch the benchmark without him tapping, say so and give him the one tap it needs.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---

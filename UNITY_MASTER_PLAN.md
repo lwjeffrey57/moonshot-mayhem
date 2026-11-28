@@ -81,6 +81,20 @@ Title screen, Play Ball, Gauntlet, Derby, Daily Challenge, practice, My Squad wi
 ### J. Launch groundwork (`port/SECURITY_AND_LAUNCH.md`, `port/DEVICES_AND_PERFORMANCE.md`)
 Strip rig switches and debug menus from release builds, the written list of network calls and stored data, the asset and license list, performance on older phones. Accounts, server, purchases and notifications are designed there but **not built without the owner's go-ahead**.
 
+## Performance on the iPhone: measure it every build (owner, 28 Nov)
+
+The phone is the lead device and the reason this port exists (the browser build could not hold a steady frame rate on iPhone). So frame rate is checked like a test, not noticed late.
+
+- **A built-in benchmark, debug builds only.** One switch (hidden debug menu, and a launch argument so you can start it from the Mac) that plays a fixed 90-second script with no hands needed: about 30 s of at-bats on auto-swing with balls in play and at least one homer on the trail cam, 30 s on the mound, 30 s of whatever the newest section added (an event, a walk-up, the full stadium). Same script every time so builds can be compared.
+- **What it records, per context** (waiting on a pitch, pitch in flight, contact, ball in play, trail cam, mound aim, mound flight, event, walk-up, menu): average frames per second, the 1% low, the share of frames over 8.3 ms / 16.7 ms / 25 ms, the ten worst hitches with what was happening, memory in use and its peak, the phone's thermal state at start and end, draw calls and triangles, load time to the first pitch, and the app's size.
+- **Where it goes.** A small text or JSON file inside the app's own documents folder; pull it to the Mac over the cable (`xcrun devicectl device copy from ...`). **No network call, nothing sent anywhere** (the collect-nothing rule). Add a table row per build to `Proof/perf/LOG.md` and commit it.
+- **When.** Every time a build is installed on the phone, before you report. If the phone is not reachable, run it in the editor or a Mac build and label it "Mac, not the phone": it does not count as a phone measurement.
+- **Targets.** 120 frames a second on the owner's iPhone 17 Pro Max with no hitch over 25 ms during a pitch, a swing or an event input; a steady 60 on a four-year-old iPhone is the floor for release (`port/DEVICES_AND_PERFORMANCE.md`). Memory comfortably under what an older phone allows; no warm-up spikes when a body, a clip or a sound is first used (load and prime them at a quiet moment, as the prototype learned the hard way: `port/15-performance-loading.md`).
+- **Regressions stop the line.** If any context drops more than 10% against the last logged build, or a new hitch appears in a pitch or a swing, fix or explain it before building the next section. Put the before and after in the log.
+- **In every report:** one Performance line (average and 1% low on the phone, worst hitch and where, against the last build), next to the Security line when that applies.
+- **What you cannot measure yourself, say so:** older phones you do not have, heat over a long session, battery. List them as unverified rather than guessing.
+- The benchmark switch, its script and the recorder are debug tools: stripped from release builds with the other rig switches.
+
 ## Checkpoints: the only times the owner playtests
 
 At each one: install on the phone, give him a list of at most ten things to try, and wait for his notes. Between checkpoints he is not needed.
