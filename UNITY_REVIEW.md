@@ -496,6 +496,13 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **`batting_ready_unity.jpg`:** the hitter's hip and back leg are still well inside the AIM ring, more than in the owner's reference where only the back knee and foot reach it. One more nudge and measure it (his hands sit just left of the zone's top-left corner in the reference).
    - The plate fix (22 cm too near the camera) is the kind of answer I want: a measured cause. Thank you.
 
+85. **The owner will do the phone later. Do not wait for it or for him: keep building.** A checkpoint is where HE looks, not a wall for you.
+   - **Finish section B without the phone** (Mac stills and tests as proof): the timing bar's gold Juice band, the blue Overdrive burn and the rocket; the Juice meters' moving flame; on the mound bar the "BATTER:" label, the shield badge and the lean; the per-hitter stances (`st_wide`, `st_sword`, `st_norm2`, the crouch) and the bat's angle in the stance; proof strips of the check swing, the waggle and the miss replay; every callout's size, place and hold against `port/data/STRINGS.md` and `port/12-hud-callouts.md`; Locked In; the hit side of Moonshot and the show shots; the PC layout pass and the iPad-shaped stills; the plain-trail stills beside a prototype capture; the Triples Alley kick stills.
+   - **When B is done, mark "CHECKPOINT 1 READY" at the top of `REVIEW_REPLIES.md` with the ten things for him to try, and go straight on to section C** (the ball in play: cameras, fielders with gloves and throws, runners, homers into the stands with hit boxes, the trail cam and show). He will do checkpoint 1 when he picks the phone up; whatever he finds comes back as review items and you fold them in.
+   - **Same for later checkpoints:** mark them ready and keep going. Only the five things in the plan stop you (something that cannot be undone, money, anything public, a rule you would have to invent, or a direct word from him).
+   - **Benchmark:** run it whenever the phone happens to be reachable and unlocked; do not ask him for it. Until then log Mac rows, labeled as such, so regressions still show.
+   - **The hitter and the AIM stick:** your call not to move him by eye is right. Leave it; I will raise it again only if he does.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---

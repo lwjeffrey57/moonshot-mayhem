@@ -103,7 +103,7 @@ The phone is the lead device and the reason this port exists (the browser build 
 
 ## Checkpoints: the only times the owner playtests
 
-At each one: install on the phone, give him a list of at most ten things to try, and wait for his notes. Between checkpoints he is not needed.
+At each one: install on the phone when it is reachable, give him a list of at most ten things to try, mark the checkpoint ready, **and keep building the next section**. He plays it when he has time; his notes come back as review items. A checkpoint is where he looks, not a wall for you. Between checkpoints he is not needed.
 
 | # | After | He judges |
 |---|---|---|
