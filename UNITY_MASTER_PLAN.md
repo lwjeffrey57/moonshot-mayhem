@@ -25,6 +25,9 @@ For each moment you build:
 
 ## Standing rules (the owner's, checked on every still)
 
+**First, run `port/WHAT_THE_OWNER_HATES.md` against the still and the scene, from every camera that can see it.** It is the full list of things he has already had to report (words over players, the "sheet of paper" look, floating or hollow things, wrong calls, waits, cheap feedback). The short list below is the part that needs numbers.
+
+
 - Phone first, portrait. Then PC.
 - **Any screen shape.** Lay out from the safe area and aspect ratio, never fixed phone pixels: tall phone, small phone, and iPad (3:4 upright, 4:3 on its side). The owner wants an iPad version; see "iPad" in `port/DEVICES_AND_PERFORMANCE.md`. Add an iPad-shaped still to each section's proof.
 - Text and callouts never cover players, controls, the ball or other text. Long names shrink.

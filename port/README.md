@@ -42,3 +42,5 @@ Use: before porting a system, read its file end to end and treat every bold line
 - [`data/flight_cases.json`](data/flight_cases.json): 1,428 ball flights computed by the prototype, for testing the Unity flight.
 
 - `ROSTER_DRAFT.md`: first draft of the launch roster, leagues and long-term play (owner is marking it up; not a build order).
+
+- `WHAT_THE_OWNER_HATES.md`: everything the owner has already had to report, grouped. Check every still and scene against it.
