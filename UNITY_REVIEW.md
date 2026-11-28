@@ -304,6 +304,13 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    - **Still open from 58:** the stills of the normal flight trail and a pitch trail next to `phone_07`, `phone_08`, `phone_05`; the camera stopping short on a ball off a light tower (`twD` / `twP`).
    - **Owner's to answer, do not guess:** the wall paint (A, B or C).
 
+62. **Owner, phone screenshot from U1128.0958 (the build BEFORE your trail fix): "White non-fire ball trail is also too fat."** An Overdrive homer (the pale blue-white trail), chip reading 332 FT, camera riding behind the ball, the trail a column of fat soft puffs about 15% of the screen wide. Same disease as item 58, so your fix may already cover it, but make sure of these, because he will look for exactly this on the next build:
+   - **Every trail color and kind, not only the gold fire:** Overdrive blue, Juice orange, the plain gray smoke, pitch trails. The thin-ribbon rule is about the pool and the camera, not the color.
+   - **Every camera that ends up near the trail, not only the 385 ft trail cam:** any behind-the-ball or chase view, the mound view of a ball in play, replays. If a camera can come within about 9 m of dots, those dots must be the small pool. Simplest safe rule: decide the pool from the nearest any camera will get during that flight, or lay small dots whenever in doubt.
+   - **The plain (not hot) trail is thinner and shorter still** in the prototype: one dot per step, life 0.12 to 0.22 s, color x 0.6, no core. It should read as a faint wisp, never puffs.
+   - In that screenshot the chip said 332 FT on a ball the camera was following out; with item 59 in, confirm the big counter shows on this kind of homer too, or say why not (under 385 ft the prototype may not use the trail cam at all: then which camera was this?).
+   - Proof: one still each of an Overdrive homer, a Juice-swing homer, a plain fly ball and a pitch, from the camera the player actually gets, next to the prototype's.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
