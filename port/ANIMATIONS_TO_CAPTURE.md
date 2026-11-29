@@ -64,6 +64,12 @@ First base:
 27. **A runner called safe** reaction, and an out reaction.
 28. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
 
+## Arrived 29 Nov (26 clips, in `ely_clips.min.json`)
+
+In use in the prototype: bag celebrations and strikeout routines (`p_shimmy`, `p_bfreeze`, `p_tread`, `p_cheer`, `p_pump`, `p_twist`, `p_samba`, `p_lock`, `p_sflip`); the bat slam after a strikeout (`d_slam`); stepping out after a take (`c_stepout`, covers part of the takes item above); the stumble to first (`x_stumble`); brawl: the spin kick (`b_spinkick`), taking an uppercut (`b_upper`), three ways to go down (`b_facefall`, `b_groin`, `b_kogut`); a crouched stare-down walk-up (`w_crouch`).
+
+In the file, not used yet: `throw_shuf` (shuffle and throw: part of item 2 above), `throw_lob`, `r_turn` (change of direction, for going back to tag up), `c_frontflip` (front flip touching home), `x_blown` and `x_linedrive` (fielders taken out by a comebacker), `b_stagger`, `u_safe` (the umpire's safe call).
+
 ## Already captured and in `ely_clips.min.json`
 
 Walk-ups (`w_*`), celebrations (`c_*`, `p_*`), the hitter's swing, miss and stances (`hit`, `strike`, `idle2`, `st_*`), the standing catch (`catch`), the first baseman's stretch (`f_stretch`), the jump catch (`f_jumpcatch`), the bare-hand charge (`f_barehand`), the turn and run back (`f_turn180`), dives (`x_dive`, `x_dive2`), the throw (`throw`, `throw_cap`), the brawl (`b_*`), slides and take-outs for events (`q_*`).
