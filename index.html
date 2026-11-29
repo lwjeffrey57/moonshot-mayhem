@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1034</div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1035</div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -4510,7 +4510,7 @@ setInterval(()=>{try{const W=$('walk');if(W.classList.contains('pcp')&&S.state!=
 function pcIntro(){if(S.pcI)return;S.pcI=true;pitcherModel();const P=S.pName;
   flash(.45);pop('PITCHING CHANGE','','hot',true); /* (one line: who he is and NOW PITCHING are on his card, which sits right under this banner) */boo(.55);if(organPlay('neenaa',.55))orgNext+=6;buzz([40,60,40]);$('pcap').textContent='PITCHER · '+pdn(P);
   try{pitCard(P);}catch(e){}
-  S.pcS=0;} // (he then throws one warm-up pitch, in updatePitcher, so it is plain there is a new arm out there)
+  S.pcS=0;S.pcB=null;} // (he then throws one warm-up pitch, in updatePitcher, so it is plain there is a new arm out there)
 const pcWalk=()=>S.state==='pchange'&&S.pcW&&now-S.t<S.pcW; // the outgoing pitcher is still walking off
 // Starting before the player models have arrived left an empty batter's box and skipped the first walk-up, so Play Ball waits for them.
 function startGame(){
@@ -6286,6 +6286,8 @@ function updatePitcher(){
     // pitching change: the new man throws one warm-up pitch for the camera (wind-up, release with the usual snap, the pop of the mitt)
     const wu=S.state==='pchange'&&S.pcI&&!pcWalk()?now-S.t-(S.pcW||0)-.25:-1;
     if(wu>=1&&S.pcS===0){S.pcS=1;SND.pitch();}if(wu>=1.5&&S.pcS===1){S.pcS=2;SND.mitt(.7);}
+     /* THE WARM-UP PITCH IS A REAL THROW (owner, 29 Nov): the ball is seen leaving his hand and going to the plate, not a dry rep */
+     if(S.pcS===1){if(!S.pcB){S.pcB=new V3(.3,1.8,-17.6);try{P.obj.updateMatrixWorld(true);P.hand.getWorldPosition(_a);if(Math.hypot(_a.x,_a.z+18.4)<3&&_a.y>.5)S.pcB.copy(_a);}catch(e){}}const u=clamp((wu-1)/.5,0,1);ball.visible=true;ball.scale.setScalar(Math.max(1,camera.position.distanceTo(ball.position)*.05));ball.position.set(lerp(S.pcB.x,0,u),lerp(S.pcB.y,.8,u)+.12*Math.sin(u*PI),lerp(S.pcB.z,-.4,u));try{ballShadow.visible=false;}catch(e){}}else if(S.pcS===2&&S.pcB){S.pcB=null;ball.visible=false;}
     P.pact.time=k>.5?0:wu>0?Math.min(P.dur-.01,wu<1?wu*P.tRel:P.tRel+(wu-1)):act?Math.min(P.dur-.01,e<1?e*P.tRel:P.tRel+(e-1)):0;P.pact.setEffectiveWeight(1-k);P.mixer.update(0);return;}
   let P;
   if(S.state==='windup'||(S.state==='pitch'&&now-windupT0<1.7)||(S.state==='flight'&&now-windupT0<1.7)){
