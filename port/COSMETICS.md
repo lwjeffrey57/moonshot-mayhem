@@ -28,6 +28,41 @@ His words: "Another thing that would be cool for us to do is cosmetics like diff
 - The game should hold "which bat" as one setting per hitter or per club, and the bat should be a swappable prop from the start (sent to the Unity session as review item 154).
 - The grip, the two-hand hold and the "bat never goes through the head" checks must run on every bat.
 
+## More things that could be cosmetic (owner asked for ideas, 29 Nov; nothing decided)
+
+Ordered by how much the player sees them in a game.
+
+- **Home-run shows:** what happens when it leaves the park. Fireworks set, the horn, the color of the trail, what the ball does on the Moon (a crater, a flag planted, a lander knocked over). The most-seen cosmetic in the game.
+- **Celebrations and walk-ups:** each hitter's walk-up routine, his bat flip, his dance on the bag, the pitcher's strikeout routine. The clips already exist; choosing them is the cosmetic.
+- **Ball trails and contact effects:** smoke, fire, lightning, confetti, ice; the flash and shock ring at contact.
+- **Uniforms:** home, away, alternates, throwbacks, a cup-final set, a gold trim for a champion. Helmets, cleats, batting gloves, eye black, wristbands, chains.
+- **Gloves and catcher's gear:** colors and patterns (the same prop rule as bats).
+- **The park's dressing:** the wall ads, the scoreboard skin, the mascot, the crowd's signs and colors, what flies overhead, the pitcher's mound logo.
+- **The player's card:** frames, backgrounds, a title under the name ("MOONSHOT ARTIST"), badges shown on it.
+- **Sound:** the walk-up riff, the home-run horn, the organ set, the crowd chant.
+- **The strike zone and timing marks:** colors and styles only where they stay just as readable (never a cosmetic that makes hitting easier or harder to see).
+- **The screen around a big moment:** the Overdrive border's flame style, the callout lettering style.
+
+Rule for all of them: a cosmetic never hides the ball, the zone, a fielder or a control, and never makes a read-out harder to read.
+
+## The quality bar: no "AI slop", ever (owner, 29 Nov)
+
+His words: "We have to remember the general public's sentiment towards AI is neutral to slightly negative and we DESPERATELY need to avoid the 'AI slop' tag on anything we do whether it's big or small. That's why the game needs to have soul, flair and look sick so people genuinely don't care we created it with AI." His reference for cosmetics done right: The Finals.
+
+What gets a game called slop, and the rule against each:
+
+- **Looks generic or mismatched.** One art direction, written down and held to: one palette, one way of drawing shapes, one lighting mood, one lettering family. Every asset, however it was made, is redone until it looks like it belongs with the rest. A model straight out of a generator is a starting block, never a finished asset.
+- **Tell-tale flaws.** Melted or uneven details, nonsense text on signs, warped logos, extra fingers, textures that do not line up, seams. Every asset is looked at up close, from every camera that will see it, before it ships. Nothing with garbled lettering goes in, even on a far wall.
+- **Too much, too thin.** Fifty bats that are one bat recolored is slop. Ten bats that each do something (their own sound, trail and flip) are not. Fewer, finished things.
+- **No point of view.** The soul is the owner's: a ballplayer's game, in ballplayer's words, with jokes a ballplayer gets (push-ups on second after one off the wall). Keep writing the calls, the names and the bits by hand.
+- **Janky motion.** Clipping, sliding feet, snapping between poses read as cheap faster than anything. The animation rules already in the port (blending, hands on the bat, nothing through a body) are part of this bar.
+- **Cheap sound.** Original, cleared, mixed sound; nothing that sounds like a stock library.
+
+Two practical points:
+
+- **A human pass where the public looks first.** The logo, the app icon, the store art, the key characters and the trailer are what people judge in three seconds. Paying a human artist or art director for those, even once the rest is made with AI tools, is the best money the project can spend against this tag.
+- **Be straight about it.** Do not claim it was made without AI. Some stores ask for a disclosure and people find out anyway; "a ballplayer built the game he wanted with AI tools, and it plays great" is a better story than getting caught hiding it.
+
 ## Rules that carry over
 
 - Nothing that looks like a real bat maker's logo, colors or model names; no real team or league marks; nothing copied from another game (Slugfest is inspiration for the spirit, not for designs).
