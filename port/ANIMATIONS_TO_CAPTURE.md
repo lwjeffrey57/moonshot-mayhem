@@ -16,18 +16,35 @@ A running list of the motion-capture clips the game still needs. The owner captu
 3. **Catcher on a steal:** transfer and throw to second; transfer and throw to third (two clips).
 4. **Outfielder under a fly ball with a throw to make:** get under it, catch, crow hop and throw to a base or the plate.
 
+## The owner's second list (29 Nov): double plays and first base
+
+Double-play feeds:
+
+5. **Shortstop's side-arm flip to second** for the double play.
+6. **Second baseman's backhand drop flip to short** for the double play.
+7. **Third baseman's throw to second** for the double play.
+8. **First baseman fielding a ground ball and throwing to second** for the double play.
+
+Double-play turns at the bag (take the feed, touch the bag and throw to first, all in one clip so the footwork is real):
+
+9. **Shortstop's turn at second**, taking the throw from the second baseman.
+10. **Second baseman's turn at second**, taking the throw from the shortstop.
+
+First base:
+
+11. **First baseman fielding a ground ball by the base and stepping on first** for the force out.
+
 ## Also needed (from playtesting and the port, 28 to 29 Nov)
 
-5. **Camped-under catch, no throw:** arrives early, sets his feet, looks up, glove up and waiting, takes it standing still (routine fly, pop-up). Queue item 17.
-6. **Laid-out dive along the ball's line:** body flat in the air, glove arm at full reach, feet trailing; one to the glove side, one to the backhand side. Queue item 8.
-7. **Leaping catch:** knees load, feet leave the ground, glove at the top as the ball arrives, lands and holds it up (the high ones a standing reach cannot get). Review item 113.
-8. **Short-arm infield throw** and **a flip to the bag** (the pitcher covering first, the feed to second on a double play).
-9. **Double-play pivot at second:** take the feed, touch the bag, throw to first.
-10. **First baseman's scoop:** a throw in the dirt picked at the bag (the stretch exists: `f_stretch`).
-11. **A tag at the bag**, and **a runner sliding in** (feet first; the prototype has `q_slide` only for the events).
-12. **A runner's lead off the base** and **a real jog** round the bases (the port uses the fielder's crouch and a slowed run).
-13. **A runner called safe** reaction, and an out reaction.
-14. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
+12. **Camped-under catch, no throw:** arrives early, sets his feet, looks up, glove up and waiting, takes it standing still (routine fly, pop-up). Queue item 17.
+13. **Laid-out dive along the ball's line:** body flat in the air, glove arm at full reach, feet trailing; one to the glove side, one to the backhand side. Queue item 8.
+14. **Leaping catch:** knees load, feet leave the ground, glove at the top as the ball arrives, lands and holds it up (the high ones a standing reach cannot get). Review item 113.
+15. **Short-arm infield throw**, and **the first baseman's flip to the pitcher covering first**.
+16. **First baseman's scoop:** a throw in the dirt picked at the bag (the stretch exists: `f_stretch`).
+17. **A tag at the bag**, and **a runner sliding in** (feet first; the prototype has `q_slide` only for the events).
+18. **A runner's lead off the base** and **a real jog** round the bases (the port uses the fielder's crouch and a slowed run).
+19. **A runner called safe** reaction, and an out reaction.
+20. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
 
 ## Already captured and in `ely_clips.min.json`
 
