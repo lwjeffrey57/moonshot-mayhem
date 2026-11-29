@@ -52,6 +52,11 @@ First base:
 18. **Robbing homers at the wall.** Run back, find the wall, go up, bring it back, land and show the ball. A few versions keep it fresh: straight back with a leap and reach over the top; running along the wall and going up on the glove side; a foot planted on the wall to climb. The prototype has one wall catch (he comes down on his back), so anything different from that adds most.
 19. **More catches for the comebacker event.** The owner likes the jump catch used now (`f_jumpcatch`): keep it; these are extras beside it. Short, sharp reaction plays at the pitcher, at different heights so the game can pick by where the ball is: a snag at chest height on the glove side; a backhand stab across the body; a knee-high pick; a duck-and-stab coming up with it.
 
+## The owner's fourth fielding list (29 Nov)
+
+29. **Outfielder picking up a ball that has stopped rolling, and throwing.** Run to it, bare hand or glove down on a dead ball, come up, crow hop and throw.
+30. **Outfielder playing the ball off the wall, and throwing.** Back to the infield, read the carom, take it off the fence, turn, crow hop and throw.
+
 ## Also needed (from playtesting and the port, 28 to 29 Nov)
 
 20. **Camped-under catch, no throw:** arrives early, sets his feet, looks up, glove up and waiting, takes it standing still (routine fly, pop-up). Queue item 17.
@@ -63,6 +68,10 @@ First base:
 26. **A runner's lead off the base** and **a real jog** round the bases (the port uses the fielder's crouch and a slowed run).
 27. **A runner called safe** reaction, and an out reaction.
 28. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
+
+## Arrived 29 Nov, seventh batch (2 clips, both in use)
+
+`p_headspin` (looping head spin: homers, bags, strikeouts), `b_ready` (pitcher squared up to fight, for the cut to him during the charge).
 
 ## Arrived 29 Nov, sixth batch (4 clips, all in use)
 
