@@ -64,6 +64,12 @@ First base:
 27. **A runner called safe** reaction, and an out reaction.
 28. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
 
+## Arrived 29 Nov, third batch (7 clips)
+
+In use: `b_sprint` (angry sprint to the mound, half the brawls), `p_nono` (finger wag after a strikeout), `p_bfoot` (breakdance footwork: bag celebrations, strikeout routines, a Kraken walk-up), `d_mad` (mad after a swinging strikeout), `c_stepout2` (the longer step-out after a take, half the time).
+
+In the file, not used yet: `throw_stand` (throw with no step), `run_ball` (running with the ball in hand). Idea waiting: a camera from the pitcher's eyes for the charge.
+
 ## Arrived 29 Nov (26 clips, in `ely_clips.min.json`)
 
 In use in the prototype: bag celebrations and strikeout routines (`p_shimmy`, `p_bfreeze`, `p_tread`, `p_cheer`, `p_pump`, `p_twist`, `p_samba`, `p_lock`, `p_sflip`); the bat slam after a strikeout (`d_slam`); stepping out after a take (`c_stepout`, covers part of the takes item above); the stumble to first (`x_stumble`); brawl: the spin kick (`b_spinkick`), taking an uppercut (`b_upper`), three ways to go down (`b_facefall`, `b_groin`, `b_kogut`); a crouched stare-down walk-up (`w_crouch`).
