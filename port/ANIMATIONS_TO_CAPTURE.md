@@ -64,6 +64,10 @@ First base:
 27. **A runner called safe** reaction, and an out reaction.
 28. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
 
+## Arrived 29 Nov, fifth batch (6 clips, all in use)
+
+`p_hype` (pumping up the crowd: homers, bags, strikeouts; the crowd gets louder with it), `p_tut` (tutting), `p_letters` (letters dance, bags only), `w_time` (digging in, asking for time), `w_dig` (digging in), `a_admire` (admiring a no-doubter from the box).
+
 ## Arrived 29 Nov, fourth batch (6 clips, all in use)
 
 `w_loosen`, `w_cuts`, `w_stretch` (walk-ups with the bat: a quarter of the Comets' walk-ups), `w_pushup` (push-ups on the bag after a double off the wall), `p_loosen` (new pitcher loosening his arm), `d_disbelief` (after a called third strike: covers "can't believe it" above).
