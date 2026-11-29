@@ -4,6 +4,7 @@ North star: a casual player picks it up and, by the end of the first nine outs, 
 
 ## Reminders for the owner (things he asked not to be allowed to forget)
 - **Organ recordings (29 Nov).** He found more really good ballpark organ recordings. They are NOT in the Drive yet: he may need to split them up first. Ask him about them whenever sound comes up. When they arrive: cut each into riffs, name them `org_<name>`, add them to the organ rotation, and pass them to Unity. Like all current audio they need clearing before release.
+- **Make the repo private (29 Nov).** He said "we'll make it private eventually". Reason and what it touches: `port/LEGAL_DUE_DILIGENCE.md` section 1. Raise it again before any marketing starts or the game link is shared more widely.
 - **Foul-ball sounds from the stands (29 Nov).** His verdict so far: "kinda mid", leaning toward removing them. He will playtest more before deciding. Do not add more of them; if he says cut, remove `FOUL_FILES` and the `fb_*` files here and tell Unity to drop `Core/StandsGag` sounds.
 
 ## Before going public
