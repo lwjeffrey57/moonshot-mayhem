@@ -643,6 +643,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
 
 122. **New file: `port/ANIMATIONS_TO_CAPTURE.md`.** The owner's own list of fielding clips he will capture (outfield charge and crow-hop throw, infield field-shuffle-throw, the catcher's throws to second and third, catch-and-throw from under a fly ball) plus the gaps found this week. When you hit a move no existing clip fits, add it to that file's list in your reply (name the move and the body) rather than inventing one; until a clip exists, show the play without that move (hold and cut), never with a wrong one.
 
+123. **Prototype BUILD 1017: the home screen's modes go round forever with the same slide every time** (owner: "it should feel like an infinite smooth scroll in either direction"; going on from the Lunar League Cup used to jump back to PLAY BALL). How (`hsBuild`): a copy of the last shield sits before the first and a copy of the first after the last; every step, the wrap included, is the same smooth slide; once the strip settles on a copy it is moved without animation to the real one, which looks identical. Arrows, swipes and the dots all use it. For your menu when you build it: an endless carousel, never a jump at the ends.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
