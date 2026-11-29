@@ -26,6 +26,9 @@ This is a checklist for an engineer, not legal advice. Before launch the owner s
 
 ## Store and legal
 
+The wider legal checklist (company, trademark, who owns what, kids, store rules, marketing) is in `LEGAL_DUE_DILIGENCE.md`.
+
+
 - **Privacy policy and Apple's privacy labels** must match what the app really does, including every SDK.
 - **Children:** a cartoon baseball game will attract kids. Decide the age rating early; if under-13s may play, COPPA (US) and similar laws apply: no personal data or behavioral ads without parental consent. Simplest safe path: collect nothing.
 - **GDPR / CCPA** apply once there are accounts: say what is collected, let players see and delete it.
