@@ -47,6 +47,8 @@ Bugs, and things later work is built on or that are being built right now. Seen 
 
 30. **A Juice pitch from the CPU pitcher must look and sound like one (U1129.0646).** "when batting and the cpu pitcher throws a juice pitch make sure we use the sfx our game uses/logic/etc it shouldn't sound or look like a non juice pitch out of the hand." Prototype, at the release of any pitch with `P.sp` set: the big whoosh `sfx('crush', .7, .72)` on top of the ordinary pitch sound; the ball leaves his hand with that pitch's own trail (`pt.P.tp`, `pt.P.col`: fire for the Meteor, the Riser's, the Zig-Zag's green, the Corkscrew's pink and so on) and moves the way that pitch moves (`pitchPos` with its own shape); the call JUICE PITCH! with the pitch's name; his Heat meter pays for it; and in his Overdrive every pitch is one, with the red border and the faster heartbeat (item 13). Check each Juice pitch from the plate with sound on.
 
+33. **Locked In: the camera hitch after the fire (prototype and Unity).** See `UNITY_REVIEW.md` item 120: the shot holds until the play is over and ends in a cut to the next hitter's walk-up (or straight there on a tap); the camera never slides or jumps at the end of it, at a base or at the plate. Prove it with a frame strip.
+
 ## After the plan
 
 Look and sound polish that nothing else is built on. Leave these until sections A to J are finished, then work them top to bottom. The one exception is item 10: do it before section G (the stadium) starts, because the stadium sits on that wall. Same builds and same quoting as above.
