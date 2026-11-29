@@ -39,17 +39,19 @@ First base:
 12. **Huge swing and miss, off balance.** For a swing that was way early or way late, or a chase at a Juice pitch (the ugly ones already earn the pitcher the `buckle` badge). Finish back near the stance so the next pitch can follow.
 13. **"Can't believe it" when frozen on a pitch.** For a called strike three, or a called strike on a pitch he gave up on. Short (a second or two), staying in the box, so it never slows the pace.
 
+14. **Takes: more realistic, more of them, with different reactions and attitude** (owner, 29 Nov). Several short ones, so the same take is never seen twice running; the game knows how close the pitch was, where it was and the count, so each can be used where it fits: an easy take on a ball well off the plate (barely moves, eyes follow it in); a take on a close one (starts, holds up, looks back at the mitt); a confident take (stares the pitcher down); a flinch or bail on one up and in; ball four (drops the bat head, starts for first); an annoyed take on a called strike he did not like (a look at the umpire, a step out). Each ends back in the stance, or leaves the box cleanly for ball four.
+
 ## Also needed (from playtesting and the port, 28 to 29 Nov)
 
-14. **Camped-under catch, no throw:** arrives early, sets his feet, looks up, glove up and waiting, takes it standing still (routine fly, pop-up). Queue item 17.
-15. **Laid-out dive along the ball's line:** body flat in the air, glove arm at full reach, feet trailing; one to the glove side, one to the backhand side. Queue item 8.
-16. **Leaping catch:** knees load, feet leave the ground, glove at the top as the ball arrives, lands and holds it up (the high ones a standing reach cannot get). Review item 113.
-17. **Short-arm infield throw**, and **the first baseman's flip to the pitcher covering first**.
-18. **First baseman's scoop:** a throw in the dirt picked at the bag (the stretch exists: `f_stretch`).
-19. **A tag at the bag**, and **a runner sliding in** (feet first; the prototype has `q_slide` only for the events).
-20. **A runner's lead off the base** and **a real jog** round the bases (the port uses the fielder's crouch and a slowed run).
-21. **A runner called safe** reaction, and an out reaction.
-22. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
+15. **Camped-under catch, no throw:** arrives early, sets his feet, looks up, glove up and waiting, takes it standing still (routine fly, pop-up). Queue item 17.
+16. **Laid-out dive along the ball's line:** body flat in the air, glove arm at full reach, feet trailing; one to the glove side, one to the backhand side. Queue item 8.
+17. **Leaping catch:** knees load, feet leave the ground, glove at the top as the ball arrives, lands and holds it up (the high ones a standing reach cannot get). Review item 113.
+18. **Short-arm infield throw**, and **the first baseman's flip to the pitcher covering first**.
+19. **First baseman's scoop:** a throw in the dirt picked at the bag (the stretch exists: `f_stretch`).
+20. **A tag at the bag**, and **a runner sliding in** (feet first; the prototype has `q_slide` only for the events).
+21. **A runner's lead off the base** and **a real jog** round the bases (the port uses the fielder's crouch and a slowed run).
+22. **A runner called safe** reaction, and an out reaction.
+23. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
 
 ## Already captured and in `ely_clips.min.json`
 
