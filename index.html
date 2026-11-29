@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1019</div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1020</div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -4870,7 +4870,7 @@ function judge0(tr,bt){const spd=bt&&bt.spd||1; // batter's speed: 0.85 (plodder
   // A ball that gets past the outfielder (smoked into the gap, or all the way to the wall) is chased, not met: it arrives first, hits the
   // wall or rolls on, and he gets to it half a second or more behind it.
   let tF=p.t,pp=p,late=false;
-  if(f.of&&(wallBall||Math.hypot(p.x,p.z)>Math.hypot(f.home.x,f.home.z)+3)){late=true;tF=p.t+(wallBall?.75:.5);const q=tr.pts[Math.min(tr.pts.length-1,Math.round(tF*120))];pp={x:q.x,y:0,z:q.z,t:tF};}
+  if(f.of&&(wallBall||Math.hypot(p.x,p.z)>Math.hypot(f.home.x,f.home.z)+3)){late=true;tF=p.t+(wallBall?.75:.5);const q=tr.pts[Math.min(tr.pts.length-1,Math.round(Math.min(tF,shown)*120))];pp={x:q.x,y:0,z:q.z,t:tF};} /* (he heads for where the ball will actually be picked up: the ball stops when the play is called, at 'shown', so that is the spot, not where it would have rolled to by the time he arrives) */
   return {type:'hit',bases,endT:Math.min(tF,shown),tField:tF,f,p:pp,wall:wallBall,late}; // wall: it reached the fence before anyone got to it
 }
 
@@ -5149,9 +5149,9 @@ function finishPlay(){revOff();if(PD.on&&flight&&flight.pd){pdFinish(flight,flig
     if(race){f.thr={t0:now+.2,pick:.2,wait:.75,to:new V3(BASES[1][0],1.2,BASES[1][1]),full:true,safe:true};}
     else if(pl.f&&pl.f.thrAct&&!pl.grd){const tb=pl.infield?1:[2,3,0][pl.bases-1];
       // if he hasn't got to the ball yet (a ball to the wall, say), he runs the rest of the way first and only then throws: no throwing on the move
-      const tfN=now-f.t0,rem=Math.max(0,(pl.tField||pl.endT)-tfN),wait=rem>.05?clamp(rem,.35,.8):0;
-      if(wait){const rp=pl.f.fig.root.position;pl.from=rp.clone();pl.tS=tfN;pl.tField=tfN+wait;}
-      f.thr={t0:now+.34+wait,pick:.34,wait,to:new V3(BASES[tb][0],1.2,BASES[tb][1])};crowdHold(2+wait);}
+      const tfN=now-f.t0,rem=Math.max(0,(pl.tField||pl.endT)-tfN),wait=rem>.05?clamp(rem,.35,2.4):0; /* (up to 2.4 s, not .8: the last stretch to a ball at the wall was being covered in a blink) */
+      let wait2=wait;if(wait){const rp=pl.f.fig.root.position,bx=ball.position.x,bz=ball.position.z,dd=Math.hypot(bx-rp.x,bz-rp.z);wait2=clamp(dd/(pl.f.speed*1.3),.35,2.4);pl.from=rp.clone();pl.tS=tfN;pl.tField=tfN+wait2;pl.p={x:bx,y:0,z:bz,t:pl.tField};pl.tgt={x:bx,z:bz,face:Math.atan2(-bx,-bz),lead:0,_c:1};pl.via=null;} /* HE GOES TO THE BALL, WHERE IT LIES: the ball stops the moment the play is called, but he used to carry on to where it WOULD have rolled, yards away, 'pick up' nothing and throw (the teleport on balls off the wall). Now he runs to the ball itself at his own speed, and the circle is on it until he has it. */
+      f.thr={t0:now+.34+wait2,pick:.34,wait:wait2,to:new V3(BASES[tb][0],1.2,BASES[tb][1])};crowdHold(2+wait2);}
   }
   if(S.mode&&S.mode.id!=='shot')try{modePA();}catch(e){} /* practice and the Derby have nobody in the field, so a hit or a homer ends the at-bat here (it used to be tallied only when a fielder made an out) */
   const cel=S.state==='celebrate'||S.state==='trot';setBatter();if(cel)readyDur=S.mode?1.3:3.1;else readyDur=S.mode&&S.mode.id!=='shot'?1.1:f.thr?2.2+(f.thr.wait||0):1.5;S.next=null;hud();
@@ -6272,6 +6272,7 @@ function updatePitcher(){
   }else P=POSE.pSet;
   applyPose(pitcher,P);pitcher.root.position.z=-18.4+P.rz;
 }
+const runEase=u=>{const a=.18;return u<=0?0:u>=1?1:u<a?u*u/(2*a*(1-a)):u>1-a?1-(1-u)*(1-u)/(2*a*(1-a)):(u-a/2)/(1-a);};
 function updateFielders(dt){
   if(flight&&flight._res&&!flight.thr)return; /* the play has been called (the player is pitching): everyone holds exactly as they were at that moment. Before, the man who made the play wheeled round and started back to his spot while the call was still up. */
   const tf=flight?now-flight.t0:0;
@@ -6281,12 +6282,13 @@ function updateFielders(dt){
       if(!pl.tgt){pl.tgt={x:pl.p.x,z:pl.p.z,face:Math.atan2(-pl.p.x,-pl.p.z),lead:pl.air||pl.late?0:Math.min(.3,pl.endT*.3)}; /* on a ball on the ground he gets there a beat early, to set his feet and get down for it */
         if(mocap){ // stop where the clip starts him, so its own drift carries the glove to the ball
           const dx=f.startOff.x-f.catchOff.x,dz=f.startOff.z-f.catchOff.z,c=Math.cos(pl.tgt.face),sn=Math.sin(pl.tgt.face);
-          const k=f.scale||1;pl.tgt.x+=(dx*c+dz*sn)*k;pl.tgt.z+=(-dx*sn+dz*c)*k;pl.tgt.lead=Math.min(CATCH.t-CATCH.start,pl.endT*.5);}
+          const k=f.scale||1;pl.tgt.x+=(dx*c+dz*sn)*k;pl.tgt.z+=(-dx*sn+dz*c)*k;pl.tgt.lead=Math.min(CATCH.t-CATCH.start,pl.endT*.5);
+          {const full=pl.tgt.lead,d=Math.hypot(pl.tgt.x-pl.from.x,pl.tgt.z-pl.from.z),need=d/(f.speed*1.3),L=clamp(pl.endT-need,full/2.5,full);pl.cr=full/Math.max(.05,L);pl.tgt.lead=L;} /* NO FIELDER OUTRUNS HIS OWN LEGS: he used to be made to reach the spot a full 1.3 s early so the catch clip could play from its start, which had outfielders covering the ground at two and three times their speed (the 'teleport'). Now he runs at his own pace, gets there when he gets there, and the catch plays in the time that is left (quicker when he is in a hurry, never more than 2.5 times). */}
         if(pl.dive&&pl.dive.f===f&&f.diveAct){const D=pl.dive,k=f.scale||1,run=Math.atan2(D.x-f.home.x,D.z-f.home.z),plate=Math.atan2(-D.x,-D.z);
           // he lunges along the line he was running; of the two ways to do that (the clip, or its mirror image) take the one that leaves his chest toward the infield
           const opt=m=>{const lx=f.diveG.x*(m?-1:1),lz=f.diveG.z,yaw=run-Math.atan2(lx,lz),d=Math.atan2(Math.sin(yaw-plate),Math.cos(yaw-plate));return {m,yaw,lx,lz,off:Math.abs(d)};};
           const A=opt(false),Bm=opt(true),O=A.off<=Bm.off?A:Bm,cs=Math.cos(O.yaw),sn=Math.sin(O.yaw);
-          D.mir=O.m;D.yaw=O.yaw;D.sx=D.x-(O.lx*cs+O.lz*sn)*k;D.sz=D.z-(-O.lx*sn+O.lz*cs)*k;D.t0=D.t-(f.dv||DIVE).t;
+          D.mir=O.m;D.yaw=O.yaw;D.sx=D.x-(O.lx*cs+O.lz*sn)*k;D.sz=D.z-(-O.lx*sn+O.lz*cs)*k;D.t0=D.t-(f.dv||DIVE).t;{const DVq=(f.dv||DIVE),d=Math.hypot(D.sx-pl.from.x,D.sz-pl.from.z),L=clamp(D.t-d/(f.speed*1.35),DVq.t/2.2,DVq.t);D.L=L;D.cr=DVq.t/L;D.t0=D.t-L;} /* (the same rule for a dive: he gets to his take-off spot at his own pace, and the run-up part of the dive plays in the time that is left) */
           {const ex=f.diveE.x*(O.m?-1:1),ez=f.diveE.z;D.ex=D.sx+(ex*cs+ez*sn)*k;D.ez=D.sz+(-ex*sn+ez*cs)*k;}
           pl.tgt={x:D.sx,z:D.sz,face:O.yaw,lead:Math.max(0,(pl.tField||pl.endT)-D.t0)};} // he has to be at the take-off spot when the dive starts
         if(pl.rob&&f.wallAct&&!pl.dive){ // ROBBED: he faces the wall, runs along it the way he came, goes up and takes it off the top of it, and comes down on his back
@@ -6295,7 +6297,7 @@ function updateFielders(dt){
           {const ex=f.wallE.x*(m?-1:1),ez=f.wallE.z;D.ex=D.sx+(ex*cs+ez*sn)*k;D.ez=D.sz+(-ex*sn+ez*cs)*k;}
           if(f.wallB){const bx=f.wallB.x*(m?-1:1),bz=f.wallB.z;D.bx=D.sx+(bx*cs+bz*sn)*k;D.bz=D.sz+(-bx*sn+bz*cs)*k;} /* (where his BODY is as he goes up: the circle on the ground is drawn there, under him, not out at the end of his glove arm) */
           pl.tgt={x:D.sx,z:D.sz,face:yaw,lead:Math.max(0,pl.endT-D.t0)};}}
-      const tS=pl.tS||0,g=pl.tgt,u=clamp((tf-tS)/Math.max(.2,(pl.tField||pl.endT)-tS-g.lead),0,1);
+      const tS=pl.tS||0,g=pl.tgt;if(!g._c){g._c=1;if(!(pl.dive&&pl.dive.f===f)&&!pl.wj&&!pl.cr){const d=Math.hypot(g.x-pl.from.x,g.z-pl.from.z),tA=(pl.tField||pl.endT)-tS;g.lead=Math.max(0,Math.min(g.lead,tA-d/(f.speed*1.3)));}}const u=clamp((tf-tS)/Math.max(.2,(pl.tField||pl.endT)-tS-g.lead),0,1);
       // A ball that is going to drop and then carry on (to the wall, into the gap): he runs at the landing circle first, the way a
       // fielder reads it, and only then plays the hop. Not a bee-line to where it will end up, as if he knew.
       let A=pl.from,Bq=g,uu=u;
@@ -6305,7 +6307,7 @@ function updateFielders(dt){
             for(let i=0;i<6;i++){const vx=pl.from.x+dx*k,vz=pl.from.z+dz*k;if(Math.hypot(g.x-vx,g.z-vz)/(tE-L.t)<=f.speed*1.5)break;k*=.6;}
             pl.via=k*d>1.5?{x:pl.from.x+dx*k,z:pl.from.z+dz*k}:null;}
           if(pl.via){if(tf<L.t){Bq=pl.via;uu=clamp(tf/L.t,0,1);}else{A=pl.via;uu=clamp((tf-L.t)/Math.max(.2,tE-L.t),0,1);}}}}
-      const px=lerp(A.x,Bq.x,ease(uu)),pz=lerp(A.z,Bq.z,ease(uu));
+      const eu=runEase(uu),px=lerp(A.x,Bq.x,eu),pz=lerp(A.z,Bq.z,eu); /* (an even run with a short start and stop: the old curve had him going half as fast again in the middle of every run) */
       const moving=Math.hypot(Bq.x-A.x,Bq.z-A.z)>1.2&&uu<.97;
       if(moving){const mx=Bq.x-A.x,mz=Bq.z-A.z,ml=Math.hypot(mx,mz),face=Math.atan2(-r.position.x,-r.position.z);
         // moving mostly across the field (not in or back) over a shortish distance: shuffle sideways, still facing the plate
@@ -6323,8 +6325,8 @@ function updateFielders(dt){
       }
       {const rr=Math.hypot(px,pz),fr=fenceR(Math.atan2(px,-pz))-1.1;if(rr>fr){r.position.x=px*fr/rr;r.position.z=pz*fr/rr;}else{r.position.x=px;r.position.z=pz;}} // no fielder ever goes into or through the wall
       {const sd=r.position.x<0?-1:1,d=(r.position.x*sd-70)*-.855+(r.position.z+70)*-.518;if(d<1.1){r.position.x+=sd*-.855*(1.1-d);r.position.z+=-.518*(1.1-d);}} // ...nor through the side walls down the lines: a ball that hops out of play is left for the umpire
-      if(mocap&&!moving){const ct=CATCH.t-(pl.endT-tf);if(ct>=CATCH.t-g.lead-.001){clipT=clamp(ct,CATCH.start,CATCH.end);r.rotation.y=g.face;}}
-      {const D=pl.dive&&pl.dive.f===f?pl.dive:pl.wj&&pl.wj.f===f?pl.wj:null;if(D&&D.t0!==undefined){const dT=tf-D.t0;
+      if(mocap&&!moving){const rm=pl.endT-tf,ct=rm>0?CATCH.t-rm*(pl.cr||1):CATCH.t-rm;if(ct>=CATCH.start-.001&&rm<=g.lead+.001){clipT=clamp(ct,CATCH.start,CATCH.end);r.rotation.y=g.face;}}
+      {const D=pl.dive&&pl.dive.f===f?pl.dive:pl.wj&&pl.wj.f===f?pl.wj:null;if(D&&D.t0!==undefined){const dT0=tf-D.t0,dT=D.cr&&D.L?(dT0<D.L?dT0*D.cr:(f.dv||DIVE).t+(dT0-D.L)):dT0;
         const DV=D.wall?f.wv:(f.dv||DIVE);if(dT>=0&&(dT<DV.end||(!D.miss&&!D.up&&!flight.thr))){diving=true;wallj=!!D.wall;dmir=D.mir;clipT=Math.min(dT,DV.end-.02); /* HE MADE THE CATCH: he stays down with it where he landed until the play is over. (He used to snap from flat on the ground to standing in a ready crouch the instant the clip ran out, which read as a teleport.) */running=false;r.position.x=D.sx;r.position.z=D.sz;r.rotation.y=D.yaw;
           if(!D.thud&&dT>=DV.t+.12){D.thud=true;noise(.12,'lowpass',420,90,.6);tone('sine',95,40,.18,.5);burst(fxS,_p.set(D.x,.15,D.z),14,3,.5,[.75,.75,.78],4);}} // he hits the dust
         else if(dT>=DV.end&&!D.up){D.up=true;r.position.x=D.ex;r.position.z=D.ez; // back on his feet where the dive left him
@@ -6401,6 +6403,7 @@ function step(dt){if(S.wuPend){if(S.state!=='ready')S.wuPend=0;else if(!bodyMiss
   overCheck();if(hudLater)hud(); // checked every frame, so the bar and the button switch the instant the meter fills
   {const hide=MOB&&!(S.state==='ready'||S.state==='windup'||S.state==='pitch');if(hide!==ctlHidden){ctlHidden=hide;$('hud').classList.toggle('noctl',hide);if(!hide&&jPend)hud();}} // the stick and buttons are only on screen while there is a pitch to hit
   landRing.visible=false;
+  try{const F=flight;if(F&&S.state==='result'&&F.play&&F.play.type==='hit'&&F.play.p&&F.thr&&F.thr.wait&&now<F.thr.t0-.3){landRing.visible=true;landRing.position.set(F.play.p.x,.07,F.play.p.z);landRing.scale.setScalar(1.4);landRing.material.opacity=1;}}catch(e){} /* (the play was called before he got to it: the circle stays on the ball until he picks it up) */
   // aim by keyboard
   const kx=(keys.ArrowRight||keys.KeyD?1:0)-(keys.ArrowLeft||keys.KeyA?1:0),ky=(keys.ArrowUp||keys.KeyW?1:0)-(keys.ArrowDown||keys.KeyS?1:0);
   if(kx||ky)setAim(aim.x+kx*1.5*dt,aim.y+ky*1.5*dt);
@@ -6486,6 +6489,8 @@ function step(dt){if(S.wuPend){if(S.state!=='ready')S.wuPend=0;else if(!bodyMiss
       landRing.visible=true;{const W=pl.rob&&pl.wj&&pl.wj.bx!==undefined?pl.wj:null;landRing.position.set(W?W.bx:pl.p.x,.07,W?W.bz:pl.p.z);}landRing.scale.setScalar(lerp(1.4,5,k));landRing.material.opacity=1;}
     else if(!tr.hr&&tr.land&&tr.land.t>.45&&tf<tr.land.t&&!(flight.play.type==='out'&&tf>=flight.play.endT)&&!flight._res){ /* (never after the catch: on a liner snared in the infield the ring was jumping out to where the ball WOULD have landed) */ // fly balls and liners (not home runs): a ring on the grass that tightens as the ball comes down
       const k=1-tf/tr.land.t;landRing.visible=true;landRing.position.set(tr.land.x,.07,tr.land.z);landRing.scale.setScalar(lerp(1.4,5,k));landRing.material.opacity=1;}
+    else if(flight.play.type==='hit'&&flight.play.p&&flight.play.f&&(flight.play.wall||flight.play.late)&&tf<(flight.play.tField||flight.play.endT)&&!flight._res){ /* OFF THE WALL, OR PAST HIM AND ROLLING: the circle does not vanish when the ball comes down or hits the fence. It moves to where the ball will be FIELDED and stays there until he has it, and he is standing in it when he picks it up. */
+      const pl=flight.play,tF=pl.tField||pl.endT,t0=Math.min(tF-.05,tr.land?tr.land.t:0),k=1-clamp((tf-t0)/Math.max(.2,tF-t0),0,1);landRing.visible=true;landRing.position.set(pl.p.x,.07,pl.p.z);landRing.scale.setScalar(lerp(1.4,3.2,k));landRing.material.opacity=1;}
     if(tr.twT&&!flight.twHit&&tf>=tr.twT&&!flight.orbit){flight.twHit=true;try{burst(fxL,ball.position,22,8,.6,[1,.9,.4],5,1);tone('sine',980,620,.5,.6);tone('triangle',1960,1300,.4,.3);buzz([30,30,60]);if(flight.play.type==='hr')pop('OFF THE LIGHT TOWER!','','hot');}catch(e){}} /* clang */
     if(tr.poleT&&!flight.poleHit&&tf>=tr.poleT){flight.poleHit=true;badge('pole');burst(fxL,ball.position,16,7,.5,[1,.9,.3],5,1);tone('sine',1250,900,.5,.6);tone('triangle',2500,1800,.4,.3);pop('OFF THE POLE!','FAIR BALL · HOME RUN','hot');poleFlash=now;} // doink
     if(tr.offP&&flight.play.type==='hit'&&!flight.offPd&&tf>=tr.offP){flight.offPd=true; // drilled him: the pitcher goes down in a heap on the mound
