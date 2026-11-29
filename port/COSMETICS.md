@@ -45,6 +45,32 @@ Ordered by how much the player sees them in a game.
 
 Rule for all of them: a cosmetic never hides the ball, the zone, a fielder or a control, and never makes a read-out harder to read.
 
+## Earned, not bought: a mastery ladder (owner's idea, 29 Nov; not built)
+
+His words: "We could use the old school COD camo system with prestige, XP, completing objectives... hit X lifetime home runs, win Y lifetime games. That way certain cosmetics feel earned and rarer than others."
+
+How it could work here, using things the game already counts (badges in `ACHIEVEMENTS.md`, overalls and tiers, the daily track):
+
+- **Finishes on a ladder.** Every bat (and later gloves, trails, uniforms) has the same ladder of finishes, each unlocked by an objective with THAT item or hitter: for example wood, then painted, chrome, gold, moon rock, and a last animated one (plasma, lava). Seeing the last finish tells everyone what it took.
+- **Objectives a ballplayer respects**, by kind so there is always one close:
+  - Counting: 25 / 100 / 500 lifetime homers; 50 wins; 100 strikeouts thrown.
+  - Skill: 10 no-doubters over 500 feet; a cycle; an immaculate inning; three robbed homers; win a brawl.
+  - Per hitter: 50 hits with Razor unlocks his gold bat; per pitcher: 25 strikeouts with the curve unlocks its trail.
+  - Situational: a walk-off homer, a comeback from three down, a shutout on the hardest tier.
+- **A master finish** for completing a whole set (every bat to gold unlocks one animated finish for all of them), like the old completion camos.
+- **Prestige.** XP from every game fills a level bar; at the top the player may reset it for a prestige mark (an emblem on his card, a border, one exclusive cosmetic per prestige). Nothing that affects play is ever reset or locked behind it.
+- **What is rare stays rare.** Skill and situational unlocks are never sold and never handed out; if anything is sold it is a separate, clearly priced line.
+
+Rules:
+
+- Looks only (see the recommendation above): mastery never makes a hitter better.
+- Objectives never push the player to play badly to grind (no "strike out 50 times"), and none need daily log-ins to finish.
+- Progress shown plainly: what the next finish is and how far away.
+- Counted on the server once accounts exist; until then it is for fun and can be edited on the phone (`SECURITY_AND_LAUNCH.md`).
+- Kids will play: no pressure timers on mastery, nothing that expires.
+
+Open, the owner's: how many finishes on the ladder; whether prestige exists at launch or arrives later; which stats are tracked from day one (anything not counted from launch cannot be credited later).
+
 ## The quality bar: no "AI slop", ever (owner, 29 Nov)
 
 His words: "We have to remember the general public's sentiment towards AI is neutral to slightly negative and we DESPERATELY need to avoid the 'AI slop' tag on anything we do whether it's big or small. That's why the game needs to have soul, flair and look sick so people genuinely don't care we created it with AI." His reference for cosmetics done right: The Finals.

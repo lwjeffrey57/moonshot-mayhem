@@ -669,6 +669,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+155. **Count lifetime stats from the first build that saves anything (owner's mastery idea, 29 Nov; `port/COSMETICS.md`).** Nothing to build for cosmetics now. But the idea (finishes and prestige earned by lifetime objectives: homers, wins, strikeouts, per hitter and per pitch) only works if the counts exist. When you build the save in section I, keep lifetime totals per hitter, per pitcher and per pitch type alongside the badges (homers and their distances, hits by kind, wins, strikeouts thrown, robbed homers, brawls won, events won), in a form that can be added to. Security line: device save only, nothing personal, editable by the player until there is a server.
+
 154. **Bats as cosmetics (owner's idea, 29 Nov): nothing to build now, one thing to keep true.** `port/COSMETICS.md` has the idea, the recommendation (looks only in any compared or online mode) and the rules for a bat model. For you today: keep the bat a **swappable prop** (one setting names which bat; the grip line, the two-hand IK, the head-and-neck clearance, the bat flip and the Juice / Overdrive fire all work off the prop's handle and length, not off the one bat model), so a new bat is a file and a line of data later.
 
 153. **Prototype BUILD 1038: four owner notes, 29 Nov.**
