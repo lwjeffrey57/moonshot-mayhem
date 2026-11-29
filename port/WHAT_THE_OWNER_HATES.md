@@ -63,6 +63,19 @@ Gathered by the web session from two weeks of his playtest notes, about a thousa
 - **Wording that is not ballplayer talk,** or that mocks the player ("YOU GOT WHOOPED").
 - **Hazard stripes, placeholder shapes and debug text** in what he is asked to judge.
 
+## 6b. Anything that could earn the "AI slop" tag (owner, 29 Nov: a standing rule, big things and small)
+
+His words: "We have to remember the general public's sentiment towards AI is neutral to slightly negative and we DESPERATELY need to avoid the 'AI slop' tag on anything we do whether it's big or small. That's why the game needs to have soul, flair and look sick so people genuinely don't care we created it with AI."
+
+- **Generic or mismatched art.** One art direction, held to: one palette, one way of drawing shapes, one lighting mood, one lettering family. A model, texture or picture straight out of a generator is a starting block, never a finished asset; it is redone until it belongs with the rest.
+- **Tell-tale flaws.** Garbled or nonsense lettering on a sign, a warped logo, melted or uneven detail, hands with the wrong fingers, textures that do not line up, visible seams. Checked up close and from every camera that will see it. One garbled sign on a far wall is enough to earn the tag.
+- **Quantity over finish.** Fewer things, each finished. Never a pile of recolors or near-copies to pad a list.
+- **No point of view.** The calls, names, jokes and bits are the owner's, in ballplayer's words. Never filler text, never invented lore, never a generic line where one of his would go.
+- **Janky motion and cheap sound** (sections 3 and 6): clipping, sliding feet, snapping poses, stock-library sound.
+- **Anything a player could screenshot and mock.** Before a section is called done, look for the one frame that would be posted with a laugh, and fix it.
+
+The full note, with what to do about it, is in `COSMETICS.md` ("The quality bar").
+
 ## 7. How he wants to be worked with
 
 - **Do not make him repeat himself.** If he said it once, it is a rule.
