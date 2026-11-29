@@ -32,6 +32,31 @@ Long-term play (seasons, daily and weekly challenges, per-player goals) is a sep
 | **DUSTERS** (new) | Speed and contact, pests | Nothing leaves the park, but nobody makes an out | Rust and sand |
 | **PHANTOMS** (new) | Pitching and trickery, light bats | You scratch for one run against filthy arms | Black and violet |
 
+### Making players care about clubs that are not real (owner's idea, 29 Nov; not built)
+
+His words: "Blitz: The League did a great job of making every team have its own unique identity even though they weren't real NFL teams... some teams were dirtier than others, and I think some teams leaned more on speed vs power. We don't have to follow the formula exactly, but if the players can associate a general feeling towards specific teams and what they're known for when you play them, that could be a plus for us."
+
+The table above is the start. To make an identity FELT, it has to show up in how the game plays against that club, not only in a blurb. One knob each, turned hard:
+
+| What the club is known for | Where it shows in play (rules that already exist) |
+|---|---|
+| **Dirty** (Krakens) | More pitches at you, more brawls, more taunts after a strikeout, hard take-out slides; their crowd boos you |
+| **Fast** (Dusters) | They steal, take the extra base, beat out grounders; more GO / STAY and steal events against you; few homers |
+| **Filthy arms** (Phantoms) | More Juice pitches, better tunneling and painted corners; their hitters are light, so a one-run lead matters |
+| **Clean and balanced** (Comets) | No knob: the measuring stick |
+
+Ways to tell the player before the first pitch, cheaply: a line on the matchup card ("KNOWN FOR: PLUNKING HITTERS"), the club's own walk-up and celebration pools (heels get the taunts, pests get the dances), their colors and crowd sound, and a rivalry line when the same clubs meet again. Later clubs in other leagues each get one knob of their own (all power, all defense and robbery catches, a bullpen club, a club that only comes alive late).
+
+Open, the owner's: how far "dirty" goes for the age rating; whether the player's club can be changed; whether reputations change with results.
+
+### More than one ballpark? (owner's question, 29 Nov; recommendation, not decided)
+
+One park is enough for launch if it is a great one. A second park doubles the art, the cameras, the hit boxes and the testing, and the first one is not finished. What sells replay value at launch is the clubs, the modes and the events; parks are the best thing to ADD after launch.
+
+How to get variety cheaply out of the one park first: night and "Earthrise" lighting, a home and an away crowd, dressed for a cup final. Then real parks tied to the ladder below: one per league (the Lunar park, then a Galactic one, then an Intergalactic one), each with ONE thing that changes how the game plays (a short porch, a huge center field, a wall you cannot rob at, lower gravity so the ball carries).
+
+How a park gets built, so it can be repeated: (1) rules first: its fence line, wall heights and hazards as data in the prototype, run through the recorded flights to see how many homers, doubles and outs it gives; (2) a gray-box version to play in; (3) art on top, from a shared kit of stands, lights and props; (4) the same proof as the first park (cameras, hit boxes, performance on the phone).
+
 Ratings run from about 0.85 (poor) to 1.17 (elite), as in the game. Overall and tier come from the game's own formula (`port/TIERS_AND_OVERALLS.md`).
 
 ### COMETS hitters
