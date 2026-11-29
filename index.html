@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1039</div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1040</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -1307,11 +1307,13 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
       <small id="invfl">GOT A CODE FROM A FRIEND?</small><div id="invrow"><input id="invin" type="text" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="CODE"><button id="invgo" type="button">REDEEM</button></div></div>
     <button class="cta alt" id="invback" type="button">BACK</button></div>
   <div class="overlay" id="pstaff" hidden><div class="logo"><span class="b">BULLPEN</span></div><div id="pslist"></div><button class="cta alt" id="psback" type="button">BACK</button></div>
+  <div class="overlay" id="ptest" hidden style="justify-content:flex-start;overflow-y:auto;gap:8px;z-index:5;background:#0b0a1a"><div class="logo"><span class="b">TEST SCENES</span></div><div class="tag" style="max-width:min(440px,92vw)">Development only. Pick one and resume: it stays switched on (yellow tag at the top) until you tap the tag or pick CLEAR.</div><div id="tslist" style="display:grid;gap:7px;width:min(440px,92vw);pointer-events:auto"></div><button class="cta alt" id="tsback" type="button">BACK</button></div>
   <div class="overlay" id="pause" hidden>
     <div class="logo"><span class="b">PAUSED</span></div>
     <button class="cta" id="resume" type="button">RESUME</button>
     <button class="cta alt" id="pchg" type="button">CHANGE PITCHER</button>
     <button class="cta alt" id="pdtest" type="button">SKIP TO PITCHING</button>
+    <button class="cta alt" id="tscbtn" type="button">TEST SCENES</button>
     <button class="cta alt" id="psetbtn" type="button">SETTINGS</button>
     <button class="cta alt" id="restart" type="button">RESTART GAME</button>
     <button class="cta alt" id="quit" type="button">QUIT TO MAIN MENU</button>
@@ -4004,7 +4006,7 @@ function setBatter(){if(MX.batPrep)setTimeout(MX.batPrep,700);if(MX.pitVar&&S.pN
   if(S.pOver){S.pOver=false;S.podPending=false;S.heat=0;}
   // PITCHING CHANGE: the defense goes to the bullpen when the man on the mound has given up three runs, or (half the time) to open the third inning.
   // At most two a game. The new arm comes in fresh: two of three bars, or (from the second inning on, a little under half the time) a full bar and already in Overdrive.
-  else if(!S.mode&&S.bi>=3&&S.pChanges<2&&(DBG.pc||S.runs-S.pRuns0>=3||(S.inning===3&&!S.pc3&&(S.pc3=true)&&Math.random()<.5))){
+  else if(!S.mode&&(S.bi>=3||DBG.pc)&&(S.pChanges<2||DBG.pc)&&(DBG.pc||S.runs-S.pRuns0>=3||(S.inning===3&&!S.pc3&&(S.pc3=true)&&Math.random()<.5))){
     S.pChanges++;S.pRuns0=S.runs;S.pName=BULLPEN[((S.pStart||0)+S.pChanges)%BULLPEN.length];S.pcPending=true;if(podFree()&&Math.random()<.4){S.heat=1;S.pOver=true;S.podN++;S.podBi=S.bi;try{podExplain(2500);}catch(e){}}else S.heat=.667;} /* (a reliever who arrives already in Overdrive gets the same explainer, once he is on the mound and the hitter is in) */ // a full bar always means Overdrive: he arrives either in it, or with two of three bars
   // He can also just snap: from the second inning on there is a chance each new hitter that he goes into Overdrive whatever his meter says,
   // and the more runs he has given up the likelier it is (3% with no runs, about 30% once eight are in). Never in the first inning.
@@ -4941,6 +4943,7 @@ function tryContact(){flight_pop=false;if(pitch.hbp){swing.done=true;swing.miss=
   /* ...AND NOT ALWAYS AT THE SAME HEIGHT. Both tall walls (38 feet in left, 28 in right) now take liners all the way up: the low rope off the bottom third, as before, and a harder, higher drive that bangs off the upper half, sometimes just under the top. The speed for the high ones is worked out for that spot on that wall, so they hit where they are meant to. */
   if(!kind&&!flight_pop&&q>.5&&phi<-24&&phi>-46&&la>9&&la<36&&v>=34){const r=Math.random();if(r<.26){const la2=rand(20,30),v2=wallV(Math.min(phi,-28.5),la2,rand(5.5,10.4));if(v2){la=la2;v=v2;phi=Math.min(phi,-28.5);}}else if(r<.7){la=rand(16,23);v=clamp(v,rand(40,43),45);phi=Math.min(phi,-28.5);}}
   else if(!kind&&!flight_pop&&q>.55&&phi>13&&phi<43&&la>10&&la<34&&v>=36){const r=Math.random();if(r<.16){const la2=rand(19,28),v2=wallV(phi,la2,rand(4.2,7.8));if(v2){la=la2;v=v2;}}else if(r<.28){const v2=wallV(phi,la=rand(15,20),rand(1.5,3.8));if(v2)v=v2;}}
+  if(DBG.shot==='hr'){la=rand(27,31);v=rand(46.5,48.5);phi=clamp(phi,-24,24);kind='';}else if(DBG.shot==='wall'){let got=false;for(const ph2 of [24,30,36,20,40])for(const la2 of [22,25,19,28]){if(got)break;for(const h2 of [3,2,4.2,5.5]){const v2=wallV(ph2,la2,h2);if(v2){phi=ph2;la=la2;v=v2;kind='';got=true;break;}}}if(!got){phi=30;la=13;v=41;}window.__tsw=got?[phi,la,+v.toFixed(1)]:0; /* (to the tall wall in right-center, the way the game's own wall liners are made) */} /* (TEST SCENES only: the next ball is a no-doubter, or a double off the wall) */
   const tsp=!kind&&!flight_pop&&where==='TOPSPUN IT'&&q>.5&&chase<=.3;if(tsp)la=clamp(Math.max(la,rand(9,15)),9,18);
   const pu=flight_pop||la>=50;if(pu&&where==='SQUARED UP'){where='GOT UNDER IT';try{$('tcb').firstChild.className='';$('tmk').classList.remove('pf');}catch(e){}} // a pop-up was never squared up: he got under it
   // backspin and topspin follow where the barrel met the ball: under it = backspin that carries, on top = topspin that dives
@@ -5435,7 +5438,7 @@ $('again').addEventListener('click',()=>{audioInit();startGame();});
 // pause / restart / main menu
 let PSET=null,paused=false,infoHold=false,odhrCls=false,inT=0;['pointerdown','keydown','touchstart','mousedown'].forEach(n=>addEventListener(n,e=>{inT=e.timeStamp||performance.now();},{capture:true,passive:true}));
 const inPlay=()=>S.state!=='title'&&S.state!=='over';
-function setPaused(on){try{const md=!!(S.mode||(S.scn&&S.scn.daily));$('pdtest').style.display=md||RELEASE?'none':'';$('pchg').style.display=PD.on&&S.state==='pduel'?'':'none';$('restart').textContent=md?'START OVER':'RESTART GAME';}catch(e){}try{if(PSET)PSET(false);}catch(e){}
+function setPaused(on){try{const md=!!(S.mode||(S.scn&&S.scn.daily));$('pdtest').style.display=md||RELEASE?'none':'';try{$('tscbtn').style.display=md||RELEASE?'none':'';}catch(x){}$('pchg').style.display=PD.on&&S.state==='pduel'?'':'none';$('restart').textContent=md?'START OVER':'RESTART GAME';}catch(e){}try{if(PSET)PSET(false);}catch(e){}
   if(on&&!inPlay())return;
   paused=on;$('pause').hidden=!on;document.body.classList.toggle('paused',on);for(const k in keys)keys[k]=false;
   if(AC){try{on?AC.suspend():AC.resume();}catch(e){}}
@@ -5454,6 +5457,42 @@ $('resume').addEventListener('click',()=>setPaused(false));
 {const P=$('pause'),set=on=>{$('pset').hidden=!on;P.classList.toggle('sub',on);};$('psetbtn').addEventListener('click',e=>{e.stopPropagation();set(true);});$('psetback').addEventListener('click',e=>{e.stopPropagation();set(false);});PSET=set;
   {const lab=()=>{$('pstyle2').textContent='PITCHING: '+(PD.style?'METER':'TWO-TAP');$('pstyle2').style.display='none';};lab();$('pstyle2').addEventListener('click',e=>{e.stopPropagation();PD.style=PD.style?0:1;try{localStorage.setItem('mm_pstyle',PD.style);}catch(x){}lab();if(S.state==='pduel')try{pdUI();}catch(x){}});}
   $('howpit').addEventListener('click',e=>{e.stopPropagation();PD.forceTut=true;if(S.state==='pduel'){setPaused(false);PD.forceTut=false;if(PD.ph===0)pdTut(0);else PD.wantTut=true;}else $('pdtest').click();});
+  /* TEST SCENES (development only, hidden in a release build; owner, 29 Nov): a page in the pause menu that makes a chosen moment happen, so a scene or a clip can be looked at without playing a whole game for it. Each scene just sets the game's own test switches; they stay on until cleared. */
+  {const TS=[['BATTING',null],
+    ['NO-DOUBTER: HE STAYS IN THE BOX',{auto:true,shot:'hr',admire:'admire'},'The game swings for you on the next pitch.'],
+    ['NO-DOUBTER: HIS ROUTINE IN THE BOX',{auto:true,shot:'hr',admire:'show'},'The game swings for you on the next pitch.'],
+    ['HOMER FOLLOWED FROM BEHIND THE BALL',{auto:true,shot:'hr',trail:true},'The game swings for you on the next pitch.'],
+    ['DOUBLE OFF THE WALL + CELEBRATION',{auto:true,shot:'wall',dbl:true},'The game swings for you on the next pitch.'],
+    ['DOUBLE OFF THE WALL + PUSH-UPS',{auto:true,shot:'wall',dbl:true,push:true},'The game swings for you on the next pitch.'],
+    ['POP-UP',{auto:true,pop:true},'The game swings for you.'],['BLOOP',{auto:true,fl:'bloop'},'The game swings for you.'],['CHOPPER',{auto:true,fl:'chop'},'The game swings for you.'],
+    ['HIT BY PITCH, BRAWL: YOU WIN',{hbp:true,brawl:'win'},'Next pitch.'],
+    ['HIT BY PITCH, BRAWL: YOU LOSE (SPIN KICK)',{hbp:true,brawl:'lose',spin:true},'Next pitch.'],
+    ['STEP-OUT AFTER A TAKE (LONG ONE)',{stepout:2},'Take the next pitch.'],
+    ['STEP-OUT AFTER A TAKE (SHORT ONE)',{stepout:1},'Take the next pitch.'],
+    ['STRIKEOUT REACTION AND THE PITCHER RUBBING IT IN',{mad:true,staunt:true},'You now have two strikes: swing through one, or take one.',()=>{if(!PD.on)S.strikes=2;}],
+    ['SEND THE RUNNER (EVENT AT THE BAG)',{qte:true},'After your next hit with a man on base.'],
+    ['PITCHING CHANGE',{pc:true},'When the next hitter comes up.'],
+    ['PITCHER GOES INTO OVERDRIVE',{pod:true},'When the next hitter comes up.'],
+    ['WHEN YOU PITCH (use SKIP TO PITCHING first)',null],
+    ['HE TAKES YOU DEEP',{pdmon:true},'The next ball he puts in play.'],
+    ['GROUND BALL',{pdgb:true},'The next ball he puts in play.'],
+    ['EVENT: MAKE THE PLAY',{dmake:true},'The next grounder.'],['EVENT: MAKE THE CATCH',{dcatch:true},'The next liner at an infielder.'],['EVENT: THROW HIM OUT AT THE BAG',{dqte:true},'The next single or double.'],
+    ['YOUR NEW ARM COMES IN LOOSENING UP',{loosen:true},'Change pitcher from the pause menu.']];
+   let D0=null,on=[];const tag=$('tscn'),clear=()=>{if(!D0)D0=Object.assign({shot:false,auto:false,spin:false,stepout:false,mad:false,push:false,pdmon:false,pdgb:false,dmake:false,dcatch:false,dqte:false,loosen:false},D0||{});on.forEach(k=>{DBG[k]=TSD[k]!==undefined?TSD[k]:false;});on=[];tag.hidden=true;},TSD={dive:'',fl:'',pn:'',admire:''};
+   const arm=(t)=>{clear();Object.assign(DBG,t[1]);on=Object.keys(t[1]);try{if(t[3])t[3]();}catch(x){}tag.textContent='TEST: '+t[0]+' \u00B7 TAP TO CLEAR';tag.hidden=false;$('ptest').hidden=true;setPaused(false);try{timing(t[2]||'','#ffe53b',3);}catch(x){}};
+   tag.addEventListener('click',e=>{e.stopPropagation();clear();});
+   const build=()=>{const L=$('tslist');L.innerHTML='';const bs='padding:9px 12px;border-radius:10px;border:3px solid #000;background:linear-gradient(#1b2a8c,#0b1040);color:#fff;font:800 12px/1.25 system-ui,sans-serif;letter-spacing:.04em;text-align:left;cursor:pointer';
+     TS.forEach((t,i)=>{if(!t[1]){const h=document.createElement('div');h.textContent=t[0];h.style.cssText='font:800 11px/1.3 system-ui,sans-serif;letter-spacing:.12em;color:#ffe53b;margin-top:8px;text-align:left';L.appendChild(h);return;}const b=document.createElement('button');b.type='button';b.dataset.i=i;b.style.cssText=bs;b.innerHTML=t[0]+'<br><small style="font-weight:600;color:#9aa3c7;letter-spacing:.02em">'+(t[2]||'')+'</small>';L.appendChild(b);});
+     {const b=document.createElement('button');b.type='button';b.dataset.i='clear';b.style.cssText=bs+';background:linear-gradient(#7a1c1c,#3a0b0b)';b.textContent='CLEAR TEST SWITCHES';L.appendChild(b);}
+     {const h=document.createElement('div');h.textContent='PLAY ANY CLIP ON THE HITTER (he must be standing in, waiting for a pitch)';h.style.cssText='font:800 11px/1.3 system-ui,sans-serif;letter-spacing:.12em;color:#ffe53b;margin-top:8px;text-align:left';L.appendChild(h);
+      const w=document.createElement('div');w.style.cssText='display:flex;flex-wrap:wrap;gap:5px';let names=[];try{names=Object.keys(MX.clip.intros).sort();}catch(x){}
+      names.forEach(n=>{const b=document.createElement('button');b.type='button';b.dataset.clip=n;b.textContent=n;b.style.cssText='padding:6px 8px;border-radius:8px;border:2px solid #000;background:#16204f;color:#fff;font:700 11px/1 system-ui,sans-serif;cursor:pointer';w.appendChild(b);});L.appendChild(w);}};
+   $('tscbtn').addEventListener('click',e=>{e.stopPropagation();build();$('ptest').hidden=false;});
+   $('tsback').addEventListener('click',e=>{e.stopPropagation();$('ptest').hidden=true;});
+   $('ptest').addEventListener('click',e=>e.stopPropagation());
+   $('tslist').addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('button');if(!b)return;
+     if(b.dataset.clip){const n=b.dataset.clip;$('ptest').hidden=true;setPaused(false);if(S.state==='ready'&&!PD.on&&MX.clip&&MX.clip.intros[n]){DBG.trip=n;try{startWalkup();}catch(x){}DBG.trip=false;}else{try{timing('WAIT UNTIL HE IS STANDING IN, THEN PICK THE CLIP','#ffe53b',3);}catch(x){}}return;}
+     if(b.dataset.i==='clear'){clear();$('ptest').hidden=true;return;}arm(TS[+b.dataset.i]);});}
   $('pdtest').addEventListener('click',e=>{e.stopPropagation();setPaused(false);if(!pdCan()||S.state==='pduel'||S.state==='title'||S.state==='over')return;
     try{$('walk').hidden=true;$('hud').classList.remove('wk');goHide();$('pdask').hidden=true;}catch(x){}try{endTrot();RUN.list.forEach(R=>{R.active=false;R.trot=false;R.fig.root.visible=false;});}catch(x){}flight=null;pitch=null;swing=null;S.kOut=null;S.next=null;
     pdStart(k=>{S.forceWalk=true;S.over=false;S.overOn=false;S.juice=.75;S.ptBi=S.bi;S.bases=[0,0,0];S.stealArm='';S.hnr='';try{syncRunners();stealUI(true);}catch(x){} /* (the skip took the runners off the field; the bases are cleared to match, or the game still thought a man was on and offered a steal with nobody there) */ /* PLAYTEST: back from a skipped-to pitching half with three bars of Juice, and Overdrive ready for the second man up */pop('BACK TO BATTING',k?'KRAKENS SCORED '+k:'KRAKENS HELD','cool',true);toReady(2.4);hud();});});}
@@ -6575,7 +6614,7 @@ function step(dt){if(S.wuPend){if(S.state!=='ready')S.wuPend=0;else if(!bodyMiss
   // shock ring
   if(shock.userData.t!==undefined&&shock.userData.t<.3){shock.userData.t+=dt;const k=shock.userData.t/.3;shock.scale.setScalar(.06+k*shock.userData.s*.9);shock.material.opacity=(1-k)*.9;}else shock.material.opacity=0;
 
-  updateBatter(dt);updatePitcher();updateFielders(dt);updatePlateCrew();updateRunners(dt);updateTrot(dt);updateThrow();pitPrewarm();
+  updateBatter(dt);updatePitcher();updateFielders(dt);updatePlateCrew();updateRunners(dt);updateTrot(dt);updateThrow();pitPrewarm();if(DBG.auto&&S.state==='pitch'&&pitch&&!pitch._au&&!PD.on){const rem=pitch.dur-(now-pitch.t0);if(rem<=.07){pitch._au=1;aim.x=pitch.tx;aim.y=pitch.ty-.015;doSwing('power');}} /* (TEST SCENES only: the game takes the swing, on time and on the ball) */
   if(MX.ready&&MX.clip&&MX.obj){const v=S.state!=='trot'&&S.state!=='hbprun'&&!(S.walkT&&S.state==='result'&&now-S.walkT<4&&!PD.on)&&!(PD.on&&(PD.hideBat||now<(PD.showT||0)||(PD.needBody&&MX.bcur!==PD.needBody&&now<(PD.bodyBy||0)))); /* (pitching: once a hitter's turn is over the box is EMPTY until the next man walks up; the retired hitter is not left standing there) */MX.obj.visible=v||TROT.cele;bat.visible=(v||(TROT.cele&&TROT.clip==='w_lift'))&&!(S.kOut&&S.kOut.rob&&now>S.kOut.t-.05&&now<S.kOut.t+DEFEAT)&&S.state!=='brawl'&&S.state!=='qte'&&!(S.state==='hbp'&&now-S.t>.45)&&!(S.state==='celebrate'&&!(flight&&flight.cel==='w_lift')); /* NO BAT IN HIS HANDS FOR ANY CELEBRATION AT THE PLATE AFTER A HOMER (with one he looked like the next man up). The one exception is the bat-lift routine, where the bat is the barbell. */} /* he lets go of the bat when the pitch gets him: nobody gets up swinging it */ // the man at the plate is the one trotting
   fxS.update(dt);fxL.update(dt);fxT.update(dt);
 
