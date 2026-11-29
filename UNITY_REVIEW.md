@@ -633,6 +633,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
 
 117. **Prototype BUILD 1013: the air horn goes with the celebration, never ahead of it (owner's rule; changes item 100 (c)).** "don't play the air horn until the actual celly animation is played. it should be concurrent with the celly at the base. let's not play the airhorn on homers since we already have the train horn." New rule: `airHorn(p)` is called only where a celebration starts, at the moment it starts: (a) your pitcher's strikeout routine (`S.sTaunt` in `pdResolve`, .3 s after the call, when a routine was picked): 30%, or 80% when it strikes out the side; (b) the hitter's celebration on the bag after a double or a triple (`celly2` starting): 50% on a double, 75% on a triple (higher than before because that celebration only happens on some of them). No horn at the DOUBLE! / TRIPLE! call, none on a strikeout with no routine, none on any homer, still never within 40 seconds of the last. In the port: fire it from the same place you start the celebration clip, not from the rules' result.
 
+118. **Prototype BUILD 1014: the path line before the pitch is drawn with three times the points** (`pdSvg`: about 330 for a Juice pitch, 120 for an ordinary one, 72 for the breaking-ball hump; one stroke, rounded joins and ends). Owner's rule for both builds: the line is smooth on every pitch, no visible corners on a coil or loop ("no jaggedness that makes it look ps1"). Your side of it is in `UNITY_PLAYTEST_QUEUE.md` item 20.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
