@@ -641,6 +641,8 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
 
 121. **Prototype BUILD 1016: the home screen says "swipe me", the word OD is gone, every throw is seen to its base.** (a) **Home screen** (for when you build the menu; nothing to do now): a pulsing yellow chevron each side of the mode shield (`.hchev`, `#hprev` / `#hnext`), tap or swipe, and it goes round: back from PLAY BALL is the Lunar League Cup, on from the Cup is PLAY BALL (`go(d)` in `hsBuild`; a swipe past either end wraps too); the shield and its title sit a little higher; the bottom-left tab reads MY SQUAD with a cap for its picture. Owner's reason: it was not clear the other modes were there. (b) **Never "OD"**: queue item 34. (c) **Throws**: queue items 27 (hard rule on shoulders) and 36. New fielding rule for wall balls: queue item 35.
 
+122. **New file: `port/ANIMATIONS_TO_CAPTURE.md`.** The owner's own list of fielding clips he will capture (outfield charge and crow-hop throw, infield field-shuffle-throw, the catcher's throws to second and third, catch-and-throw from under a fly ball) plus the gaps found this week. When you hit a move no existing clip fits, add it to that file's list in your reply (name the move and the body) rather than inventing one; until a clip exists, show the play without that move (hold and cut), never with a wrong one.
+
 This is animation work arriving earlier than planned. That is the owner's call: a still hitter and a ball from nowhere will not feel like his game. Keep it simple (play the clips, attach the bat, IK the top hand); polish later.
 
 ---
