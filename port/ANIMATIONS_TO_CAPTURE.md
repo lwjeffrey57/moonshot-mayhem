@@ -57,6 +57,24 @@ First base:
 29. **Outfielder picking up a ball that has stopped rolling, and throwing.** Run to it, bare hand or glove down on a dead ball, come up, crow hop and throw.
 30. **Outfielder playing the ball off the wall, and throwing.** Back to the infield, read the carom, take it off the fence, turn, crow hop and throw.
 
+## The owner's second batting list (29 Nov)
+
+31. **Pimping it out of the box: several walks after a no-doubter.** Today every hitter leaves the box the same quick way. Keep that as the default and mix in slow, showy ones: the long stare and stroll, the bat carried halfway up the line before the flip, the sideways shuffle watching it, the slow first steps with one arm out. Each should start from the end of the swing's follow-through and finish in a jog toward first, so it drops into the trot.
+
+32. **Admiring a homer in the box.** Standing in the box after the swing, watching it go: several versions (the long stare, the head tilt, bat still in the hands, a hand on the hip). The first one tried (a standing "admire" clip) did not work and was removed on 29 Nov, so these need to start from the END of the swing's follow-through and read as one motion with it.
+33. **Bat flips.** A set of them: the quick toss, the high spinning flip, the no-look drop, the two-hand heave, the flip with a step toward the dugout. Each starts from the follow-through.
+34. **Sweet swings with great follow-throughs.** Full, pretty finishes for the no-doubter shot of the hitter in the box: the one-hand finish, the high two-hand finish, the hold and pose. (The golf-swing clip was once considered for this.)
+
+## More celebrations (owner asked for plenty more, 29 Nov; suggestions, his to pick from)
+
+35. **Baseball celebrations** (the ones ballplayers actually do; these read best and cost the least risk):
+   - At the plate after a homer: pointing to the sky, the big stomp on home plate, the "ice in the veins" arm tap, the slow helmet tip to the crowd, tossing the helmet off before touching home, the leap onto the plate, a bow.
+   - On the bag after a double or triple: flexing both arms, the "can't hear you" hand to the ear, pounding the chest, dusting off the shoulders, the salute to the dugout, rowing a boat, stirring the pot, binoculars, the "big hit" hands-apart measure, calling for the crowd with both arms (the one in the game now is a keeper).
+   - Pitcher after a strikeout: the fist pump and roar, the "sit down" point at the dugout, bow and arrow, holstering the pistol hand, blowing on the fingers, the slow strut off the mound, the glove slap, the stare-down, wiping hands clean.
+   - Team and dugout moments (for later, they need two or more bodies): the dugout handshake line, a home-run prop put on the hitter (a cape, a helmet, a chain), the pile at the plate on a walk-off, the water-cooler dump.
+   - Losing side, to sell the moment: pitcher hands on knees, kicks the dirt, stares at where it went; catcher drops his head; outfielder slumps at the wall.
+   Capture note: each one should start and end in a neutral stand so it can be cut in anywhere, run 2.5 to 4.5 seconds, and stay within about half a meter of where it starts (on a bag there is no room to travel).
+
 ## Also needed (from playtesting and the port, 28 to 29 Nov)
 
 20. **Camped-under catch, no throw:** arrives early, sets his feet, looks up, glove up and waiting, takes it standing still (routine fly, pop-up). Queue item 17.

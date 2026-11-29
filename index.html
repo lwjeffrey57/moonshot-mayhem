@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1038</div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1039</div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -5846,6 +5846,19 @@ function pitcherModel(force){if(!MX.pitVar||!MX.pit||!MX.pitLoad)return;const bi
   if(rigs[tgt]){scene.remove(old.obj);MX.pit=rigs[tgt];scene.add(MX.pit.obj);MX.pitCur=tgt;return;}
   const v=MX.pitVar[tgt];try{setupPitcher(v.make(),v.skin);MX.pitCur=tgt;rigs[tgt]=MX.pit;scene.remove(old.obj);}
   catch(e){console.warn('pitcher swap failed',e);(MX.pitErr=MX.pitErr||{})[tgt]='swap '+String(e&&e.message||e).slice(0,60);MX.pit=old;if(!old.obj.parent)scene.add(old.obj);}}
+/* THE NEXT ARM IS READY BEFORE HE IS NEEDED (perf reports, 29 Nov). The freezes of .15 to .3 s on a pitching change and on the first trip to the mound were the new pitcher's body being built, and its textures and shapes being sent to the graphics card, on the frame he first appears. Now, in quiet moments only (the menu, a walk-up, the hold after a play, the first half second of a hitter standing in), the bodies that are coming (the Comets' own pitcher, the man on the mound's own body, the next arm in the bullpen) are built one at a time, their textures sent up one per frame, and the body drawn once out of sight so its shapes and shader are on the card. When he comes in, he is simply swapped in. */
+function pitPrewarm(){try{if(!MX.pitVar||!MX.pit||!MX.pitLoad||!MX.ready||DBG.nowarm)return;const st=S.state,quiet=st==='title'||st==='walkup'||(st==='result'&&readyDur-(now-S.t)>.45)||(st==='ready'&&now-S.t<.45),J=MX._pwJ;
+  if(J){if(MX.pit===J.rig){if(J.down){J.rig.obj.position.y+=900;J.down=false;}J.rig.obj.traverse(o=>{if(o._fc!==undefined){o.frustumCulled=o._fc;delete o._fc;}});MX._pwJ=null;return;} /* (he was brought in while still being warmed: leave him be) */
+    if(J.step==='undraw'){scene.remove(J.rig.obj);J.rig.obj.position.y+=900;J.down=false;J.rig.obj.traverse(o=>{if(o._fc!==undefined){o.frustumCulled=o._fc;delete o._fc;}});MX._pwJ=null;return;}
+    if(!quiet)return;
+    if(J.step==='tex'){const x=J.tex.pop();if(x){try{renderer.initTexture(x);}catch(e){}return;}J.step='draw';return;}
+    if(J.step==='draw'){J.rig.obj.position.y-=900;J.down=true;J.rig.obj.traverse(o=>{if(o.isMesh){o._fc=o.frustumCulled;o.frustumCulled=false;}});scene.add(J.rig.obj);J.step='undraw';return;}
+    return;}
+  if(!quiet||now-(MX._pwT||-9)<1.2)return;
+  const bi=Math.max(0,BULLPEN.indexOf(S.pName)),want=[14,BULLPEN[bi][3]||0,BULLPEN[(bi+1)%BULLPEN.length][3]||0],rigs=MX.rigs||(MX.rigs={[MX.pitCur]:MX.pit}),tgt=want.find(b=>b!==MX.pitCur&&!rigs[b]&&MX.pitVar[b]&&!(MX._pwBad&&MX._pwBad[b]));
+  if(tgt===undefined)return;MX._pwT=now;const old=MX.pit,v=MX.pitVar[tgt];
+  try{hev('prepit'+tgt);setupPitcher(v.make(),v.skin);const rig=MX.pit;if(rig&&rig!==old){scene.remove(rig.obj);rigs[tgt]=rig;const tex=[];rig.obj.traverse(o=>{[].concat(o.material||[]).forEach(m=>{if(m)['map','normalMap','emissiveMap','specularMap'].forEach(t=>{const x=m[t];if(x&&x.image&&x.image.width&&!x.__w){x.__w=1;tex.push(x);}});});});MX._pwJ={rig,tex,step:'tex'};}}
+  catch(e){(MX._pwBad=MX._pwBad||{})[tgt]=1;}finally{MX.pit=old;if(old&&old.obj&&!old.obj.parent)scene.add(old.obj);}}catch(e){}}
 function setupPitcher(obj,custom){hev('pit');
   const {sk,B,D}=prepModel(obj,pitT,custom),clip=obj.animations&&obj.animations.find(c=>c.duration>.5);if(!clip)return;
   clip.tracks=clip.tracks.filter(t=>/quaternion$/.test(t.name)||/Hips\.position$/.test(t.name));
@@ -6562,7 +6575,7 @@ function step(dt){if(S.wuPend){if(S.state!=='ready')S.wuPend=0;else if(!bodyMiss
   // shock ring
   if(shock.userData.t!==undefined&&shock.userData.t<.3){shock.userData.t+=dt;const k=shock.userData.t/.3;shock.scale.setScalar(.06+k*shock.userData.s*.9);shock.material.opacity=(1-k)*.9;}else shock.material.opacity=0;
 
-  updateBatter(dt);updatePitcher();updateFielders(dt);updatePlateCrew();updateRunners(dt);updateTrot(dt);updateThrow();
+  updateBatter(dt);updatePitcher();updateFielders(dt);updatePlateCrew();updateRunners(dt);updateTrot(dt);updateThrow();pitPrewarm();
   if(MX.ready&&MX.clip&&MX.obj){const v=S.state!=='trot'&&S.state!=='hbprun'&&!(S.walkT&&S.state==='result'&&now-S.walkT<4&&!PD.on)&&!(PD.on&&(PD.hideBat||now<(PD.showT||0)||(PD.needBody&&MX.bcur!==PD.needBody&&now<(PD.bodyBy||0)))); /* (pitching: once a hitter's turn is over the box is EMPTY until the next man walks up; the retired hitter is not left standing there) */MX.obj.visible=v||TROT.cele;bat.visible=(v||(TROT.cele&&TROT.clip==='w_lift'))&&!(S.kOut&&S.kOut.rob&&now>S.kOut.t-.05&&now<S.kOut.t+DEFEAT)&&S.state!=='brawl'&&S.state!=='qte'&&!(S.state==='hbp'&&now-S.t>.45)&&!(S.state==='celebrate'&&!(flight&&flight.cel==='w_lift')); /* NO BAT IN HIS HANDS FOR ANY CELEBRATION AT THE PLATE AFTER A HOMER (with one he looked like the next man up). The one exception is the bat-lift routine, where the bat is the barbell. */} /* he lets go of the bat when the pitch gets him: nobody gets up swinging it */ // the man at the plate is the one trotting
   fxS.update(dt);fxL.update(dt);fxT.update(dt);
 
