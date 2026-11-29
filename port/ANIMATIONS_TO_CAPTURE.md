@@ -64,6 +64,10 @@ First base:
 27. **A runner called safe** reaction, and an out reaction.
 28. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
 
+## Arrived 29 Nov, sixth batch (4 clips, all in use)
+
+`p_swing` (swing dance: bags, strikeouts), `p_spell` (casting a spell: bags, new pitcher coming in), `w_sword` (surprise walk-up), `p_upyours` (strikeout taunt; crude gesture, check against the age rating).
+
 ## Arrived 29 Nov, fifth batch (6 clips, all in use)
 
 `p_hype` (pumping up the crowd: homers, bags, strikeouts; the crowd gets louder with it), `p_tut` (tutting), `p_letters` (letters dance, bags only), `w_time` (digging in, asking for time), `w_dig` (digging in), `a_admire` (admiring a no-doubter from the box).
