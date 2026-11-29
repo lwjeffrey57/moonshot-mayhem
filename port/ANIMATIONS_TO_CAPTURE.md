@@ -64,6 +64,10 @@ First base:
 27. **A runner called safe** reaction, and an out reaction.
 28. **Per-hitter stances and swings with a real two-handed grip**, for the bodies whose hands the bat passes through (queue item 32 will name which).
 
+## Arrived 29 Nov, fourth batch (6 clips, all in use)
+
+`w_loosen`, `w_cuts`, `w_stretch` (walk-ups with the bat: a quarter of the Comets' walk-ups), `w_pushup` (push-ups on the bag after a double off the wall), `p_loosen` (new pitcher loosening his arm), `d_disbelief` (after a called third strike: covers "can't believe it" above).
+
 ## Arrived 29 Nov, third batch (7 clips)
 
 In use: `b_sprint` (angry sprint to the mound, half the brawls), `p_nono` (finger wag after a strikeout), `p_bfoot` (breakdance footwork: bag celebrations, strikeout routines, a Kraken walk-up), `d_mad` (mad after a swinging strikeout), `c_stepout2` (the longer step-out after a take, half the time).
