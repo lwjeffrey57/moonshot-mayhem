@@ -108,3 +108,14 @@ Good first test, cheap: one original hitter made this way, dropped into the Unit
 
 Filed: noted for the Unity session's asset wish list (review item 182).
 
+### 10. "Two things your coding agent does behind your back"
+
+The post: (a) AI-built apps often ask the server for new data every few seconds forever ("polling"), which drains the battery and costs frames; modern backends can push changes to the app instead. (b) When asked to change something, an AI often leaves the old version in place and builds a second one on top "just in case", so the code fills with dead versions and later work gets confused about which one is live. The fix it gives: say plainly to replace the old thing, with no fallbacks or backwards compatibility.
+
+Verdict:
+- **(a) Polling: nothing to fix today, a rule for later.** Neither build talks to a server in play. The web prototype sends a performance report when the page is hidden or closed, not on a timer. When a server exists (leaderboards, community goals, events), the app subscribes to changes or asks at natural moments (opening the menu, finishing a game), never on a repeating timer during play.
+- **(b) Stacked versions: a fair criticism of the web prototype, and a rule for the port.** The prototype's one file has grown by small additions for weeks and carries switched-off branches and old paths (for example the hitter's reaction after being robbed, turned off in place rather than removed). That is tolerable in a prototype that will be retired and whose job is to be the reference. It must not be copied into the Unity project: there, a changed feature replaces the old one, the old code and its switch are deleted in the same change, and the tests are what keep it safe, not a kept-around old version.
+- One exception that is deliberate, not drift: features switched off until something else exists (cameras waiting for the stadium) and development tools stripped by the release switch. Those are listed and each has a reason.
+
+Filed: review item 183 for the Unity session.
+
