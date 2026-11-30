@@ -78,6 +78,15 @@ Plain version first: for a game that collects nothing and has no accounts, playe
 - [ ] If any SDK is included: its privacy manifest and Apple's "required reason" declarations (Unity and its packages supply most of this, but it must be checked for the final build).
 - [ ] The Kids category has stricter rules (no third-party ads or analytics, a parental gate before links out): only choose it deliberately.
 
+**Things Apple's reviewers reject for (from a list the owner shared, 30 Nov)**
+
+- [ ] Nothing in the release build is unfinished or marked "coming soon" (the perks marked "soon" either work or are gone).
+- [ ] The layout is right on iPad, checked on the release build itself.
+- [ ] Store screenshots are taken from the release build and show only what is in it; anything paid is labeled as paid.
+- [ ] Support and privacy links open real pages on the day of submission.
+- [ ] If there is any login: a working test account with every feature unlocked, given to the reviewer in the review notes.
+- [ ] The app is a real app, not a website in a wrapper (the Unity build, not the web prototype).
+
 **Outside the app**
 
 - [ ] A simple website with the privacy policy, the terms and a contact address (the store needs the links to go somewhere).

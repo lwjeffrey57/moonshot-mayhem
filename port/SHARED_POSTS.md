@@ -49,3 +49,43 @@ Verdict: take the principles, not the tracking.
 - If the game ever measures anything about retention, it is anonymous counts decided by the owner and written into the privacy policy first.
 
 Filed: `NOTIFICATIONS.md` and `DAILY_REWARDS.md` already hold the reminder and streak designs; the widget idea is added to `NOTIFICATIONS.md`.
+
+## 30 Nov, second batch: four more reel transcripts
+
+### 5. "Twelve reasons Apple rejects apps"
+
+The post's list, and where each stands for this game:
+
+| Reason given | For this game |
+|---|---|
+| A web checkout (Stripe) inside the app | No purchases planned at launch; if ever, Apple's system only. On the checklist. |
+| Google sign-in with no Apple sign-in | No sign-in at launch. If any is added, Apple's must be offered. On the checklist. |
+| No way to delete an account | Only if accounts exist. On the checklist. |
+| "A website in a box" | The reason the web prototype is not what ships (entry 3). |
+| The reviewer's demo login is broken or locked out of features | No login at launch; if there is one, a working test account goes in the review notes. ADDED to the checklist. |
+| Broken layout on iPad | The Unity session already proves each section at iPad shapes. Must be re-checked on the release build. ADDED. |
+| Screenshots that do not match the app | Store screenshots come from the release build itself. ADDED. |
+| "Coming soon" screens | NEEDS ACTION: the game has perks marked "soon" that do nothing yet. Nothing unfinished or marked "soon" may be in the release build. ADDED, and sent to the Unity session. |
+| Dead support or privacy links | The website with both pages must be live before submitting. On the checklist. |
+| Comments with no report button | No chat or comments at launch. If ever: report and block. On the checklist. |
+| Restore purchases broken | Only if purchases exist. On the checklist. |
+| Screenshots show paid features without saying so | Only if purchases exist. ADDED. |
+
+### 6, 7, 8. Three posts on security holes in AI-built apps
+
+What they say: apps built quickly with AI often ship with basic holes (pages that do not check who is asking, prices and IDs that can be edited, keys left in the browser or the repo, databases open to anyone, logins that can be guessed or skipped), attackers find them within hours, and the AI that wrote the code is poor at checking its own work. One post says a free, open-source bug-hunting tool from Cloudflare maps an app, attacks every input and has a second agent try to disprove each finding, and that one run finds about half the problems. One post quotes a figure of 45% of AI-written code failing a security test. None of these claims has been checked here.
+
+Where this game stands today:
+- Almost none of the listed attacks have anything to hit yet: there are no accounts, no server, no payments, no user data, and no keys in either build. That is the best protection there is, and the reason "collect nothing" at launch is worth holding to.
+- **One thing does apply now:** the web prototype writes its performance reports and the owner's review verdicts to a small database that anyone with the game's link can read and write. Nothing personal is in it (device type, frame rates, item names and notes), but a stranger with the link could read the notes or fill it with junk. Worth tightening or accepting knowingly; it goes away when the prototype is retired.
+- The public prototype repo holds no secrets (and the Unity repo is private and scanned before every push), but it is still on the list to be made private.
+
+What changes the day there is a server, accounts, leaderboards or purchases (already the rule in `SECURITY_AND_LAUNCH.md`, now with these added):
+- The app is never trusted: every score, unlock, price and purchase is decided or re-checked on the server.
+- Every request is checked for WHO is asking, not only whether they are logged in (the hole in the third post's story).
+- No hand-built sign-in or payments; no secret in the app or the repo; database rules that deny by default.
+- **An attack review before any launch with a server, and again before each big release:** run by something other than the session that wrote the code, since a builder checking its own work misses things; more than one pass, since one pass finds only part; and a paid, independent human review before real players' data or money is involved. The Cloudflare tool the post names is worth evaluating at that point (its license and what it does must be checked first; it has not been).
+- A written plan for a leak.
+
+Filed: `LEGAL_DUE_DILIGENCE.md` (store review items), `SECURITY_AND_LAUNCH.md` (the attack-review rule).
+

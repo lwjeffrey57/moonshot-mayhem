@@ -43,6 +43,17 @@ The wider legal checklist (company, trademark, who owns what, kids, store rules,
 - An independent security review of the server and database rules before real players or real money. Tell the owner plainly this is worth paying for.
 - A plan for what happens if something leaks: who is told, how keys are rotated.
 
+## An attack review before anything with a server ships (added 30 Nov)
+
+From three posts the owner shared about holes in quickly built apps (`SHARED_POSTS.md`). The day there are accounts, a server, leaderboards or purchases:
+
+- Before launch, and again before each big release, the server and its database rules are attacked on purpose: every page and request tried without logging in and as the wrong user, every price, quantity and ID edited, every code redeemed twice, every upload and text field fed something hostile, the repo and the build searched for keys.
+- It is done by something other than the session that wrote the code (a separate reviewer, a dedicated tool, and before real money or real players' data a paid independent human review). A builder checking its own work misses things.
+- It is run more than once: one pass finds only part of what is there.
+- Every finding is fixed or written down with the owner's decision; none is left as "probably fine".
+
+Today's standing exposure to know about: the web prototype's small database (performance reports and review verdicts) can be read and written by anyone with the game's link. Nothing personal is stored in it.
+
 ## How to report
 
 When any work touches accounts, network, purchases, saves or a new package, say so in the report under a "Security" line: what was added, what it can reach, what was checked and what was not.
