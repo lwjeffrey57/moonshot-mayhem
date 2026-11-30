@@ -49,6 +49,41 @@ Companion files: `SECURITY_AND_LAUNCH.md` (security and privacy rules), `CREDITS
 - **Export compliance question** at upload (does the app use encryption): a normal game using only standard HTTPS usually qualifies for the exemption, but answer it truthfully.
 - **Refunds and subscriptions,** if any, follow Apple's rules, not yours.
 
+## 6b. What a player has to be shown or agree to, and what the store asks of you (launch checklist)
+
+Plain version first: for a game that collects nothing and has no accounts, players do NOT have to tick a box. Apple's standard license covers the app automatically. The moment there are accounts, purchases, online play or any data collected, players should be shown the terms and the privacy policy and agree to them. A lawyer confirms which side of that line the launch version is on.
+
+**Inside the app**
+
+- [ ] **Privacy policy:** a link the player can open from the menu (required by Apple for every app, even one that collects nothing; it then simply says so).
+- [ ] **Terms of use / license:** Apple's standard one applies if you do nothing. Write your own, and link it in the menu, once there are accounts, purchases, online play, user names or chat.
+- [ ] **Agreeing to them:** if accounts exist, show both at sign-up with a clear "I agree" (and keep a record of which version was agreed to). Ask again when they change in a way that matters.
+- [ ] **Age:** decide what happens for young children (see section 5). If personal data is collected at all, an age question or a parent's consent may be needed before it is.
+- [ ] **Permissions, each asked only when needed and with a plain reason:** notifications (for the daily reward reminders in `NOTIFICATIONS.md`), tracking (Apple's "Ask App Not to Track" prompt, only if any SDK tracks; the plan is none), photos or the microphone only if a feature ever needs them (saving a clip may need photo access).
+- [ ] **Delete my account** inside the app, if accounts exist (Apple requires it).
+- [ ] **Purchases:** a "restore purchases" button, prices shown clearly before buying, and for any subscription the length, price and how to cancel (if there are ever purchases).
+- [ ] **Credits and third-party licenses screen** (some licenses require the credit to be shown: see `CREDITS.md`).
+- [ ] **A way to reach you:** a support email or page, in the app and on the store page.
+- [ ] **Sign-in:** if any third-party sign-in is offered (Google and so on), Apple also requires "Sign in with Apple".
+
+**In App Store Connect (the store's own forms)**
+
+- [ ] The privacy "nutrition labels": a questionnaire about what data the app and every SDK in it collect. Must be truthful and kept up to date.
+- [ ] The age-rating questionnaire (violence, crude humor, gambling-like features and so on).
+- [ ] A privacy policy web address, a support web address, and contact details for Apple's reviewers.
+- [ ] The content-rights question: you declare that you own or have licensed everything in the app (this is where the uncleared audio and unconfirmed models would be a false statement).
+- [ ] The export-compliance question about encryption.
+- [ ] Paid apps agreement, banking and tax forms, if anything is sold.
+- [ ] For selling in the European Union: your "trader" contact details may have to be shown on the store page.
+- [ ] If any SDK is included: its privacy manifest and Apple's "required reason" declarations (Unity and its packages supply most of this, but it must be checked for the final build).
+- [ ] The Kids category has stricter rules (no third-party ads or analytics, a parental gate before links out): only choose it deliberately.
+
+**Outside the app**
+
+- [ ] A simple website with the privacy policy, the terms and a contact address (the store needs the links to go somewhere).
+- [ ] If a community space is opened (Discord or similar): its own rules, moderation, and an age floor that matches that platform's.
+- [ ] Rules for any giveaway or contest (section 7).
+
 ## 7. Marketing and promotion
 
 - **Paid or gifted creators must disclose it** (the FTC's rules in the US: a clear "ad" or "sponsored"). Put it in whatever you agree with them.
