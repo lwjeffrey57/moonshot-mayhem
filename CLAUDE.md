@@ -33,7 +33,7 @@ Former ballplayer, no game-dev background. Plain words, ballplayer lingo, Americ
 
 ## Performance reports
 
-Players' builds post reports to the artifact database, collection `perf`. A scheduled task checks them about every four hours: summarize what is new, keep the newest 40 when it grows past 60, and only make low-risk fixes unattended.
+Players' builds post reports to the artifact database, collection `perf`. A scheduled task checks them twice a day (about 2 am and 2 pm Eastern; cut back from every four hours on 30 Nov to save usage): summarize what is new, keep the newest 40 when it grows past 60, and only make low-risk fixes unattended.
 
 ## Known limits
 
