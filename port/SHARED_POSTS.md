@@ -89,3 +89,22 @@ What changes the day there is a server, accounts, leaderboards or purchases (alr
 
 Filed: `LEGAL_DUE_DILIGENCE.md` (store review items), `SECURITY_AND_LAUNCH.md` (the attack-review rule).
 
+## 30 Nov, third batch
+
+### 9. "Turn a photo of yourself into a rigged 3D character with Tripo"
+
+The post: take a photo with the arms held away from the body, generate the model in Tripo (quad topology), use its rigging tool to add a humanoid skeleton including fingers, pick a skeleton preset to match the engine, export; props come from Tripo's library. It ends with a sign-up referral code (ignored: that is the poster's promotion).
+
+Verdict: applies, and it bears on an open decision (Mixamo bodies in the shipped game, or original characters).
+
+- **It is a real path to original players.** Today every body is a Mixamo character, which may be used in a game but is not ours and is in thousands of other projects. Characters generated from our own designs or photos, rigged to a standard humanoid skeleton, would be the game's own, which also answers the "looks like every other AI game" worry if they are finished properly.
+- **What makes it work with what we have:** the skeleton must be a standard humanoid that Unity can map (Unity's Humanoid rig), so all the animation clips already converted keep working by retargeting. Choose the humanoid preset, with fingers; the engine-specific preset in the post is for a different engine. A-pose or T-pose with arms away from the body, as the post says.
+- **Rules that apply:** a generated body is a starting block, not a finished asset (proportions, hands, face and textures get a human look before it ships); every player on the field needs the same level of finish and one art direction (`BRANDING.md`); the phone's budget per body still holds (the Unity session sets the triangle and texture limits).
+- **Likeness:** a character made from a photo of a real person needs that person's written permission (a release), including friends and family; the owner as a character is his own call. No real ballplayers, ever.
+- **Rights:** check Tripo's current terms for commercial use of generated and rigged models, and of anything taken from its library, and keep the receipt (`LEGAL_DUE_DILIGENCE.md`, "who owns what").
+- **Keys:** the Tripo key stays out of every file and chat.
+
+Good first test, cheap: one original hitter made this way, dropped into the Unity build beside a Mixamo body, playing the same swing and one celebration. If the clips retarget cleanly and he looks like he belongs, the roster can follow.
+
+Filed: noted for the Unity session's asset wish list (review item 182).
+
