@@ -26,6 +26,16 @@ Recommendation: yes, as the game's main single-player home, but after launch, an
 - **The cost, honestly:** even the lean version is weeks of work on top of the plan (a create-a-player screen, saves that survive updates, schedules, balance across many hours of ratings growth). It should not be started before the launch game is solid. The player card, the lifetime counters and the ladder of leagues are the foundations it needs, and those are worth doing now.
 - **Fair-play rule:** a career player's boosted ratings stay in career. In any compared or online mode everyone plays on level terms (the same rule as bats).
 
+## Always show the next reward (owner, 29 Nov)
+
+His words: "For constant progression feel, one thing The Show mobile does is always show you how close you are towards your next reward so you always have a reason to grind and you know what you're grinding for. We might want to do something similar."
+
+- **A "next up" strip that is always on screen outside of play:** on the home menu, the FINAL screen and the pause menu. It names the reward and shows the bar: "GOLD BAT: 7 more homers", "LEVEL 12: 340 XP".
+- **It picks the closest goal,** not a fixed one: whichever of the player's tracks (level, a mastery finish, a badge tier, a daily or event goal, a community stage) is nearest to paying out. Tapping it shows the next few.
+- **After every game the bar moves in front of him:** the FINAL screen animates what that game added, and if something unlocked, shows it then and there.
+- **Never empty:** when one reward is claimed the strip already shows the next. If every track is somehow finished, it shows the lifetime numbers climbing toward the next round figure.
+- **No nagging:** no pop-ups in the middle of play, no timers, nothing that expires (kids will play).
+
 ## Suggested order
 
 1. Lifetime counters from the first save (already asked of the Unity session).
