@@ -119,3 +119,18 @@ Verdict:
 
 Filed: review item 183 for the Unity session.
 
+### 11. "Four plugins that fix Claude Code" (token savers, a router to 350 free AI providers, a code knowledge graph, a skills pack)
+
+Verdict: pass on all four. The claims ("half the tokens with no loss", "1.6 billion free tokens a month") are not believable and the post funnels to a Telegram channel. The router is the dangerous one: it would send the project's code and chat to companies nobody chose, and swap in weaker models mid-task that do not know the project's rules. Any plugin can read the project, so none is installed from a stranger's link. What actually saves effort here is already in place: the rules files, everything written to files, notes sorted before they reach the Unity session. None of the plugins was examined.
+
+### 12. "Why AI coding gets worse as the app grows: labeled drawers"
+
+The post: the AI re-reads the project every session; in a messy project it finds the wrong copy of something or fixes one of three duplicates. Fix: folders by job (screens, shared pieces, saving and loading), one job per file, no huge files, check whether something exists before writing it, keep the rules in the rules file, and clean an existing mess one folder at a time with a save point before each step.
+
+Verdict: sound, and it describes both builds accurately.
+- **The web prototype is the junk drawer in the post:** one file of about 1.6 MB. Every change there starts with a search, and several edits in this project have failed on the first try for that reason. It will NOT be reorganized: it is the tuned reference, it is being retired, and splitting it risks the feel for no lasting gain.
+- **The Unity project is already organized this way** (rules in `Core/`, tests, the rig, editor tools; 83 code files; a rules file read at the start of every session). The drift to watch: a few files have grown large, above all the test rig (`BattingPractice.cs`, about 2,800 lines, with `HittingLoop.cs` at about 1,500), which is where "it was quicker to add it here" ends up.
+- A fixed line limit per file is not the point; one job per file is.
+
+Filed: review item 184.
+
