@@ -3,6 +3,7 @@
 North star: a casual player picks it up and, by the end of the first nine outs, thinks they're pretty good at it. Then wants another game.
 
 ## Reminders for the owner (things he asked not to be allowed to forget)
+- **Saved Instagram posts (29 Nov).** He is saving Instagram posts he wants to share for the project. Ask him for them (links or screenshots: Instagram links may not open from here). File what each is good for in the right planning file in `port/`.
 - **The post about helpful GitHub repos (29 Nov).** He saw a post that supposedly lists GitHub repos we may be able to use for the game and wants to share it. Ask him for it. When it comes: check each repo's license and what it really does before recommending anything; no third-party package goes into the Unity project without his say.
 - **PvP research (29 Nov).** He wants to know how competitors do player-against-player without real-time inputs and whether we could. Options and questions: `port/PVP_RESEARCH.md`. The research itself (playing the current apps, reading what their players say) is not done.
 - **Branding strategy session (29 Nov).** He wants one before the look is locked: identity, logo, lettering, palette, shapes, voice. Agenda and what exists today: `port/BRANDING.md`. Raise it when the stadium and menus are being finished in Unity, and before any marketing art is made.
