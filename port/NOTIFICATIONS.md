@@ -128,3 +128,9 @@ Nothing to build. Keep the game's events easy to hook later: the daily challenge
 **Feedback from unhappy players:** a "Send feedback" row in Settings (email or a simple form, no account needed) so a frustrated player has somewhere to go other than a one-star review. This is offered to everyone, not only to players who seem unhappy.
 
 **For Unity:** one small `RatingPrompt` module with the conditions above as data, a saved "last asked" date and count, and a debug switch to test it. Security line: it stores two numbers on the device and calls only Apple's own API.
+
+## Added 30 Nov (from a post the owner shared; see `SHARED_POSTS.md`)
+
+- **A home-screen widget** (after launch): the streak, today's challenge and the next reward at a glance, opening straight into the challenge. It reminds without sending anything.
+- **The player picks the reminder time.** One reminder a day at most, at the hour he chose, off by default until he says yes. No timing from tracking where he is, what network he is on or whether his phone is on silent: none of that is collected.
+
