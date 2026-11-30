@@ -20,6 +20,31 @@ Nothing here is built or posted. It is the plan to work from when the game is cl
 5. **Playable the day the clips drop.** The store page and its link are live that day. A handful of creators have early builds (TestFlight) and post the same week. Hype with nothing to download is wasted.
 6. **The owner's own story.** A former ballplayer who made the baseball game he wanted. His voice and his network of ballplayers are the first audience.
 
+## Turning a viral post into downloads: comment-to-message automation (owner's idea, 29 Nov; to research, not set up)
+
+His words: "Finding out how to use automations like ManyChat on IG to get people to download the game, especially if we get some viral posts."
+
+The idea in one line: a clip says "comment MOONSHOT and I'll send you the link"; a tool such as ManyChat sees the comment and sends that person a direct message with the App Store link. It beats "link in bio" because the link arrives in their messages, and every comment also pushes the post further.
+
+What it would take (to confirm when we get there; platform rules change):
+
+- **An Instagram professional account** (business or creator), connected the way the tool requires. The tool works through Instagram's official messaging access, so it is allowed, within Instagram's limits.
+- **The message has to be asked for.** Automation may reply to someone who commented or messaged first, and only within a limited time after; it may not cold-message people. Keep the reply short: one line in the owner's voice and the link.
+- **One clear keyword per post**, said in the clip and written in the caption, so a spike of comments all triggers the same reply. Have the flow built and tested BEFORE a post goes out; a viral post cannot be wired up after the fact for the people who already commented.
+- **A link that knows where it came from.** One smart link that sends iPhone users to the App Store page (and later Android to its store), with a tag per post so we can see which clips drive downloads. Apple's own campaign links do this without any tracking kit inside the game.
+- **Limits.** Message automation has hourly and daily caps; a very big post can outrun them. Plan a fallback (the link in bio and a pinned comment).
+- **Other platforms.** X and TikTok do not work the same way; check what each allows before promising "comment and I'll send it" there. A pinned comment and the profile link are the safe default.
+- **Cost.** These tools charge by the number of contacts; check the pricing against a viral-sized audience before relying on it.
+
+Rules that apply here:
+
+- **No personal data kept for its own sake.** The flow sends a link; it should not ask for an email, a phone number or an age. If an email list is ever wanted, that is a separate, clearly asked opt-in (see `GROWTH_INCENTIVES.md` and `LEGAL_DUE_DILIGENCE.md`).
+- **Kids.** The audience will include minors; no direct-message marketing beyond the one link they asked for, no follow-up sequences.
+- **Honest wording.** The message says what it is and where the link goes. Any giveaway attached to commenting brings contest rules.
+- **Keys and logins** for the tool and the accounts stay out of every file and chat.
+
+Where an agent fits later (`AGENTS_AFTER_LAUNCH.md`): watching which posts are taking off and telling the owner in time to pin the comment and check the flow is working. It drafts; he decides.
+
 ## Rules that carry over
 
 - Nothing that looks or sounds like a real team, player, league or brand, in a clip or a caption.
