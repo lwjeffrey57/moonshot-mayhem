@@ -66,6 +66,18 @@ Questions to answer:
 
 Building him: a robot is one of the easier characters to make well with Tripo (hard surfaces, clear shapes), but he still needs a humanoid skeleton so the umpire calls retarget, and a human finishing pass (item 156: a generated model is a starting block).
 
+### The guide: the umpire, or a skipper of his own? (owner's question, 1 Dec)
+
+His question: "Do we need a mascot that represents the game, kinda like Omochao, mainly for explaining stuff in the menus or tutorials? MLB The Show has the coach, and Pro Spirit has the guy with the block head. Or is this not really a big deal?"
+
+Not needed for launch (the game teaches itself through the guide cards), but worth having: a face makes the menus and tutorials warmer, gives the brand a character for marketing, and is a small cost if done the cheap way.
+
+- **The cheap way:** a guide needs no 3D model at first. A portrait (a few expressions) beside his lines on the cards and menus is enough; a full body only if he ever appears on the field.
+- **Two candidates:** the robot umpire above (satire, the ABS joke, one character doing two jobs) or a **skipper**: a grizzled old manager who teaches like a real coach. The skipper fits the game's strongest asset, a ballplayer's voice: his lines can be the owner's own way of explaining the game.
+- **A possible split:** the skipper teaches (warm, in the dugout, on the cards); the robot umpire calls the game (the comic foil the skipper argues with). Two characters, but the skipper is a portrait and the umpire is already on the field.
+- **Same rules either way:** speaks only when the player is learning or asks, every line skippable, never repeats, never between pitches; written by the owner; finished by a human artist (one of the faces the public sees first, `COSMETICS.md`).
+- Decide in the branding session (`BRANDING.md`).
+
 ## 5. The corporations and the satire
 
 - Which companies own what: the clubs, the park, the players' contracts, the air?

@@ -22,6 +22,8 @@ Nothing changes until that session. This file is so it is not forgotten and so b
 7. **Sound identity.** The horn, the organ, a short audio logo.
 8. **Where it all shows:** HUD, menus, the park's signs and scoreboard, the player card, the store page, social clips.
 
+9. **A guide character** (1 Dec): whether the game has one, and who: the robot umpire, a skipper, or both (`LORE_QUESTIONS.md`, "The guide").
+
 Reference for the feeling, not for designs: the Midway arcade sports games of the 1990s and 2000s had one loud, consistent look across every screen. Nothing is to be copied from them.
 
 A human designer for the logo, the icon and the store art is recommended (`COSMETICS.md`, the quality bar); the session's output is the brief they would work from.
