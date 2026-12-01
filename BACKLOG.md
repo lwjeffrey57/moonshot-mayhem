@@ -52,6 +52,7 @@ different one each time, and a reason to want the next one. Reserved for no-doub
 - Rules of thumb: under four seconds, skippable, never the same one twice in a row, and each one gets its own sound.
 
 ## Modes
+- Single-player mode ideas (1 Dec): challenge path, 100-floor tower with lives, galactic conquest. Write-up and recommendation: `port/SINGLE_PLAYER_MODES.md`.
 - Home Run Derby (reuses everything; best value).
 - Easy mode and exhibition (today's game plus a difficulty dial).
 - Skill challenges.
