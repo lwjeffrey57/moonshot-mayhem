@@ -118,3 +118,10 @@ In the file, not used yet: `throw_shuf` (shuffle and throw: part of item 2 above
 ## Already captured and in `ely_clips.min.json`
 
 Walk-ups (`w_*`), celebrations (`c_*`, `p_*`), the hitter's swing, miss and stances (`hit`, `strike`, `idle2`, `st_*`), the standing catch (`catch`), the first baseman's stretch (`f_stretch`), the jump catch (`f_jumpcatch`), the bare-hand charge (`f_barehand`), the turn and run back (`f_turn180`), dives (`x_dive`, `x_dive2`), the throw (`throw`, `throw_cap`), the brawl (`b_*`), slides and take-outs for events (`q_*`).
+
+## Catcher receiving set (owner idea, 1 Dec)
+A catcher who reaches to where the pitch actually goes, for the pitching feel. Plan: a small set of catches blended by where the ball arrives, with the mitt pulled the last few inches to the exact spot by the same reach code the fielders' gloves use (Unity `StandIns.Reach`). Cheap on frames (one body, a blend of poses). Belongs in Unity.
+- From the set crouch, catch and hold about a second (framing it), back to neutral: high in, high middle, high away, middle in, middle, middle away, low in, low middle, low away (9).
+- Out of the zone: way up (rise out of the crouch), way in and way away (shift and reach), in the dirt (drop to the knees and block), one that gets by him (turn and go after it).
+- Optional: sticking a borderline pitch, the throw back to the pitcher.
+- Camera: out in front at about 45 degrees, from the third-base side, so the mitt hand shows. Someone throws real pitches so the reach is real. Do the nine zone catches first; they matter most.

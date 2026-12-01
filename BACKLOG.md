@@ -225,3 +225,4 @@ One excellent reusable ballpark before any others. If a stadium model is made el
 - Loading screens with tips, and the art on them (owner idea, 1 Dec): see `port/LOADING_SCREENS.md`. Art waits on the age-rating decision.
 - Sound effects source to remember (owner, 1 Dec): VEED has a solid sound library if we run out of sfx. Before using any of it, read its license: stock libraries inside video editors are often licensed only for videos made with that editor, not for use inside a game or app. Get it in writing or pick sounds marked for any commercial use, and log each one in the asset list.
 - Ballparks at other places in the solar system, each with its own gravity, sky and features (owner idea, 1 Dec): see `port/BALLPARKS_ACROSS_THE_SOLAR_SYSTEM.md`. After the Moon park is finished in Unity.
+- Catcher receiving set (owner idea, 1 Dec): nine zone catches plus out-of-zone ones, blended with a reach to the exact spot; see `port/ANIMATIONS_TO_CAPTURE.md`. Unity.
