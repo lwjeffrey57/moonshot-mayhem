@@ -78,3 +78,6 @@ A middle path: AI to sketch the ideas, a producer paid a modest fee to finish th
 - AI-made (his direction), a producer to finish the main theme, or a composer; and when (after the branding session is the natural time).
 - The style: the session should name it (arcade, funk, Latin brass, synth; the game's swagger suggests brass and percussion).
 - Walk-up riffs per hitter, yes or no.
+
+## Sound effects sources to remember
+- **VEED's sound library** (owner, 1 Dec: "pretty solid if we run out of sfx"). Check the license first: libraries inside video editors are often cleared only for videos made in that editor, not for use inside a game. Use it only if its terms allow use in a commercial app, and log each sound with where it came from and its license (launch rule: every sound cleared).
