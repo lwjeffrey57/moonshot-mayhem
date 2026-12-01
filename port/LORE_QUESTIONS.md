@@ -46,6 +46,26 @@ This is a list of questions, not answers. The lore is the owner's to write: the 
 - How do they appear in the game: never seen, only heard (announcements, the halo board), or a character with a face?
 - Running jokes: fines for everything, rules changed mid-game for ratings, "the Commissioner is watching".
 
+## 4b. The umpire: a character of his own (owner's idea, 1 Dec)
+
+His words: "From a world building and 3D model perspective it might be fun to have a model uniquely for umpires. Kinda how Sonic has Omochao for tutorials. Maybe it could be a robot or something like that."
+
+Today the umpire wears a stock Mixamo body. A character of his own could be the game's face, and a robot fits:
+
+- **The joke writes itself for ballplayers:** real baseball is arguing about robot umpires calling balls and strikes. Here the League already replaced the humans with one, owned by a corporation, covered in sponsor decals, booed by everyone, and absolutely certain he is right.
+- **He can be the guide,** the way Omochao is in Sonic: the voice of HOW TO PLAY, the explainer cards and the tutorial path. One known face teaching the game is warmer than plain cards.
+- **Careful with the guide role:** Omochao is remembered as one of the most annoying characters in games because he interrupts. Ours speaks only when the player is learning or asks, every line is skippable with a tap, he never repeats a tip the player has seen, and he never talks between pitches.
+- **Where else he lives:** his calls (STRIKE THREE, SAFE, OUT) with his own animations and voice; the challenge path's guide; the halo board ("THE UMPIRE HAS REVIEWED THE PLAY. THE UMPIRE IS CORRECT."); a cosmetic or two (his firmware edition).
+
+Questions to answer:
+- What is he: a robot built for it, a repurposed machine (a mining bot, a vending machine), one unit or a whole crew of identical units?
+- His name and model number; who made him; who owns him (the Commissioner, a sponsor).
+- His personality: deadpan, smug, glitchy, overly polite, a stickler.
+- Does he make mistakes (and can the player challenge a call, ABS-style), or is he never wrong, which is the joke?
+- His look: what reads instantly as "umpire" (the chest protector, the mask, the black and blue, the pointing arm) on a machine.
+
+Building him: a robot is one of the easier characters to make well with Tripo (hard surfaces, clear shapes), but he still needs a humanoid skeleton so the umpire calls retarget, and a human finishing pass (item 156: a generated model is a starting block).
+
 ## 5. The corporations and the satire
 
 - Which companies own what: the clubs, the park, the players' contracts, the air?
