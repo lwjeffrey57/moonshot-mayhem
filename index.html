@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1046</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1047</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -3420,7 +3420,7 @@ const fireworks=[];
 // ───────────────────────── audio (all synthesized)
 let AC=null,master=null,crowdGain=null,noiseBuf=null,crowdBase=.018,crowdReal=false; // the hiss stand-in is kept very low: it is only ever heard if the crowd recording is late
 // Recorded sounds (sfx/*.mp3). Each one replaces a synthesized sound once it has loaded; if a file is missing the synth version plays.
-const SFX={},SFX_FILES=['ump_strike','ump_ball','ump_k3','ump_out','ump_out2','ump_safe','ump_safe2','bed','cheer','cheer_big','strike','ball','swing1','swing2','swing3','swing4','playball','ball2','ball3','ball4','strike2','out','catch2','crush','nodoubt','nodoubt2','airhorn','boo1','boo2','boo3','pop_max','foul','horn','clap1','clap2','org_charge','org_chord','org_post','org_clap','org_letsgo','org_neenaa','org_mariachi','org_lgo','org_rise','vendor'];
+const SFX={},SFX_FILES=['ump_strike','ump_ball','ump_k3','ump_out','ump_out2','ump_safe','ump_safe2','bed','cheer','cheer_big','strike','ball','swing1','swing2','swing3','swing4','playball','ball2','ball3','ball4','strike2','out','catch2','crush','nodoubt','nodoubt2','airhorn','boo1','boo2','boo3','pop_max','foul','horn','clap1','clap2','org_charge','org_chord','org_post','org_clap','org_letsgo','org_neenaa','org_mariachi','org_lgo','org_rise','org_r1','org_r2','org_r3','org_r4','org_r5','org_r6','org_r7','vendor'];
 // The sound files start downloading the moment the page opens (three at a time, the ones the first seconds of a game need first), so they
 // are already here when PLAY BALL is tapped. Before, nothing was fetched until that tap, and with the player models also downloading the
 // game started on its stand-in synth sounds: hiss for a crowd, a jingle instead of the umpire.
@@ -3550,7 +3550,7 @@ function crowdTick(dt){
 // The ballpark organ. One riff at a time, picked for the situation as a hitter settles in, never back to back, and it stops the moment
 // a ball is put in play. Riffs: charge (rally), chord (filler), post (start of an inning), clap, letsgo, neenaa (taunting a new pitcher),
 // mariachi (man on first), lgo (big spot in the last inning), rise (two strikes: clap it up).
-let orgS=null,orgG=null,orgNext=0,orgLast='',orgSt='',orgInn=0;const orgN={}; // orgN: how often each riff has played, so the ones heard least come up next
+let orgS=null,orgG=null,orgNext=0,orgLast='',orgSt='',orgInn=0;const orgN={},ORG_NEW=['r1','r2','r3','r4','r5','r6','r7']; /* the owner's seven new pieces (1 Dec: Drive files organ 1 to 7, in that order), played by the same rules as the rest: between pitches as a hitter settles in, one at a time, never back to back, the least-heard first, cut the moment a ball is put in play. They are general riffs until the owner says which (if any) belong to a moment (rally, two strikes, a new inning, a new pitcher, the last inning). */ // orgN: how often each riff has played, so the ones heard least come up next
 function organStop(fade=.3){if(!orgS)return;const t=AC.currentTime;try{orgG.gain.cancelScheduledValues(t);orgG.gain.setValueAtTime(orgG.gain.value,t);orgG.gain.linearRampToValueAtTime(0,t+fade);orgS.stop(t+fade+.05);}catch(e){}orgS=null;}
 function organPlay(name,vol=.5){const b=SFX['org_'+name];if(!AC||!b)return false;organStop(.15);
   const t=AC.currentTime;orgS=AC.createBufferSource();orgG=AC.createGain();orgS.buffer=b;orgG.gain.value=organOff?0:vol;orgS.connect(orgG);orgG.connect(master);orgS.start(t);
@@ -3609,8 +3609,8 @@ function organTick(){
   else if(fresh&&risp&&Math.random()<.7)n=pick(['charge','letsgo','clap']);
   else if(fresh&&S.bases[0]&&Math.random()<.6)n=pick(['mariachi','chord','clap']);
   else if(!fresh&&S.strikes===2&&Math.random()<.5)n='rise';
-  else if(fresh&&Math.random()<.55)n=pick(['chord','clap','letsgo','charge','mariachi','neenaa','lgo']);
-  else if(!fresh&&Math.random()<.18)n=pick(['chord','clap','rise']);
+  else if(fresh&&Math.random()<.55)n=pick(['chord','clap','letsgo','charge','mariachi','neenaa','lgo'].concat(ORG_NEW));
+  else if(!fresh&&Math.random()<.18)n=pick(['chord','clap','rise'].concat(ORG_NEW));
   if(n)organPlay(n);}
 // An ordinary home run's roar is a loop of the steady middle of a cheer, which on its own is flat, like noise. So while it runs, fresh
 // waves of cheering break over it every second or so (the opening shout of the big cheer, at a slightly different pitch each time).

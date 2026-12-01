@@ -43,6 +43,29 @@ Rules for gifts:
 - **It ties into the first minutes:** day 1 is collected right after the first game ends, on the results screen, so a new player learns it exists at a good moment.
 - **The streak and the gift can share one "today" panel** on the title screen: flame and count on the left, today's gift on the right.
 
+## The streak moment: the payoff animation (owner, 1 Dec; required before launch)
+
+His words: "For the daily streak, we need to have a really cool animation like Duolingo has for theirs after you complete that day's challenge, that shows progression and gives the player a dopamine reward."
+
+Duolingo's is the reference for the FEELING (a short, loud, satisfying beat that makes the number going up feel earned), not for the look: nothing from their design, characters or flame.
+
+**Our version, in ballplayer terms: a hitting streak.** "12-DAY STREAK" reads like a 12-game hitting streak, which every ballplayer knows means something.
+
+- **When:** right after the day's challenge result screen, the first time today's challenge is played (a day counts when it is PLAYED, win or lose, as already decided). Once a day, never again that day.
+- **The beat, about 2.5 seconds, skippable with a tap at any point:**
+  1. The streak counter drops in big, showing yesterday's number.
+  2. It flips to the new number like an old ballpark scoreboard (a mechanical flip, a heavy thunk), with a punch of light and the crowd going up.
+  3. A week strip under it (seven slots, Monday to Sunday) stamps today's slot with a baseball, one hard stamp.
+  4. A line under it shows the next milestone and how close: "3 MORE TO THE 15-DAY BADGE". The bar fills to where today put it.
+- **Sound and feel:** the flip has a heavy mechanical thunk, the stamp a mitt pop, then a short organ sting; one haptic thump on the flip and a lighter one on the stamp.
+- **Milestones get more:** 3, 7, 15, 30, 50, 100, 200, 365 days: the same beat with fireworks, the horn, a reward revealed (a streak badge tier for the player card, a cosmetic, a streak freeze), and a bigger counter style that stays.
+- **A freeze that saved the streak is shown, not hidden:** "STREAK SAVED BY A FREEZE" with the freeze icon cracking, before the number goes up.
+- **A broken streak is never a shaming screen:** no sad animation, no guilt copy. A plain "NEW STREAK: DAY 1" and the longest streak kept on the player card ("BEST: 23").
+- **Where else the count lives:** the title screen's today panel (flame or ball and the number), the player card.
+- **Settings:** honors reduce motion (a simple fade and the number) and the haptics setting.
+
+The look is for the branding session and a human artist (it is one of the moments players will screenshot); the beat and the rules above are the spec.
+
 ## Notifications
 
 - One gentle morning line at most, only if he opted in and only if yesterday's or today's gift is uncollected: "Day 5 is waiting: a new bat trail." Never more than one a day in total across the streak, the daily challenge and the gift (see the limits in `port/NOTIFICATIONS.md`).

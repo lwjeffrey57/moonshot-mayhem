@@ -31,6 +31,10 @@ Former ballplayer, no game-dev background. Plain words, ballplayer lingo, Americ
 - The owner's email is private; never send it to an outside service.
 - Ask before deleting or anything hard to undo.
 
+## The owner's to-do doc
+
+Everything only the owner can give (playtests, decisions, animations to capture, lore questions, assets, outside tasks) lives in one Claude doc: https://claude.ai/artifact/RAVakmpPaFxsXaCaBntUL2 ("Moonshot Mayhem: What I Need From You", made 1 Dec). Keep it current: when a new ask for him comes up, add it there; when he answers one, tick it.
+
 ## Performance reports
 
 Players' builds post reports to the artifact database, collection `perf`. A scheduled task checks them twice a day (about 2 am and 2 pm Eastern; cut back from every four hours on 30 Nov to save usage): summarize what is new, keep the newest 40 when it grows past 60, and only make low-risk fixes unattended.

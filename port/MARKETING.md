@@ -45,6 +45,23 @@ Rules that apply here:
 
 Where an agent fits later (`AGENTS_AFTER_LAUNCH.md`): watching which posts are taking off and telling the owner in time to pin the comment and check the flow is working. It drafts; he decides.
 
+## Know the player: the target avatar (owner, 1 Dec; not done)
+
+His words: "Thinking through who our target avatar is for the player base. Demographics, interests, income, games they play on mobile and console or PC, anything that is relevant to us. We need to know our target player better than we know ourselves."
+
+Not researched yet. Plan: write two or three avatars (a main one and one or two secondary), each built from evidence, not guesses: who plays mobile sports and arcade games today, what reviews and comments of comparable games say, and what the owner's own circle of ballplayers looks like. Questions each avatar must answer:
+
+- **Who:** age range, gender split, where they live, language, school or work, household income (decides what a fair price is and whether they pay at all).
+- **Baseball:** do they play, played, coach, watch, follow a team, play fantasy; or are they not baseball fans at all but love arcade sports and over-the-top action?
+- **Games:** which mobile games they play daily (sports, arcade, casual, card collecting), which console or PC games (sports series, arcade sports revivals, shooters with live events like The Finals), how long a session lasts, when they play (commute, couch, in bed), with sound or muted.
+- **Money:** do they buy cosmetics, season passes, pay for a game up front; what they hate paying for.
+- **Where they are online:** which apps (Instagram, TikTok, X, YouTube, Twitch, Discord), which creators they follow, what makes them share a clip.
+- **Culture:** the swagger, the bat flips, the music, the jokes that land with them (the game's vibe comes from the owner's own baseball culture; who else shares it).
+- **Kids:** how young the audience may run, and what that changes (the rating, the store's rules, the marketing).
+- **Why they would quit:** pay walls, grind, waiting, unfairness, looking cheap.
+
+The answers feed the store page, the first clips, the price, the age rating, and which features come first.
+
 ## Rules that carry over
 
 - Nothing that looks or sounds like a real team, player, league or brand, in a clip or a caption.

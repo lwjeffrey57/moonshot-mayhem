@@ -35,6 +35,8 @@ Look and sound polish that nothing else is built on. Leave these until sections 
 
 41. **A light tick when the thumb takes the AIM stick (1 Dec).** "A slight vibration whenever you touch the joystick to take control of it... I think it might help with the controls feeling responsive. Let's not let it interfere with the vibration from contact with the ball." Spec in `UNITY_REVIEW.md` item 190. After the plan: a feel improvement, not a bug.
 
+42. **The daily streak payoff moment: REQUIRED BEFORE LAUNCH (1 Dec).** "We need to have a really cool animation like Duolingo has for theirs after you complete that day's challenge, that shows progression and gives the player a dopamine reward." Spec: `UNITY_REVIEW.md` item 192 and `port/DAILY_REWARDS.md`. After the plan, but on the launch list.
+
 ## Done
 
 Moved here by the Unity session, 29 Nov. **U1129.0837 is installed on the phone and has every item below** (the entries that say U1129.0800 or "next build" are in it too; U1129.0800 never reached the phone).

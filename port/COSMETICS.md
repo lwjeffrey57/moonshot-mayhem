@@ -45,6 +45,15 @@ Ordered by how much the player sees them in a game.
 
 Rule for all of them: a cosmetic never hides the ball, the zone, a fielder or a control, and never makes a read-out harder to read.
 
+## Gem bats (owner, 1 Dec)
+
+His words: "For bat cosmetics an idea could be to have stonelike shiny bats. Examples: diamond, emerald, ruby, sapphire, amethyst, etc. These could be rarer than others. Big thing is making sure they're rendered very nicely and they have an obvious shine/glint to them when light hits them."
+
+- **Rarity:** gem bats sit at the top of the mastery ladder (the finishes above gold), earned by the hardest objectives; amethyst as the rarest echoes the top tier he likes in The Finals. Never sold at random.
+- **The look that sells it:** faceted like a cut stone (flat faces catching light at different angles), deep color with lighter edges, a clear specular glint that travels across the facets as the bat moves, a sparkle on the swing and at contact, and a soft glow of its own color. The glint must read on a phone at the plate's camera distance, not only in a close-up.
+- **On a phone:** real-time reflections are expensive; the gem look comes from a cut-stone shape, a bright environment reflection map, sharp highlights, a little bloom on the brightest points, and a glint sweep timed to the swing. Measured against the frame budget like everything else.
+- **Shown off:** the player card, the walk-up, the bat flip after a no-doubter (a gem bat tumbling end over end in the light is the moment players clip).
+
 ## Earned, not bought: a mastery ladder (owner's idea, 29 Nov; not built)
 
 His words: "We could use the old school COD camo system with prestige, XP, completing objectives... hit X lifetime home runs, win Y lifetime games. That way certain cosmetics feel earned and rarer than others."
