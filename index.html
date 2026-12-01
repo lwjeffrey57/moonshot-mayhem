@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1052</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1053</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -4986,6 +4986,7 @@ function tryContact(){flight_pop=false;if(pitch.hbp){swing.done=true;swing.miss=
   if(tr.foul&&onT&&cr<SQR()&&DBG.shot!=='foul'){let ph=Math.atan2(v0.x,-v0.z);const sp0=v0.length(),e0=Math.asin(clamp(v0.y/sp0,-1,1));for(let i=0;i<10&&tr.foul;i++){ph*=.8;spin.side*=.6;v0.set(Math.sin(ph)*Math.cos(e0),Math.sin(e0),-Math.cos(ph)*Math.cos(e0)).multiplyScalar(sp0);tr=simulate(p0,v0,spin,fopt);}window.__ffix=(window.__ffix|0)+1;}
   if(S.mode&&S.mode.id==='shot')try{tr=shotRamp(tr);}catch(e){}
   const jb=S.over&&S.overOn?Object.assign({},b,{spd:b.spd*1.08}):perkOn(b,'ZEPHRA')&&la<12?Object.assign({},b,{spd:b.spd*1.1}):b;let play=judge(tr,jb);/* PERFECT TIMING WITH PERFECT CONTACT IS NEVER A ROUTINE GROUND OUT (owner's rule, 1 Dec). If a ball squared up and on time would be thrown out on the ground, it comes off on a line instead: same speed, same direction, a line-drive angle (10 to 26 degrees, the lowest that works). A line out is still possible; a routine grounder is not. Same test as the PERFECT! call (on time, squared up, not a chase). */if(play.type==='out'&&play.label==='GROUND OUT'&&onT&&cr<SQR()&&chase<=.3&&DBG.shot!=='gb'&&!(S.mode&&S.mode.id==='shot')){const ph=Math.atan2(v0.x,-v0.z),sp0=v0.length();for(let i=0;i<7;i++){const e=(rand(10,12)+i*2.4)*DEG,v1=new V3(Math.sin(ph)*Math.cos(e),Math.sin(e),-Math.cos(ph)*Math.cos(e)).multiplyScalar(sp0),s1={side:spin.side,lift:Math.max(spin.lift,0)};let t1=null;try{t1=simulate(p0,v1,s1,fopt);}catch(x){}if(!t1||t1.foul)continue;const p1=judge(t1,jb);if(!(p1.type==='out'&&p1.label==='GROUND OUT')){tr=t1;v0.copy(v1);spin.lift=s1.lift;play=p1;la=e/DEG;break;}}window.__gfix=(window.__gfix|0)+1;}try{if(perkOn(b,'ZEPHRA')&&la<12&&play.type==='hit'&&play.infield)perkSay(b);}catch(e){}if(S.mode&&(S.mode.id==='derby'||S.mode.id==='bp')&&play.type!=='hr'&&play.type!=='foul')play.endT=Math.min(play.endT,Math.max(2.3,tr.wallT?Math.max(tr.wallT+1.1,(tr.land?tr.land.t:0)+.6):0)); /* A BALL OFF THE WALL IS ALWAYS SEEN HITTING IT and coming back down onto the grass before the picture moves on */ /* (the derby: it stayed in the park, so it is an out and the next pitch is coming) */play.tag=play.tag||tr.tag||(kind==='TOPSPIN SINKER'?'':kind);/* a bad hop is only called when it beat the fielder: if he still made the play, nobody mentions it */if(play.tag==='MOON HOP!'&&play.type!=='hit')play.tag='';if(tr.offP&&play.type==='hit'&&!play.infield)play.tag='ERROR · OFF THE PITCHER';if(tr.offF&&play.type==='hit')play.tag='ERROR · ATE HIM UP'; /* a ball a fielder should have handled and didn't is scored as his error */
+  try{if(play.label==='SNAGGED BY THE PITCHER'&&!PD.on&&play.p&&play.p.y>1.1&&MX.pit&&MX.pit.taunts&&MX.pit.taunts.k_p_snag)S.sTaunt={t:now+play.endT-.48,clip:'k_p_snag',dur:2.0};}catch(e){} /* (the owner's capture: up goes the glove, timed so it is at the top as the liner gets there) */
   flight={tr,play,t0:now,q,pw,tb,jp:!!(pitch&&pitch.P&&pitch.P.sp),pod:!!pOD(),fp:(S.balls|0)+(S.strikes|0)===0,od:!!(S.over&&S.overOn),v,done:false,called:false,trailC:S.over&&S.overOn?[.2,.55,1]:tb?[1,.45,.1]:pw&&q>.75?[1,.85,.25]:[.5,.5,.55]}; // Overdrive hits burn blue, Juice hits orange
   // Some Overdrive home runs don't come down: the ball leaves the Moon's orbit, headed for Earth. Always the first one a player ever hits; after that, about a third of them.
   if(apo&&play.type==='hr')flight.apollo=true;
@@ -6008,7 +6009,7 @@ function pitPrewarm(){try{if(!MX.pitVar||!MX.pit||!MX.pitLoad||!MX.ready||DBG.no
   try{hev('prepit'+tgt);setupPitcher(v.make(),v.skin);const rig=MX.pit;if(rig&&rig!==old){scene.remove(rig.obj);rigs[tgt]=rig;const tex=[];rig.obj.traverse(o=>{[].concat(o.material||[]).forEach(m=>{if(m)['map','normalMap','emissiveMap','specularMap'].forEach(t=>{const x=m[t];if(x&&x.image&&x.image.width&&!x.__w){x.__w=1;tex.push(x);}});});});MX._pwJ={rig,tex,step:'tex'};}}
   catch(e){(MX._pwBad=MX._pwBad||{})[tgt]=1;}finally{MX.pit=old;if(old&&old.obj&&!old.obj.parent)scene.add(old.obj);}}catch(e){}}
 function setupPitcher(obj,custom){hev('pit');
-  const {sk,B,D}=prepModel(obj,pitT,custom),clip=obj.animations&&obj.animations.find(c=>c.duration>.5);if(!clip)return;
+  const {sk,B,D}=prepModel(obj,pitT,custom),clip=obj.animations&&(obj.animations.find(c=>c.name==='pitch')||obj.animations.find(c=>c.duration>.5&&!/^k_/.test(c.name)));if(!clip)return;
   clip.tracks=clip.tracks.filter(t=>/quaternion$/.test(t.name)||/Hips\.position$/.test(t.name));
   paintAtlas({name:'MAC',num:99,skin:0xc98f62},Object.assign({},AWAY,{glove:'#c98f62',stripe:'#0e7c86'}),pitC,pitT,'#f0f0ec');
   scene.add(obj);obj.scale.multiplyScalar(FSCALE.p);obj.position.set(0,.25,-18.4);
@@ -6022,9 +6023,13 @@ function setupPitcher(obj,custom){hev('pit');
   // glove on the non-throwing hand
   {const gl=mkGlove('fielder');gl.position.set(0,1,0);(th===hand?lh:hand).add(gl);}
   mixer.setTime(0);
-  const taunts={};obj.animations.filter(c=>/^[pb]_/.test(c.name)||c.name==='f_ready'||c.name==='catch'||c.name==='f_stretch'||c.name==='f_jumpcatch'||c.name==='throw_cap').forEach(c=>{c.tracks=c.tracks.filter(t=>/quaternion$/.test(t.name)||/Hips\.position$/.test(t.name));taunts[c.name]=lazyAct(mixer,c,{dur:c.duration});});
+  const taunts={};obj.animations.filter(c=>/^[pb]_/.test(c.name)||c.name==='k_p_snag'||c.name==='f_ready'||c.name==='catch'||c.name==='f_stretch'||c.name==='f_jumpcatch'||c.name==='throw_cap').forEach(c=>{c.tracks=c.tracks.filter(t=>/quaternion$/.test(t.name)||/Hips\.position$/.test(t.name));taunts[c.name]=lazyAct(mixer,c,{dur:c.duration});});
   const defs=obj.animations.filter(c=>/^d_/.test(c.name)&&!/^d_(mad|disbelief|slam)$/.test(c.name)) /* (mad after a swing and a miss, disbelief at strike three and the bat slam are HITTER'S reactions: never on the pitcher) */.map(c=>{c.tracks=c.tracks.filter(t=>/quaternion$/.test(t.name)||/Hips\.position$/.test(t.name));const a=mixer.clipAction(c);a.play();a.setEffectiveWeight(0);a.dur=c.duration;return a;});
-  MX.pit={obj,mixer,pact,taunts,defs,hand:th,tRel,dur:clip.duration};
+  MX.pit={obj,mixer,pact,taunts,defs,hand:th,tRel,dur:clip.duration,gh:th===hand?lh:hand};
+  /* FROM THE STRETCH (the owner's capture, 1 Dec): with runners on he works from the set position. Between pitches he holds his set; the delivery is the end of the clip, set to release (about 1.2 s, near his own speed). Release = the throwing hand fastest toward the plate. */
+  {const sc=obj.animations.find(c=>c.name==='k_p_stretch');if(sc){try{sc.tracks=sc.tracks.filter(t=>/quaternion$/.test(t.name)||/Hips\.position$/.test(t.name));const sa=mixer.clipAction(sc);sa.play();sa.setEffectiveWeight(0);let sRel=4.47,sb=0;pact.setEffectiveWeight(0);sa.setEffectiveWeight(1);
+    for(let t=3.8;t<Math.min(5.1,sc.duration-.05);t+=1/60){sa.time=t;mixer.update(0);obj.updateMatrixWorld(true);th.getWorldPosition(v0);sa.time=t+1/60;mixer.update(0);obj.updateMatrixWorld(true);th.getWorldPosition(v1);const sp=v1.z-v0.z;if(sp>sb){sb=sp;sRel=t;}}
+    sa.setEffectiveWeight(0);pact.setEffectiveWeight(1);sa.time=0;mixer.update(0);MX.pit.sact=sa;MX.pit.sRel=sRel;MX.pit.sDur=sc.duration;}catch(e){MX.pit.sact=null;}}}
   showChunky(pitcher,false);
 }
 // A code-built figure can "drive" a rigged model: its joints are fitted to the model's proportions once,
@@ -6288,7 +6293,7 @@ function loadPlayers(kind){ // body file = character mesh; clips.json = motion-c
   // The other team's body: its own model and textures, fetched alongside. If it isn't here within a few seconds of everything else
   // (a slow connection), the defense is built from the hitters' model instead, so the game is never held up for it.
   const defP=cfg.def?Promise.all([loadBuf(cfg.def.body),...Object.keys(cfg.def.tex).map(k=>Promise.all(cfg.def.tex[k].map(loadImg)))]).catch(()=>null):Promise.resolve(null);
-  Promise.all([loadBuf(cfg.body).then(b=>(loadStep(),b)),clipsP,imgs,own]).then(r=>Promise.race([defP,new Promise(res=>setTimeout(()=>res(null),3500))]).then(df=>r.concat([df]))).then(([bb,cj0,im,oc,df])=>{const cj=Object.assign({},cj0,oc||{});MX.parkP=achJson('park_clips.json').then(pc=>{if(pc&&typeof pc==='object')Object.assign(cj,pc);return pc;}).catch(()=>null); /* THE OWNER'S PARK CLIPS (filmed 1 Dec): a separate file, fetched behind everything else so the game never waits for it */
+  Promise.all([loadBuf(cfg.body).then(b=>(loadStep(),b)),clipsP,imgs,own]).then(r=>Promise.race([defP,new Promise(res=>setTimeout(()=>res(null),3500))]).then(df=>r.concat([df]))).then(([bb,cj0,im,oc,df])=>{const cj=Object.assign({},cj0,oc||{});MX.parkP=achJson('park_clips.json').then(pc=>{if(pc&&typeof pc==='object'){Object.assign(cj,pc);try{if(MX.pit&&!MX.pit.sact){MX.rigs=null;MX.pitCur=-1;if(S.state==='title'||S.state==='over')pitcherModel();}}catch(e){}}return pc;}).catch(()=>null); /* (the man on the mound was dressed before they arrived: he is dressed again at the next quiet moment, the title or a walk-up, so he has the stretch and the snag) */ /* THE OWNER'S PARK CLIPS (filmed 1 Dec): a separate file, fetched behind everything else so the game never waits for it */
     if(my!==MX.token)return;                                   // switched again while loading
     const base=fbxParse(bb,'','base');
     // Every clip made on this body is stored as its joints' own angles. Another body's joints rest at different angles and its hips sit at a
@@ -6320,7 +6325,7 @@ function loadPlayers(kind){ // body file = character mesh; clips.json = motion-c
     }catch(e){console.warn('defense model failed, using the hitters model',e);makeD=make;defSkin=skins&&skins.away;}
     try{setupModel(make(['hit','idle','idle2','strike'].filter(k=>cj[k]).concat(Object.keys(cj).filter(k=>/^[wdcbq]_/.test(k)||/^st_/.test(k)||k==='a_look'||k==='run'||/^p_(loser|twerk|chicken|runman|fist|clap|threat|dying|boogie|joy|shuffle|wavy|town|chick2|outta|dosido|shrug|shimmy|bfreeze|tread|cheer|pump|sflip|twist|lock|samba|bfoot|hype|tut|letters|swing|spell|headspin)$/.test(k)))),skins&&skins.home);}catch(e){console.warn('batter model failed, using built-in figure',e);fallback(batter);}
     playersDone();
-    const pitNames=['pitch',...Object.keys(cj).filter(k=>/^[pdb]_/.test(k)||k==='f_ready'||k==='catch'||k==='f_stretch'||k==='f_jumpcatch'||k==='f_barehand'||k==='throw_cap')];
+    const pitNames=['pitch','k_p_stretch','k_p_snag',...Object.keys(cj).filter(k=>/^[pdb]_/.test(k)||k==='f_ready'||k==='catch'||k==='f_stretch'||k==='f_jumpcatch'||k==='f_barehand'||k==='throw_cap')];
     try{setupPitcher(makeD(pitNames),defSkin);}catch(e){console.warn('pitcher model failed, using built-in figure',e);fallback(pitcher);}
     // The mound's wardrobe. Body 0 is the defense's usual one; the others are fetched quietly once the game is up, and from then on each
     // pitcher in the bullpen wears his own. A body that has not arrived yet (or fails) just means he comes in wearing the usual one.
@@ -6330,7 +6335,7 @@ function loadPlayers(kind){ // body file = character mesh; clips.json = motion-c
       return pitP[want]=Promise.all([loadBuf(v.body),...keys.map(k=>Promise.all(v.tex[k].map(loadImg)))]).then(r=>safeMoment(want===14?600:20000,want===14).then(()=>r)).then(r=>{if(my!==MX.token)return;
         const PH=matchMedia('(pointer:coarse)').matches,vb=(q=>(geoShare(v.body,q),q))(fbxParse(r[0],'','pit'+want+'')),tx=i=>{let im=i;if(PH&&i.width>512){const c=document.createElement('canvas');c.width=c.height=512;c.getContext('2d').drawImage(i,0,0,512,512);im=c;} /* phones: half-size textures, no bump map, so nine extra bodies fit in memory */const t=new T.Texture(im);t.needsUpdate=true;t.anisotropy=ANISO;return gq(t);},mats={},geos=new Map();
         keys.forEach((k,i)=>{const o={map:tx(r[1+i][0]),color:0xffffff,emissive:0x1c1c22,specular:0x333340,shininess:26,skinning:true};if(r[1+i][1]&&!PH)o.normalMap=tx(r[1+i][1]);mats[k]=new T.MeshPhongMaterial(o);});
-        let vclips=null;MX.pitVar[want]={makeN:names=>{const o=T.SkeletonUtils.clone(vb);o.animations=fitClips(o,names.filter(n=>cj[n]));return o;},make:()=>{const o=T.SkeletonUtils.clone(vb);o.animations=vclips=vclips||fitClips(o,pitNames);return o;},
+        let vclips=null;MX.pitVar[want]={makeN:names=>{const o=T.SkeletonUtils.clone(vb);o.animations=fitClips(o,names.filter(n=>cj[n]));return o;},make:()=>{const o=T.SkeletonUtils.clone(vb);{const nn=pitNames.filter(n=>cj[n]);if(!vclips||vclips._n!==nn.length){vclips=fitClips(o,nn);vclips._n=nn.length;}o.animations=vclips;} /* (made again once the owner's clips have arrived) */return o;},
           skin:{mat:mats[keys[0]],mats,hide:v.hide,trim:g=>{let o=geos.get(g.uuid);if(!o){o=weldX(g);geos.set(g.uuid,o);}return o;}}};
         if(S.state==='title'||S.state==='over'||S.state==='walkup')pitcherModel();}).catch(e=>{console.warn('pitcher body '+v.body+' not loaded',e);pitP[want]=null;(MX.pitErr=MX.pitErr||{})[want]=String(e&&e.message||e).slice(0,60);});};
     setTimeout(()=>{if(my===MX.token)pitcherModel();},3000);
@@ -6473,7 +6478,13 @@ function updatePitcher(){
     if(wu>=1&&S.pcS===0){S.pcS=1;SND.pitch();}if(wu>=1.5&&S.pcS===1){S.pcS=2;SND.mitt(.7);}
      /* THE WARM-UP PITCH IS A REAL THROW (owner, 29 Nov): the ball is seen leaving his hand and going to the plate, not a dry rep */
      if(S.pcS===1){if(!S.pcB){S.pcB=new V3(.3,1.8,-17.6);try{P.obj.updateMatrixWorld(true);P.hand.getWorldPosition(_a);if(Math.hypot(_a.x,_a.z+18.4)<3&&_a.y>.5)S.pcB.copy(_a);}catch(e){}}const u=clamp((wu-1)/.5,0,1);ball.visible=true;ball.scale.setScalar(Math.max(1,camera.position.distanceTo(ball.position)*.05));ball.position.set(lerp(S.pcB.x,0,u),lerp(S.pcB.y,.8,u)+.12*Math.sin(u*PI),lerp(S.pcB.z,-.4,u));try{ballShadow.visible=false;}catch(e){}}else if(S.pcS===2&&S.pcB){S.pcB=null;ball.visible=false;}
-    P.pact.time=k>.5?0:wu>0?Math.min(P.dur-.01,wu<1?wu*P.tRel:P.tRel+(wu-1)):act?Math.min(P.dur-.01,e<1?e*P.tRel:P.tRel+(e-1)):0;P.pact.setEffectiveWeight(1-k);P.mixer.update(0);return;}
+    const onB=PD.on?!!(PD.bases&&(PD.bases[0]||PD.bases[1]||PD.bases[2])):!!(S.bases&&(S.bases[0]||S.bases[1]||S.bases[2])),stx=!!P.sact&&onB&&!(wu>0)&&!S.mode;
+    if(stx){const S0=3.2,SI=2.0;P.sact.time=k>.5?SI:act?Math.min(P.sDur-.01,e<1?S0+e*(P.sRel-S0):P.sRel+(e-1)):SI;P.sact.setEffectiveWeight(1-k);P.pact.setEffectiveWeight(0);} /* with runners on: the set position, and the delivery from the stretch */
+    else{if(P.sact)P.sact.setEffectiveWeight(0);P.pact.time=k>.5?0:wu>0?Math.min(P.dur-.01,wu<1?wu*P.tRel:P.tRel+(wu-1)):act?Math.min(P.dur-.01,e<1?e*P.tRel:P.tRel+(e-1)):0;P.pact.setEffectiveWeight(1-k);}
+    P.mixer.update(0);
+    /* THE SNAG: the liner back at him goes into his glove and stays there */
+    if(S.sTaunt&&S.sTaunt.clip==='k_p_snag'&&P.gh){const te=now-S.sTaunt.t;if(te>=.44){try{P.obj.updateMatrixWorld(true);P.gh.getWorldPosition(_p);if(te>=.48){ball.position.copy(_p);ball.visible=true;ballShadow.visible=false;}else if(ball.visible)ball.position.lerp(_p,(te-.44)/.04);}catch(x){}}}
+    return;}
   let P;
   if(S.state==='windup'||(S.state==='pitch'&&now-windupT0<1.7)||(S.state==='flight'&&now-windupT0<1.7)){
     const p=(now-windupT0)/1.25;
