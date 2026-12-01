@@ -2,16 +2,17 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
-## Now (2026-12-01, 5:39 PM)
+## Now (2026-12-01, 5:47 PM)
 
-- **Unity commit:** `4669a90` on `main` of `moonshot-unity`.
+- **Unity commit:** `16ead2b` on `main` of `moonshot-unity`.
 - **On the owner's phone:** U1201.1607 (installed 4:07 PM). Measured: 119.9 fps, 1% low 102.3, 192 MB, start-up 3.49 s; the switch to the mound is 32.0 ms (over the 25 ms line; cause being hunted, the benchmark now marks garbage collections).
-- **Not on the phone yet:** the between-halves screen (below).
+- **Built for the phone, not installed yet:** U1201.1742 (the between-halves screen and the aim hum / grab tick); goes on at the next cable.
 - **Reviews read through 205.** 202 (keep trucking on gameplay) is the work order. 203 (park clips), 204 (no stretch clip), 205 (base umpires): noted for later, nothing built.
 - **Model:** the owner is on Opus until his Fable allowance resets; held for Fable: a catcher, the Krakens' take-out, rule changes, the AIM stick measurement, the hands and grip.
 
 ## Built today (1 Dec), newest first
 
+- **The mound's aim hum (186 / queue 40) and the grab tick (190 / queue 41):** one continuous haptic player while the aim is outside the zone in the aim phase (e above 1.03 on, under .98 off; .15 to .55 strength; a soft tick crossing out; stops on PITCH, let go, back in, pause, cards, scenes; contact cuts it); a .3 / .5 tick when a thumb takes the AIM stick (one per .25 s, never within .15 s of contact). On the haptics test screen as grab / aim out / aim hum low / aim hum high. Not felt yet. Please move queue 40 and 41 to Done once the owner has felt them.
 - **Between halves (review 199, the owner's ruling):** no CHANGE SIDES? at the third out. FULL GAME / HITTING ONLY is a toggle under PLAY BALL (and in SETTINGS), saved on the device. FULL GAME: END OF n, then the mound; after it MIDDLE n with what the Krakens did. HITTING ONLY: their half simmed, MIDDLE n with the recap. SIM THIS HALF in the pause menu while pitching. The screen: a high shot of the park (three camera moves, never the same twice running; after a homer it opens on where it landed), the line score (1 2 3 R H E), the situation, the next three due up as cards (grades; your hitters' day: 1 FOR 2 · HR, LOCKED IN). 3 s (2.2 s after 15 games), a tap skips it. **Please match it in the prototype; five questions on it are in `REVIEW_REPLIES.md` (simmed hits, SIM THIS HALF part-way, wording, the Krakens never batting in the 1st, what is owed).**
 - **The pitcher's Overdrive reveal:** cut to the mound, his clap or threat routine, red flame (PODFX) half a second in, PITCHER OVERDRIVE! · EVERY PITCH IS A JUICE PITCH; skippable; also when he answers your Overdrive.
 - **The pitching half is deterministic** (same seed and throws, same half; test).
