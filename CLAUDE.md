@@ -33,7 +33,7 @@ Former ballplayer, no game-dev background. Plain words, ballplayer lingo, Americ
 
 ## The owner's to-do doc
 
-Everything only the owner can give (playtests, decisions, animations to capture, lore questions, assets, outside tasks) lives in one Claude doc: https://claude.ai/artifact/RAVakmpPaFxsXaCaBntUL2 ("Moonshot Mayhem: What I Need From You", made 1 Dec). Keep it current: when a new ask for him comes up, add it there; when he answers one, tick it.
+Everything only the owner can give (playtests, decisions, animations to capture, lore questions, assets, outside tasks) lives in one Google Doc in his Drive folder "Moonshot Mayhem": https://docs.google.com/document/d/1sVYLGSrP0afvjmgVqjqjRjlBIWeqZB0M1O4iomHeo_E/edit ("Moonshot Mayhem: What I Need From You", made 1 Dec; he asked for Google Drive). Keep it current: when a new ask for him comes up, add it there; when he answers one, tick it. The Drive connector can create files but not edit them; editing in place needs the Google Docs connector turned on. An earlier copy is a Claude doc (https://claude.ai/artifact/RAVakmpPaFxsXaCaBntUL2); the Google Doc is the one he uses.
 
 ## Performance reports
 
