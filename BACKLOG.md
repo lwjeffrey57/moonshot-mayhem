@@ -222,3 +222,4 @@ One excellent reusable ballpark before any others. If a stadium model is made el
 - Stutter test results so far (iPhone, builds 684-686): base 7.3-8.7% slow frames, shadow-every-3rd 6.6-7.7%, hud-lite 7.3-8.5%: no arm clearly better, and pausing the hidden animations (BUILD 684) did not move it. Not shadows, not HUD animation, not triangles, not main thread. Remaining suspects: MSAA (`antialias:true`), the host app/iframe compositing, or 120 Hz display pacing (the histogram shows ~15% of frames under 12 ms paired with the long ones).
 
 - Team select for Play Ball (owner idea, 1 Dec): see `port/TEAM_SELECT.md`. Waits on the club list, names and logos.
+- Loading screens with tips, and the art on them (owner idea, 1 Dec): see `port/LOADING_SCREENS.md`. Art waits on the age-rating decision.
