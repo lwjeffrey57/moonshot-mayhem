@@ -4,6 +4,7 @@ North star: a casual player picks it up and, by the end of the first nine outs, 
 
 ## Reminders for the owner (things he asked not to be allowed to forget)
 - **Posts he shares (ongoing).** Each one is logged with a verdict in `port/SHARED_POSTS.md` (first four on 30 Nov: the aim-feel post, the GitHub repos list, the App Store wrapper, the Duolingo retention post). He has more saved; ask now and then.
+- **How the game makes money (1 Dec).** Not decided. He asked about a Duolingo-style energy system; recommendation was no (limit rewards, never play). Options and trade-offs: `port/MONEY_AND_ENERGY.md`.
 - **Branding strategy session (29 Nov).** He wants one before the look is locked: identity, logo, lettering, palette, shapes, voice. Agenda and what exists today: `port/BRANDING.md`. Raise it when the stadium and menus are being finished in Unity, and before any marketing art is made.
 - **Organ recordings (29 Nov).** He found more really good ballpark organ recordings. They are NOT in the Drive yet: he may need to split them up first. Ask him about them whenever sound comes up. When they arrive: cut each into riffs, name them `org_<name>`, add them to the organ rotation, and pass them to Unity. Like all current audio they need clearing before release.
 - **Make the repo private (29 Nov).** He said "we'll make it private eventually". Reason and what it touches: `port/LEGAL_DUE_DILIGENCE.md` section 1. Raise it again before any marketing starts or the game link is shared more widely.
