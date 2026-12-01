@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1053</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1054</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -6068,6 +6068,7 @@ function gbPlan(pl,f){if(!f||!f.cp)return null;
 function gbcOK(pl,f){if(!(pl.type==='out'&&pl.label==='GROUND OUT'&&!pl.air&&!pl.dive&&!pl.cq&&!pl.rob&&pl.p&&!f.of&&!f.isP&&f!==fielders[0]))return false;
   if(PD.on){if(pl.dp&&PD.bases[0])return false;if(!pl.dp&&qteParts()&&!DBG.nodq&&(DBG.dmake||(PLAY_NEWEST_FIRST&&!S.dmG)||qRoll(pl)<.3))return false;return true;}
   if(pl.dp&&S.bases[0]&&S.outs<2)return false;if(!pl.dp&&!S.bases[0]&&!S.bases[1]&&!S.bases[2]&&qteParts()&&(DBG.beat||((S.qteN||0)<4&&qRoll(pl)<.3)))return false;return true;}
+/* THE STRETCH IS OFF (owner, 1 Dec: "looks awful": the capture faces and strides toward first, so the ball came to the plate from a man throwing to first). The old delivery is back until it is turned to the plate and checked. */const STRETCH_ON=false;
 const GBM={k_gb:{start:1.0,pick:1.5,xfer:2.5,rel:3.17,h:'L',hop:.2,fit:1.05},
   /* the outfield's throws back in (the owner's captures, 1 Dec). h = the hand that takes the ball (the dead ball is picked up bare-handed); hop = how long the ball takes to come up into that hand; fit = field to release, in seconds */
   k_of_charge:{start:.7,pick:1.27,xfer:1.6,rel:2.57,h:'L',hop:.3,fit:1.1},k_of_casual:{start:0,pick:.3,xfer:1.0,rel:1.87,h:'L',hop:.28,fit:1.3},k_of_carom:{start:0,pick:.58,xfer:.7,rel:1.6,h:'L',hop:.3,fit:1.1},k_of_dead:{start:.3,pick:.83,xfer:99,rel:2.73,h:'R',hop:.25,fit:1.3},
@@ -6478,7 +6479,7 @@ function updatePitcher(){
     if(wu>=1&&S.pcS===0){S.pcS=1;SND.pitch();}if(wu>=1.5&&S.pcS===1){S.pcS=2;SND.mitt(.7);}
      /* THE WARM-UP PITCH IS A REAL THROW (owner, 29 Nov): the ball is seen leaving his hand and going to the plate, not a dry rep */
      if(S.pcS===1){if(!S.pcB){S.pcB=new V3(.3,1.8,-17.6);try{P.obj.updateMatrixWorld(true);P.hand.getWorldPosition(_a);if(Math.hypot(_a.x,_a.z+18.4)<3&&_a.y>.5)S.pcB.copy(_a);}catch(e){}}const u=clamp((wu-1)/.5,0,1);ball.visible=true;ball.scale.setScalar(Math.max(1,camera.position.distanceTo(ball.position)*.05));ball.position.set(lerp(S.pcB.x,0,u),lerp(S.pcB.y,.8,u)+.12*Math.sin(u*PI),lerp(S.pcB.z,-.4,u));try{ballShadow.visible=false;}catch(e){}}else if(S.pcS===2&&S.pcB){S.pcB=null;ball.visible=false;}
-    const onB=PD.on?!!(PD.bases&&(PD.bases[0]||PD.bases[1]||PD.bases[2])):!!(S.bases&&(S.bases[0]||S.bases[1]||S.bases[2])),stx=!!P.sact&&onB&&!(wu>0)&&!S.mode;
+    const onB=PD.on?!!(PD.bases&&(PD.bases[0]||PD.bases[1]||PD.bases[2])):!!(S.bases&&(S.bases[0]||S.bases[1]||S.bases[2])),stx=STRETCH_ON&&!!P.sact&&onB&&!(wu>0)&&!S.mode;
     if(stx){const S0=3.2,SI=2.0;P.sact.time=k>.5?SI:act?Math.min(P.sDur-.01,e<1?S0+e*(P.sRel-S0):P.sRel+(e-1)):SI;P.sact.setEffectiveWeight(1-k);P.pact.setEffectiveWeight(0);} /* with runners on: the set position, and the delivery from the stretch */
     else{if(P.sact)P.sact.setEffectiveWeight(0);P.pact.time=k>.5?0:wu>0?Math.min(P.dur-.01,wu<1?wu*P.tRel:P.tRel+(wu-1)):act?Math.min(P.dur-.01,e<1?e*P.tRel:P.tRel+(e-1)):0;P.pact.setEffectiveWeight(1-k);}
     P.mixer.update(0);
