@@ -1,0 +1,94 @@
+# World-building: the questions to answer (owner, 1 Dec; not a top priority)
+
+His words: "From a lore perspective I'd like a list of things I need to answer and think through for world building... It's not a top top priority but I think we can shine if we build a compelling narrative."
+
+This is a list of questions, not answers. The lore is the owner's to write: the sessions can offer options when asked, clearly marked as options, but never write canon on their own (review item 172). Each section starts with what the game already says, so new answers fit what players have already seen.
+
+## What already exists in the game
+
+- **The league:** the Lunar League, eight clubs named for where on the Moon they play, each with a color: Tranquility Comets (orange), Kepler Krakens (ice blue), Tycho Thunder (yellow), Apollo Aces (red-pink), Mare Mammoths (violet), Crater Kings (gold), Eclipse Outlaws (steel), Darkside Djinn (green). Only the Comets and Krakens are playable.
+- **A conflict to settle:** the launch roster draft (`ROSTER_DRAFT.md`) proposes four clubs, two of them new (Dusters, Phantoms), which are not in the game's list of eight.
+- **The park:** Moonshot Park, with Zapp Cola Cove (the lava pool in right), the batter's eye, the light towers, the Earth over the scoreboard, a lander at the old Apollo site.
+- **The corporations:** Zapp Cola ("official thirst of the workforce"), Burger Barn, Turbo Tire, Mega Arcade, Lunar Loans. Players have sponsor lines ("a Zapp Cola athlete", "seeking sponsor", "financed by Lunar Loans", "14 sponsors and counting").
+- **The tone, already on screen:** "Sponsored by: air", "Must be present on the Moon to win", "Property of the League", "The Commissioner is watching. Wave!", and the hitters' did-you-know lines ("Makes 40 million a year. Sees about six of it."). That is the satire, and it is working.
+- **The players:** the Comets (Razor, Xenon, Vrel, Brickhouse, Vanta, Draak, Zephra, Crash, Gormak), the Krakens' hitters and arms, each with ratings, perks, a sponsor line and trivia.
+
+## 1. The big picture
+
+- When is it? How far in the future, and does the year ever appear on screen?
+- How did people get to the Moon in numbers: a colony, a mining town, a company town, a theme park that got out of hand?
+- Who lives there besides ballplayers? Humans only, or the aliens and robots the bodies suggest (Zlorp, the exo-suits, the crash-test dummy)? If aliens, where are they from and why do they play baseball?
+- Who runs the Moon: a government, the League, the corporations, or the League and the corporations as one thing?
+- What is Earth now? Does it watch? Is it a rival, a market, a memory?
+
+## 2. How baseball took over the solar system
+
+- Why baseball and not another sport? (Low gravity makes 1,000-foot homers: the game's own physics is a ready answer.)
+- Was it the sport that came with the first colonists, a marketing decision, or an accident that caught on?
+- What happened to baseball on Earth: still played, banned, dwarfed by the Moon game?
+- How far has it spread: the Moon, Mars, the outer planets, other stars? (This is the cups-as-leagues ladder: Lunar, Galactic, Intergalactic.)
+- What makes the Moon's version different: the rules that changed (Juice, Overdrive, the brawl as an accepted part of the game), and who allowed it?
+
+## 3. The League
+
+- When and how was it founded, and by whom: a person, a company, a merger?
+- Why eight clubs, and how are new ones added (bought, won, built)?
+- The season: how long, how a champion is crowned, what the trophy is called.
+- The rule book: is Juice legal, regulated, sponsored? Why is charging the mound allowed?
+- The higher leagues: who runs them, how a club or a player moves up.
+- Records and legends: the first homer off the Moon, the longest ever, the player everyone measures against.
+
+## 4. The Commissioner
+
+- Who is the Commissioner: a person, a dynasty, an AI, a board, a mascot nobody has seen?
+- How did they get the job and how do they keep it?
+- What do they want: money, ratings, chaos, a legacy?
+- How do they appear in the game: never seen, only heard (announcements, the halo board), or a character with a face?
+- Running jokes: fines for everything, rules changed mid-game for ratings, "the Commissioner is watching".
+
+## 5. The corporations and the satire
+
+- Which companies own what: the clubs, the park, the players' contracts, the air?
+- One company that owns too much (Zapp Cola is already the obvious one)?
+- How deep the joke goes: sponsor patches, sponsored moments ("This strikeout brought to you by..."), players paid in coupons, debt to Lunar Loans as a plot?
+- Guardrails for the satire: punch up at made-up corporations and the system, never at real companies, real people, real brands or real politics; nothing mean about the players or the fans; still fun for kids (the jokes land on adults, nothing crude).
+- Where it shows up without slowing play: the halo board, sponsor lines, trivia, ads on the wall, the loading screen, the store page. Never a wall of text between pitches.
+
+## 6. The clubs
+
+For each club:
+- Where it plays, its park, its crowd.
+- Its owner (a company, a family, a fan cooperative, the Commissioner's nephew).
+- Its reputation in play (dirty, fast, filthy arms: `ROSTER_DRAFT.md`), its colors, its logo, its mascot.
+- Its rivals and why (a trade, a brawl, a stolen sponsor).
+- Its history: champions, collapses, curses.
+- Its sound: what its fans chant, its organ riff, its walk-up music.
+
+## 7. The players
+
+For each player:
+- Where he comes from (Moon-born, Earth import, alien, robot, lab-grown, a suit with nobody inside).
+- How he got here: drafted, bought, escaped, won in a card game.
+- His personality in one line, and how it shows in play (his walk-up, his celebrations, his taunts, his perk).
+- His contract and sponsors (the satire lives here too).
+- A rivalry, a nickname, a career moment.
+- A line to keep: real people's names or likenesses, never; real ballplayers, never.
+
+## 8. Moments the story can live in (cheaply)
+
+- The walk-up card's did-you-know lines.
+- The halo board between pitches.
+- The loading screen.
+- Trophies and badges (their names and blurbs).
+- The trophy room statues.
+- Event themes (Halloween at the Crater, the Commissioner's Cup).
+- Career mode (one player climbing the leagues is a story in itself).
+- Store page text and social posts.
+
+The rule from `VIBE.md` and `WHAT_THE_OWNER_HATES.md` applies: never a scene that makes the player wait for the story, always skippable, and written in a ballplayer's voice.
+
+## 9. Before any of it ships
+
+- Names checked for trademarks and real-world matches (club names, the league, companies, players): `LEGAL_DUE_DILIGENCE.md`.
+- One owner-written "bible" of the answers, so every line of text, every sign and every event matches it.
+- Every line reviewed by the owner (the TEXT tab, review item 172).
