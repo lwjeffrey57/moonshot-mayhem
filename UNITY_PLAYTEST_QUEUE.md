@@ -33,6 +33,8 @@ Look and sound polish that nothing else is built on. Leave these until sections 
 
 40. **Haptic hum while aiming outside the zone on the mound (1 Dec).** "When you aim outside of the strike zone there is a constant vibration that confirms it... the vibration would start and possibly get stronger the more you aim down. But the vibration stops once you get the ball location pre-pitch, or if the PCI springs to reset... We don't want this to impede the vibration feedback for power or location upon delivery." Full spec in `UNITY_REVIEW.md` item 186. After the plan: a feel improvement, not a bug.
 
+41. **A light tick when the thumb takes the AIM stick (1 Dec).** "A slight vibration whenever you touch the joystick to take control of it... I think it might help with the controls feeling responsive. Let's not let it interfere with the vibration from contact with the ball." Spec in `UNITY_REVIEW.md` item 190. After the plan: a feel improvement, not a bug.
+
 ## Done
 
 Moved here by the Unity session, 29 Nov. **U1129.0837 is installed on the phone and has every item below** (the entries that say U1129.0800 or "next build" are in it too; U1129.0800 never reached the phone).
