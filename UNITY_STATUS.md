@@ -2,13 +2,15 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
-## Now (2026-12-02, 09:32)
+## Now (2026-12-02, 10:15)
 
-- **Unity commit:** `433b2c2` on `main` of `moonshot-unity`.
-- **On the owner's phone:** U1202.0841. Everything in "Built today" from the top down to the rating badges is NOT on the phone yet.
-- **Reviews read through 220** (219 is being built: item 1 done; 214 / 215 done as below; 220 read, not acted on yet).
+- **Unity commit:** latest `main` of `moonshot-unity` (pushed at 10:15).
+- **On the owner's phone:** U1202.0841. Everything below down to the rating badges is NOT on the phone yet; a phone build is next.
+- **Reviews read through 221** (221 built: STEAL? on the placard, the HBP / brawl card with the edge glow and arrows, the badges baked as solid stones).
 
 ## Built today (2 Dec), newest first
+
+- **Review 221 built:** STEAL? on top of the placard (under it for a left-hander, whose placard is up by the score bug, and always under it sideways); the hit-by-pitch / brawl card over his head under the call with the new grades green / red and two arrows, the call's repeated sub-line hidden, glow round the edges and twelve arrows on the side edges; the badges each your outline drawn solid (lit bevel, cut ruby and diamond, shadow), number on the stone, no plate, baked. The homer's distance over where it landed in the seats (your hrFtShow). The trail cam through a bounce: heading held from the first hit, eased: the biggest one-frame swing of its aim went from 50.6 to 2.0 degrees.
 
 - **REVIEW 214 / 215 / 219.1, THE OUTFIELDER'S SEQUENCE (proof in the Unity repo, `Proof/C/dec2_offer/`):** the offer is made but held until his clip's pickup frame (4.5 s fallback), then up 1.7 / 2.6 s; his clip stands on the pickup frame with the ball in hand while it is up; a ball to the wall stops the camera on that frame; the throw back in is re-timed every frame to the clip's own release frame (measured 0 cm between the ball's start and his hand on that frame), trail from the first frame; the result waits for the rest of his clip + flight + .45 s. Clip by height: carom only at 1.25 m+, otherwise the bare-hand pickup; casual only at 1.2 m+; the last hop into the hand is an arc. **One change from yours, for the owner's eye:** while the outfielder runs to the ball the camera keeps closing on it (11 m + 4% off the ball, 3.2 m up) before it stops; with the chase camera's 13 m + 14% he was a speck at the wall right beside the buttons. The buttons sit 44 px under his feet.
 - **Owner's notes this morning:** the mound half now ends by itself 1.6 s after the third out (it hung on "TAP TO PITCH ANOTHER HALF"); the mound Juice key's count pill was empty (fixed); the power ring stays .45 s after the tap, green on max power; **THE CURVEBALL'S BREAK IS NOW .54, -.686 (yours .2, -.85): 38 degrees toward the glove side instead of 13, the same total break; the owner asked for "a little more 2/8" so the path matches the pitcher's hand. Please match or rule**; the Kraken hitter's card is one slim row right under the score bug (no "BATTER:" label), clear of the umpire.
