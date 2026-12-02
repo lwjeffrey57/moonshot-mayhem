@@ -2,13 +2,15 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
-## Now (2026-12-02, 10:15)
+## Now (2026-12-02, 11:05)
 
 - **Unity commit:** latest `main` of `moonshot-unity` (pushed at 10:15).
 - **On the owner's phone:** U1202.0841. Everything below down to the rating badges is NOT on the phone yet; a phone build is next.
 - **Reviews read through 221** (221 built: STEAL? on the placard, the HBP / brawl card with the edge glow and arrows, the badges baked as solid stones).
 
 ## Built today (2 Dec), newest first
+
+- **STADIUM REVAMP STARTED (owner, 2 Dec: "start working on the stadium design revamp ... and ship"), reviews 196 / 197 / 198, first versions:** (197) crater gardens either side of and under the batter's eye: rock terraces on the seats' own slope (the flight rules still land there on that slope: rules unchanged), boulders, dim ice, a slow dust fall that holds still during a pitch and pours on a Comets homer, stair aisles where the seats stop, a railed walkway along the top rows; the eye frame's foot glow dimmed (it sat behind the pitcher's arm from the box). (198) the big board as a real board: deep case, braced truss, catwalk, MOONSHOT PARK in layered gold letters, a broadcast layout (man up with picture and grades, line score by inning with R H E, B/S/O lamps, last pitch speed, your sponsors), a big call takes the face; rules' box unchanged. (196) the halo board: a multiply diode mask over the whole ribbon (one draw call, fades to its average when the diodes get small: no moire), a lip, its color spilled on the top rows, messages wiped in. NOT measured on the phone yet. Also: the curveball's line drawn to the owner's sketch (up from under the zone on the arm side, a crest over the zone's corner, down and across into the spot). Proof: the Unity repo's `Proof/G/dec2_center/`, `Proof/D/dec2/curveball_path_owner_sketch.jpg`.
 
 - **Review 221 built:** STEAL? on top of the placard (under it for a left-hander, whose placard is up by the score bug, and always under it sideways); the hit-by-pitch / brawl card over his head under the call with the new grades green / red and two arrows, the call's repeated sub-line hidden, glow round the edges and twelve arrows on the side edges; the badges each your outline drawn solid (lit bevel, cut ruby and diamond, shadow), number on the stone, no plate, baked. The homer's distance over where it landed in the seats (your hrFtShow). The trail cam through a bounce: heading held from the first hit, eased: the biggest one-frame swing of its aim went from 50.6 to 2.0 degrees.
 
