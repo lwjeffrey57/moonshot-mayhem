@@ -669,6 +669,43 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+229. **The OVERDRIVE SHOWDOWN, beat by beat, and how to make it read** (owner, 2 Dec: "OVERDRIVE SHOWDOWN very hard to read ... i also don't see the 'vs' animation for the duel"). `index.html` BUILD 1061: the tap and the pitcher's answer lines 5318 to 5323, his reveal `podReveal` line 4492 and its end line 6697, its camera line 6909, the banner `duelCheck` line 3877, the banner's look lines 1032 to 1041, the edge glow lines 1042 to 1043 and 671, the end `duelEnd` line 3882. Still: `port/look/phone_46` (the banner at .3, .5 and 1.0 s on the 440 x 956 phone, rendered from the game's own styles).
+   **What the "VS animation" is:** in the web build there is no word VS. The VS moment is the **two colored halves of the screen slamming together**: a blue BATTER panel from the left and a red PITCHER panel from the right, meeting on a slanted seam, with OVERDRIVE SHOWDOWN stamped across the middle. If yours has no panels, that is what the owner is missing.
+   **When it happens:** both sides are in Overdrive in the same at-bat. Your first Overdrive of a game is always yours alone (he cannot answer it). From the second on, two ways in:
+   - **A. He answers your tap** (his Heat at least a third): you tap OVERDRIVE, then the cut to him catching fire, then back to the plate, then the banner.
+   - **B. He was already in Overdrive** (revealed at the start of the at-bat): you tap OVERDRIVE, and the banner comes at once.
+   **The beats, path A (times from your tap):**
+   1. **0 s, your tap:** zap sound, a 20-30-60 ms buzz, your Overdrive look switches on (blue screen edge, POWER burning blue). If he had started his delivery and not let go, he steps off: back to set, 2 s before he goes again.
+   2. **Straight away, the cut to the mound (2.1 s, `POD`).** Camera (web axes) at (1.9, 1.35, -12.9), looking at (0, 1.7, -18.4): from the plate side, a little up, sky over his head for the call. He plays a clap or threat routine; **at .55 s he erupts in red flame**. Flash .5, a boo, two zaps 200 ms apart, buzz 40-40-40-40-90, shake .45. The call **PITCHER OVERDRIVE!** with the second line **EVERY PITCH IS A JUICE PITCH**: the standard call, orange `#ff8a2e`, slightly smaller than normal (5.4% of width, 22 to 52 px), slam in. It is taken down with the cut back; it never hangs over the batter.
+   3. **2.1 s: back to the batting camera** (the hitter set in the box), the pitch held 2.5 s.
+   4. **At once, the banner (1.9 s):**
+      - **The two panels**, each 52% of the width and the full height. BATTER: a 100-degree gradient `#0a2a9a` to `#1e7bff` at 70% to `#58d6ff`, its inner edge slanted (full width at the top, 84% at the bottom). PITCHER: a 280-degree gradient `#8a0f08` to `#ff4d2e` at 70% to `#ffb21e`, slanted to match, so they meet on one diagonal seam.
+      - **Motion:** they slide in from off the left and right edges and meet by 14% of the time (.27 s), on an overshoot ease (`cubic-bezier(.2,1.2,.3,1)`). They hold to 80% (1.52 s), then slide back out the way they came by 1.9 s.
+      - **The labels:** BATTER and PITCHER at 30% down, 6% in from each outside edge. Russo One italic, 6% of width (26 px), letter spacing .06 em, white, black drop 3 px.
+      - **The words**, centered, tilted 4 degrees anticlockwise, line height .9. **OVERDRIVE** in Russo One 11% of width (**48 px**), white, 2 px black outline, black drop 5 px, white glow 30 px. Under it **SHOWDOWN**, 1.25x as big (**60 px**), volt yellow.
+      - **Words motion:** nothing until 12%, then they pop to 1.15x by 22% (a stamp), settle to 1x at 28%, hold to 78%, and shrink to nothing by 100% (`cubic-bezier(.2,1.5,.3,1)`).
+      - **Sound and feel at the start:** zap, a second zap 180 ms later, buzz 60-40-60-40-140, shake .35, flash .5, crowd cheer (.45 for 4 s).
+      - **The pitch waits:** at least 2.3 s after the banner starts. If he was already in his delivery, that pitch is called off and he comes set again (2.0 s), so the hitter gets a fair look.
+   5. **The very first Showdown a player ever sees:** 1.9 s after the banner starts, a purple explainer card titled OVERDRIVE SHOWDOWN: "You and the pitcher are both in Overdrive at the same time. This is a Showdown." Then three bullets: "He throws nothing but his wildest Juice pitches." / "Your swing is at full power: square one up and it is leaving the park." / "It ends when you get a hit or make an out. Winner takes the moment." Once per player.
+   **Path B** is beats 1 and 4 only (no cut to the mound; he is already burning).
+   **During the at-bat (HUD):**
+   - Both sides glow at the screen's edges, **blue down the left, red down the right**, breathing every .7 s: inset 46 px rising to 70 px, `rgba(40,140,255,.95)` to `rgba(90,200,255,1)` and `rgba(255,70,40,.95)` to `rgba(255,120,40,1)`. On a phone it is 58 px, and only one sheet of speed lines shows (his), not two stacked.
+   - POWER burns blue (item 222).
+   - He throws only Juice pitches (his Overdrive set).
+   - Your timing window is the Overdrive width (1.85x), and contact burns the bar blue (item 225).
+   **How it ends:** when the at-bat ends (`duelEnd`), with **no banner**: the result call says who won. A cheer (.5, 3 s) if you got a hit or walked, a boo (.6) otherwise. The edge glow fades out.
+   **Why it is hard to read, in the web build too (fix these in yours, do not copy them):**
+   - At the 1.15x stamp, **SHOWDOWN is wider than a 440-wide phone** and both ends are cut off for a moment (`phone_46`, left frame).
+   - **The outline is thin (2 px) for 48 to 60 px letters**, and the words sit right across the blue and red seam, so white and yellow letters cross bright colors with little contrast.
+   **Recommended in Unity (same beats and times):**
+   - Size the words so SHOWDOWN at its biggest is no wider than 88% of the screen (about 9.5% of width for OVERDRIVE on a phone).
+   - Give both words a **5 to 6 px black outline** plus the 5 px drop.
+   - Put a **dark band** behind them: a black strip at 70%, tilted with the words, about 1.6x their height, sliding in with the panels.
+   - Keep OVERDRIVE white and SHOWDOWN yellow.
+   - **Add a VS, since the owner is looking for one:** a big VS (Russo One italic, white with a thick black outline, red-and-blue split glow) stamped on the seam at 16% of the time (.3 s), with a white flash ring and a punch sound, just before the words land. That is a new touch, not in the web build, so call it out to him as such.
+   - Optional: each panel carries the man's face from his card (the batter's portrait on the blue side, the pitcher's on the red) under the label. Also new; show him both versions.
+   Show a strip at .3, .5 and 1.0 s beside `phone_46` before he sees it.
+
 228. **The hit batter going down and getting up: the front camera, the clips, the timings, where the call and card sit** (owner, 2 Dec: "ask other claude how the batter is shown getting up after hbp, i.e. the front camera angle, and implement that"). `index.html` BUILD 1061: the start `hbpStart` line 4311, the times `HB1 = 3.0, HBD = 5.0` line 4272, the clips line 5857, the camera line 6901, the call's place `hbpPop` lines 1476 to 1477, the run-to-first camera and card lines 6891 to 6892. **Plus a correction to item 221 (below).**
    **(1) The camera on him (the whole time he is down and getting up):** set fresh every frame from his hips, no easing, no cut between the fall and the get-up (measured in the running game: exactly where the formula puts it).
    - **Position:** his hips + **1.9 m sideways toward the middle of the plate** (toward x = 0, so it works for a lefty too), **0.95 m off the ground**, and **2.5 m toward the mound** from him. In your axes (+z to center field): hips + (±1.9, then y = 0.95, +2.5 in z). So the camera stands low, in front of him and a little to the plate side, looking back at him from the pitcher's direction.
