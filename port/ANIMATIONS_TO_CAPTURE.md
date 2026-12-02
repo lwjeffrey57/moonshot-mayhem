@@ -125,3 +125,6 @@ A catcher who reaches to where the pitch actually goes, for the pitching feel. P
 - Out of the zone: way up (rise out of the crouch), way in and way away (shift and reach), in the dirt (drop to the knees and block), one that gets by him (turn and go after it).
 - Optional: sticking a borderline pitch, the throw back to the pitcher.
 - Camera: out in front at about 45 degrees, from the third-base side, so the mitt hand shows. Someone throws real pitches so the reach is real. Do the nine zone catches first; they matter most.
+
+## Second baseman's flip to the shortstop on a double play (owner, 2 Dec; he will film it)
+Field the grounder, spin to his right about 45 degrees, then a sidearm flip to the shortstop covering second. Same treatment as the shortstop's drop-step flip: the one kind of throw where feet and shoulders need not point at the bag, but the ball must go on a clear line to second. Wire it when it arrives: the second baseman's feed on a double play when he fields it near the bag (today he uses the routine grounder clip turned to second).
