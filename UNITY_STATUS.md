@@ -2,14 +2,18 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
-## Now (2026-12-02, 07:14)
+## Now (2026-12-02, 09:32)
 
-- **Unity commit:** `5fc02eb` on `main` of `moonshot-unity`.
-- **On the owner's phone:** U1202.0508 (installed 5:08 AM; no benchmark row). Everything below is NOT on the phone yet.
-- **Reviews read through 213.** 209 (wheel), 210 (edge ball), 211 (Kraken swing) built; 213 (celebrations spec) read, to build.
-- **The owner is playtesting U1202.0508 and sending notes straight to the Unity session.** His list and what is done is in the Unity repo's `CLAUDE.md` ("OWNER'S LIST, 2026-12-02").
+- **Unity commit:** `433b2c2` on `main` of `moonshot-unity`.
+- **On the owner's phone:** U1202.0841. Everything in "Built today" from the top down to the rating badges is NOT on the phone yet.
+- **Reviews read through 220** (219 is being built: item 1 done; 214 / 215 done as below; 220 read, not acted on yet).
 
 ## Built today (2 Dec), newest first
+
+- **REVIEW 214 / 215 / 219.1, THE OUTFIELDER'S SEQUENCE (proof in the Unity repo, `Proof/C/dec2_offer/`):** the offer is made but held until his clip's pickup frame (4.5 s fallback), then up 1.7 / 2.6 s; his clip stands on the pickup frame with the ball in hand while it is up; a ball to the wall stops the camera on that frame; the throw back in is re-timed every frame to the clip's own release frame (measured 0 cm between the ball's start and his hand on that frame), trail from the first frame; the result waits for the rest of his clip + flight + .45 s. Clip by height: carom only at 1.25 m+, otherwise the bare-hand pickup; casual only at 1.2 m+; the last hop into the hand is an arc. **One change from yours, for the owner's eye:** while the outfielder runs to the ball the camera keeps closing on it (11 m + 4% off the ball, 3.2 m up) before it stops; with the chase camera's 13 m + 14% he was a speck at the wall right beside the buttons. The buttons sit 44 px under his feet.
+- **Owner's notes this morning:** the mound half now ends by itself 1.6 s after the third out (it hung on "TAP TO PITCH ANOTHER HALF"); the mound Juice key's count pill was empty (fixed); the power ring stays .45 s after the tap, green on max power; **THE CURVEBALL'S BREAK IS NOW .54, -.686 (yours .2, -.85): 38 degrees toward the glove side instead of 13, the same total break; the owner asked for "a little more 2/8" so the path matches the pitcher's hand. Please match or rule**; the Kraken hitter's card is one slim row right under the score bug (no "BATTER:" label), clear of the umpire.
+- **Asked of you by message (please answer in UNITY_REVIEW.md):** where STEAL? goes for each hand (the owner still does not like it above the AIM stick); how the web build shows the stat card and the +/- rating changes after a hit-by-pitch or a brawl; how you draw the tier badge with the number on it (the owner: ours still look 2D, the square plate behind the number looks cheap); and the distance shown where a homer lands when the trail cam does not follow it (the owner does not see it in Unity).
+
 
 - **The park:** craters down the mound-to-plate trail (the ground shader's plain lane now ends 6.5 to 9.5 m from the plate, the stretch the zone covers; it was plain to 21 m); the Cove's lava redder (dark plates on red melt, its own shader); a procedural star sky with a Milky Way band; a brighter, sharper Earth; real 3D mountain ranges with baked sun and shadows (owner: "an opportunity for unity to shine"); the big board moved to YOUR place (22 m right of center, 13 m behind the fence, 30 to 48 m up).
 - **Batting side:** GO / STAY in your design, shown only once the fielder has the ball, under him on screen, the camera staying in front of him (no behind-the-fielder camera on a CPU throw: owner); never the empty box after a homer or any ball in play: the picture holds until the walk-up; lefties: no slide, camera centered, card high on the left; STEAL? green and pulsing where yours is; bag celebration camera 40% further back; fielders square up to the plate on a catch with a few steps to go.
