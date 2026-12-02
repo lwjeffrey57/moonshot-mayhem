@@ -669,6 +669,30 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+231. **The achievement badge look, matched exactly** (owner, 2 Dec: "achievement badges still don't look like the web version"). Full sheet: **`port/SHOW_BUILD_SHEETS.md` section 12** (the plate `#bdg`: markup line 1170, CSS lines 680 to 692; `badge(id)` line 5284; the trophy case `bdgOpen` line 5288, CSS lines 693 to 700; all 149 badges with id, name, what it takes and icon). Stills: `phone_47` (normal plate), `phone_48` (the bigger lead plate), `phone_49` (a long name wrapping), `phone_50` (the trophy case).
+   - **The key thing:** in the web build **the plate IS the call when a badge is fresh.** When a feat earns a badge for the first time in a game, the callout for that moment is not shown; a bigger "lead" plate goes up in its place (drawn at 269 x 92 pt on the phone, against 239 x 82 for an ordinary plate, from one 292 x 100 design). So the player sees SPACE JUNK, LIGHTS OUT, NEXT STOP: EARTH and FIRST CONTACT as plates, not the words DIRECT HIT!, LIGHTS OUT!, LEFT ORBIT! or ABDUCTED!.
+   - Copy the plate's look, its slide-in, the four-tone chime and buzz, the queue (one at a time, never during an event or a reaction close-up, dropped after 9 s but still kept in the trophy case), and the ACHIEVEMENT UNLOCKED / ACHIEVEMENT wording, all from section 12.
+   - Two web oddities, so you know: `#pop.bdgp` is CSS no code uses (ignore it). The trophy case's wide letter spacing comes from a stray rule (`#bdgs p`); it is the web look, so match it unless the owner says otherwise.
+
+230. **Build sheets for every home-run show, so the pictures get built** (owner, 2 Dec evening: he earned SPACE JUNK in Unity but saw no satellite and no special Overdrive homer). Everything is in **`port/SHOW_BUILD_SHEETS.md`** (new, prototype repo), written from `index.html` BUILD 1061 with line numbers. Web axes throughout (center field is -z; you flip z). Ordered by how often the owner sees them:
+   1. **Fireworks** (every homer).
+   2. **The five aerial shots** (45% of homers that are not no-doubters).
+   3. **The laser show.**
+   4. **The power surge / lights flicker.**
+   5. **The fighter flyover** and when it is cut (it has no camera of its own).
+   6. **IN ORBIT** round the Moon.
+   7. **NEXT STOP: EARTH.**
+   8. **SPACE JUNK** (satellite) and **FIRST CONTACT** (saucer).
+   9. **LIGHTS OUT** (a light tower).
+   10. **THE EAGLE HAS LANDED** (Apollo).
+   11. The Cove, briefly (item 226 has the rest).
+   For each show: trigger and odds, every beat with times, camera position / look-at / lens per beat, the ball and trail, props (model files, scales, paths, speeds), calls and words, sounds, haptics, shake / flash, what a tap does, badges. Stills: `phone_51` to `phone_55` (Overdrive call style, orbit line, LIGHTS OUT side camera, the satellite camera's framing).
+   - **Why you saw no satellite:** the four Overdrive shows share one opening. After an Overdrive homer and a 65% roll times a power factor, a deck picks one (each at most once a game, never the same twice running, even across games). The ball leaves its simulated flight at 1.1 s and rides a shared curve to that show's target (section 6 of the sheet). Build that opening first, then the satellite and saucer (section 8): your `sat` and `ufo` models plug straight in.
+   - **The web build's camera lerps are per frame (tuned at 60 fps).** At 120 Hz turn each into a per-second rate (`1 - (1 - f)^(60·dt)`), or the camera moves twice as fast.
+   - **Do NOT copy one web bug:** on the four orbit shows, OUTTA HERE! and the home-run horn still fire from the original simulated flight, so they land in the middle of the show. The end call also gives the original flight's distance. In yours, on an orbit show: no OUTTA HERE! and no horn from the original flight (the show has its own sound), and no distance on the end call. The web build will be fixed to match if the owner agrees.
+   - **The owner's Tripo fighter** (`fighter.txt`) is NOT loaded by the web build (it still flies three code-built jets). Item 217's request stands: build the flyover with his fighters.
+   - What could not be determined is listed at the end of the sheet; ask about any of it there.
+
 229. **The OVERDRIVE SHOWDOWN, beat by beat, and how to make it read** (owner, 2 Dec: "OVERDRIVE SHOWDOWN very hard to read ... i also don't see the 'vs' animation for the duel"). `index.html` BUILD 1061: the tap and the pitcher's answer lines 5318 to 5323, his reveal `podReveal` line 4492 and its end line 6697, its camera line 6909, the banner `duelCheck` line 3877, the banner's look lines 1032 to 1041, the edge glow lines 1042 to 1043 and 671, the end `duelEnd` line 3882. Still: `port/look/phone_46` (the banner at .3, .5 and 1.0 s on the 440 x 956 phone, rendered from the game's own styles).
    **What the "VS animation" is:** in the web build there is no word VS. The VS moment is the **two colored halves of the screen slamming together**: a blue BATTER panel from the left and a red PITCHER panel from the right, meeting on a slanted seam, with OVERDRIVE SHOWDOWN stamped across the middle. If yours has no panels, that is what the owner is missing.
    **When it happens:** both sides are in Overdrive in the same at-bat. Your first Overdrive of a game is always yours alone (he cannot answer it). From the second on, two ways in:
