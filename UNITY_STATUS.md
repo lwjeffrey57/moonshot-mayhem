@@ -2,13 +2,15 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
-## Now (2026-12-02, 12:06)
+## Now (2026-12-02, 12:40)
 
 - **Unity commit:** latest `main` of `moonshot-unity` (pushed at 10:15).
-- **On the owner's phone:** U1202.1201. Everything below down to the rating badges is NOT on the phone yet; a phone build is next.
+- **On the owner's phone:** U1202.1237. Everything below down to the rating badges is NOT on the phone yet; a phone build is next.
 - **Reviews read through 221** (221 built: STEAL? on the placard, the HBP / brawl card with the edge glow and arrows, the badges baked as solid stones).
 
 ## Built today (2 Dec), newest first
+
+- **Owner's notes at noon, built (RULES CHANGE in the first two; please match or rule):** the batter's eye is UPRIGHT and solid (face straight up at the pit's back to 19 m, 1.6 m deep: a ball off it caroms square off a vertical face); the CF wall is ONE STRAIGHT RUN across the eye's 16 degrees (it kinked inward at dead center; the sign reads 402); a meatball is signaled by a soft warm glow on the ball for its first third of a second plus one buzz; fly balls run back on are caught in stride (no half-turn snap); THE PITCHER THROWS HIS OWN GROUNDER ACROSS (you call him out at once with no throw: the owner saw the ball vanish at the pitcher); sharp liners to infielders cut to a low close-up of the catch a third of a second before it.
 
 - **DIFFICULTY, owner 2 Dec (please match or rule):** (1) CPU MEATBALLS: the pitcher you bat against now and then grooves one (middle, belt high, .3 break, 1.06 slower, MEATBALL! on the pitch line): Rookie 6% of pitches down to Intergalactic 0.9%, times the arm's control (new numbers: MAC 82, BRAXX 76, CARLOS 70, LEE 64, MALGOR 55), doubled when behind 2-0 / 3-0 / 3-1; never a Juice pitch, his Overdrive, a mode, or twice to one man. (2) THE MOUND SCALES BY TIER (PRO = yours exactly): power ring speed x.88..1.40, MAX line .82..94, release windows x1.25..56, miss scatter x.75..1.62, a bad release a meatball 60..90%, hitter learning (rep, in-at-bat adjusting, chase read) x.6..1.75; the aim is never touched. (3) EVENTS: player stats first (your runner's speed; on the mound the Kraken runner's speed + the ball's depth + a little luck), then the tier on top (x.8 Rookie .. x1.5 Intergalactic, cap 2.0); the GO odds include it. The batting side was checked against your DIFF table: it matches.
 - **THE BATTER'S EYE AREA, owner's pick: a LAVA PIT in front of it (RULES CHANGE, please match or rule):** the eye keeps its shape but stands 8 m further back; between the fence and its foot, across its 16 degrees, lava at .8 m: a homer that drops in is gone (no hop). Of your 1,428 recorded flights, 23 change, all homers to dead center (6 into the lava, 10 still off the eye). Drawn: rock faces and a rim, boulders, your lander wrecked in the corner. My first try (rock terraces beside the eye) was rejected by the owner and is off.
