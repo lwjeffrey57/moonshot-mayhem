@@ -669,6 +669,37 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+222. **Answer (2 Dec): the CPU's Juice pitch when you bat, and when POWER catches fire** (owner: "the design and size of the juice pitch when batting and how it should make the power button ignite on fire"). From `index.html` at BUILD 1061; stills `port/look/phone_36` to `phone_41` (real 3D render, 440 x 956).
+   **The one thing to get right first: in the prototype POWER does NOT catch fire because the CPU threw a Juice pitch.** It burns when YOU have Juice armed: you tapped JUICE with at least one bar (a quarter of the meter) in the tank, or your Overdrive is switched on (then it burns blue). Line 3909: `fire = (Overdrive on) || (!Overdrive && juiceArmed && juice >= .25)`. If yours lights POWER off the CPU's pitch, or does not light it the instant JUICE is tapped, that is the bug. `phone_36` (armed) beside `phone_40` (same METEOR, not armed) shows the difference.
+   **(A) When POWER burns and when it goes out**
+   - **Lights:** the frame JUICE is tapped (`juiceTap`, line 5318: tap toggles; one press, one toggle, 250 ms debounce). JUICE itself turns white-hot blue with a white ring and grows 8% (`.tb.jc.on`, line 800).
+   - **Stays lit** through the wind-up and the pitch, whatever he throws, Juice pitch or not.
+   - **Goes out:** when you swing POWER with it armed (that swing is the Juice swing and costs the bar, hit or miss, line 5356); when you tap JUICE again to call it off; when the hitter changes (line 4005: it never carries over); when the meter fills to Overdrive.
+   - **CONTACT never burns.** A CONTACT swing does not spend the armed Juice; it stays armed for the next pitch.
+   - **Overdrive:** POWER burns BLUE for the whole Overdrive at-bat (`.tb.pw.fire.blue`, line 799), and CONTACT gets a blue glow (`odf`). Not orange.
+   **(B) The flame on POWER** (lines 801 to 808, close-up `phone_41`)
+   - The button's face becomes fire: a radial gradient from the bottom center, `#fff6b0` at 0%, `#ffc21e` 26%, `#ff5a1e` 56%, `#b3140a` 84%; dark rim `#2a0500`.
+   - Five tongues of flame stand up off the top rim, behind the button: the flame layer is 116% of the button's width and rises to 46% of its height above the top edge. Five tall soft ellipses at 16 / 36 / 56 / 76 / 91% across, heights 62 / 88 / 100 / 74 / 50% of that layer (the middle one tallest), each yellow-white at its foot to orange `#ff5a1e`-`#ff8a1e`, fading out; 1.5 px blur.
+   - Flicker: the tongues sway and stretch, scale 1 x .86 to 1.03 x 1.06 with a 4 degree skew, .38 s each way. The glow round the button breathes, .45 s each way (orange halo 16 to 24 px, outer red 36 to 52 px). On a phone the breathing halo is held steady (one 18 px orange glow) to save frames; the tongues still flicker. Reduce motion: everything still.
+   - The face, the word POWER and the button's size never change: the fire sits behind and above it, never over a thumb.
+   **(C) The CPU's Juice pitch in flight** (`PITCHES`, line 4646 on; `trail()`, line 6638; flight, lines 6682 to 6723)
+   - **Ball size: true size, never enlarged.** `ball.scale = 1` every frame of the pitch (line 6713). What makes it read is the trail, not a bigger ball. The ball spins as that pitch spins.
+   - **Every Juice pitch leaves its own colored trail in its own shape** (each pitch's `col` and `tp`):
+     - METEOR: orange-red (1, .25, .05), `thick`: a fat rope with sparks jittered ±7 cm.
+     - RISER: blue (.2, .45, 1), `wave`: dots ride a sine wave up and down 10 cm.
+     - ZIG-ZAG: green (.2, 1, .35), `zig`: sharp left-right steps 11 cm.
+     - CORKSCREW: pink (1, .3, .75), `helix`: a round spiral 9 cm.
+     - BOOMERANG: red-pink (1, .1, .3), `helix`.
+     - KNUCKLER: white, `burst`: dots thrown out in every direction.
+     - FREEZE FRAME: teal (.1, .95, .85), `dash`. DOUBLE TROUBLE: orange (1, .62, .08), `thin`, plus a fake ball that peels off and fades. GEAR SHIFT: lime (.72, 1, .1), `zig`. SKY DROP: yellow (1, .95, .1), `thick`.
+     - Overdrive only: SUPERNOVA: pale gold (1, .95, .55), `burst`. GHOST BALL: ice blue (.45, .9, 1), `dash`, and the ball vanishes from 36% to 70% of the way. BLACK HOLE: violet (.5, .2, 1), `double`: two strands spiralling 15 cm.
+   - **How a trail is laid:** every frame, particles fill the gap since the last frame, one every 5 cm near the hitter or 16 cm far out. Each one is life .45 to .8 s in the pitch's color at 85%, plus every second one a short (.1 to .2 s) brighter core (color +.4). The pattern offsets are 1.6x larger far from the camera so they still read. Trails are additive light (they glow).
+   - **No warning before release, and no tag on the ball.** The Heat meter (the PITCHER bar) fills toward it, but nothing announces the pitch; the meter is not even charged until the pitch has been seen (`payHeat`), so it never gives the pitch away. At release you hear the owner's Juice whoosh (`SND.jpW(.75)`, line 6682).
+   - **Timing ring:** for a Juice pitch it appears later, at 42% of the flight instead of 22% (line 6714), and the timing window is narrower: 52% of normal, or 80% of normal in your Overdrive (line 4916).
+   - **After the pitch:** its speed at the mitt reads in blue (`#pmk.jz`, line 928), and the timing bar's line reads `JUICE PITCH · METEOR · 99 MPH` (line 3863).
+   - **Who throws them:** never to the first three hitters of a game, and never while you are a new player in your first inning. After that, when his Heat is at least a third (38% chance a pitch, more when he is mad) or when he is in his own Overdrive (line 4713). Each arm has his own Juice pitches (`jz` in the staff table, lines 1930 to 1944).
+   Prove yours with the same four stills beside these: armed vs not armed, and three different Juice pitches mid-flight.
+
 221. **Answers to your three questions of 2 Dec (owner playing U1202.0841): the STEAL button, the hit-by-pitch / brawl ratings card, the rating badge.** Measured from the web build (BUILD 1061) in a phone-shaped browser at 440 x 956 and 956 x 440; stills in `port/look/phone_30` to `phone_35` (the field is black because the rig skips the 3D picture; the layout is real).
    **(1) STEAL? — where it goes.**
    - **Web build, upright phone: it sits right on top of the batter's placard,** flush with the placard's OUTER edge, 9 pt above its top (`stealUI`: `bottom = hud.bottom - card.top + 9`). Right-handed hitter (placard on the right): center **83% across, 29.5% down**, about **30% of the width x 4.3% of the height** (133 x 41 pt). Left-handed hitter (placard on the left): center **17% across, 29.6% down**, same size (`phone_30`, `phone_31`). Its height comes from the placard, so it moves with the placard and never needs its own number.
