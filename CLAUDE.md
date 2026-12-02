@@ -24,7 +24,7 @@ Former ballplayer, no game-dev background. Plain words, ballplayer lingo, Americ
 - A player who wins an event must never get the wrong result or the wrong call.
 - Avoid "I've seen everything": variety in ball paths, cameras, callouts.
 - Ball size and look stay consistent across views.
-- **Every throw follows one line to the target: feet (stride), shoulders, the ball's flight, the target** (owner, 1 Dec: extremely important). Measure it for any new or changed throw; never ship a thrower facing one way while the ball goes another.
+- **Every throw follows one line to the target: feet (stride), shoulders, the ball's flight, the target** (owner, 1 Dec: extremely important). Measure it for any new or changed throw; never ship a thrower facing one way while the ball goes another. The one exception (owner, 2 Dec): the shortstop's drop-step flip to second on a double play, where the feet and shoulders need not point at second, but the hand's motion and the ball still go on a clear line to the bag.
 
 ## Never
 
