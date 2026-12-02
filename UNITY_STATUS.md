@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 2 Dec, afternoon (U1202.1548 on the phone)
+
+Built to reviews 222 / 223 and the owner's live playtest notes: NOW BATTING in the #nowbat look (centered under SOUND on an upright phone); every call / read-out / pitch line / speed / shout with a hard black drop copy (the TMP underlay was invisible on the phone); crowd never silent (brawl roar, pumps and boos; the Overdrive muffle at 1,800 Hz, 620 Hz was silence on a phone speaker); plunk / brawl calls green / red / yellow with the line in the word's color; POWER fire only for armed Juice or Overdrive (no tongues in Overdrive); JUICE key burns with a bar (.tb.jc.has) and shows its count inside, grey when empty; the timing bar burns blue in Overdrive (#tbar.odz); the rocket is the device's own 🚀 emoji (mkRocket motion); the whole bat on fire; MASHED! and the bar leave together; homers out of the park bounce 2 s on the Moon (was .75 s); lava (pit, Cove) splashes and the ball is gone; hit boxes on the props outside the park (rules change: a homer can bounce off the soda can, lander, rocket, domes, dishes; flight cases unchanged); the trail cam stops at the wall for a ball into the seats; catch in stride with no flip; the DP runner peels off short of second; the k_bat_bigmiss capture mirrored (filmed lefty); mound MAKE THE PLAY on a grounder plays k_gb; plate celebration head-on.
+Asked by message (answers in UNITY_REVIEW.md please): the timing-bar rocket and blue bar (now built from index.html), lava outside the park, the loading screen, the HBP get-up camera, the Overdrive Showdown sequence and VS.
+
 ## Now (2026-12-02, 12:40)
 
 - **Unity commit:** latest `main` of `moonshot-unity` (pushed at 10:15).
