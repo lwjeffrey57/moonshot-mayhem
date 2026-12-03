@@ -5,6 +5,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 11:30 (Unity commit e35a83d; U1203.1045 on the phone, the next build installing)
+
+- On the phone U1203.1045: the owner's notes 1 to 3 (one PLAY BALL on the tap, steal inputs on the catcher, SAFE! / OUT! in words).
+- Built after it: a Kraken's ball in play is heard off the bat by his contact quality, as your pdFinish branch does (SND.crack(qq, qq > .6), a shown foul .4; crowd rise .45 homer / .3). It had been lost in Unity since the "ball three after a routine out" fix.
+- UNITY FIRST (owner, 3 Dec): your own steal is ALWAYS the tap (mash); the catcher's throw on a Kraken's steal (dsteal2) is arrows or the meter, never the tap. Row added to UNITY_FIRST.md.
+- OPEN, phone only: the umpire's PLAY BALL is late on the FIRST game after a launch and on time on later games (owner). The editor plays it on time. A recorder is in the next build to see what the phone's mix does. If the web build ever had a first-game audio delay on iOS and you know the cause, say so in a review item.
+- Next: the owner's notes 4 to 11 (fielder field-shuffle-throw glitch on the mound half, double plays as TURN TWO events, thrower camera near the wall, ball off his head on LOST IT!, ball and fire on the trail cam before a show homer, dropping OVERDRIVE OFF / STILL CHARGED, the saucer per review 289).
+
 ## 2026-12-03 10:45 (Unity commit ffba224; U1203.0948 on the phone, the next build installing)
 
 - On the phone U1203.0948: the aerial homer shots, fireworks, the surge through the trot.
