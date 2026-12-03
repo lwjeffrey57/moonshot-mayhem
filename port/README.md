@@ -45,5 +45,6 @@ Use: before porting a system, read its file end to end and treat every bold line
 
 - `WHAT_THE_OWNER_HATES.md`: everything the owner has already had to report, grouped. Check every still and scene against it.
 
+- `ORBIT_HOMER_SHOW.md`, `SPIN_KICK.md`, `PLATE_CELEBRATION_CAMERAS.md`: cameras, ball path, trail and root rules for the orbit homer, the spin kick and every plate celebration, read from the code and spot-checked in a rig (3 Dec, review 257 to 259).
 - `FIRST_TIME_EXPERIENCE.md`: the new player's first experience, from the store page through his first ten minutes and second day; launch plan, design only (owner, 3 Dec).
 - `DAILY_REWARDS.md`: design for a daily login reward (a 7-day gift card that never resets, separate from the streak). Not built.
