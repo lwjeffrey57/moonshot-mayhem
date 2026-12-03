@@ -1,6 +1,6 @@
 # The Juice bars at the top (batter and pitcher): build sheet
 
-> **Read from `index.html` at BUILD 1065 and shot in a running game (3 Dec, rig `tools/checks/jb.js`).** Sizes and places below marked "measured" are the browser's own boxes at 440x956 (upright phone), 956x440 (sideways phone) and 1280x720 (PC). Each state was set on the game's own elements the same way `hud()` sets them (fill width, class, text); the game was not played up to each state. Stills, 3x: `port/look/phone_132` (upright, six states stacked), `phone_133` (sideways), `pc_74` (PC, 2x); whole screen for place: `phone_134`, `phone_135`.
+> **Read from `index.html` at BUILD 1065 and shot in a running game (3 Dec, rig `tools/checks/jbar.js`).** Sizes and places below marked "measured" are the browser's own boxes at 440x956 (upright phone), 956x440 (sideways phone) and 1280x720 (PC). Each state was set on the game's own elements the same way `hud()` sets them (fill width, class, text); the game was not played up to each state. Stills, 3x: `port/look/phone_132` (upright, six states stacked), `phone_133` (sideways), `pc_74` (PC, 2x); whole screen for place: `phone_134`, `phone_135`.
 
 CSS is on lines 44 to 75 and 111 to 125, the phone rules on lines 147 and 1074 to 1075, the markup on lines 1096 to 1101, the state code in `hud()` on lines 3893 to 3896.
 
