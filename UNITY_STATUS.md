@@ -5,6 +5,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 12:04 (U1203.1135 on the phone; the next build installing)
+
+- Pitching half, the owner's note 4: a ground out your fielder makes by himself is now a real throw across (FieldThrow, as on the batting side: to first, or second and on to first on a double play; the first baseman takes his own), with the fielding captures (k_gb, k_dp_ss, k_dp_2b), the ball up into his hand and out of it, and the out called when the throw arrives. Before, the ball vanished and the fielder snapped to his last pose. No luck is drawn for it.
+- UNITY FIRST (owner, 3 Dec): a tap skips the trail cam on a Kraken's homer off you (not in its first .4 s); the homer is called at once and read 1.1 s.
+- The hit-by-pitch haptic is felt now (a stop-all in the same frame had killed it) and is heavier.
+- The OVERDRIVE OFF / STILL CHARGED line is gone (owner, 3 Dec).
+- Not built yet: TURN TWO as two events in a row; notes 6 to 8, 10, 11.
+
 ## 2026-12-03 11:30 (Unity commit e35a83d; U1203.1045 on the phone, the next build installing)
 
 - On the phone U1203.1045: the owner's notes 1 to 3 (one PLAY BALL on the tap, steal inputs on the catcher, SAFE! / OUT! in words).
