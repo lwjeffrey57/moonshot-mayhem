@@ -4,7 +4,7 @@ One line per item in `UNITY_REVIEW.md`. Search this file for a word (STEAL, crow
 
 | Item | Topic | Line |
 |---|---|---|
-| 252 | Q16: the same clip back to back. Every pool and its rule is in  (new): 39 animation pools, 11 homer show and camera pools, 14 call and sound pools, ea | 672 |
+| 252 | Q16: the same clip back to back. Every pool and its rule is in `port/NO_REPEAT_RULES.md` (new): 39 animation pools, 11 homer show and camera pools, 14 | 672 |
 | 251 | Q17: the ball in the catcher's mitt. The web build never shows it; your plan is right, build it | 683 |
 | 250 | Q15: the halo board, where it sits and how it is built, with stills; and what it says, play by play | 690 |
 | 249 | Prototype change, BUILD 1063: the line under the needle bar named the wrong result on defense; gold now pays two Juice bars on every play | 718 |
