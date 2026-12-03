@@ -669,6 +669,20 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+233. **MAKE THE CATCH, made: the ball into the glove on the leaping catch, exactly as the web build does it, and the smoke trail** (owner, 2 Dec: "Ours is close. Maybe just need to add the smoke trail to the ball"). `index.html` BUILD 1061: staging line 4409 (the event is set where the fielder stands, facing the plate), the catch clips line 4442, the ball lines 4457 to 4462, the catch moment line 4475, the camera line 6896.
+   **Your version already matches the web build's path and timing.** Everything below, except the trail, is what you have; check it line by line.
+   - **Before and during the inputs:** no ball in the picture (line 4458).
+   - **The clip, picked at the start of the pay-off:** `f_jumpcatch` started .9 s into the clip at 1.4x, or the owner's surprised snag `k_p_snag` from .06 s at 1x. Mixed about 50/50 and never the same one twice running (`QT.lc`). Each holds on its last frame. Both are timed so the glove is at the top of the leap when the ball arrives.
+   - **The ball's path:** it starts on the line from his glove straight back toward home plate, **15 m out at 2.7 m high**, and is drawn from **25% of the way in** (about 11 m out). It moves **at a steady rate** (linear, no easing) to the glove's pocket (60% from the hand to the middle knuckle), arriving at **.42 s**. There is a slight rise on the way of up to .35 m, fading to nothing at the glove. Ball size 1.05, true size: no enlarging.
+   - **At .42 s, the catch:** the mitt pop, plus a low thump (sine 120 to 45 Hz, .2 s, .7 volume); shake .55, rumble 1.3, a .5 white flash; a small burst of **22 gold sparks** (1, .9, .5), speed 4, life .5, half a meter in front of him toward the plate at 1.2 m. Then the crowd pump, the umpire after .2 s, the call **WHAT A GRAB!** / **LINE OUT · +1 JUICE** (cool style, long), and the badges.
+   - **After:** the ball rides in the pocket every frame to the end of the play (line 4462).
+   - **Camera:** to his side, level with the play, **1.25 m up**, closing from 6.6 to 5 m during the run-in and looking at a point 1.5 m in front of him toward the plate. On a made catch it eases back 1.4 m and the look drops .2 m, from .4 s to 1.2 s, so you see him come down with it. **No slow motion** on the pay-off (the slow-down and freeze are only before the inputs).
+   **The trail: the web build has NONE on this ball.** It draws trails on throws, but not on the liner into the glove (`!Q.M.solo`). The owner now asks for one, so add it, and the web build will get the same:
+   - Use **the plain smoke trail** (item 103, `phone_20`): short, thin, grey-white, a few ball-widths long, brightest at the ball, gone within a moment behind it. Never a flame or a fat rope.
+   - It runs from the moment the ball appears to the moment it is in the glove; no trail once caught.
+   - The gold sparks at the catch stay as they are.
+   Show him a strip at .1, .25 and .42 s after the inputs end.
+
 232. **The ball into the first baseman's glove on the force at first: what is agreed, what is new, what is still to come** (owner, 3 Dec: "Reference other Claude about how we discussed showing the ball go into the glove on the force out animations at first with the 1B stretching out to get the ball").
    **Nothing newer was agreed than what you have.** The rules on record, all still standing:
    - **BUILD 1005 (the note at the end of an earlier item, search "BUILD 1005, the force at first base"; and `port/UNITY_ANSWERS_2DEC.md` 4.5):** in the events at first (MAKE THE PLAY on defense, BEAT IT OUT on offense), the man at the bag is squared to the throw and stretches toward it. No ball in the picture during the inputs. It always ends in his glove and rides there for the rest of the play.
