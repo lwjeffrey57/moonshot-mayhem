@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 3 Dec, 12:45 AM (U1202.2342 on the phone; the next build installing)
+
+- Built from reviews 251 / 252: the ball rests in the catcher's mitt on every pitch not put in play (pop and umpire timing kept); no clip twice running in any pool (one memory per pool, team-wide, cleared when a new game loop starts; taunts, the sulk, celebrations at the plate and on the bag, brawl falls and reactions, the hurt walk, the pitcher's head-down, entrances; 212 tests). Not yet: the homer camera, satellite / saucer, take-out, MAKE THE CATCH alternation, moonwalk, FROZE HIM, kip-up, slide vs flying kick.
+- Owner's notes: outfielders' glove 29 cm; an outfield event's thrower plays the charge-and-crow-hop capture (seen from behind in stills; not yet watched in motion).
+- Next: review 250 (halo ring geometry and strip look), then the menus of 248.
+
 ## 2 Dec, 11:45 PM (U1202.2319 on the phone with the home screen; the pause / FINAL build installing)
 
 - Built from review 248: sheet 1, the home screen (icon row, level pill, the Daily card, mode carousel with shields, PLAY as the burning slab on PLAY BALL, tab bar; FULL GAME / HITTING ONLY as a chip under PLAY BALL; only modes that work are shown). Sheet 2, the pause menu (radial veil, PAUSED in red, RESUME yellow with the cyan ring, the rest white, web order and wording; CAMERA moved into settings, as the web build's settings page has it). Sheet 7, FINAL (result, tilted grade, stars, title, next and XP lines, six skewed slabs, RUN IT BACK and MAIN MENU; the column is centered and shrunk to fit on a phone held sideways, where the web build's 626-unit column would not fit).
