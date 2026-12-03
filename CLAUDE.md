@@ -17,7 +17,7 @@ Who is who: this session is the web build ("the other Claude" / "Moonshot Mayhem
 
 How to spend effort: big look-ups (a table of every callout, a build sheet per screen) go to a helper agent with a tight brief and a draft file; check its key numbers against the code before publishing. Stills go in `port/look/` as small JPEGs numbered on from the highest there (`phone_58`, `pc_47` today; the menu stills are in `port/look/ui/`).
 
-State on 3 Dec: BUILD 1063 (the needle bar's words say OUT on defense; gold pays two Juice bars on every play). Review items run to 249. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: trigger `trig_01AZLWCtuTkPxBrzjx8uAZq6` fires into the OLD chat; in a new chat, re-point or recreate it (ask him) so reports land where he reads them.
+State on 3 Dec: BUILD 1063 (the needle bar's words say OUT on defense; gold pays two Juice bars on every play). Review items run to 249. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
 
 ## The owner
 
