@@ -669,6 +669,56 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+266. **Answer to Q29: every model prop outside the park, with its place, turn, scale and hit box. Full sheet: `port/PROPS_OUTSIDE_THE_PARK.md` (new). Stills `pc_63` to `pc_67`.** Web axes: plate near the origin, center field is -z, y up, meters.
+
+    Twelve model files (each a `.txt` of base64 GLB in the repo root, loaded in `propsLoad`, lines 4583 to 4612): tower, rocket, sat, mc, soda, fuel, ufo, dome, dugout, dish, lander, vboard. Every model is normalized to 1 unit on its biggest side, so **its scale is its size in meters**, hand-picked, never fitted at run time. They make 21 placed props.
+
+    | Prop | Position | Size (scale) | Line |
+    |---|---|---|---|
+    | 4 light towers | `pol(fenceR(phi) + 66, phi)` at phi -58, -24, 24, 58 degrees: (-139.93, 0, -87.44), (-73.37, 0, -164.79), (71.34, 0, -160.23), (139.93, 0, -87.44) | 96 | see sheet |
+    | Video board | (-92.93, 27, -127.91) | 50 | |
+    | Rocket | (-141.89, -1, -284.59) | 104, in a group scaled 1.55 (161.2 tall) | |
+    | Soda can | (-40.98, 0, -232.41) | 62 | |
+    | Fuel collectors | (143.23, 0, -190.08) | 36 | |
+    | Lander | (-27.61, 0, -342.31) | 9.5 x 1.7 | |
+    | Mission control | (0, 12.1, 41), behind the plate | 17 | |
+    | 2 dugouts | (38.84, 0, -22.06) and (-38.84, 0, -22.06) | (24, 8.6, 8) | |
+    | 4 domes (2 on a phone) | in the sheet | 44, 30, 38, 46 | 4600 |
+    | 3 dishes (2 on a phone) | in the sheet | 46, 54, 40 | 4602 |
+    | Satellite, saucer | only in the Overdrive shows | | |
+
+    The turn of each, the polar inputs and the per-prop line numbers are in the sheet. The only device difference: a phone gets 2 domes and 2 dishes.
+
+    **The hit boxes, read out of the running game** (`window.__prop.boxes()`, BUILD 1064 on PC, 19 boxes). One shared system (lines 4563 to 4571): each is a box on the world axes (it does not turn with the model), x and z shrunk to 84% of the model, bottom at y = -1. A tower is two boxes, a narrow mast and a wide head.
+
+    | Box | Center | Size x, y, z | y from, to |
+    |---|---|---|---|
+    | light tower mast | (-139.9, 31.2, -87.4) | 10.7 x 64.3 x 10.8 | -1 to 63.33 |
+    | light tower head | (-139.9, 79.6, -87.4) | 38.1 x 32.6 x 38.6 | 63.33 to 95.95 |
+    | light tower mast | (-73.4, 31.2, -164.8) | 10.4 x 64.3 x 10.2 | -1 to 63.33 |
+    | light tower head | (-73.4, 79.6, -164.8) | 37.2 x 32.6 x 36.3 | 63.33 to 95.95 |
+    | light tower mast | (71.3, 31.2, -160.2) | 10.4 x 64.3 x 10.2 | -1 to 63.33 |
+    | light tower head | (71.3, 79.6, -160.2) | 37.2 x 32.6 x 36.3 | 63.33 to 95.95 |
+    | light tower mast | (139.9, 31.2, -87.4) | 10.7 x 64.3 x 10.8 | -1 to 63.33 |
+    | light tower head | (139.9, 79.6, -87.4) | 38.1 x 32.6 x 38.6 | 63.33 to 95.95 |
+    | soda can | (-41.0, 30.5, -232.4) | 38.1 x 63.0 x 29.0 | -1 to 61.97 |
+    | fuel collectors | (143.2, 14.2, -190.1) | 42.3 x 30.4 x 42.3 | -1 to 29.41 |
+    | dish | (41.0, 22.5, -258.8) | 29.0 x 47.0 x 24.8 | -1 to 45.98 |
+    | dish | (-201.4, 26.5, -208.6) | 39.1 x 55.0 x 39.0 | -1 to 53.97 |
+    | dish | (-239.7, 19.5, -77.9) | 24.4 x 41.0 x 27.2 | -1 to 39.98 |
+    | video board | (-92.9, 32.1, -127.9) | 44.6 x 66.1 x 39.4 | -1 to 65.11 |
+    | dome | (-295.2, 17.1, -191.7) | 47.9 x 36.3 x 46.6 | -1 to 35.3 |
+    | dome | (-267.6, 11.5, -258.4) | 33.5 x 25.1 x 32.8 | -1 to 24.07 |
+    | dome | (62.4, 14.7, -293.4) | 37.8 x 31.5 x 36.1 | -1 to 30.49 |
+    | dome | (-310.3, 17.9, -32.6) | 52.2 x 37.9 x 52.5 | -1 to 36.9 |
+    | lander | (-27.6, 6.8, -342.3) | 15.1 x 15.7 x 14.8 | -1 to 14.68 |
+
+    **No hit box:** the rocket, mission control, both dugouts, the satellite and the saucer. The dugouts, satellite and saucer are left out by name; mission control is dropped because anything inside 60 m of the plate is dropped. The rocket looks like an oversight: its parts are built on new geometry that the box maker does not match, and the code comment says nothing should be hollow. Confirmed in the running game that no rocket box exists. For Unity: give the rocket a simple box anyway (D31 asks the owner).
+
+    **On a hit** (homers only, ball below y = 120, never during a show; line 6739): the ball's speed is reflected and cut to 34% (later touches 50%, up to six), then it falls under its own gravity of 7.5 with a 32% ground bounce, and the play ends 0.65 s later. It is still a home run with its full distance. The call is the small line OFF THE IRONWORK! for every prop. Sound `SND.mitt()` plus a square tone. No trophy comes from a box hit; the prop trophies (lights out, satellite, saucer, scoreboard, batter's eye) come from the scripted shows and the code-built parts. In the Derby a hit scores target points instead.
+
+    Seen in the stills: the five older code-built white domes still draw next to the striped model domes (`pc_64`, `pc_65`), so the web has both. Not confirmed: whether the older cylinder rule for the light towers (lines 4784 to 4787, with the big OFF THE LIGHT TOWER! call) or the new boxes wins on a tower hit; nothing was hit in the rig, so the bounce numbers are from the code. Positions are from the code's formulas worked out by a helper's script; the boxes are measured.
+
 265. **Answer to Q28: the SPACE JUNK (satellite) show build sheet. Full sheet: `port/SATELLITE_SHOW.md` (new). Stills from the running BUILD 1064 at 440x956: `phone_90` to `phone_96` (the shots), `phone_97`, `phone_98` (3x close-ups of the ball).** Times are seconds after contact with no bat-flip hold. The stills and the measured column are from the rig; the rest is from the code.
 
     | When | What | Measured in the rig | Line |
