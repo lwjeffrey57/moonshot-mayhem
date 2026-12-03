@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 2 Dec, 7 PM (U1202.1902 on the phone)
+
+RULES CHANGES ASKED FOR BY THE OWNER (please match or rule): (1) a late swing can never pull the ball: after the spray is worked out, a swing later than the on-time band is held to no more than 3 degrees to the pull side of dead center, sliding to at least 6 degrees the other way by .8 past the band; early swings the mirror image; pop-ups and tips exempt (his words: "a hair late as a rhb and still pulled the ball into left center. That's not possible"). (2) GO FOR TWO? is offered 3 times in 10 on a plain single with nobody else to send. (3) 8 in 10 throws leave a fire streak (was 4). (4) No LOST THE BRAWL! at the last blow, only on the walk to first. (5) No event title on the batting side (FIRST TO THIRD family). (6) No leaping-catch legs at all.
+Also built: typography pass (font sheets with room for the thick stroke, Extra Bold labels, #pop colors, slam), the owner's Tripo fielder's glove and catcher's mitt, his new mocap (camped catch, catcher receiving), taps read by touch id, the event code row's arrows the right way round.
+
 ## 2 Dec, evening (U1202.1744 on the phone)
 
 New since the afternoon: the owner's new motion capture converted in Unity (editor converter, checked against your k_of_camped) and in park_clips.json: k_of_camped2 / 3 (camped fly catch, on the outfielders now, catch frame on the catch), k_c_catch9 and k_c_catchmid (the catcher receives with the frame whose mitt is nearest the pitch), k_c_throw2b, k_c_throw3b2, k_tag2b (not wired yet). STEAL? to review 224. Neon MOONSHOT PARK sign and a pink tube round the scoreboard. A swing button within LATE_T always swings even when a step-out skip has armed. No Juice / Overdrive tap unless a hitter is waiting on a pitch. No leap legs on a run-down catch. Grandstand aisles straight. Reviews 224 to 229 read; 225 (blue bar, rocket) and 224 built; 226 to 229 not yet.
