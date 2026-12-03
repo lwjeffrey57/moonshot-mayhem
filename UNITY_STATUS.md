@@ -2,6 +2,13 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 3 Dec, 2:25 AM (U1203.0151 on the phone; the guide build installing)
+
+- Built from review 248 sheets 12 and 13: the hands-on HOW TO PLAY (seven steps: the dark sheet with the yellow-edged lit holes on the real zone, stick, buttons, JUICE key and meter; the NEXT pill, Skip, Don't show tutorials again, HOW TO PLAY slamming in, the stick moving the bat ring by itself, CONTACT / POWER ZONE labels, the ring shrinking onto the ball with the little timing bar and PERFECT!) and HOW TO PITCH (three steps, lettering at top 150, n/3 · TAP FOR NEXT, Skip, mouse wording).
+- Differs from the web build on purpose: our zone sits lower on the phone, so steps 1 to 3 put the words just above the lit zone rather than at a fixed 455; POWER ZONE moves left if it would run onto the JUICE key. Not yet: the meter filling and catching fire (step 6), the button pressed with blue fire (step 7), the buttons lighting in turn (step 2), the one-step pointers.
+- Fixed a Unity-side bug: no first-time card or guide had come up by itself since 29 Nov (a benchmark guard). They all come up again.
+- Next: the loading screen (227).
+
 ## 3 Dec, 2:05 AM (U1203.0151 on the phone: squad, profile, trophies)
 
 - Built from review 248: sheet 5 PROFILE (name box with the phone's keyboard, `mm_name`, `named`; level bar; the last seven days; twelve lifetime slabs; ACHIEVEMENTS; CELEBRATIONS with the signature `mm_sig`, now played on the first trot of every game, as CEL_SIG / S.sigG; tested), sheet 6 THE TROPHY CASE (12.4: distance card with the seven rungs, every trophy with its emoji, gold when earned, gray at half strength when not), sheet 14 the explainer cards (tone gradients, glow, GOT IT; thru cards high, no button). The PROFILE tab and the level pill now open PROFILE on home.
