@@ -21,7 +21,7 @@ Ask the web session for: pictures from the running game, rulings on anything unc
 | Q5 | 2 Dec | owner's queue | Lights after homers: what else sells it | ANSWERED | item 237 |
 | Q4 | 2 Dec | owner's queue | Charging the mound: clip, rate, distance, easing | ANSWERED | item 236 |
 | Q3 | 2 Dec | owner's queue | The PC sky minus the Earth | ANSWERED | item 235 |
-| Q2 | 2 Dec | owner's queue | Callout audit: every callout family, trigger, class, lifetime | OPEN (being written) | item 239 to come |
+| Q2 | 2 Dec | owner's queue | Callout audit: every callout family, trigger, class, lifetime | ANSWERED | item 239, `port/CALLOUTS_AUDIT.md` |
 | Q1 | 3 Dec | (example) | Where does the STEAL? button go on an upright phone? | DONE | item 221, look item 224 |
 
 Status is one of: OPEN, ANSWERED, WAITING ON OWNER, DONE.
