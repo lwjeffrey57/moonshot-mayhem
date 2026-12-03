@@ -1,6 +1,6 @@
-# Launch timeline: in the App Store by Friday 1 January 2027
+# Launch timeline: in the App Store by Friday 15 January 2027
 
-The owner set the target on 3 Dec ("how about by jan 1") and asked to be held to it. This page is the clock. The web-build chat keeps it current: every date below is either DONE, ON TRACK, AT RISK or LATE, and a slip is called out the day it happens. 29 days from 3 Dec.
+The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") so there is enough to play and it is polished enough to show in clips. Friday 1 January is now the date the test build is in friends' hands. He asked to be held to it. This page is the clock. The web-build chat keeps it current: every date below is either DONE, ON TRACK, AT RISK or LATE, and a slip is called out the day it happens. 43 days from 3 Dec.
 
 ## The honest read (3 Dec)
 
@@ -18,25 +18,30 @@ The owner set the target on 3 Dec ("how about by jan 1") and asked to be held to
 |---|---|---|---|
 | Sat 5 Dec | Rule on the launch cut (D37). Say where the Apple account and the company stand (D38). Rule on the new player's first game (D20 to D24). | Owner | OPEN |
 | Sat 5 Dec | If not started: D-U-N-S number and company; a trademark search on "Moonshot Mayhem", "Krakens", "Comets". | Owner | OPEN |
-| Mon 7 Dec | Unity's honest read on the dates below, and its list of what is built and what is not for the Opening Day build. | Unity chat | OPEN |
+| Mon 7 Dec | Unity's honest read on the dates below, and its list of what is built and what is not for the launch build. | Unity chat | OPEN |
 | Mon 7 Dec | The rights list: every sound, model, clip and font marked keep (with proof) or replace. | Web chat drafts, owner confirms | OPEN |
 | Fri 11 Dec | A full three-inning game, both halves, on his phone (checkpoint 3). | Unity chat; owner plays it that weekend | OPEN |
-| Tue 15 Dec | **Feature freeze.** First-time experience in. Every placeholder sound replaced or cleared. Rig switches and debug menus stripped. | Unity chat | OPEN |
-| Tue 15 Dec | Store page drafted: name, description, screenshots, age rating, privacy policy. | Web chat drafts, owner approves | OPEN |
-| Fri 18 Dec | Test build (TestFlight) in the hands of 5 to 10 people, at least three who have never seen the game. | Owner invites, Unity builds | OPEN |
-| Mon 21 Dec | Testers' must-fix list closed. One pass with a lawyer done. | Unity chat, owner | OPEN |
-| Tue 22 Dec | **Sent to Apple for review.** | Owner, with the Unity chat | OPEN |
-| 23 to 30 Dec | Cushion for one send-back and a second review. | | |
-| Fri 1 Jan | **Live in the App Store.** | | |
+| Fri 18 Dec | First-time experience in. Home Run Derby playable on his phone. | Unity chat | OPEN |
+| Wed 23 Dec | Daily Challenge with the streak playable on his phone. Every placeholder sound replaced or cleared. | Unity chat | OPEN |
+| Tue 29 Dec | **Feature freeze.** Nothing new after this, fixes only. Rig switches and debug menus stripped. | Unity chat | OPEN |
+| Tue 29 Dec | Store page drafted: name, description, screenshots, age rating, privacy policy. First clips cut for social. | Web chat drafts, owner approves | OPEN |
+| Fri 1 Jan | **Test build (TestFlight) in the hands of 5 to 10 people**, at least three who have never seen the game. | Owner invites, Unity builds | OPEN |
+| Thu 7 Jan | Testers' must-fix list closed. One pass with a lawyer done. | Unity chat, owner | OPEN |
+| Fri 8 Jan | **Sent to Apple for review.** | Owner, with the Unity chat | OPEN |
+| 9 to 14 Jan | Cushion for one send-back and a second review. | | |
+| Fri 15 Jan | **Live in the App Store.** | | |
 
-If the store date slips for a reason outside the game (the account, Apple's review), the fallback for 1 Jan is the game in testers' hands through a public test link, with the store launch the day Apple clears it.
+If the store date slips for a reason outside the game (the account, Apple's review), the fallback for 15 Jan is the game in more hands through a public test link, with the store launch the day Apple clears it.
+
+**What the two extra weeks are for, and nothing else:** the Daily Challenge with the streak and Home Run Derby (a reason to come back tomorrow), a week of testers before Apple instead of three days, and clips for social. The cut is still the owner's to confirm (D37).
 
 ## The rule for new requests until the freeze
 
-From now to 15 Dec, every new ask gets one question first: **does the Opening Day build need it?** If not, it goes on the after-launch list and is not built now. The owner can overrule that any time; the cost in days gets said out loud when he does.
+From now to the 29 Dec freeze, every new ask gets one question first: **does the launch build need it?** If not, it goes on the after-launch list and is not built now. The owner can overrule that any time; the cost in days gets said out loud when he does.
 
 ## Log
 
 - 3 Dec: target set. Nothing on the list done yet.
 - 3 Dec, later: the owner asked whether mid-January is better. This chat recommended Friday 15 January with 1 January as the test-build date, adding the Daily Challenge with the streak and Home Run Derby to the launch cut, freeze about 29 December. Waiting on his word; the dates above stand until he says.
 - 3 Dec, evening: answered Unity's Q44 to Q49 (aerial homer shots, GASSED, strikeout hand-off, Overdrive calls, left-handers, the courtesy jog; review 282 to 287). New owner asks D43 to D48. No date moved. Still waiting on the owner: Jan 1 or Jan 15, then D37 and D38 by Sat 5 Dec.
+- 3 Dec, night: **the owner moved the date to Friday 15 January** ("let's go with jan 15"). Table reworked: freeze Tue 29 Dec, test build to friends Fri 1 Jan, to Apple Fri 8 Jan, live Fri 15 Jan. The first four rows (5, 7 and 11 Dec) did not move: the extra time is spent at the back, not the front.

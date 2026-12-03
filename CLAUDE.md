@@ -17,7 +17,7 @@ Who is who: this session is the web build ("the other Claude" / "Moonshot Mayhem
 
 How to spend effort: big look-ups (a table of every callout, a build sheet per screen) go to a helper agent with a tight brief and a draft file; check its key numbers against the code before publishing. Stills go in `port/look/` as small JPEGs numbered on from the highest there (`phone_186`, `pc_82` today; the menu stills are in `port/look/ui/`).
 
-State on 3 Dec: BUILD 1066 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE; 1066: Moon hops only at 25 degrees or lower or 50 or higher, no ERROR · CLANKED IT, YA-YA with a hyphen). Review items run to 287. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
+State on 3 Dec: BUILD 1066 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE; 1066: Moon hops only at 25 degrees or lower or 50 or higher, no ERROR · CLANKED IT, YA-YA with a hyphen). Review items run to 288. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
 
 ## The owner
 
@@ -30,7 +30,7 @@ Former ballplayer, no game-dev background. Plain words, ballplayer lingo, Americ
 - Every report ends with one line on the clock: what moved toward launch, and the one thing waiting on him that is holding up the most.
 - When a request is polish that does not have to be in the launch build, say so plainly and ask whether it goes on the after-launch list (`BACKLOG.md`) instead. Do it anyway if he says so.
 - Push him for rulings: the open rows in `OWNER_DECISIONS.md` are the biggest drag. Bring him a few at a time, most blocking first, each with a recommended answer.
-- **The launch date is Friday 1 January 2027** (he set it 3 Dec). The dated list is `LAUNCH_TIMELINE.md`: read it at the start of every working session, update each row's status, add a line to its log, and call out any slip the day it happens. Until the 15 Dec freeze, ask of every new request: does the Opening Day build need it?
+- **The launch date is Friday 15 January 2027** (he moved it from 1 January on 3 Dec; 1 January is now the test build in friends' hands). The dated list is `LAUNCH_TIMELINE.md`: read it at the start of every working session, update each row's status, add a line to its log, and call out any slip the day it happens. Until the 29 Dec freeze, ask of every new request: does the launch build need it?
 
 ## Every change
 
