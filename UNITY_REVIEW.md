@@ -669,6 +669,29 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+260. **Answer to Q24: Moon hops, the whole rule. It is one line of code: a 1.1% roll on each of a ball's first three bounces; the ball turns 14 to 32 degrees and jumps 2.56 times as high. Full sheet: `port/MOON_HOPS.md` (new). Stills `phone_81`, `pc_59`.**
+
+    | What | The rule | Line |
+    |---|---|---|
+    | A normal bounce on the field | up speed x -0.42, ground speed x 0.8 (a chopper's big first bounce: -0.45 and 0.84) | 4807 |
+    | The hop | ground direction turned by a random 0.25 to 0.55 radians (14 to 32 degrees), left or right 50/50; up speed x 1.6 on top of the normal bounce (so 0.672 kept against 0.42, which is 2.56 times the height); ground speed the normal 80% | 4808 |
+    | How many | one per ball | 4808 |
+    | Odds | 1.1% on each bounce that qualifies: not a chopper's big first bounce, fair, bounce one to three, ground speed over 8 m/s after the bounce, no other tag on the ball. About 3.3% a ball at most | 4808 |
+    | What makes it likelier | nothing. No term for the surface, infield or outfield, tier, mode or Overdrive. Same odds when you hit and when you pitch | 4808 |
+    | The fielder | nothing special: no misplay or eaten-up clip for a hop. He plays the bent path with his normal reach, so the hop beats him only by going over him (above 2.2 m) or away from him | 4875 to 4885 |
+    | The result | whatever the normal judge says. A hit when it gets through, never an error. The words MOON HOP! go on the hit's second line, and the trophy `hop` unlocks. No extra effect on runners | 4995, 5186, 5160 |
+    | When you pitch | the ball hops the same, but the tag is not carried to the result line and there is no trophy | 2014 |
+    | The call `#hopc` | Russo One italic, `clamp(20px,5.2vw,34px)`, #ffe53b, stroke `clamp(4px,.8vw,6px)` #05060f, shadow 0 3px 0 #05060f and 0 0 14px rgba(255,229,59,.5), tilted -5 degrees, anchored bottom-center on its spot | 438 |
+    | Its animation | `hopIn` 1.25 s, cubic-bezier(.2,1.4,.4,1): scale 0.3 to 1.25 at 14%, 1.0 at 28%, opaque to 80%, gone at 100% (scale 1.06) | 438 |
+    | How it follows the ball | from the moment of the hop, for 1.3 s. Left = the ball's screen x, kept inside the screen by 0.6 of its own width plus 8 px each side. Top = the ball's screen y minus 22 px, never higher than 210 px from the top on a phone (110 on PC), never lower than 120 px from the bottom | 6766 to 6767 |
+    | Sound and haptic | `buzz(12)` once. No sound, no crowd, no shake, no flash | 6766 |
+
+    So yes, your 1.25 s is right. It shows whenever the ball hops, even if the fielder still makes the play. Do not mix it up with the 8.5% "bad hop" in the comment at line 4894: that is the ATE HIM UP error, a different play with no bent path and no call.
+
+    Confirmed in the rig (phone and PC, forced with `DBG.hop` on a ground ball): the ball got the tag, the call came up over the ball at 22.88 px on a 440 wide phone and 34 px on PC, with the color, stroke and shadow in the table. Not confirmed: the bounce numbers and the odds are from the code only (no hop heights measured, no count over many balls); that the call shows when you pitch is read from the shared flight code, not watched. In the still the call's animation is parked at 0.6 s by the rig. One thing to know: in `phone_81` the call sits over a fielder's name tag; the web has no rule keeping it off the tags.
+
+    Two for the owner (D28): should a Moon hop also be called and counted when you are pitching (today it bounces but says nothing on the result line)? And should a hop that eats up the fielder show him beaten by it (today he just misses it)?
+
 259. **Answer to Q23: the plate celebration cameras. One camera rule for every clip, with one exception (the loser sign). Full sheet: `port/PLATE_CELEBRATION_CAMERAS.md` (new). Stills `phone_74` to `phone_80`, `pc_56` to `pc_58`.** Web axes: plate at (0,0,0), mound at z = -18.4, y up, meters.
 
     | Shot | When | Camera position | Look-at | Move | Line |
