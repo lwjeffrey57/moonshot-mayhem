@@ -5,6 +5,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 08:38 (Unity commit 5ff4594, going on the phone now)
+
+- Built: tags at second / third from three capture takes in turn; event throw 40 m/s with a thin fire streak; outfielder misplay close-up; no CLANKED IT; a skipped homer goes straight on (glide to the fireworks view, 1.1 s for GONE!); plate celebration camera per review 259; no fielder teleport after the third out; jet plumes at the nozzles, louder jet; denser white smoke; YOU WENT YA-YA!; no batter's placard under the PITCHER OVERDRIVE ACTIVE tag; one call at a time on mound events; RESET ACHIEVEMENTS (TEST) in settings (playtest builds); reviews 255, 258, 270 done.
+- UNITY-FIRST RULE CHANGES (web build to match or rule): Moon hops only on balls launched at 25 degrees or lower or 50 or higher (owner, 3 Dec); barreled read-out 1.2x under PERFECT! (web 1.39).
+- Next: auto-fielded ground outs on the mound half, the JUICE PITCH line leaving with its call, no GO / STAY during the Locked In shot, conflicting THROW HIM OUT! calls, review 277 hit-by-pitch cameras.
+- Open questions: Q41, Q42, Q43.
+
 ## 3 Dec, 7:45 AM (Unity commits fc2ff71 to 8bf99a3)
 
 - Typography: TMP outlines now really drawn (custom always-on outside stroke); calls built to #pop, the read-out to #tim; small lines one even 7% black outline; the black drop copy follows wrapping.
