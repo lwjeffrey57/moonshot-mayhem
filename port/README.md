@@ -60,6 +60,9 @@ Use: before porting a system, read its file end to end and treat every bold line
 - `STRIKEOUT_AND_THE_NEXT_MAN.md`: the strikeout scene end to end, the hand-off to the next hitter, and one rule for how a body enters and leaves any scene (Q46).
 - `LEFT_HANDED_PITCHERS.md`: what the web does for a lefty, the per-pitch break table, and the finished rule for Unity (Q48).
 - `COURTESY_JOG.md`: what the other fielders do on a ball in play today (almost nothing) and a proposed finished rule (Q49).
+- `AERIAL_HOMER_SHOTS.md`: the five aerial homer cameras checked against the code and a running game, what is on screen, what to change (Q44).
+- `GASSED_CHIP.md`: the GASSED chip's look, rule and placement, the hidden stamina bar, what a tired arm does (Q45).
+- `OVERDRIVE_CALL_STYLE.md`: the blue Overdrive call, every CSS rule and the flicker frame by frame, when it goes on (Q47).
 - `BADGES_BUILD_SHEET.md`: the achievement plate, its animation, queue and sound, and the trophy case tiles, checked in a rig (3 Dec, review 261).
 - `MOON_HOPS.md`: the Moon hop rule, odds, the MOON HOP! call and how to force one (3 Dec, review 260).
 - `ORBIT_HOMER_SHOW.md`, `SPIN_KICK.md`, `PLATE_CELEBRATION_CAMERAS.md`: cameras, ball path, trail and root rules for the orbit homer, the spin kick and every plate celebration, read from the code and spot-checked in a rig (3 Dec, review 257 to 259).

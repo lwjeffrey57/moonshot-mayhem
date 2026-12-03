@@ -39,3 +39,4 @@ From now to 15 Dec, every new ask gets one question first: **does the Opening Da
 
 - 3 Dec: target set. Nothing on the list done yet.
 - 3 Dec, later: the owner asked whether mid-January is better. This chat recommended Friday 15 January with 1 January as the test-build date, adding the Daily Challenge with the streak and Home Run Derby to the launch cut, freeze about 29 December. Waiting on his word; the dates above stand until he says.
+- 3 Dec, evening: answered Unity's Q44 to Q49 (aerial homer shots, GASSED, strikeout hand-off, Overdrive calls, left-handers, the courtesy jog; review 282 to 287). New owner asks D43 to D48. No date moved. Still waiting on the owner: Jan 1 or Jan 15, then D37 and D38 by Sat 5 Dec.
