@@ -47,3 +47,4 @@ Web session: before answering "what does the web build do", check this list. If 
 | 2 Dec | Difficulty scale, CPU meatballs with a glow, upright batter's eye, straight center-field wall, the pitcher's own throw, the catch cut, the mound's ball in play like batting, the board never repeating a call (from UNITY_STATUS.md headlines; Unity chats: please split these into proper rows with the numbers) | mixed | | ask him | not checked |
 
 Add new rows at the top.
+| 3 Dec | The Comets' pitchers wear their own bodies (table arm -> body; the web build has david for every arm) | Unity `StandIns.CometArms` |

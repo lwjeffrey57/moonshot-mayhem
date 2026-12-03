@@ -5,6 +5,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 3 Dec, 15:50 (Unity: the Comets' pitchers)
+
+- Unity is ahead of the web build here: the Comets' arms can each wear a body (a table, arm name -> body). Today ACE = david, BLAZE = a Mixamo ninja the owner added, DOC = a Mixamo mannequin as a stand-in; the other arms still wear david.
+- Fixed: the first-trip entrance (YOU'RE ON THE MOUND) showed the Krakens' pitcher; one function now picks every frame who is on the mound and which seven are in the field.
+
 ## 3 Dec, 15:30 (Unity: left-handed pitchers)
 
 - Left-handers throw left-handed on both halves (LEFT_HANDED_PITCHERS.md section C): a true mirror of the right-handed clips (left and right bones swapped, rotations mirrored), not a negative scale; ball in the left hand, a mirror-image glove on the right. LEE and MALGOR, and the Comets' own left-handers.
