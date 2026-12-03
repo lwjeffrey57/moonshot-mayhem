@@ -54,6 +54,8 @@ Use: before porting a system, read its file end to end and treat every bold line
 - `JUICE_BARS.md`: the two Juice bars at the top: size and place, tube, flame fill, states and type, with 3x crops (3 Dec, review 273).
 - `STADIUM_CORNERS_AND_HALO_SHAPE.md`: the halo board as one closed loop (every point, where it bends) and the seat wedge that closes each foul-pole corner (3 Dec, reviews 274, 275).
 - `HIT_BY_PITCH_CAMERAS.md`: the hit-by-pitch shot by shot (cameras, clips, text, the brawl branch), checked in a rig (3 Dec, review 277).
+- `JETS_AND_THE_SHOW_TOGETHER.md`: the flyover as built, three from-below shots tried in a rig, and a plan for jets, lights, lasers and overhead shots on one homer (3 Dec, review 278).
+- `FOUL_POLE_HOMERS.md`: the pole and screen bounces, the call, sound and trophy, where the web is thin, and a suggested finished version (3 Dec, review 279).
 - `BADGES_BUILD_SHEET.md`: the achievement plate, its animation, queue and sound, and the trophy case tiles, checked in a rig (3 Dec, review 261).
 - `MOON_HOPS.md`: the Moon hop rule, odds, the MOON HOP! call and how to force one (3 Dec, review 260).
 - `ORBIT_HOMER_SHOW.md`, `SPIN_KICK.md`, `PLATE_CELEBRATION_CAMERAS.md`: cameras, ball path, trail and root rules for the orbit homer, the spin kick and every plate celebration, read from the code and spot-checked in a rig (3 Dec, review 257 to 259).
