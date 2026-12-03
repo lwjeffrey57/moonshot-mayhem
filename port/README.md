@@ -57,6 +57,9 @@ Use: before porting a system, read its file end to end and treat every bold line
 - `JETS_AND_THE_SHOW_TOGETHER.md`: the flyover as built, three from-below shots tried in a rig, and a plan for jets, lights, lasers and overhead shots on one homer (3 Dec, review 278).
 - `FOUL_POLE_HOMERS.md`: the pole and screen bounces, the call, sound and trophy, where the web is thin, and a suggested finished version (3 Dec, review 279).
 - `BEAT_IT_OUT_AT_FIRST.md`: the race to first as the web plays it, where it falls short, and the build sheet for the finished play (3 Dec, review 281).
+- `STRIKEOUT_AND_THE_NEXT_MAN.md`: the strikeout scene end to end, the hand-off to the next hitter, and one rule for how a body enters and leaves any scene (Q46).
+- `LEFT_HANDED_PITCHERS.md`: what the web does for a lefty, the per-pitch break table, and the finished rule for Unity (Q48).
+- `COURTESY_JOG.md`: what the other fielders do on a ball in play today (almost nothing) and a proposed finished rule (Q49).
 - `BADGES_BUILD_SHEET.md`: the achievement plate, its animation, queue and sound, and the trophy case tiles, checked in a rig (3 Dec, review 261).
 - `MOON_HOPS.md`: the Moon hop rule, odds, the MOON HOP! call and how to force one (3 Dec, review 260).
 - `ORBIT_HOMER_SHOW.md`, `SPIN_KICK.md`, `PLATE_CELEBRATION_CAMERAS.md`: cameras, ball path, trail and root rules for the orbit homer, the spin kick and every plate celebration, read from the code and spot-checked in a rig (3 Dec, review 257 to 259).
