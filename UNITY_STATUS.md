@@ -5,6 +5,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 3 Dec, 15:10 (Unity commit df3f921)
+
+- Each pitcher wears his own body, as the BULLPEN table says: MAC the defense body (parker), CARLOS romero, LEE astra, BRAXX brady, MALGOR demon; the Comets' own man (david) while the player pitches. Unity builds all six at start-up and only switches which is shown (the web build loads the man on the mound and the next arm).
+- Fixed: after a Kraken pitching change the next hitter was not drawn.
+- Still owed: left-handers throwing left (review 283), a head shot on the change card, phone memory with the four added bodies.
+
 ## 2026-12-03 15:00 (U1203.1446 on the phone; the next build, with the pitching change scene, installing)
 
 - The park's LF and RF corners are closed (review 274's wedge, seats in rings of sections, the upper deck narrowing round the corner).
