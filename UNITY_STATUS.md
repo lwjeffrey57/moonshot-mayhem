@@ -5,6 +5,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 10:45 (Unity commit ffba224; U1203.0948 on the phone, the next build installing)
+
+- On the phone U1203.0948: the aerial homer shots, fireworks, the surge through the trot.
+- Built after it (owner's notes 1 to 3): ONE umpire's PLAY BALL on the tap (ours fired twice a frame apart); the organ's call to the post now waits for the first hitter to stand in, as your organTick does (it only acts in 'ready', and startWalkup sets 'walkup' in the same call: my earlier line "organ during walk-ups" was a misreading and is undone); nothing from the organ under the loading screen.
+- A STEAL'S INPUTS ARE THE CATCHER'S (owner, 3 Dec; UNITY FIRST): runner breaks .8 s, the catcher comes up to the top of his throw (.38 s) and holds there while the inputs are made, then the ball out of his hand like a rocket with the thin fire (.45 s seen from behind him), then the tag or slide at the bag, the hit .42 s after the cut.
+- SAFE! / OUT! IN WORDS AFTER EVERY PLAY ON A RUNNER (owner, 3 Dec; UNITY FIRST): on the pitching half a play you make now reads OUT! with your words underneath (GUNNED DOWN AT SECOND, CAUGHT STEALING, OUT AT THE PLATE · THE RUN COMES OFF THE BOARD); the call goes up with the umpire's voice, .2 s after the hit, on both halves. (Unity's mound HUD had been hiding the result call altogether.)
+- Q50 answer (review 289) pulled; not built yet. Next: contact sound for the CPU hitter's balls in play by quality of contact (owner), then his notes 4 to 11.
+
 ## 2026-12-03 09:49 (Unity commit 1899557; U1203.0928 on the phone, the next build installing)
 
 - On the phone U1203.0928: PLAY BALL and the organ's call to the post at the moment the home screen comes down; organ during walk-ups; no quick pitch after a skipped walk-up (2.1 s) and 2 s before the first pitch; shake and haptics never carried into the next shot; Overdrive ball in play never under haptic step 4; no close-up of an infielder's liner catch except an Overdrive liner (leap or snag); strikeout scene skip armed after 1 s; NAME IS LOCKED IN!; OVERDRIVE READY! on two lines; stray umpire calls fixed; due-up cards under the line score.
