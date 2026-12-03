@@ -5,6 +5,15 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 14:30 (U1203.1418 on the phone; the next build, with the top tier, installing)
+
+- Kraken steals while you pitch: more common, by the runner's speed; the inputs are the catcher's (arrows or the meter) while he holds at the top of his throw.
+- Moon hops kick away from the fielder the ball was headed for (a RULES CHANGE from the web build; row in UNITY_FIRST.md).
+- GASSED is a red button with white words, easier to tap.
+- Overdrive show homers: the ball and blue fire are in the trail cam's picture from the bat to the cut; a longer blue trail in the orbit shot.
+- A tier above INTERGALACTIC, stand-in name UNIVERSAL (numbers in UNITY_FIRST.md). 215 tests pass.
+- OPEN: PLAY BALL and the organ's call are silent in the FIRST game after a launch on the phone only (they play in any later game); the build now records the mix's output level to find out why.
+
 ## 2026-12-03 13:17 (U1203.1301 on the phone; the next build installing)
 
 - Note 6: an outfield event's thrower shot never stands in or behind the wall: when the camera's spot comes within 2 m of the fence it swings to his infield side, side-on and a little in front.
