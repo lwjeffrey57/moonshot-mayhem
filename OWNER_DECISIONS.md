@@ -21,6 +21,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D13 | The big-inning ramp: today it starts at the 4th run of ONE inning, gets harder with each run after (up to six steps), resets when the inning ends, and nothing on screen says so. Keep that, or change it (a step every four runs across the whole game? a sign that it is on?) | 3 Dec | both | review 244 |
 | D15 | The stop-the-needle bar: the web build's has no hash marks. Add a ruler of tick marks along it (both builds), or leave it plain? | 3 Dec | both | review 247 |
 | D16 | Menu sounds: the web build's menus are silent on a tap. Add a soft tick per press (both builds)? | 3 Dec | both | review 248 |
+| D17 | The ball in the catcher's mitt: the web build just makes the ball vanish at the plate (and shows no catcher at all while you hit). Unity is building it so the pitch ends in the mitt, per your 2 Dec ruling. Bring the web build up to match when you pitch, or leave it to Unity? | 3 Dec | web | review 251 |
+| D18 | The halo board while YOU pitch: today it only shows the idle lines and Overdrive (no TWO STRIKES, no K for your own strikeouts), and from the code it would say HOME RUN! for a Krakens homer. What should it say when you are on the mound (your strikeouts, their hits)? | 3 Dec | both | review 250 |
 
 ## DECIDED (newest first)
 
