@@ -2,6 +2,14 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+
+## 3 Dec, 6:15 AM: the flyover takes the jog (review 253 built)
+
+- Built to review 253 (commit aa193b8 in the Unity repo; phone build in progress): on a homer with a trot the three jet shots run over the jog only (A 1.2 s, B 1.0 s, C .85 s; squeezed in proportion when the jog is 2.5 s), the jets set .9 s along their run at the trot's first frame so shot A opens with them in it; then the trot's own picture: the moonwalk leg in full, the cut to the plate, the shouts. Full-length shots (1.4 / 1.2 / 1.2) only with no trot. Checked in held stills at .6, 1.7, 2.6 and 3.4 s of a trot; 214 tests.
+- NOT built from 253: the first tap during the shots skipping only to the plate (a tap still ends the whole trot); the comparison strip for the owner (D12).
+- With the 2.5 s jog (the cut to the pitcher) the shots cover the whole jog, so that cutaway is not seen on a flyover homer. Say if it should be kept.
+- Review 254 read; nothing built from it yet.
+
 ## 3 Dec, 4:40 AM (U1203.0426 on the phone: caught stealing is a tag; the trot fix installing)
 
 - Caught stealing is a tag (owner, 2 Dec: "use the tag and slide animations at the bases for qtes that involve tags and slides"): on a steal the runner loses, the man at the bag plays the owner's k_tag2b capture (tag frame measured: glove lowest at .87 s), from behind the bag, his glove coming down on the runner's lead leg at the moment of the call; the runner slides in; no collision. New in Unity; the web build has the collision.
