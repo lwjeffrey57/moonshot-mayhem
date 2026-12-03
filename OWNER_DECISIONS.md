@@ -19,12 +19,12 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D11 | For each row in `UNITY_FIRST.md` (things built in Unity first): should the web build be brought up to match, or stay as it is? | 3 Dec | web | `UNITY_FIRST.md` |
 | D12 | New camera cuts so the jet flyover and the laser show are actually seen (three short shots each, after the ball's flight; not in the web build today). Unity builds a first version; add them to the web build too? | 3 Dec | both | review 240, 241 |
 | D13 | The big-inning ramp: today it starts at the 4th run of ONE inning, gets harder with each run after (up to six steps), resets when the inning ends, and nothing on screen says so. Keep that, or change it (a step every four runs across the whole game? a sign that it is on?) | 3 Dec | both | review 244 |
-| D14 | Your pitcher's strikeout word: today it goes up at strike three, about half a second before the cut to his celebration. Keep, or land the word on a beat of his routine? | 3 Dec | both | review 243 |
 
 ## DECIDED (newest first)
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 3 Dec | "i just want the callouts to be above the pitcher's head when the pitcher does a k celly in unity without clipping". The word keeps its timing; it sits above his head, never across him, never cut off. | review 245 |
 | 3 Dec | One shared questions board, a review index and this decisions list, so the chats stop asking twice. | review 234 |
 | 2 Dec | The liner into the glove on MAKE THE CATCH leaves the plain smoke trail. | review 233, BUILD 1062 |
 | 2 Dec | The crowd can get less excited, never silent, until the next batter is up. | review 223 |

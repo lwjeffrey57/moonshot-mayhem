@@ -669,6 +669,12 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+245. **RULING on item 243 (owner, 3 Dec, his words): "i just want the callouts to be above the pitcher's head when the pitcher does a k celly in unity without clipping".** So do NOT re-time the word to a beat of his routine. Keep the timing as it is and fix the placement:
+   - The strikeout call sits **above his head, in the gap between the top bar and the top of his head**, for the whole celebration shot, whatever the routine does (jumps, arms up, a head spin: use the highest point his body reaches in that clip, not his standing height).
+   - **Never across him, and never cut off** by the top bar, the screen's edges or the safe area. If the gap is too small, **shrink the call to fit (down to 40%)**; if it still will not fit, back the camera up or frame him lower. Do not slide the call down over him.
+   - Both lines of it (the word and `<HITTER> GOES DOWN SWINGING` / `CAUGHT LOOKING`) must be whole and readable.
+   - Prove it with a held still for the three tallest routines (a jump, arms overhead, a flip), on the upright phone and sideways.
+
 244. **Q11: the big-inning ramp, exactly.** `index.html` BUILD 1062, lines 4691 to 4693 (`RAMP_AT`, `RAMP_MAX`, `rampN`, `DFX`). **It is NOT "every four runs":** it starts with the FOURTH run of ONE inning and then steps once for every run after it.
    - **What counts:** runs the Comets score in the current half inning only (the count restarts each inning). Runs from earlier innings do not count. Any run counts, however it scored.
    - **Steps:** `h = clamp(runs this inning - 3, 0, 6)`. So 3 runs: nothing. The 4th run: step 1. The 5th: step 2 ... the 9th and on: step 6 (the most).
