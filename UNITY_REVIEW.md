@@ -669,6 +669,20 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+262. **Answer to Q30: a tap during a homer does not play anything special. It ends the flight 0.05 s later, and the normal landing runs at once: no freeze, no held last frame.** Read from the code, not run in a rig.
+
+    | Step | What the web build does | Line |
+    |---|---|---|
+    | The tap | Any homer, any camera, once the ball has been in the air 0.45 s: `flight.play.endT = min(endT, tf + 0.05)`. Nothing on screen says you can | 5343 |
+    | 0.05 s later, the flight ends | the ball is hidden, its shadow hidden, the glow's opacity set to 0, then `finishPlay()` | 6788 |
+    | The feet counter `#dft` | it only shows while the ball is visible and the flight is not done, so it goes away on that same frame. It does not freeze or count on | 1488 |
+    | The call | the normal landing call comes up right then: GONE! (or the feature word) over `<feet> FT · +N RUNS`, class `hot`, the long 3.2 s version, with the FULL called distance, not the distance at the tap. Scoreboard reads HOME RUN and the feet. `buzz([40,50,90])` | 5172 |
+    | The picture, no trot | state `celebrate` for 3.1 s (1.3 s in the modes): fireworks go up, and the camera EASES from wherever it was to (0, 18, -12) looking at (8, 58, -150), closing the gap by `1 - exp(-3 x dt)` each frame (most of the way in about a second). It cuts straight there instead only if the camera was under 3 m high or more than 500 m from the plate | 5174, 6924 |
+    | The picture, with a trot | on an admire homer the state swaps to `trot` on the same frame and the trot camera comes in as a hard cut (item 259) | 5177 |
+    | A second tap | in `celebrate`: after 0.25 s it ends the celebration (`S.t = now - readyDur`), except the first 0.9 s of a Locked In moment. In `trot`: it ends the whole trot at once | 5333 |
+
+    So for your bug: the web never holds the last flight frame. From the trail camera the tap gives, on the next frame, ball gone, counter gone, GONE! with the full distance, fireworks, and the camera already gliding up and back to the fireworks view (the trail camera is usually high and inside 500 m, so it glides; a far show camera cuts). No blend other than that ease. The landing sounds are whatever `finishPlay` plays for any homer; I did not list them line by line here. Not confirmed in a running game.
+
 261. **Answer to Q25: the achievement badges build sheet. Full sheet: `port/BADGES_BUILD_SHEET.md` (new). Stills `phone_82` to `phone_89`, `pc_60` to `pc_62`.** Every number in the table below was read back from the running BUILD 1064 (computed styles and on-screen boxes), and agrees with the code.
 
     **(a) The in-play plate, `#bdg`** (CSS lines 680 to 692, shown by `bdgShow`, line 5293).
