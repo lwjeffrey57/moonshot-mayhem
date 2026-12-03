@@ -2,6 +2,13 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 3 Dec, 4:40 AM (U1203.0426 on the phone: caught stealing is a tag; the trot fix installing)
+
+- Caught stealing is a tag (owner, 2 Dec: "use the tag and slide animations at the bases for qtes that involve tags and slides"): on a steal the runner loses, the man at the bag plays the owner's k_tag2b capture (tag frame measured: glove lowest at .87 s), from behind the bag, his glove coming down on the runner's lead leg at the moment of the call; the runner slides in; no collision. New in Unity; the web build has the collision.
+- The laser show's three held angles (241) no longer cut in during a trot: they took the camera off the runner for 4.8 s and the celebration at the plate played off screen. On a trot the lasers are seen through the trot's own camera. The held angles stay for a homer with no trot.
+- The shout at the plate sits over the highest part of him (hands, feet, head), not his head (a high kick ran through the words).
+- Asked Q18: the flyover's shots take the whole trot on a homer that gets both.
+
 ## 3 Dec, 4:15 AM (U1203.0358 on the phone: the trophy plate; the steal build installing)
 
 - Review 239, a fresh trophy IS the call (pop()): a trophy earned at a callout goes up as the plate in its place and the words are not shown; several at once, the proudest leads in the web build's order; PLAY BALL! and WALK-OFF! keep their words.
