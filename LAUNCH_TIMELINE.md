@@ -60,6 +60,8 @@ Market before launch, small at first, building to launch day. The build comes fi
 
 **Guerrilla play (owner, 3 Dec):** reply with clips from the game under viral baseball posts, and comment steadily under MLB and the top baseball accounts. How to do it so it works and the account does not get flagged: match the clip to the post (a bench-clearing post gets the brawl clip, a monster homer gets the 500 footer); be funny first and never paste a link in the reply (the name is on the profile and the end card); a few good replies a day beat fifty copies; never use MLB, team or player names, logos or footage in our own clips or imply any tie to them. Starts with the first teaser on 11 Dec; goes hard from 8 Jan when there is a link to land on.
 
+**Making the clips (owner, 3 Dec):** record gameplay once it is polished enough, then pick out the most viral moments. How: screen-record whole games on the phone, upright, sound on (iPhone screen recording, no extra gear); play a lot and let the moments come, then cut. A clip is 6 to 12 seconds, starts one beat before the wild thing, ends on the reaction, no intro. First picks to hunt for: the saucer taking the ball, the satellite blown up, the brawl, a 500 footer off the batter's eye, an Overdrive homer in blue fire, a Moon hop, a robbed homer, a walk-off. "Polished enough" means the Unity build passes the owner's eye on that one moment, not the whole game; a moment can be clip-ready before the game is. Placeholder sounds cannot go out in a public clip (same rights problem as the game): mute them or lay a cleared sound over until they are replaced on 23 Dec.
+
 Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come from the Unity build once it looks right; the web prototype's show moments are fine as early teasers if the owner is happy with the look.
 
 ## Log
@@ -71,3 +73,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 3 Dec: owner set the social voice (stunned-viewer captions, "what kinda baseball game is this bro"). Written above; nothing to build until the clips on 29 Dec.
 - 3 Dec: marketing plan added at the owner's request. Build first, marketing alongside in his own time.
 - 3 Dec: owner added the guerrilla play (clip replies under viral baseball posts). Written into the marketing plan.
+- 3 Dec: owner added content generation (record polished gameplay, pick the most viral clips). Written into the marketing plan.
