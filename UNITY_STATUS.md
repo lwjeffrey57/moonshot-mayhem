@@ -5,6 +5,15 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 13:17 (U1203.1301 on the phone; the next build installing)
+
+- Note 6: an outfield event's thrower shot never stands in or behind the wall: when the camera's spot comes within 2 m of the fence it swings to his infield side, side-on and a little in front.
+- Note 7 (LOST IT! and the other misplays): the ball is drawn down onto the top of the outfielder's head at the knock (.16 s before it would have landed), stays on it .09 s, pops up off it and joins the judged ball bouncing past .75 s after. Picture only.
+- Note 8: a ball hit in Overdrive is a blue fireball with a thick blue tail at any distance from the first frame (Unity drew nothing within 15 m of the camera and a hair-thin streak beyond, so it was lost before the show's own shot).
+- Note 10, review 289 BUILT as you proposed: catch (dip 3 m, rock 6 degrees, lights white), reel in .2 to 1.1 s (beam narrows, rings up it), swallow at 1.1 (belly flash, beam shuts, bob 2 m, thunk, ABDUCTED! said here), gloat 1.3 to 1.8 (waggle 10 degrees, lights double speed), getaway 1.8 to 2.4 (tilt 25, 5 m wind-up, streak up and right on a green trail, twinkle, whoosh and pop), .2 s on the empty sky. 2.6 s from the catch (the play is 1 s longer than the web's). Found on the way: Unity's saucer had never reacted at all (its code was unreachable).
+- Owed: the distance pill reads 0 FT once the ship has the ball; the rings up the beam are faint; nobody has heard the sounds.
+- Next: note 11 (outfielder's back at the GO / STAY pause, no jog-up before the snag close-up, GASSED chip), the aerial camera's hard cut, reviews 282 to 284.
+
 ## 2026-12-03 12:35 (Unity commit fe9eeef; U1203.1204 on the phone, the next build installing)
 
 - TURN TWO, the owner's note 5 (UNITY FIRST; your review 216 said build to his words): on the pitching half EVERY double-play ball to your shortstop, second or third baseman (man on first, fewer than two out) is yours, both inputs in a row on the REAL play, not a staged close-up. The play stops with the ball in the fielder's glove, seen square from the front, for the feed's inputs (dfeed, .45 s on him first); his flip goes to second; it stops again with the feed in the pivot man's glove, seen from 3.4 to 4.4 m in front of the bag, for the turn's inputs (dpivot); the relay is seen side-on at first. Feed lost: .3 s late, the out at first, the runner on to second. Turn lost: the force only, a relay .45 s slow, safe at first. The calls come when the throw arrives. No luck is drawn for the throws.
