@@ -669,6 +669,53 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+265. **Answer to Q28: the SPACE JUNK (satellite) show build sheet. Full sheet: `port/SATELLITE_SHOW.md` (new). Stills from the running BUILD 1064 at 440x956: `phone_90` to `phone_96` (the shots), `phone_97`, `phone_98` (3x close-ups of the ball).** Times are seconds after contact with no bat-flip hold. The stills and the measured column are from the rig; the rest is from the code.
+
+    | When | What | Measured in the rig | Line |
+    |---|---|---|---|
+    | 0 to 1.1 | The ordinary follow camera. The ball is on a cubic Bezier: P0 contact, P1 46 out and 15 up, P2 190 out at height 250, P3 430 out at height 500 (the satellite). It covers 22% of the path in this part | ball 2.6 px across at 0.6 s | 5002, 5004 |
+    | 1.1 | Hard cut to ONE high camera that holds to the end: (orbFrom.x x 0.45 + 16, 104, orbFrom.z x 0.45 + 34) plus 0.04 x (ball minus orbFrom), looking at the ball. Call WAY UP THERE! (class `cool`). `SND.boom()`, `SND.zap()`, `buzz([40,40,40,40,120])`. HUD gets class `cel` only | camera (14.3, 104.3, 13.9) at 1.3 s; ball dead center of the screen (220, 478) in every frame after the cut | 6742, 6879 |
+    | 1.1 to 4.2 | Progress 0.22 + 0.78 x ((t - 1.1) / 3.1)^1.5: the ball nearly stops at the cut and speeds up all the way in, no ease-out. The satellite turns 0.12 rad/s | camera drifts to (12.8, 119, 1.6) by 3.9 s; ball 468 from the camera at 3.9 s, 553 at 4.15 s | 6743 |
+    | The ball on screen | scale max(1, distance x 0.075), so it holds one size on screen; glow sprite max(5, distance x 0.11), opacity 1, color 0x3a9bff; the ordinary blue trail behind | **ball 4.4 px across on a 440 wide phone the whole way; the glow about 65 px across; the trail reads as a thin pale blue line** (`phone_97`) | 6768 to 6775 |
+    | 4.2 | THE HIT. `flash(.8)`. Two spark bursts at the satellite: 90 sparks, speed up to 95, life up to 1.7 s, warm (1, .85, .4); and 60 sparks, speed up to 50, life up to 1.3 s, cool (.6, .85, 1); no gravity. Shake 0.4. The ball and its glow are hidden from this frame. Boom, zap, a second zap 0.16 s later, `buzz([60,40,60,40,160])` | ball hidden at 4.25 s; camera held at (12.7, 122, -1.4), 572 from the satellite | 6777, 6778 |
+    | 4.2 to 5.8 | The pieces (`satBreak`): each flies out along its own direction at 8 to 16 units a second plus a small kick, spinning up to 3 rad/s on each axis, no gravity, seen 1.6 s. It is a slow drift apart, not an explosion: the flash and the sparks carry the moment | pieces visibly apart and tumbling at 5.2 s (`phone_96`) | 5226 |
+    | 4.2 | The badge plate SPACE JUNK goes up as the lead plate. **The words DIRECT HIT! are never seen in a real game:** the badge fires just before the call and the plate takes the call's place | confirmed: plate up at 4.25 s, the call never changed to DIRECT HIT! | 3730, 6777 |
+    | 5.8 | Ends: the ordinary 30-spark puff, boom, then the normal GONE! landing | not shot | 6787 |
+
+    The satellite itself: a Tripo model (`sat.txt`) cut into three pieces (bus and two wings) when it loads, else a fallback of boxes (gold bus 9 x 9 x 13, two blue wings 26 x 0.5 x 10); group scale 1.5. In the rig it drew about 40 px across on the phone at the hit, blue wings and a gold body (`phone_98`). A tap after 0.45 s ends the show 0.05 s later (item 262). Odds and the pick are in the sheet.
+
+    What "still not right" most likely is, from these stills: (1) the ball is a 4 px dot inside a soft 65 px blue glow, not a big ball; (2) one camera from 1.1 s to the end with the ball pinned dead center, no cut at the hit; (3) the break-up is slow and small with a white flash and two spark bursts over it; (4) the plate is the call, no DIRECT HIT! words.
+
+    Read with care: the rig's lens is about 12 degrees wider than the game's base lens (see the note in `port/ORBIT_HOMER_SHOW.md`), so on a real phone everything reads about a quarter bigger: the ball about 5.5 px, the glow about 80 px. The flash is a real-time fade the rig can miss, and it is not in the stills. Sounds and haptics are from the code, not heard. **One flaw confirmed again (D7): OUTTA HERE! came up in the middle of the show, at about 3.9 s, over the top of WAY UP THERE!** Do not copy that.
+
+264. **Answer to Q27: blue fire on every Overdrive homer. What keeps it readable far away in the web build is the GLOW SPRITE, not the trail. And the web breaks the rule itself on the blimp shot. Full notes: `port/EARTH_SHOW_AND_BLUE_FIRE.md` (new). Stills `phone_106` to `phone_114`.**
+
+    | Thing | Ordinary Overdrive homer | A show (Earth, satellite, orbit) | Line |
+    |---|---|---|---|
+    | Ball scale | max(1, distance x 0.05); on the blimp shot past 90 away, x 0.062. One rule for every camera. Ball radius 0.05 | max(1, distance x 0.075) | 6768 |
+    | Glow sprite (additive, color 0x3a9bff) | size max(0.3, distance x 0.04), opacity 0.8 | size max(5, distance x 0.11), opacity 1 | 6773 to 6775 |
+    | Trail | `trail()` in blue (0.2, 0.55, 1). Near the camera the small pool (900 sprites of 0.13), past 9 away the far pool (2,600 sprites of 0.55). One step every 0.16 far or 0.05 near, 40 steps a frame at most. Tail lives 0.45 to 0.8 s; a bright core on every second step lives 0.1 to 0.2 s. **The sprites shrink with distance** | the same trail | 6638 to 6657 |
+
+    Measured on a 440 wide phone in the rig (ball across, in screen pixels): chase camera 10 px at 0.5 s, 18 px at 1.5 s, 19 px at 3.0 s (camera 7 to 8 behind the ball); follow camera from the plate 2.5 to 2.9 px; blimp 3.7 px; the shows 4.4 px. So the owner is right that a big ball is wrong: **in the web build the ball is under 5 px from every far camera, and what you see is the glow and the line of fire behind it.** Only the chase camera shows a real ball (`phone_112`). On a real phone add about a quarter to these (the rig's lens is wide).
+
+    **The flaw (D30):** on the blimp shot the web paints the trail ORANGE, even in Overdrive (line 6772 forces (1, 0.55, 0.15) plus a fat orange trail of 2.2 sprites). Seen in the rig: `phone_110`, `phone_114`, an orange streak with only a faint blue glow at its head. That breaks his "blue fire from every camera". In Unity make the blimp trail blue in Overdrive; do not copy the web here.
+
+    The cameras and how one is picked (hitter hold, chase from 385 ft, aerial, blimp at 400 to 570 ft, follow) are in the notes. Not confirmed: the aerial shot (the rig asked for it but the ball never cleared the wall before the stills, so those frames are the follow camera and are filed as such); the trail's pool sizes and lives (from the code).
+
+263. **Answer to Q26: the NEXT STOP: EARTH show. The ball is a 4 px dot in a blue glow, and the blue trail is there but thin. Also: the web CAN show a flight tag on a show homer, so your fix is ahead of the web. Notes: `port/EARTH_SHOW_AND_BLUE_FIRE.md`. Stills `phone_99` to `phone_105`.**
+
+    | When | Camera | Ball on a 440 wide phone (measured) | Glow and trail as seen |
+    |---|---|---|---|
+    | 0.6 s, off the bat | the ordinary follow camera from the plate | 2.5 px across, 28 away | blue trail off the bat, small glow (`phone_99`) |
+    | 1.1 s | hard cut to the one high camera, (orbFrom.x x 0.45 + 16, 104, orbFrom.z x 0.45 + 34) plus 0.04 x (ball minus orbFrom), looking at the ball; measured (17.9, 104.5, 14.4). Call LEFT ORBIT! over NEXT STOP: EARTH, badge plate, boom, zap, `buzz([40,40,40,40,120])` | 2.5 px at 1.4 s (102 away), then 4.4 px and held there | pale blue glow about 65 px across with a thin blue-white line behind (`phone_104`) |
+    | 2.6 s, leaving the stadium | same camera, ball dead center of the screen | 4.4 px, 174 away | same |
+    | 3.9 s, nearing the Earth | same camera, measured (19.8, 117.6, -9.4) | 4.4 px, 681 away | over the bright Earth the glow washes out to a faint haze and the trail is a hair line (`phone_105`) |
+    | 4.2 s | ends: 30-spark puff, boom, ball hidden, normal GONE! landing. The ball stops short of the Earth; there is no impact | | |
+
+    Same path formula as the other shows (22% in the first 1.1 s, then 0.22 + 0.78 x ((t - 1.1) / 3.1)^1.5), ending at `ORB_TO` (94, 462, -858). Ball scale max(1, distance x 0.075), glow max(5, distance x 0.11) at opacity 1, color 0x3a9bff. No ribbon, no second cut, no space scene. So for the owner's two complaints: the web's ball is tiny (4 to 5 px, never a big ball), and the blue is carried by the glow. The trail gets thinner the farther out it goes because its sprites shrink with distance; the code's own guard (no trail on a frame where the ball moves more than 12) may stop it late in the flight. If the owner wants the fire to stay fat all the way to the Earth, that is better than the web, not a match (D30).
+
+    **Flight tags on a show:** line 5172 adds the flight's tag to the homer line with no check for a show, and the tag comes from the simulated arc, so the web can read OFF THE TOP OF THE WALL or BACKSPIN CARRY on a show homer. Read from the code; I did not catch one in the rig. Your "no wall tag on a show homer" is right and the web is behind (D30).
+
 262. **Answer to Q30: a tap during a homer does not play anything special. It ends the flight 0.05 s later, and the normal landing runs at once: no freeze, no held last frame.** Read from the code, not run in a rig.
 
     | Step | What the web build does | Line |
