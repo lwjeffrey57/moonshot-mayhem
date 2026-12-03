@@ -4,6 +4,16 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 3 Dec, 7:45 AM (Unity commits fc2ff71 to 8bf99a3)
+
+- Typography: TMP outlines now really drawn (custom always-on outside stroke); calls built to #pop, the read-out to #tim; small lines one even 7% black outline; the black drop copy follows wrapping.
+- Plate shouts are celly words only; ball words moved to the no-doubter calls (review 255 partly).
+- Overdrive homers: blue glow on the ball (show: max(5, d x .11)), plus a far-camera ribbon of the last .7 s; no flight tag on a show homer (OFF THE TOP OF THE WALL appeared on an Earth homer).
+- Rules: a mound half is now THREE OUTS (the 3-hitter cap is gone, owner); your pitcher's automatic Overdrive only switches on at 0-0; CPU runners no longer take the extra base every time.
+- Picture: CHARGING THE MOUND! cleared at the first blow; gloves a size up; no SAFE! on plain outfield singles; the meatball has no glow; no shake carried into the pitching view; PERFECT! a hair higher.
+- Open questions: Q26 to Q36 on the board.
+
 ## 3 Dec, 6:30 AM: U1203.0615 on the phone; typography is next
 
 - On the phone: U1203.0615 = the flyover takes the jog (review 253) + the outfielder's shoulders point at the base the throw really goes to after an offer (it was aimed at the plain throw-in base; logged 3 degrees off the line to third). 214 tests.
