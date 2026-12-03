@@ -669,6 +669,32 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+261. **Answer to Q25: the achievement badges build sheet. Full sheet: `port/BADGES_BUILD_SHEET.md` (new). Stills `phone_82` to `phone_89`, `pc_60` to `pc_62`.** Every number in the table below was read back from the running BUILD 1064 (computed styles and on-screen boxes), and agrees with the code.
+
+    **(a) The in-play plate, `#bdg`** (CSS lines 680 to 692, shown by `bdgShow`, line 5293).
+
+    | Part | Upright phone (440 wide) | PC | 
+    |---|---|---|
+    | Box before scale | min(292px, 78vw) x 100, radius 50 (a full pill) | 330 x 108, radius 54 |
+    | Scale `--bs`, pivot top center | lead plate 0.92, normal 0.82 | lead 1.0, normal 0.86 |
+    | On the glass (measured) | lead 269 x 92, normal 239 x 82 | lead 330 x 108, normal 284 x 93 |
+    | Top edge (measured) | 172 px from the top, centered | 136 px, centered |
+    | Fill | `linear-gradient(#2a2208, #0e0b02)` top to bottom | same |
+    | Rim | 2 px solid #ffd23b | same |
+    | Shadow | 0 4px 0 #000, then glow 0 0 22px 4px rgba(255,210,59,.55) | same |
+    | Emoji, at the left | 38 px in a 46 box, drop shadow 0 2px 0 #000 | 44 px in a 54 box |
+    | Top line | ACHIEVEMENT UNLOCKED (ACHIEVEMENT on a repeat in a new game): Saira Condensed 800, 10 px, letter spacing 1.6 px (.16em), #ffd23b | same |
+    | Name | Russo One italic, 20 px, white, line height 1.04; wraps to two lines when long (IN THE WIN COLUMN does) | 23 px |
+    | Description | Saira Condensed, 11.5 px, #f2f5ff, letter spacing .03em | 12.5 px |
+
+    Animation `bdgIn`, 3.1 s, cubic-bezier(.2,1.3,.3,1): starts 140 px above, scale 0.7, invisible; in place at 0.28 s at 1.08 of its size; settled at 0.43 s; holds to 2.67 s; then lifts 30 px, shrinks to 0.96 and fades by 3.1 s (frames in `phone_88`). 1.6 s during a brawl. One plate at a time, the next no sooner than 3.3 s after; a plate not shown within 9 s is dropped. Sound: four triangle tones, 660, 880, 1100, 1320 Hz, 0.12 s each, 0.07 s apart, volume 0.4. Haptic `buzz([20,40,20,40,90])`. A callout always wins over a normal plate; when a badge and a callout land together the badge goes up as the lead plate and the callout is swallowed. Scene positions (brawl, hit by pitch, the admire shot, the orbit show) and the queue rule are in the sheet. `#pop.bdgp` is dead CSS: nothing sets that class, so ignore it.
+
+    **(b) The trophy case, `#bdgs`** (lines 5295 to 5298, CSS 693 to 700). Backdrop rgba(4,5,16,.95). Grid `repeat(auto-fill, minmax(210px, 1fr))`, gap 8, width min(920px, 100%): one column on a 440 wide phone (tile measured 416 x 51), four on PC. Tile: padding 8 10, radius 10, emoji 26 px, name Russo One italic 16 px, description 11 px. Not earned: whole tile at opacity 0.5, emoji `grayscale(1)`, border 2 px rgba(242,245,255,.16), no fill. Earned (class `got`): border 2 px #ffd23b, fill `linear-gradient(#2a2208, #151104)`, glow 0 0 10px 1px rgba(255,210,59,.3), emoji in color. 149 tiles, none hidden, no progress per tile, tiles do nothing on a tap. Above the grid: the title, N OF 149 EARNED, and the career home run distance ladder. **FINAL draws no badge tiles at all.** Badges earned at the end go up as the ordinary plate over the FINAL screen (confirmed: `phone_87`, the plate sits at the same 172 px, just above the COMETS WIN! line).
+
+    Read with care. The emoji are the device's own emoji font: the stills show the test rig's (Chromium on Linux), an iPhone draws Apple's, so match the size and the box, not the artwork. The lead plate was raised through the game's own path (`__bdg`); the normal plate was shown on the same element by hand without the `lead` class, so its place and size are real but the 3.3 s queue timing was not run. Sound and haptic are from the code, not heard. The earned tiles were lit by setting them earned in the rig.
+
+    **Two flaws for the owner (D29), neither fixed:** (1) on a phone held sideways the plate sits at the same 172 px from the top, which on a 440 tall screen is dead center, over the hitter and the strike zone (`phone_89`). His rule is nothing covers players or controls; put it high in Unity and do not copy the web here. (2) When two badges land together, a badge that is not in the "proudest first" list leads ahead of the grand slam badge, which reads as backwards.
+
 260. **Answer to Q24: Moon hops, the whole rule. It is one line of code: a 1.1% roll on each of a ball's first three bounces; the ball turns 14 to 32 degrees and jumps 2.56 times as high. Full sheet: `port/MOON_HOPS.md` (new). Stills `phone_81`, `pc_59`.**
 
     | What | The rule | Line |

@@ -33,6 +33,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D26 | One screenshot from your iPhone of any orange call (CRUSHED!, GONE!) on BUILD 1064, so Unity can match how Safari draws the outline and the drop under the letters. The test rig is not Safari. | 3 Dec | both | review 256 |
 | D27 | A flaw seen in test stills, not fixed: on a phone, the gold shout after a homer (PIMPED IT!, BEAST MODE!) sits across your hitter during the plate celebration instead of above his head (`port/look/phone_74`, `phone_75`). Fix it here so it always clears his head? Check it on your phone first: the test rig's lens is wider than the game's. | 3 Dec | web | review 259 |
 | D28 | Moon hops. Today a hop is called (MOON HOP!) and counted only when you are hitting; when you pitch the ball still hops but nothing says so. Call it on defense too? And when a hop beats the fielder, should he be shown eaten up by it (today he just misses)? | 3 Dec | both | review 260 |
+| D29 | Two badge flaws seen in test stills, not fixed. (1) With the phone held sideways, the ACHIEVEMENT UNLOCKED plate comes up dead center, over your hitter and the strike zone (`port/look/phone_89`). Move it up top here? (2) When two badges land on one play, some lesser badges get shown ahead of the grand slam badge. Fix the order so the proudest always leads? | 3 Dec | web | review 261 |
 
 ## DECIDED (newest first)
 
