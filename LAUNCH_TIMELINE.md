@@ -43,6 +43,23 @@ From now to the 29 Dec freeze, every new ask gets one question first: **does the
 
 The owner's call for clips and captions: trendy, talks like the people watching, lets the clip do the bragging. His example: "what kinda baseball game is this bro 💀". Captions read like a stunned viewer, not an ad. One short line, lowercase is fine, one emoji at most, no feature lists, no hashtag walls. Every clip is one wild moment (saucer takes the ball, satellite blown up, brawl, 500 ft off the batter's eye) with the game's name only at the end card. Clips and captions are due with the store page on Tue 29 Dec. The store page itself stays plain and clear; this voice is for social only.
 
+## Marketing plan (owner asked for it on the timeline, 3 Dec)
+
+Market before launch, small at first, building to launch day. The build comes first: no clip is worth a day off the build dates above. Marketing is the owner's lane (about 20 to 30 minutes a day), with the web chat drafting captions and the store page.
+
+| By | What | Who | Status |
+|---|---|---|---|
+| Sun 6 Dec | Claim the handles for the game's name (TikTok, Instagram, X, YouTube). Save 10 to 15 clips and captions he likes from other games. | Owner | OPEN |
+| Fri 11 Dec | First teaser posted: one wild moment, "coming soon", no date. | Owner posts, web chat drafts captions | OPEN |
+| 11 to 29 Dec | 2 to 3 short clips a week, one wild moment each, in the social voice above. Note which moments get the reaction. | Owner | OPEN |
+| Tue 29 Dec | Store page drafted; a bank of 10 launch clips cut from the Unity build. | Web chat drafts, Unity build supplies, owner approves | OPEN |
+| Fri 1 Jan | Test build out: ask every tester to post his own reaction. | Owner | OPEN |
+| Fri 8 Jan | Sent to Apple. Pre-order page up if Apple allows. From here every clip ends with the date and the link; daily posts. | Owner | OPEN |
+| Fri 15 Jan | Launch day: best clip pinned with the download link; testers asked to post and rate. | Owner | OPEN |
+| 15 to 29 Jan | Daily posts, reply to every comment, share players' clips. | Owner | OPEN |
+
+Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come from the Unity build once it looks right; the web prototype's show moments are fine as early teasers if the owner is happy with the look.
+
 ## Log
 
 - 3 Dec: target set. Nothing on the list done yet.
@@ -50,3 +67,4 @@ The owner's call for clips and captions: trendy, talks like the people watching,
 - 3 Dec, evening: answered Unity's Q44 to Q49 (aerial homer shots, GASSED, strikeout hand-off, Overdrive calls, left-handers, the courtesy jog; review 282 to 287). New owner asks D43 to D48. No date moved. Still waiting on the owner: Jan 1 or Jan 15, then D37 and D38 by Sat 5 Dec.
 - 3 Dec, night: **the owner moved the date to Friday 15 January** ("let's go with jan 15"). Table reworked: freeze Tue 29 Dec, test build to friends Fri 1 Jan, to Apple Fri 8 Jan, live Fri 15 Jan. The first four rows (5, 7 and 11 Dec) did not move: the extra time is spent at the back, not the front.
 - 3 Dec: owner set the social voice (stunned-viewer captions, "what kinda baseball game is this bro"). Written above; nothing to build until the clips on 29 Dec.
+- 3 Dec: marketing plan added at the owner's request. Build first, marketing alongside in his own time.
