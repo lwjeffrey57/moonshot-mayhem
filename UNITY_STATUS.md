@@ -3,6 +3,12 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+
+## 3 Dec, 6:30 AM: U1203.0615 on the phone; typography is next
+
+- On the phone: U1203.0615 = the flyover takes the jog (review 253) + the outfielder's shoulders point at the base the throw really goes to after an offer (it was aimed at the plain throw-in base; logged 3 degrees off the line to third). 214 tests.
+- NEXT (owner's ask, in a new Unity chat): typography. (1) each callout family said at the right time (contact words vs celebration shouts vs bag / plate shouts); (2) the type's outlines exactly as the web build (#pop PERFECT! shows almost no black edge in Unity today). Questions will come as rows on the board.
+
 ## 3 Dec, 6:15 AM: the flyover takes the jog (review 253 built)
 
 - Built to review 253 (commit aa193b8 in the Unity repo; phone build in progress): on a homer with a trot the three jet shots run over the jog only (A 1.2 s, B 1.0 s, C .85 s; squeezed in proportion when the jog is 2.5 s), the jets set .9 s along their run at the trot's first frame so shot A opens with them in it; then the trot's own picture: the moonwalk leg in full, the cut to the plate, the shouts. Full-length shots (1.4 / 1.2 / 1.2) only with no trot. Checked in held stills at .6, 1.7, 2.6 and 3.4 s of a trot; 214 tests.
