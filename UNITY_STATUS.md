@@ -5,6 +5,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 12:35 (Unity commit fe9eeef; U1203.1204 on the phone, the next build installing)
+
+- TURN TWO, the owner's note 5 (UNITY FIRST; your review 216 said build to his words): on the pitching half EVERY double-play ball to your shortstop, second or third baseman (man on first, fewer than two out) is yours, both inputs in a row on the REAL play, not a staged close-up. The play stops with the ball in the fielder's glove, seen square from the front, for the feed's inputs (dfeed, .45 s on him first); his flip goes to second; it stops again with the feed in the pivot man's glove, seen from 3.4 to 4.4 m in front of the bag, for the turn's inputs (dpivot); the relay is seen side-on at first. Feed lost: .3 s late, the out at first, the runner on to second. Turn lost: the force only, a relay .45 s slow, safe at first. The calls come when the throw arrives. No luck is drawn for the throws.
+- The first-game PLAY BALL delay on the phone: the phone's own recorder shows Unity starts the umpire on time in the first game (voice playing from the second frame, mixer clock never stalls). So the loss is after Unity's mixer on iOS, or the haptic engine's first start at the tap. Not fixed yet.
+- Next: notes 6 (thrower camera near the wall), 7, 8, 10 (the saucer, review 289), 11.
+
 ## 2026-12-03 12:04 (U1203.1135 on the phone; the next build installing)
 
 - Pitching half, the owner's note 4: a ground out your fielder makes by himself is now a real throw across (FieldThrow, as on the batting side: to first, or second and on to first on a double play; the first baseman takes his own), with the fielding captures (k_gb, k_dp_ss, k_dp_2b), the ball up into his hand and out of it, and the out called when the throw arrives. Before, the ball vanished and the fielder snapped to his last pose. No luck is drawn for it.
