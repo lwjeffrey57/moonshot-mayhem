@@ -669,6 +669,27 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+272. **Answer to Q34: the LIGHTS OUT show build sheet. Full sheet: `port/LIGHTS_OUT_SHOW.md` (new). Stills from the running BUILD 1065: `phone_124` to `phone_131`, and `pc_71` to `pc_73` where they came out.** Seconds after contact with no bat-flip hold. The measured column is from the rig; the rest is from the code.
+
+    | When | What | Measured in the rig (phone) | Line |
+    |---|---|---|---|
+    | Pick | the same gate as the other Overdrive shows; `lamp` is weight 2 of 10. The tower is the nearest of the four to the ball's direction (-58, -24, 24, 58 degrees); the target is the center of its lamp bank, 87 m up | the right-center tower, target (71.3, 87, -160.2) | 5000, 5006 |
+    | 0 to 1.1 | The ordinary follow camera. The ball is on a curve straight into the lamp bank; 22% of it in this part | ball 2.5 px across | 5002 |
+    | 1.1 | Hard cut to ONE fixed side camera, off toward the foul line: (T.x x 0.46 + perp x 48, 26, T.z x 0.46 + perp x 48). It looks 60% of the way from the ball to the bank, and locks on the bank at the smash. No move, no zoom. `SND.boom()`, `SND.zap()`, `buzz([40,40,40,40,120])`. No call at the cut. HUD classes `cel` and `pcut` | camera (76.8, 26.2, -54.2), held to the end | 6878 |
+    | 1.1 to 3.0 | Progress 0.22 + 0.78 x ((t - 1.1) / 1.9)^1.15. Ball scale max(1, distance x 0.075), glow max(5, distance x 0.11) at opacity 1, color 0x3a9bff, blue trail | ball 3.6 to 4.3 px across in its blue glow (`phone_131`) | 6743, 6768 |
+    | 3.0 | THE SMASH (`lampSmash`): every lamp on that tower goes dark in one frame (the lamp material is tinted 0x16161e) and its two glow sprites go to 0. Three spark bursts: 140 gold (speed 40, life 2 s), 70 blue-white (22, 1.5 s), 40 white (60, 0.5 s). Five arc lines and a blue glow for 3.4 s. `flash(.8)`, shake 0.5, rumble. Ball and glow hidden. Six zaps over 2.2 s, a boom, two noise hits, `crowdPump(1)`, `buzz([60,40,60,40,200])`. There is no glass, no debris and no lamp-by-lamp failure | ball hidden at 3.05 s, bank dark, the flash caught in `phone_127` | 3562 to 3564, 6776 |
+    | 3.0 | The LIGHTS OUT badge plate goes up as the lead plate, and it is the call: the words LIGHTS OUT! over BROKE THE TOWER are replaced by the plate on the same frame | plate up at 3.05 s (`phone_128`) | 6776 |
+    | 3.0 to 5.6 | THE POWER SURGE (`zapTick`): for 2.6 s the light level is rolled every 0.05 s: half the time a brown-out to between 0.12 and 0.5, one time in eight a flare to 1.25, else normal. It drives the field lights, a black veil over the picture, and the glows of the three live towers. The scoreboard picture flickers for 1.8 s. The batter's eye does not flicker. The dead tower spits 4 sparks every 0.08 to 0.22 s while the lights are out | the whole picture browned out in `phone_127`; sparks at the dead bank in `phone_129` | 3069 |
+    | 3.7 on | THE DARK (`lampTick`): a veil (0x02030c) over the whole 3D picture fades to 42% by about 4.15 s and stays through the celebration and the trot | park dimmed at 4.3 s and at 6.5 s (`phone_129`, `phone_130`) | 3566 |
+    | 4.7 | The show ends: boom, a 30-spark puff, the normal GONE! landing | state `celebrate` at 6.5 s | 6742 |
+    | Next hitter | `lampFix()` puts the lights back; the veil fades out in 0.67 s | lights back by the walk-up at 8.0 s | 4257 |
+
+    No sky change, no crowd change beyond the pump, no message of its own on the boards. The smash turns the lasers off and no laser show can start while the lights are out. A tap after 0.45 s ends it at once; a tap before the smash means no smash and no dark.
+
+    **Two things seen in the stills, for the owner (D34), do not copy:** on an upright phone the ball is off the left edge of the screen for about the first second after the cut (it comes into the picture at about 2.2 s, `phone_124`, `phone_125`), so on a phone you watch a tower and then the ball arrives; and an old PERFECT! call rides along over the ball in this shot. In Unity keep the ball in frame from the cut.
+
+    Read with care: the rig's lens is wider than the game's, so a real phone shows a little less on each side (which makes the ball enter later, not sooner). The flicker is random and the stills are single frames of it. Sounds and haptics are from the code, not heard.
+
 271. **Answer to Q36: the Kraken fielders already wear their own bodies in the web build. It is not one model in different colors. Notes: `port/CROWD_AND_KRAKEN_BODIES.md` (new).** Read from the code; the roster line was checked, nothing was measured in a running game.
 
     `KRAKENS` (line 3251) is name, initial, number, body, range, jump. The body is a 1-based index into `MODELS.ely.pit` (line 5640).
