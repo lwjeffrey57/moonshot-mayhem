@@ -2,6 +2,10 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 2 Dec, 9 PM (U1202.2041 on the phone, U1202.21xx installing)
+
+Built to reviews 229, 232, 236, 237 and the owner's live notes: the ball seen going into the first baseman's glove on the force at first (last .25 s of the throw on the real fielder's line, the stretch timed to the ball, mitt pop); the charge's run at rate 1.0; the Showdown banner with panels, VS and band; tower lamps follow the brownout; the batting side's outfield thrower shot before the cut; rocket throws; the FOUL call at the landing; the glove at 25 cm; a quiet title screen; a sound per Juice pitch. New rows in UNITY_FIRST.md. Questions Q7 to Q14 on the board (flyover, lasers, halo board words, K calls, four-run difficulty, the needle bar, menus, the TAP UI).
+
 ## 2 Dec, 7 PM (U1202.1902 on the phone)
 
 RULES CHANGES ASKED FOR BY THE OWNER (please match or rule): (1) a late swing can never pull the ball: after the spray is worked out, a swing later than the on-time band is held to no more than 3 degrees to the pull side of dead center, sliding to at least 6 degrees the other way by .8 past the band; early swings the mirror image; pop-ups and tips exempt (his words: "a hair late as a rhb and still pulled the ball into left center. That's not possible"). (2) GO FOR TWO? is offered 3 times in 10 on a plain single with nobody else to send. (3) 8 in 10 throws leave a fire streak (was 4). (4) No LOST THE BRAWL! at the last blow, only on the walk to first. (5) No event title on the batting side (FIRST TO THIRD family). (6) No leaping-catch legs at all.
