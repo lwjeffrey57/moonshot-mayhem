@@ -18,6 +18,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D10 | The third out / CHANGE SIDES: keep it, or the broadcast-style transition? | 1 Dec | both | review 199 |
 | D11 | For each row in `UNITY_FIRST.md` (things built in Unity first): should the web build be brought up to match, or stay as it is? | 3 Dec | web | `UNITY_FIRST.md` |
 | D12 | New camera cuts so the jet flyover and the laser show are actually seen (three short shots each, after the ball's flight; not in the web build today). Unity builds a first version; add them to the web build too? | 3 Dec | both | review 240, 241 |
+| D13 | The big-inning ramp: today it starts at the 4th run of ONE inning, gets harder with each run after (up to six steps), resets when the inning ends, and nothing on screen says so. Keep that, or change it (a step every four runs across the whole game? a sign that it is on?) | 3 Dec | both | review 244 |
+| D14 | Your pitcher's strikeout word: today it goes up at strike three, about half a second before the cut to his celebration. Keep, or land the word on a beat of his routine? | 3 Dec | both | review 243 |
 
 ## DECIDED (newest first)
 
