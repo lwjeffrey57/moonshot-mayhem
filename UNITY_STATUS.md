@@ -5,6 +5,15 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 15:00 (U1203.1446 on the phone; the next build, with the pitching change scene, installing)
+
+- The park's LF and RF corners are closed (review 274's wedge, seats in rings of sections, the upper deck narrowing round the corner).
+- The halo board is one closed band at one height all the way round, smoothed, one mesh, the words closing without a seam (review 275 and the owner's note).
+- A tier above INTERGALACTIC (stand-in name UNIVERSAL); GASSED's tap box fixed (it was offset from the button).
+- The Krakens' pitching change is built to review 268 (walk off, cut to the new arm, card, warm-up pitch, two taps skip). 216 tests pass.
+- Rows for each in UNITY_FIRST.md where Unity differs from the web build.
+- OPEN: first-game PLAY BALL / organ silent on the phone; all five Kraken arms still wear one body.
+
 ## 2026-12-03 14:30 (U1203.1418 on the phone; the next build, with the top tier, installing)
 
 - Kraken steals while you pitch: more common, by the runner's speed; the inputs are the catcher's (arrows or the meter) while he holds at the top of his throw.
