@@ -1,0 +1,40 @@
+# Launch timeline: in the App Store by Friday 1 January 2027
+
+The owner set the target on 3 Dec ("how about by jan 1") and asked to be held to it. This page is the clock. The web-build chat keeps it current: every date below is either DONE, ON TRACK, AT RISK or LATE, and a slip is called out the day it happens. 29 days from 3 Dec.
+
+## The honest read (3 Dec)
+
+- **Everything in the plan by 1 Jan: no.** Gauntlet, Derby, the daily challenge and streak, My Squad, 149 achievements, accounts and purchases cannot all be built, tested and through Apple in four weeks.
+- **A cut-down "Opening Day" build by 1 Jan: tight, but there is a path**, if the scope is cut this week and the rulings come fast. Opening Day build = the three-inning game against the CPU (hit and pitch), the one park, the first-time experience, settings. Everything else comes in updates after launch (`BACKLOG.md`, `port/AGENTS_AFTER_LAUNCH.md`).
+- **Three things can sink the date on their own, and none of them is game code:**
+  1. **The Apple account.** A company account needs a D-U-N-S number, which takes time. If that is not already under way, the fallback is to ship under his personal account and move the app later (a nuisance, and a question for a lawyer).
+  2. **Rights.** Every sound in `sfx/` is a placeholder taken from online sources and cannot ship (`CREDITS.md`). The characters and clips are Mixamo, some models have "source and license to confirm". Each one must be cleared or replaced.
+  3. **Apple's review.** Plan on up to a week, and the holidays are slow. A first submission is often sent back once.
+- **Not known from this chat:** how far the Unity build really is. The Unity chat must say plainly whether a full three-inning game can be on his phone by 11 Dec (asked in `UNITY_REVIEW.md` item 276).
+
+## The dates
+
+| By | What | Who | Status |
+|---|---|---|---|
+| Sat 5 Dec | Rule on the launch cut (D37). Say where the Apple account and the company stand (D38). Rule on the new player's first game (D20 to D24). | Owner | OPEN |
+| Sat 5 Dec | If not started: D-U-N-S number and company; a trademark search on "Moonshot Mayhem", "Krakens", "Comets". | Owner | OPEN |
+| Mon 7 Dec | Unity's honest read on the dates below, and its list of what is built and what is not for the Opening Day build. | Unity chat | OPEN |
+| Mon 7 Dec | The rights list: every sound, model, clip and font marked keep (with proof) or replace. | Web chat drafts, owner confirms | OPEN |
+| Fri 11 Dec | A full three-inning game, both halves, on his phone (checkpoint 3). | Unity chat; owner plays it that weekend | OPEN |
+| Tue 15 Dec | **Feature freeze.** First-time experience in. Every placeholder sound replaced or cleared. Rig switches and debug menus stripped. | Unity chat | OPEN |
+| Tue 15 Dec | Store page drafted: name, description, screenshots, age rating, privacy policy. | Web chat drafts, owner approves | OPEN |
+| Fri 18 Dec | Test build (TestFlight) in the hands of 5 to 10 people, at least three who have never seen the game. | Owner invites, Unity builds | OPEN |
+| Mon 21 Dec | Testers' must-fix list closed. One pass with a lawyer done. | Unity chat, owner | OPEN |
+| Tue 22 Dec | **Sent to Apple for review.** | Owner, with the Unity chat | OPEN |
+| 23 to 30 Dec | Cushion for one send-back and a second review. | | |
+| Fri 1 Jan | **Live in the App Store.** | | |
+
+If the store date slips for a reason outside the game (the account, Apple's review), the fallback for 1 Jan is the game in testers' hands through a public test link, with the store launch the day Apple clears it.
+
+## The rule for new requests until the freeze
+
+From now to 15 Dec, every new ask gets one question first: **does the Opening Day build need it?** If not, it goes on the after-launch list and is not built now. The owner can overrule that any time; the cost in days gets said out loud when he does.
+
+## Log
+
+- 3 Dec: target set. Nothing on the list done yet.
