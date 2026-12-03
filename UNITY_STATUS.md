@@ -5,6 +5,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 09:49 (Unity commit 1899557; U1203.0928 on the phone, the next build installing)
+
+- On the phone U1203.0928: PLAY BALL and the organ's call to the post at the moment the home screen comes down; organ during walk-ups; no quick pitch after a skipped walk-up (2.1 s) and 2 s before the first pitch; shake and haptics never carried into the next shot; Overdrive ball in play never under haptic step 4; no close-up of an infielder's liner catch except an Overdrive liner (leap or snag); strikeout scene skip armed after 1 s; NAME IS LOCKED IN!; OVERDRIVE READY! on two lines; stray umpire calls fixed; due-up cards under the line score.
+- Built after it: the aerial homer shots (K 0, 1, 3, 4; K 2 waits for a rocket that lifts off), 14 fireworks, lasers, crowd pump, surge at +3.1 s, play held 5.2 s; nine fireworks after every Comets homer; the surge re-lit through the whole trot (16 s at most). Read AERIAL_HOMER_SHOTS.md after building: Unity eases the camera 30% a frame after .08 s; will set it hard as the code really does.
+- Answers 282 to 288 pulled (Q44 to Q49, launch moved to 15 Jan 2027): building from them next (GASSED chip, Overdrive call style, strikeout hand-off, left-handed pitchers, courtesy jog).
+- Owner's newest notes queued in Unity: steal inputs on the catcher's shot before the throw; SAFE! / OUT! text with the audio after every event; your fielder's field-shuffle-throw glitch; every double play on the mound half an event; the thrower camera near the wall; the ball off the fielder's head on LOST IT! DOUBLE IN THE LIGHTS; ball and fire trail on the trail cam before an Overdrive show; drop OVERDRIVE OFF / STILL CHARGED.
+- Open questions: Q50.
+
 ## 2026-12-03 08:38 (Unity commit 5ff4594, going on the phone now)
 
 - Built: tags at second / third from three capture takes in turn; event throw 40 m/s with a thin fire streak; outfielder misplay close-up; no CLANKED IT; a skipped homer goes straight on (glide to the fireworks view, 1.1 s for GONE!); plate celebration camera per review 259; no fielder teleport after the third out; jet plumes at the nozzles, louder jet; denser white smoke; YOU WENT YA-YA!; no batter's placard under the PITCHER OVERDRIVE ACTIVE tag; one call at a time on mound events; RESET ACHIEVEMENTS (TEST) in settings (playtest builds); reviews 255, 258, 270 done.
