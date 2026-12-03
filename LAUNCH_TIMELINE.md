@@ -38,3 +38,4 @@ From now to 15 Dec, every new ask gets one question first: **does the Opening Da
 ## Log
 
 - 3 Dec: target set. Nothing on the list done yet.
+- 3 Dec, later: the owner asked whether mid-January is better. This chat recommended Friday 15 January with 1 January as the test-build date, adding the Daily Challenge with the streak and Home Run Derby to the launch cut, freeze about 29 December. Waiting on his word; the dates above stand until he says.

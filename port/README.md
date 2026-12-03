@@ -56,6 +56,7 @@ Use: before porting a system, read its file end to end and treat every bold line
 - `HIT_BY_PITCH_CAMERAS.md`: the hit-by-pitch shot by shot (cameras, clips, text, the brawl branch), checked in a rig (3 Dec, review 277).
 - `JETS_AND_THE_SHOW_TOGETHER.md`: the flyover as built, three from-below shots tried in a rig, and a plan for jets, lights, lasers and overhead shots on one homer (3 Dec, review 278).
 - `FOUL_POLE_HOMERS.md`: the pole and screen bounces, the call, sound and trophy, where the web is thin, and a suggested finished version (3 Dec, review 279).
+- `BEAT_IT_OUT_AT_FIRST.md`: the race to first as the web plays it, where it falls short, and the build sheet for the finished play (3 Dec, review 281).
 - `BADGES_BUILD_SHEET.md`: the achievement plate, its animation, queue and sound, and the trophy case tiles, checked in a rig (3 Dec, review 261).
 - `MOON_HOPS.md`: the Moon hop rule, odds, the MOON HOP! call and how to force one (3 Dec, review 260).
 - `ORBIT_HOMER_SHOW.md`, `SPIN_KICK.md`, `PLATE_CELEBRATION_CAMERAS.md`: cameras, ball path, trail and root rules for the orbit homer, the spin kick and every plate celebration, read from the code and spot-checked in a rig (3 Dec, review 257 to 259).
