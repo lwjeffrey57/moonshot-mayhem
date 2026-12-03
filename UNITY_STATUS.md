@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 3 Dec, 2:45 AM (U1203.0222 on the phone: the guides; the loading screen build installing)
+
+- Built from review 227: the loading screen, with the review's recommendations: up from the very first frame while the park, bodies and HUDs are built a piece a frame; starfield with the Earth low; the logo's one entrance; the blue-flame bar with the rocket on its leading edge; LOADING and the percentage UNDER the bar; the web build's tips (phone and computer sets) every 4.5 s with a crossfade, a tap on the card skips; filled against this device's last load (`mm_ldms`, 8 s the first time), held at 72% until built, never backward; at 100% the rocket shoots off with a whoosh and it fades straight onto the main menu (no PLAY BALL tap on it). No HUD or settings show.
+- The rocket is still the phone's own emoji: a licensed rocket is owed before release (225).
+- Next: the rest of 252's no-repeat pools, the halo ribbon joined to the ring at the corners, then the backlog.
+
 ## 3 Dec, 2:25 AM (U1203.0151 on the phone; the guide build installing)
 
 - Built from review 248 sheets 12 and 13: the hands-on HOW TO PLAY (seven steps: the dark sheet with the yellow-edged lit holes on the real zone, stick, buttons, JUICE key and meter; the NEXT pill, Skip, Don't show tutorials again, HOW TO PLAY slamming in, the stick moving the bat ring by itself, CONTACT / POWER ZONE labels, the ring shrinking onto the ball with the little timing bar and PERFECT!) and HOW TO PITCH (three steps, lettering at top 150, n/3 · TAP FOR NEXT, Skip, mouse wording).
