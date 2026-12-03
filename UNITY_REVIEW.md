@@ -669,6 +669,41 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+271. **Answer to Q36: the Kraken fielders already wear their own bodies in the web build. It is not one model in different colors. Notes: `port/CROWD_AND_KRAKEN_BODIES.md` (new).** Read from the code; the roster line was checked, nothing was measured in a running game.
+
+    `KRAKENS` (line 3251) is name, initial, number, body, range, jump. The body is a 1-based index into `MODELS.ely.pit` (line 5640).
+
+    | Position | Kraken | Number | Body |
+    |---|---|---|---|
+    | 1B | ARKON | 47 | 9, exo |
+    | 2B | TODD | 7 | 3, racer |
+    | SS | LIV | 13 | 2, olivia |
+    | 3B | ZLORP | 50 | 4, zlorp |
+    | LF | EDDIE | 25 | 8, parker |
+    | CF | XANDU | 4 | 7, jones |
+    | RF | M'NAR | 30 | 6, maynar |
+    | Catcher | | | the house body (parker) |
+    | Pitchers (`BULLPEN`, line 4269, fourth field) | MAC 0 (house parker), CARLOS 10 romero, LEE 11 astra, BRAXX 12 brady, MALGOR 13 demon | | |
+
+    So the catcher, MAC and EDDIE all look like parker. No tint and no uniform on the loaded bodies: each keeps its own textures at plain white, with no team colors, names or numbers on them. The teal and white drawn figure (`mkFielder`, line 3244) is only the driver underneath and the last fallback. Sizes: `FSCALE = {inf: 1.22, of: 1.55, p: 1.1}` (line 3247), so outfielders are drawn half again as big to read at range; each body keeps its own build.
+
+    Loading: lazy but front-loaded. Everyone starts in the one house body and is re-dressed one at a time. `MX.titlePrep` (line 6394) fetches the bodies while the title is up, and a swap queue (line 6366) does the re-dressing only at quiet moments (60 ms apart on the title, 700 ms apart in a game). In memory while you hit: 7 different bodies (8 with a reliever) sharing one clip library fitted per skeleton, up to 22 clips a fielder. A phone gets every body, with 512 px textures and no normal maps (line 6357); no tier drops a body. For your 192 MB: the web's answer is small textures and one shared set of clips, not fewer bodies. Not confirmed: file sizes, polygon counts, and whether parker is held in memory once or twice.
+
+270. **Answer to Q35: the web build has NO crowd roar made for the change of sides. Nothing in the code keys off the third out or the between-halves screen. Same notes: `port/CROWD_AND_KRAKEN_BODIES.md`.** Read from the code, not listened to.
+
+    The bed is `crowdBase = .4` (line 3437) and drifts between 0.9 and 1.2 of that between pitches.
+
+    | Moment | What plays | Line |
+    |---|---|---|
+    | Your third out (you were hitting) | exactly what any out plays: a swinging strikeout `crowdDrop()`, a called one `boo(.5)`, an out in play `roarOff(1.5)` and the ordinary out reaction. Nothing extra for it being the third | 5121, 5148 to 5150 |
+    | The "pitch?" screen | silent, only the bed | 1731 |
+    | You say yes and go to the mound | `roarOff(1)`, then `cheer(.2, 2)`: a small cheer and the bed up to 0.8 for 2 s. The first trip to the mound in a game (or a new arm) adds `cheer(.4, 2)` with YOU'RE ON THE MOUND! Then the Kraken's walk-up: `crowdHush(.7)` and `boo(.3)` | 1743, 1842, 1766 |
+    | Your last out on the mound | what that out earns on any out: a strikeout `cheer(.6, 3)` plus `roar(.7, .3)`; a dive, a robbery or a double play `roar(.8, .3)`; a routine out only `cheer(.5, 2.5)` | 1995, 2038 |
+    | Into the next inning | no new sound. If a strikeout or a great play ended it, that roar is still up and fades out under the INNING call (`roarOff()` at its default, about 6 s to gone) | 2057 |
+    | The INNING call | `boo(.4)` only if the Krakens scored two or more; nothing for holding them. The leadoff walk-up swells the bed a touch (`cheer(.16, 2)`) and the organ plays one riff at volume 0.5 | 5111 to 5113, 3601 |
+
+    So the only roar a player can hear at the change is the one he earned with a strikeout or a big play for the last out, dying away. If Unity plays a roar at the transition itself, that is not from the web: take it out and the owner's complaint goes with it. One thing to ask him (D33): whether even that earned roar should be cut short at the INNING call.
+
 269. **Answer to Q33: the laser show has NO camera of its own in the web build. There is no shot list. The lasers are drawn over whatever the homer's own cameras are showing. Full notes: `port/LASER_SHOW.md` (new). Stills `phone_121` to `phone_123`, `pc_69`, `pc_70`.**
 
     `laserStart()` (line 3578) and `laserTick()` (3579 to 3585) only draw the beams and a dark veil. They never touch the camera, the lens, the state or the clock. So "the shots of the park" in the web are simply the homer's ordinary shots with the lasers on top. The three held park shots in review 241's last bullet were an idea for Unity, not what the web does; that is very likely the mismatch the owner sees. To match the web: drop the laser-only shots and run the lasers under the normal homer cameras.
