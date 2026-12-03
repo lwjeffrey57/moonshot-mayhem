@@ -87,6 +87,8 @@ Title screen, Play Ball, Gauntlet, Derby, Daily Challenge, the streak and the da
 ### J. Launch groundwork (`port/SECURITY_AND_LAUNCH.md`, `port/DEVICES_AND_PERFORMANCE.md`)
 Strip rig switches and debug menus from release builds, the written list of network calls and stored data, the asset and license list, performance on older phones. Accounts, server, purchases and notifications are designed there but **not built without the owner's go-ahead**.
 
+**The new player's first experience (owner, 3 Dec: "important for this to be extremely good"): `port/FIRST_TIME_EXPERIENCE.md`.** What a stranger sees and does from the store page through his first ten minutes and his second day: straight to the plate, a hands-on guide, a promised first homer, nothing asked of him before he has had fun, rewards on the first results screen, a menu that opens up over the first days, and how it is tested on people who have never seen the game. Design only until he rules on D20 to D24. Keep every piece of first-time handling the prototype already has (listed at the end of that file).
+
 ## Performance on the iPhone: measure it every build (owner, 28 Nov)
 
 The phone is the lead device and the reason this port exists (the browser build could not hold a steady frame rate on iPhone). So frame rate is checked like a test, not noticed late.

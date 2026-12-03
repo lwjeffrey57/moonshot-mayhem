@@ -24,6 +24,11 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D17 | The ball in the catcher's mitt: the web build just makes the ball vanish at the plate (and shows no catcher at all while you hit). Unity is building it so the pitch ends in the mitt, per your 2 Dec ruling. Bring the web build up to match when you pitch, or leave it to Unity? | 3 Dec | web | review 251 |
 | D18 | The halo board while YOU pitch: today it only shows the idle lines and Overdrive (no TWO STRIKES, no K for your own strikeouts), and from the code it would say HOME RUN! for a Krakens homer. What should it say when you are on the mound (your strikeouts, their hits)? | 3 Dec | both | review 250 |
 | D19 | The same animation twice in a row: celebrations, walk-ups and your pitcher's strikeout routine never repeat the last one, but the CPU pitcher's taunts, your hitter's strikeout sulk, the pitcher's head-down after a homer, the brawl reactions and slide-or-kick are pure luck and do repeat. Make "never the same as the last one" the rule for every pool, in both builds? (Unity is told to build it that way unless you say no.) | 3 Dec | both | review 252, `port/NO_REPEAT_RULES.md` |
+| D20 | A brand-new player's first open: straight to the plate and his first swing, with the main menu met after the first game (recommended), or a main menu with one big PLAY BALL? | 3 Dec | app | `port/FIRST_TIME_EXPERIENCE.md` step 2 |
+| D21 | Promise a new player his first homer inside the first session (if he has not hit one by about his fifth at-bat, the next ball he squares up on POWER goes out), or leave it to him? Today it is only made likelier. | 3 Dec | both | `port/FIRST_TIME_EXPERIENCE.md` step 4 |
+| D22 | The first game: hitting only, with pitching taught in game two (recommended), or both from the start? | 3 Dec | app | `port/FIRST_TIME_EXPERIENCE.md` step 6 |
+| D23 | Which modes are open on day one, and what opens the rest (games played, days, level)? | 3 Dec | app | `port/FIRST_TIME_EXPERIENCE.md` step 8 |
+| D24 | How long is a new player's first game? Recommended: short, about five minutes, so he reaches his rewards and PLAY AGAIN before he puts the phone down. | 3 Dec | app | `port/FIRST_TIME_EXPERIENCE.md` step 7 |
 
 ## DECIDED (newest first)
 

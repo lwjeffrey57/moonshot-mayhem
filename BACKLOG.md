@@ -11,6 +11,8 @@ North star: a casual player picks it up and, by the end of the first nine outs, 
 - **Foul-ball sounds from the stands (29 Nov).** His verdict so far: "kinda mid", leaning toward removing them. He will playtest more before deciding. Do not add more of them; if he says cut, remove `FOUL_FILES` and the `fb_*` files here and tell Unity to drop `Core/StandsGag` sounds.
 
 ## Before going public
+
+- **The new player's first experience (owner, 3 Dec: "important for this to be extremely good").** The plan is `port/FIRST_TIME_EXPERIENCE.md`: store page, first open, first swing inside a minute, a promised first homer, the first results screen, the reason to come back, and testing it on people who have never seen the game. Waiting on his rulings D20 to D24. Not built yet.
 - Replace all ripped audio (crowd pops, boos, umpire calls, crushed-ball effect) with original or licensed sound.
 - Set the tutorial back to showing once, not on every launch.
 

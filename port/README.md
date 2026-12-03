@@ -45,4 +45,5 @@ Use: before porting a system, read its file end to end and treat every bold line
 
 - `WHAT_THE_OWNER_HATES.md`: everything the owner has already had to report, grouped. Check every still and scene against it.
 
+- `FIRST_TIME_EXPERIENCE.md`: the new player's first experience, from the store page through his first ten minutes and second day; launch plan, design only (owner, 3 Dec).
 - `DAILY_REWARDS.md`: design for a daily login reward (a 7-day gift card that never resets, separate from the streak). Not built.
