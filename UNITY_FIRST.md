@@ -6,6 +6,8 @@ Web session: before answering "what does the web build do", check this list. If 
 
 | Date | What Unity has that the web build does not | Kind (rule / number / look / flow) | Owner's words, if any | Web build should match? (yes / no / ask him) | Web status |
 |---|---|---|---|---|---|
+| 2 Dec | The jet flyover's own three shots, timed after the homer's picture (review 240's proposal): A behind the plate looking up .9 s in, B from 140 m beside the V and 40 m up (the jets are drawn 26 m long), C from center at (0, 45, 70) Unity axes, 30-degree lens, following them as they climb away; the jets climb past the plate; the result waits for them. | flow / look | "i don't see them enough because they're not timed correctly" | yes (review 240 says the web build will follow) | not in web |
+| 2 Dec | The needle's bar carries a faint ruler (a tick every 5%, taller every 25%, white at 35%, under the windows, none within 2% of a window edge): D15. | look | "how to draw the timing bar with the hashes" | ask him | not in web |
 | 2 Dec | Every fielder's throw leaves hot (fire trail) and jumps out of the hand, easing toward the glove (same arrival time); a slightly flatter arc. | look | "have the infielder throws look like rockets out of the hand like the outfielder throws" | ask him | not in web |
 | 2 Dec | Each Juice pitch has its own sound (13 pitches on the owner's 11 recordings; GHOST BALL / BLACK HOLE borrow one pitched up / down until he records two more). | look | "make sure each juice pitch type has a unique sfx" | yes | not in web |
 | 2 Dec | The umpire's FOUL on a ball in the air waits until it comes down (grass, seats, a prop). | flow | "dont play the umpire foul call until the ball lands on fly balls" | yes | not in web |

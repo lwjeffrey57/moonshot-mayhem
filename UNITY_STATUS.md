@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 2 Dec, 10 PM (U1202.2132 on the phone, U1202.21xx with the flyover installing)
+
+- Built from reviews 246, 247, 249: the TAP event's button (glow, white ring, hard shadow 7 px, radial face, sinks 5 px and shrinks to 96% on each press; 120 across at the bottom right on a sideways phone), the meter's yellow-orange-red fill, a rising 380 to 900 Hz blip per tap with a 10 ms buzz; the needle's bar with square green and gold blocks 3 px in, the TAP! button shown for the needle until it stops, the words under it SAFE / OUT with +2 JUICE only outside Overdrive, a beep at 880 Hz and a 40 ms buzz as it comes up, the result tones; gold on defense now pays and says two bars. Ruler on the bar (D15) is ON; one switch (`EventPanel.NeedleRuler`) takes it off.
+- Built from review 240: the flyover waits for the homer's picture to finish, then its three shots (see UNITY_FIRST).
+- Still open from the board: Q8 lasers (241 read), Q9 halo words (242 read), Q10 / 245 K call above his head, Q11 (244: the port's ramp to be checked against its numbers), Q13 menus (248).
+
 ## 2 Dec, 9 PM (U1202.2041 on the phone, U1202.21xx installing)
 
 Built to reviews 229, 232, 236, 237 and the owner's live notes: the ball seen going into the first baseman's glove on the force at first (last .25 s of the throw on the real fielder's line, the stretch timed to the ball, mitt pop); the charge's run at rate 1.0; the Showdown banner with panels, VS and band; tower lamps follow the brownout; the batting side's outfield thrower shot before the cut; rocket throws; the FOUL call at the landing; the glove at 25 cm; a quiet title screen; a sound per Juice pitch. New rows in UNITY_FIRST.md. Questions Q7 to Q14 on the board (flyover, lasers, halo board words, K calls, four-run difficulty, the needle bar, menus, the TAP UI).
