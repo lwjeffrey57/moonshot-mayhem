@@ -5,6 +5,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 3 Dec, 15:30 (Unity: left-handed pitchers)
+
+- Left-handers throw left-handed on both halves (LEFT_HANDED_PITCHERS.md section C): a true mirror of the right-handed clips (left and right bones swapped, rotations mirrored), not a negative scale; ball in the left hand, a mirror-image glove on the right. LEE and MALGOR, and the Comets' own left-handers.
+- Not done from that sheet: spin drawn the lefty way on our own pitches, the pitcher's own throws measured for a lefty, the mound camera checked at the kick and release, the wide layout.
+
 ## 3 Dec, 15:20 (Unity commit 7197b65)
 
 - The seven Kraken fielders wear their own bodies per the KRAKENS table (review 271): exo, racer, olivia (no tint), zlorp, parker, jones, maynar. Built at start-up, not swapped in later. For the halves the player pitches a second set of seven in the defense body (parker) is used, so his own fielders are not the Krakens' men; what the Comets' defense should really wear is still an open question.
