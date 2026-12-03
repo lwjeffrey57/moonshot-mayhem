@@ -14,7 +14,7 @@ Former ballplayer, no game-dev background. Plain words, ballplayer lingo, Americ
 4. Commit and push to `main`.
 5. Publish to the same artifact: https://claude.ai/artifact/W9JdkjsPVHRpAd5bLwbHHJ
 6. **Always pass it on to the Unity chat without being asked** (owner's standing instruction, 28 Nov): every fix or rule change made here gets a numbered item at the top of `UNITY_REVIEW.md` (what changed, why, where in the code), pushed with the build. He should never have to say "make sure the other Claude knows".
-6b. **Shared files with the Unity chats (owner, 3 Dec):** answer their questions as review items, fill in the Answer column on `UNITY_QUESTIONS.md`, rebuild `UNITY_REVIEW_INDEX.md` (`python3 tools/review_index.py`) after every new item, and keep `OWNER_DECISIONS.md` current: every new question for him goes under OPEN, every ruling moves to DECIDED with the date.
+6b. **Shared files with the Unity chats (owner, 3 Dec):** answer their questions as review items, fill in the Answer column on `UNITY_QUESTIONS.md`, rebuild `UNITY_REVIEW_INDEX.md` (`python3 tools/review_index.py`) after every new item, and keep `OWNER_DECISIONS.md` current: every new question for him goes under OPEN, every ruling moves to DECIDED with the date. Check `UNITY_FIRST.md` before answering what the web build does: the owner sometimes builds in Unity first, and where Unity is ahead this build is not the source of truth.
 7. Report briefly. For each request, also say whether it belongs here (rules, numbers, feedback) or should wait for Unity (animation polish, screens, saves, networking).
 
 ## Design rules
