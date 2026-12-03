@@ -29,6 +29,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D22 | The first game: hitting only, with pitching taught in game two (recommended), or both from the start? | 3 Dec | app | `port/FIRST_TIME_EXPERIENCE.md` step 6 |
 | D23 | Which modes are open on day one, and what opens the rest (games played, days, level)? | 3 Dec | app | `port/FIRST_TIME_EXPERIENCE.md` step 8 |
 | D24 | How long is a new player's first game? Recommended: short, about five minutes, so he reaches his rewards and PLAY AGAIN before he puts the phone down. | 3 Dec | app | `port/FIRST_TIME_EXPERIENCE.md` step 7 |
+| D25 | The callout families, word by word. You said contact words (PLAKATA!) are one thing and celly words (YOU'RE GOING OFF!) another. Both builds now shout only celly words at the plate (PIMPED IT!, STUNT ON 'EM!, FLEX ON 'EM!, YOU WENT YARD!, TOUCH 'EM ALL!, YOU WENT YA YA!, BEAST MODE!, YESSIR!, LET'S GOOO!) and the ball words (BIG FLY!, TATER!, NUKED!, SAYONARA!, GO, BALL! and their kind) come up as the homer call. Any word in the wrong family? | 3 Dec | both | review 255 |
+| D26 | One screenshot from your iPhone of any orange call (CRUSHED!, GONE!) on BUILD 1064, so Unity can match how Safari draws the outline and the drop under the letters. The test rig is not Safari. | 3 Dec | both | review 256 |
 
 ## DECIDED (newest first)
 
