@@ -2,6 +2,13 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 3 Dec, 1:35 AM (U1203.0110 on the phone; the next build installing)
+
+- Built from review 250: the halo ring runs foul pole to foul pole on plain dark posts over the Cove, one smooth curve (the fence averaged over 12 degrees, no corners at the wall's slants), edge-color rules .44 m, faint scan lines every 4 px; the seat spill only over seats. Not yet: the ribbon behind the plate joined to the ring at the corners.
+- Built from review 252: FROZE HIM on the mound (after a well-placed called strike one or two the Kraken sags: d_1 / d_2 / d_3 / d_slam, never twice running, half the time at most, 14 s apart, cut short when the next pitch starts); MAKE THE CATCH alternates the leaping catch and the owner's surprised snag strictly, the first one 50/50.
+- Built from review 248 sheet 4: MY SQUAD (field with the cards at their positions, tier gradients and badges, the bullpen row, the pitchers' grid, the baseball card with perks, BAT EARLIER / LATER, MAKE HIM YOUR STARTER, CLOSE; sideways matches ui_squad_wide). Your picked starter is saved as `mm_myp` (as the web build) and opens every game.
+- Next from 248: profile, trophies, guides, explainers; then the loading screen (227).
+
 ## 3 Dec, 12:45 AM (U1202.2342 on the phone; the next build installing)
 
 - Built from reviews 251 / 252: the ball rests in the catcher's mitt on every pitch not put in play (pop and umpire timing kept); no clip twice running in any pool (one memory per pool, team-wide, cleared when a new game loop starts; taunts, the sulk, celebrations at the plate and on the bag, brawl falls and reactions, the hurt walk, the pitcher's head-down, entrances; 212 tests). Not yet: the homer camera, satellite / saucer, take-out, MAKE THE CATCH alternation, moonwalk, FROZE HIM, kip-up, slide vs flying kick.
