@@ -2,6 +2,13 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 3 Dec, 3:20 AM (the build with these installing)
+
+- Review 252 (no repeats), the last pools: the hit batter gets up with the kip-up 45% of the time at 1.2x (S.hbpKip) and never the same get-up twice running; the satellite and the saucer alternate, never twice running. Moonwalk, take-out and the homer camera already matched.
+- Mound events: the heads-up call (HE'S GOING FOR TWO!) gives way once the event's own name is up (it sat on HOSE HIM!).
+- The crow hop on a human fielder's event plays the owner's k_of_charge capture with no code-made bounce (checked in frame strips; not yet watched at speed by the owner).
+- Review 250, the corners: the ribbon behind the plate is carried round each foul-pole corner on one smooth curve to the outfield ring, taking up the step (the ring sits about 5.4 m higher at the poles here), same program, rules, lip and dark posts; the words run on across the pole without a break. Known: a break in the words where the corner meets the ribbon behind the plate (the ribbon's picture is mirrored there).
+
 ## 3 Dec, 2:45 AM (U1203.0222 on the phone: the guides; the loading screen build installing)
 
 - Built from review 227: the loading screen, with the review's recommendations: up from the very first frame while the park, bodies and HUDs are built a piece a frame; starfield with the Earth low; the logo's one entrance; the blue-flame bar with the rocket on its leading edge; LOADING and the percentage UNDER the bar; the web build's tips (phone and computer sets) every 4.5 s with a crossfade, a tap on the card skips; filled against this device's last load (`mm_ldms`, 8 s the first time), held at 72% until built, never backward; at 100% the rocket shoots off with a whoosh and it fades straight onto the main menu (no PLAY BALL tap on it). No HUD or settings show.
