@@ -7,7 +7,7 @@ Original arcade baseball game in one file: `index.html` (three.js r128). This re
 The chat that built this ran too long and was retired. Everything it knew is in this repo. Read in this order:
 
 1. This file.
-2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D36) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
+2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D38; D36 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
 3. `UNITY_QUESTIONS.md`: the questions board. Unity chats add rows and send one ping ("Questions Q12 to Q13 added"); answer each as a numbered item at the top of the numbered list in `UNITY_REVIEW.md` (insert above the current highest number), fill in the board's Answer column, run `python3 tools/review_index.py`, commit, push. Any row still OPEN is yours.
 4. `UNITY_FIRST.md`: where Unity is ahead of this build. Check it before saying what "the web build does".
 5. `tools/checks/README.md`: how to test and ship (wrap, 23 checks, publish from `tools/checks/page.html`), and the rigs for stills.
@@ -17,7 +17,7 @@ Who is who: this session is the web build ("the other Claude" / "Moonshot Mayhem
 
 How to spend effort: big look-ups (a table of every callout, a build sheet per screen) go to a helper agent with a tight brief and a draft file; check its key numbers against the code before publishing. Stills go in `port/look/` as small JPEGs numbered on from the highest there (`phone_135`, `pc_82` today; the menu stills are in `port/look/ui/`).
 
-State on 3 Dec: BUILD 1065 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE). Review items run to 275. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
+State on 3 Dec: BUILD 1065 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE). Review items run to 276. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
 
 ## The owner
 
@@ -30,7 +30,7 @@ Former ballplayer, no game-dev background. Plain words, ballplayer lingo, Americ
 - Every report ends with one line on the clock: what moved toward launch, and the one thing waiting on him that is holding up the most.
 - When a request is polish that does not have to be in the launch build, say so plainly and ask whether it goes on the after-launch list (`BACKLOG.md`) instead. Do it anyway if he says so.
 - Push him for rulings: the open rows in `OWNER_DECISIONS.md` are the biggest drag. Bring him a few at a time, most blocking first, each with a recommended answer.
-- There is no launch date yet (D36). Until he sets one, ask at every natural break. Once he does, keep a dated list of what must be done by when and call out any slip the day it happens.
+- **The launch date is Friday 1 January 2027** (he set it 3 Dec). The dated list is `LAUNCH_TIMELINE.md`: read it at the start of every working session, update each row's status, add a line to its log, and call out any slip the day it happens. Until the 15 Dec freeze, ask of every new request: does the Opening Day build need it?
 
 ## Every change
 
