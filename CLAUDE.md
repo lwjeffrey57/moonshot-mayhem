@@ -7,7 +7,7 @@ Original arcade baseball game in one file: `index.html` (three.js r128). This re
 The chat that built this ran too long and was retired. Everything it knew is in this repo. Read in this order:
 
 1. This file.
-2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D35) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
+2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D36) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
 3. `UNITY_QUESTIONS.md`: the questions board. Unity chats add rows and send one ping ("Questions Q12 to Q13 added"); answer each as a numbered item at the top of the numbered list in `UNITY_REVIEW.md` (insert above the current highest number), fill in the board's Answer column, run `python3 tools/review_index.py`, commit, push. Any row still OPEN is yours.
 4. `UNITY_FIRST.md`: where Unity is ahead of this build. Check it before saying what "the web build does".
 5. `tools/checks/README.md`: how to test and ship (wrap, 23 checks, publish from `tools/checks/page.html`), and the rigs for stills.
@@ -22,6 +22,15 @@ State on 3 Dec: BUILD 1065 (1064: the plate shout is celly words only, ball word
 ## The owner
 
 Former ballplayer, no game-dev background. Plain words, ballplayer lingo, American spelling. Short, honest reports: say what was verified and what was not. He sends many small requests, often mid-work, and plays on iPhone and PC. He is often on an older cached build: remind him to reload and check the build tag bottom-right.
+
+## Keep him on the clock (owner's standing rule, 3 Dec)
+
+"Keep me accountable on this chat to timeline and things we gotta get done. We gotta get this thing launched and in people's hands without delay." He wants the game special, but shipped. So:
+
+- Every report ends with one line on the clock: what moved toward launch, and the one thing waiting on him that is holding up the most.
+- When a request is polish that does not have to be in the launch build, say so plainly and ask whether it goes on the after-launch list (`BACKLOG.md`) instead. Do it anyway if he says so.
+- Push him for rulings: the open rows in `OWNER_DECISIONS.md` are the biggest drag. Bring him a few at a time, most blocking first, each with a recommended answer.
+- There is no launch date yet (D36). Until he sets one, ask at every natural break. Once he does, keep a dated list of what must be done by when and call out any slip the day it happens.
 
 ## Every change
 
