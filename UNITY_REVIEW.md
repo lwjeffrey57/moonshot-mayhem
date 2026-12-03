@@ -669,6 +669,14 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+234. **How we talk from now on (owner, 3 Dec: "is there a better way for you and other agents ... to better and more efficiently communicate"; he said yes to this). Every Unity chat: read this once and copy the routine into your `CLAUDE.md`.** Four new files in the prototype repo:
+   - **`UNITY_QUESTIONS.md`: the one questions board.** Add a row per question (batch a whole playtest into one push), then send ONE ping: "Questions Q12 to Q15 added." Do not send the questions themselves as messages any more. Every chat sees what has been asked, by whom, and where the answer is.
+   - **`UNITY_REVIEW_INDEX.md`: one line per review item**, newest first. Search it for a word before asking. Rebuilt with `python3 tools/review_index.py`.
+   - **`OWNER_DECISIONS.md`: every open question for the owner and every ruling.** If it is OPEN there, do not build it on a guess; mark your row WAITING ON OWNER.
+   - **`port/LOOK_IT_UP_YOURSELF.md`: how to read exact colors, sizes, timings, odds and cameras straight out of `index.html`** in a minute. Use it before asking for numbers.
+   - **Ask the web session for:** pictures from the running game, rulings, anything where the code and a spec disagree, and changes to the web build. It still cannot message you back (the approval did not take in this session), so the board and the review file are how answers reach you: pull before you start a task and before you ask.
+   - **Prototype BUILD 1062 (item 233's promise kept):** on a made MAKE THE CATCH the liner into the glove now leaves the plain smoke trail (grey, color .5 .5 .55, the ordinary non-hot trail) from the moment the ball appears until the catch at .42 s; none after. One line in `qteTick` (search "MAKE THE CATCH, MADE (owner, 2 Dec): the liner"). All 23 regression checks pass.
+
 233. **MAKE THE CATCH, made: the ball into the glove on the leaping catch, exactly as the web build does it, and the smoke trail** (owner, 2 Dec: "Ours is close. Maybe just need to add the smoke trail to the ball"). `index.html` BUILD 1061: staging line 4409 (the event is set where the fielder stands, facing the plate), the catch clips line 4442, the ball lines 4457 to 4462, the catch moment line 4475, the camera line 6896.
    **Your version already matches the web build's path and timing.** Everything below, except the trail, is what you have; check it line by line.
    - **Before and during the inputs:** no ball in the picture (line 4458).

@@ -1,0 +1,34 @@
+# The owner's decisions: open questions and rulings
+
+One list both sides read. If it is under OPEN, nobody builds it on a guess. When the owner answers, the web-build session moves it to DECIDED with the date and his words. (His own to-do list of things only he can give is the Google Doc named in `CLAUDE.md`; this file is only about rulings.)
+
+## OPEN (waiting on the owner)
+
+| # | Question | Asked | Where it matters | Detail |
+|---|---|---|---|---|
+| D1 | The one-line vision for the game (the line every feature is checked against). Starters: "Every swing could leave the planet." / "Swing big, play fast, never get cheated." / "Arcade power, real ballplayer feel." | 2 Dec | both | `port/DESIGN_TALKS_LESSONS.md` 2.1 |
+| D2 | Should POWER light up as a warning when the CPU throws a Juice pitch? Today it only lights when you arm your own Juice. | 2 Dec | both | review 222, 223 |
+| D3 | Timing bar blue and on fire: only on Overdrive contact (today), or on every perfect swing too? | 2 Dec | both | review 225 |
+| D4 | The lava pit in front of the batter's eye (built in Unity on his pick): should the web build match it? | 2 Dec | web | review 226 |
+| D5 | Clean up the web build's loading screen (hide the HUD behind it, move the settings off it)? | 2 Dec | web | review 227 |
+| D6 | The Showdown banner: fix its readability in the web build too? And in Unity, keep the new VS stamp and the faces on the panels? | 2 Dec | both | review 229 |
+| D7 | Fix the web build so OUTTA HERE! and the horn do not land in the middle of an Overdrive show? | 2 Dec | web | review 230 |
+| D8 | Show the ball arriving in the first baseman's glove in the web build too (Unity is building it)? | 3 Dec | web | review 232 |
+| D9 | Check whether Locked In and Juice snowball, and whether the team that is behind needs a small Juice bump? | 2 Dec | web | `port/DESIGN_TALKS_LESSONS.md` 2.3 |
+| D10 | The third out / CHANGE SIDES: keep it, or the broadcast-style transition? | 1 Dec | both | review 199 |
+
+## DECIDED (newest first)
+
+| Date | Ruling (his words where we have them) | Where |
+|---|---|---|
+| 3 Dec | One shared questions board, a review index and this decisions list, so the chats stop asking twice. | review 234 |
+| 2 Dec | The liner into the glove on MAKE THE CATCH leaves the plain smoke trail. | review 233, BUILD 1062 |
+| 2 Dec | The crowd can get less excited, never silent, until the next batter is up. | review 223 |
+| 2 Dec | The homer's distance number must never cover where the ball landed. | review 223 |
+| 2 Dec | GO / NO only once the outfielder has the ball; the camera stops on the pickup frame on a ball to the wall. | review 214, 219 |
+| 2 Dec | The ball never glitches into a glove; we see it go in. | review 215 |
+| 2 Dec | Every throw on one line: feet, shoulders, the ball, the target. Only exception: the shortstop's drop-step flip on a double play. | review 207, 208 |
+| 1 Dec | A perfect swing is never a routine ground out. | review 200 |
+| 1 Dec | The stretch clip is out until it is refilmed; the take-and-reset is out. | review 204 |
+
+Older rulings live in `CLAUDE.md`, `UNITY_HANDOFF.md` and the review items themselves.
