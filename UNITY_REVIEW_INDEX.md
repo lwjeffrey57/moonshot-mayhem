@@ -4,117 +4,120 @@ One line per item in `UNITY_REVIEW.md`. Search this file for a word (STEAL, crow
 
 | Item | Topic | Line |
 |---|---|---|
-| 239 | The callout audit: every callout family in the web build, for your script to diff | 672 |
-| 238 | The bat after a no-doubter: flip, plain drop, or held finish | 683 |
-| 237 | Lights after a homer: what else sells it in the web build beyond sheet 4 | 692 |
-| 236 | Charging the mound: the run | 701 |
-| 235 | The sky on a computer, minus the Earth | 706 |
-| 234 | How we talk from now on. Every Unity chat: read this once and copy the routine into your `CLAUDE.md` | 715 |
-| 233 | MAKE THE CATCH, made: the ball into the glove on the leaping catch, exactly as the web build does it, and the smoke trail | 724 |
-| 232 | The ball into the first baseman's glove on the force at first: what is agreed, what is new, what is still to come | 738 |
-| 231 | The achievement badge look, matched exactly | 759 |
-| 230 | Build sheets for every home-run show, so the pictures get built | 764 |
-| 229 | The OVERDRIVE SHOWDOWN, beat by beat, and how to make it read | 783 |
-| 228 | The hit batter going down and getting up: the front camera, the clips, the timings, where the call and card sit | 820 |
-| 227 | The loading screen: the web build's, written down, and how to do better | 838 |
-| 226 | Lava outside the stadium: where the web build puts it and how it looks | 867 |
-| 225 | The timing bar after contact: the marker, the rocket, and when it turns blue and burns | 889 |
-| 224 | The STEAL? button's look, exactly | 910 |
-| 223 | Answers to your four questions of 2 Dec: NOW BATTING, the crowd that never dies, the plunk / brawl calls, the homer's distance number. Plus the POWER  | 923 |
-| 222 | Answer (2 Dec): the CPU's Juice pitch when you bat, and when POWER catches fire | 953 |
-| 221 | Answers to your three questions of 2 Dec: the STEAL button, the hit-by-pitch / brawl ratings card, the rating badge | 984 |
-| 220 | Read `port/DESIGN_TALKS_LESSONS.md` (new; owner, 2 Dec: "so we don't have any blind spots") | 1005 |
-| 219 | THE FIELDING CHANGES IN ONE PLACE | 1007 |
-| 218 | The owner's three new sounds (2 Dec), carried from his Drive into the prototype's `sfx/` | 1023 |
-| 217 | The owner's flyover fighter is in the prototype repo (2 Dec): `fighter.txt` | 1025 |
-| 216 | Answers to your seven questions of 2 Dec (UNITY_STATUS.md, 38847ea), plus the brawl ruling | 1027 |
-| 215 | RULE for every fielding animation: the ball never "glitches" into the glove | 1037 |
-| 214 | RULE: the outfielder's throw back in and the send / hold offer | 1044 |
-| 213 | Answer to your celebrations question (2 Dec): the full list, both sides, is `port/CELEBRATIONS_SPEC.md` | 1051 |
-| 212 | Awareness only: a capture is coming for the second baseman's flip to the shortstop on a double play | 1058 |
-| 211 | Answer to your question 3 (2 Dec): the Kraken hitter's swing while the owner pitches | 1060 |
-| 210 | Answer to your question 2 (2 Dec): the ball on the edge of the zone (the owner's "ABS challenge" picture) | 1062 |
-| 209 | Answer to your question 1 (2 Dec): the pitch wheel | 1064 |
-| 208 | The throwing rule, settled: one exception, and the feet now held too | 1066 |
-| 207 | HARD RULE, TOP PRIORITY WHENEVER A THROW IS TOUCHED | 1070 |
-| 206 | RULE, applies to every throw now and in the port: the thrower's shoulders point right at the target, and the ball travels down that same line | 1075 |
-| 205 | For later, not now; do not stop for it: base umpires, in the port only | 1077 |
-| 204 | The owner rejected the stretch clip (1 Dec, prototype BUILD 1054): do NOT use `k_p_stretch` as captured | 1079 |
-| 203 | For the animation pass: the owner filmed 18 clips at the park | 1081 |
-| 202 | WORK ORDER until tomorrow's reset: keep trucking on gameplay | 1098 |
-| 201 | For the sound pass, not now; do not stop for it: the owner's new whooshes | 1105 |
-| 200 | RULE for the hitting polish, not now; do not stop for it: a perfect swing is never a routine ground out | 1111 |
-| 199 | Awareness only, decision pending; do not build yet and do not stop for it: what happens at the third out | 1113 |
-| 198 | For the stadium polish (section G), not now; do not stop for it: the big scoreboard, brighter and sharper | 1119 |
-| 197 | For the stadium polish (section G), not now; do not stop for it: rework the area round the batter's eye, loosely modeled on two real parks' center fie | 1128 |
-| 196 | For the stadium polish (section G), not now; do not stop for it: the halo board, sharper and better looking, without costing frames | 1137 |
-| 195 | RULE for the haptics review, not now: every contact with the ball is felt | 1147 |
-| 194 | For the stadium polish, not now: a ballpark that works like one | 1149 |
-| 193 | For the cosmetics, later, nothing now: gem bats | 1152 |
-| 192 | REQUIRED BEFORE LAUNCH, but do not stop current work: the daily streak payoff moment | 1154 |
-| 191 | Seven new organ pieces | 1156 |
-| 190 | New feel feature, after the plan: a light tick when the thumb takes the stick | 1158 |
-| 189 | Awareness only, for the asset wish list (1 Dec): the umpire may become a character of his own, likely a robot (`port/LORE_QUESTIONS.md` section 4b) | 1166 |
-| 188 | Awareness only, do not stop (1 Dec): three single-player mode ideas, all built from the Daily Challenge's situation (`port/SINGLE_PLAYER_MODES.md`) | 1168 |
-| 187 | For awareness only, do not stop for either (1 Dec) | 1170 |
-| 186 | New feel feature for the mound, after the plan: the phone hums while you aim outside the zone | 1172 |
-| 185 | Music may come later; leave the door open, build nothing now | 1182 |
-| 184 | Housekeeping rule, from a post the owner shared (30 Nov; do it at section boundaries, never mid-feature) | 1184 |
-| 183 | Two working rules, from a post the owner shared (30 Nov; no action beyond keeping to them) | 1186 |
-| 182 | For your asset wish list (item 165), no action now: original players may come from Tripo, rigged as standard humanoids | 1188 |
-| 181 | For section J, from store-rejection and security posts the owner shared (30 Nov; do not stop for it) | 1190 |
-| 180 | HELPS THE APP: the AIM stick must feel as direct as the phone's own sliders | 1192 |
-| 179 | From the owner's Unity playtest, 29 Nov: playing sideways is "pretty sick"; keep both ways working | 1207 |
-| 178 | For awareness only: player-against-player may come later, without real-time play; `port/PVP_RESEARCH.md` | 1209 |
-| 177 | For awareness only, do not stop for it: the legal launch checklist, `port/LEGAL_DUE_DILIGENCE.md` | 1211 |
-| 176 | Two additions to the progression rule of item 159 | 1213 |
-| 175 | Prototype BUILD 1046: a hitter who chases can be read (rule change, owner 29 Nov; port into `HitterBrain`) | 1215 |
-| 174 | Wording, prototype BUILD 1045: "top spun it" for the ones in the air | 1222 |
-| 173 | About the test page work (items 162, 164, 166, 169, 170): come back to it, do not let it slow the plan | 1224 |
-| 172 | Every piece of text will be read by the owner before launch (29 Nov); keep all copy in one place | 1226 |
-| 171 | RULE for both builds, owner 29 Nov: perfect timing with perfect contact is NEVER a foul ball | 1228 |
-| 170 | Two things for your test page, and one idea file | 1230 |
-| 169 | Prototype BUILD 1043: the test page is now a full review page (BROWSER ONLY as code; the design carries over to yours, item 162) | 1234 |
-| 168 | A branding session is coming; build so a rebrand is cheap | 1236 |
-| 167 | Two more of the owner's ideas are written down, nothing to build now: `port/CAREER_AND_PLAYER_CARD.md` | 1238 |
-| 166 | Prototype BUILD 1042: the rest of the TEST SCENES | 1240 |
-| 165 | For your awareness only, do not stop for it: he has Tripo for models | 1242 |
-| 164 | Prototype BUILD 1041 | 1244 |
-| 163 | For the stadium (section G), now: 17 stills of the prototype's park from above and down the lines, in `port/look/stadium/` with a README | 1246 |
-| 162 | TEST SCENES page, and the same for the Unity build as a SMALL job when convenient | 1248 |
-| 161 | More animations are coming from the owner; nothing to do now | 1251 |
-| 160 | The vibe on the field, in the owner's words (29 Nov): read `port/VIBE.md` once and keep it in mind; do not stop current work | 1253 |
-| 159 | CORE ESSENTIAL, owner 29 Nov: the player always has a sense of progression, even after hundreds of hours | 1255 |
-| 158 | How performance notes from the prototype are to be read | 1262 |
-| 157 | Prototype BUILD 1039: the next pitcher's body is built and sent to the graphics card ahead of time. BROWSER ONLY: nothing to port | 1264 |
-| 156 | STANDING RULE, owner 29 Nov: nothing in this game may earn the "AI slop" tag, big or small | 1266 |
-| 155 | Count lifetime stats from the first build that saves anything | 1268 |
-| 154 | Bats as cosmetics: nothing to build now, one thing to keep true | 1270 |
-| 153 | Prototype BUILD 1038: four owner notes, 29 Nov | 1272 |
-| 152 | Prototype BUILD 1037: five owner notes from playing, 29 Nov | 1278 |
-| 151 | Prototype BUILD 1036: another no-doubter call, WHAT A SHOT! | 1285 |
-| 150 | Two planning files are new in `port/`, and one feature for late in the plan | 1287 |
-| 149 | CRUCIAL, with item 148: the QUALITY of the result must match the quality of the contact | 1289 |
-| 148 | CRUCIAL, owner 29 Nov: the ball's flight must be true to how it was struck. Prove it with a test, then by eye | 1296 |
-| 147 | Prototype BUILD 1035: the new pitcher's warm-up pitch is a real throw | 1302 |
-| 146 | Prototype BUILD 1034 (carries 1032 and 1033, never published on their own): three owner rulings, 29 Nov | 1304 |
-| 145 | Prototype BUILD 1033: two walk-up clips, how the owner wants them seen (29 Nov) | 1309 |
-| 144 | Prototype BUILD 1033 (carries everything listed as 1032, which was never published on its own): two owner rulings | 1311 |
-| 143 | Prototype BUILD 1032: the last hitter's timing read-out never carries over | 1313 |
-| 142 | Prototype BUILD 1032: hitter's reactions are never played on the pitcher or a fielder | 1315 |
+| 242 | Q9: the halo board's words, how they move and how they follow the game | 672 |
+| 241 | Q8: the laser show after a homer | 685 |
+| 240 | Q7: the jet flyover, when it comes and how it is seen | 694 |
+| 239 | The callout audit: every callout family in the web build, for your script to diff | 706 |
+| 238 | The bat after a no-doubter: flip, plain drop, or held finish | 717 |
+| 237 | Lights after a homer: what else sells it in the web build beyond sheet 4 | 726 |
+| 236 | Charging the mound: the run | 735 |
+| 235 | The sky on a computer, minus the Earth | 740 |
+| 234 | How we talk from now on. Every Unity chat: read this once and copy the routine into your `CLAUDE.md` | 749 |
+| 233 | MAKE THE CATCH, made: the ball into the glove on the leaping catch, exactly as the web build does it, and the smoke trail | 758 |
+| 232 | The ball into the first baseman's glove on the force at first: what is agreed, what is new, what is still to come | 772 |
+| 231 | The achievement badge look, matched exactly | 793 |
+| 230 | Build sheets for every home-run show, so the pictures get built | 798 |
+| 229 | The OVERDRIVE SHOWDOWN, beat by beat, and how to make it read | 817 |
+| 228 | The hit batter going down and getting up: the front camera, the clips, the timings, where the call and card sit | 854 |
+| 227 | The loading screen: the web build's, written down, and how to do better | 872 |
+| 226 | Lava outside the stadium: where the web build puts it and how it looks | 901 |
+| 225 | The timing bar after contact: the marker, the rocket, and when it turns blue and burns | 923 |
+| 224 | The STEAL? button's look, exactly | 944 |
+| 223 | Answers to your four questions of 2 Dec: NOW BATTING, the crowd that never dies, the plunk / brawl calls, the homer's distance number. Plus the POWER  | 957 |
+| 222 | Answer (2 Dec): the CPU's Juice pitch when you bat, and when POWER catches fire | 987 |
+| 221 | Answers to your three questions of 2 Dec: the STEAL button, the hit-by-pitch / brawl ratings card, the rating badge | 1018 |
+| 220 | Read `port/DESIGN_TALKS_LESSONS.md` (new; owner, 2 Dec: "so we don't have any blind spots") | 1039 |
+| 219 | THE FIELDING CHANGES IN ONE PLACE | 1041 |
+| 218 | The owner's three new sounds (2 Dec), carried from his Drive into the prototype's `sfx/` | 1057 |
+| 217 | The owner's flyover fighter is in the prototype repo (2 Dec): `fighter.txt` | 1059 |
+| 216 | Answers to your seven questions of 2 Dec (UNITY_STATUS.md, 38847ea), plus the brawl ruling | 1061 |
+| 215 | RULE for every fielding animation: the ball never "glitches" into the glove | 1071 |
+| 214 | RULE: the outfielder's throw back in and the send / hold offer | 1078 |
+| 213 | Answer to your celebrations question (2 Dec): the full list, both sides, is `port/CELEBRATIONS_SPEC.md` | 1085 |
+| 212 | Awareness only: a capture is coming for the second baseman's flip to the shortstop on a double play | 1092 |
+| 211 | Answer to your question 3 (2 Dec): the Kraken hitter's swing while the owner pitches | 1094 |
+| 210 | Answer to your question 2 (2 Dec): the ball on the edge of the zone (the owner's "ABS challenge" picture) | 1096 |
+| 209 | Answer to your question 1 (2 Dec): the pitch wheel | 1098 |
+| 208 | The throwing rule, settled: one exception, and the feet now held too | 1100 |
+| 207 | HARD RULE, TOP PRIORITY WHENEVER A THROW IS TOUCHED | 1104 |
+| 206 | RULE, applies to every throw now and in the port: the thrower's shoulders point right at the target, and the ball travels down that same line | 1109 |
+| 205 | For later, not now; do not stop for it: base umpires, in the port only | 1111 |
+| 204 | The owner rejected the stretch clip (1 Dec, prototype BUILD 1054): do NOT use `k_p_stretch` as captured | 1113 |
+| 203 | For the animation pass: the owner filmed 18 clips at the park | 1115 |
+| 202 | WORK ORDER until tomorrow's reset: keep trucking on gameplay | 1132 |
+| 201 | For the sound pass, not now; do not stop for it: the owner's new whooshes | 1139 |
+| 200 | RULE for the hitting polish, not now; do not stop for it: a perfect swing is never a routine ground out | 1145 |
+| 199 | Awareness only, decision pending; do not build yet and do not stop for it: what happens at the third out | 1147 |
+| 198 | For the stadium polish (section G), not now; do not stop for it: the big scoreboard, brighter and sharper | 1153 |
+| 197 | For the stadium polish (section G), not now; do not stop for it: rework the area round the batter's eye, loosely modeled on two real parks' center fie | 1162 |
+| 196 | For the stadium polish (section G), not now; do not stop for it: the halo board, sharper and better looking, without costing frames | 1171 |
+| 195 | RULE for the haptics review, not now: every contact with the ball is felt | 1181 |
+| 194 | For the stadium polish, not now: a ballpark that works like one | 1183 |
+| 193 | For the cosmetics, later, nothing now: gem bats | 1186 |
+| 192 | REQUIRED BEFORE LAUNCH, but do not stop current work: the daily streak payoff moment | 1188 |
+| 191 | Seven new organ pieces | 1190 |
+| 190 | New feel feature, after the plan: a light tick when the thumb takes the stick | 1192 |
+| 189 | Awareness only, for the asset wish list (1 Dec): the umpire may become a character of his own, likely a robot (`port/LORE_QUESTIONS.md` section 4b) | 1200 |
+| 188 | Awareness only, do not stop (1 Dec): three single-player mode ideas, all built from the Daily Challenge's situation (`port/SINGLE_PLAYER_MODES.md`) | 1202 |
+| 187 | For awareness only, do not stop for either (1 Dec) | 1204 |
+| 186 | New feel feature for the mound, after the plan: the phone hums while you aim outside the zone | 1206 |
+| 185 | Music may come later; leave the door open, build nothing now | 1216 |
+| 184 | Housekeeping rule, from a post the owner shared (30 Nov; do it at section boundaries, never mid-feature) | 1218 |
+| 183 | Two working rules, from a post the owner shared (30 Nov; no action beyond keeping to them) | 1220 |
+| 182 | For your asset wish list (item 165), no action now: original players may come from Tripo, rigged as standard humanoids | 1222 |
+| 181 | For section J, from store-rejection and security posts the owner shared (30 Nov; do not stop for it) | 1224 |
+| 180 | HELPS THE APP: the AIM stick must feel as direct as the phone's own sliders | 1226 |
+| 179 | From the owner's Unity playtest, 29 Nov: playing sideways is "pretty sick"; keep both ways working | 1241 |
+| 178 | For awareness only: player-against-player may come later, without real-time play; `port/PVP_RESEARCH.md` | 1243 |
+| 177 | For awareness only, do not stop for it: the legal launch checklist, `port/LEGAL_DUE_DILIGENCE.md` | 1245 |
+| 176 | Two additions to the progression rule of item 159 | 1247 |
+| 175 | Prototype BUILD 1046: a hitter who chases can be read (rule change, owner 29 Nov; port into `HitterBrain`) | 1249 |
+| 174 | Wording, prototype BUILD 1045: "top spun it" for the ones in the air | 1256 |
+| 173 | About the test page work (items 162, 164, 166, 169, 170): come back to it, do not let it slow the plan | 1258 |
+| 172 | Every piece of text will be read by the owner before launch (29 Nov); keep all copy in one place | 1260 |
+| 171 | RULE for both builds, owner 29 Nov: perfect timing with perfect contact is NEVER a foul ball | 1262 |
+| 170 | Two things for your test page, and one idea file | 1264 |
+| 169 | Prototype BUILD 1043: the test page is now a full review page (BROWSER ONLY as code; the design carries over to yours, item 162) | 1268 |
+| 168 | A branding session is coming; build so a rebrand is cheap | 1270 |
+| 167 | Two more of the owner's ideas are written down, nothing to build now: `port/CAREER_AND_PLAYER_CARD.md` | 1272 |
+| 166 | Prototype BUILD 1042: the rest of the TEST SCENES | 1274 |
+| 165 | For your awareness only, do not stop for it: he has Tripo for models | 1276 |
+| 164 | Prototype BUILD 1041 | 1278 |
+| 163 | For the stadium (section G), now: 17 stills of the prototype's park from above and down the lines, in `port/look/stadium/` with a README | 1280 |
+| 162 | TEST SCENES page, and the same for the Unity build as a SMALL job when convenient | 1282 |
+| 161 | More animations are coming from the owner; nothing to do now | 1285 |
+| 160 | The vibe on the field, in the owner's words (29 Nov): read `port/VIBE.md` once and keep it in mind; do not stop current work | 1287 |
+| 159 | CORE ESSENTIAL, owner 29 Nov: the player always has a sense of progression, even after hundreds of hours | 1289 |
+| 158 | How performance notes from the prototype are to be read | 1296 |
+| 157 | Prototype BUILD 1039: the next pitcher's body is built and sent to the graphics card ahead of time. BROWSER ONLY: nothing to port | 1298 |
+| 156 | STANDING RULE, owner 29 Nov: nothing in this game may earn the "AI slop" tag, big or small | 1300 |
+| 155 | Count lifetime stats from the first build that saves anything | 1302 |
+| 154 | Bats as cosmetics: nothing to build now, one thing to keep true | 1304 |
+| 153 | Prototype BUILD 1038: four owner notes, 29 Nov | 1306 |
+| 152 | Prototype BUILD 1037: five owner notes from playing, 29 Nov | 1312 |
+| 151 | Prototype BUILD 1036: another no-doubter call, WHAT A SHOT! | 1319 |
+| 150 | Two planning files are new in `port/`, and one feature for late in the plan | 1321 |
+| 149 | CRUCIAL, with item 148: the QUALITY of the result must match the quality of the contact | 1323 |
+| 148 | CRUCIAL, owner 29 Nov: the ball's flight must be true to how it was struck. Prove it with a test, then by eye | 1330 |
+| 147 | Prototype BUILD 1035: the new pitcher's warm-up pitch is a real throw | 1336 |
+| 146 | Prototype BUILD 1034 (carries 1032 and 1033, never published on their own): three owner rulings, 29 Nov | 1338 |
+| 145 | Prototype BUILD 1033: two walk-up clips, how the owner wants them seen (29 Nov) | 1343 |
+| 144 | Prototype BUILD 1033 (carries everything listed as 1032, which was never published on its own): two owner rulings | 1345 |
+| 143 | Prototype BUILD 1032: the last hitter's timing read-out never carries over | 1347 |
+| 142 | Prototype BUILD 1032: hitter's reactions are never played on the pitcher or a fielder | 1349 |
 | 141 | The ballpark from above is the look to build on | 658 |
 | 140 | Queue items 38 and 39 are new under "Do now" | 660 |
 | 139 | Prototype BUILD 1032: two new pitching rules (rule changes: port both into `HitterBrain` and `PitchingDuel`), and a new no-doubter call | 662 |
-| 138 | Prototype BUILD 1032: the jumping spin kick no longer goes through the man | 1317 |
-| 137 | Prototype BUILD 1030: a tap skips what follows the pitch | 1319 |
-| 136 | Force plays in the events: umpire's voice plus SAFE! / OUT! above the play | 1321 |
-| 135 | Prototype BUILD 1029: owner's ruling on `a_admire` (corrects item 132) | 1323 |
-| 134 | Prototype BUILD 1028: two more clips (156 in `ely_clips.min.json`), both in use | 1325 |
-| 133 | Prototype BUILD 1027: four more clips (154 in `ely_clips.min.json`), all in use | 1327 |
-| 132 | Prototype BUILD 1026: six more clips (150 in `ely_clips.min.json`), all in use, and a rule: when he pumps up the crowd, the crowd gets louder | 1329 |
-| 131 | Prototype BUILD 1025: six more clips from the owner (144 in `ely_clips.min.json` now), all six in use | 1331 |
-| 130 | Prototype BUILD 1024: seven more clips from the owner (139 in `ely_clips.min.json` now), five in use | 1333 |
-| 129 | Prototype BUILD 1023: fifteen more clips from the owner (132 in `ely_clips.min.json` now), ten in use | 1335 |
+| 138 | Prototype BUILD 1032: the jumping spin kick no longer goes through the man | 1351 |
+| 137 | Prototype BUILD 1030: a tap skips what follows the pitch | 1353 |
+| 136 | Force plays in the events: umpire's voice plus SAFE! / OUT! above the play | 1355 |
+| 135 | Prototype BUILD 1029: owner's ruling on `a_admire` (corrects item 132) | 1357 |
+| 134 | Prototype BUILD 1028: two more clips (156 in `ely_clips.min.json`), both in use | 1359 |
+| 133 | Prototype BUILD 1027: four more clips (154 in `ely_clips.min.json`), all in use | 1361 |
+| 132 | Prototype BUILD 1026: six more clips (150 in `ely_clips.min.json`), all in use, and a rule: when he pumps up the crowd, the crowd gets louder | 1363 |
+| 131 | Prototype BUILD 1025: six more clips from the owner (144 in `ely_clips.min.json` now), all six in use | 1365 |
+| 130 | Prototype BUILD 1024: seven more clips from the owner (139 in `ely_clips.min.json` now), five in use | 1367 |
+| 129 | Prototype BUILD 1023: fifteen more clips from the owner (132 in `ely_clips.min.json` now), ten in use | 1369 |
 | 128 | Prototype BUILD 1022, FYI: the walk-up hitch | 656 |
 | 127 | Prototype BUILD 1021: eleven new clips from the owner, nine in use; and brawl reactions land with the blow | 654 |
 | 126 | Prototype BUILD 1020: no fielder outruns his own legs, and the landing circle stays until the ball is fielded. Also a CORRECTION to item 108 | 652 |
@@ -218,48 +221,48 @@ One line per item in `UNITY_REVIEW.md`. Search this file for a word (STEAL, crow
 | 28 | The pause menu does not come up on the phone build | 118 |
 | 27 | Batted-ball trails: the owner calls them very important to how hitting feels | 109 |
 | 26 | The ball in the zone and the crosshair both get smaller as the game gets harder | 103 |
-| 25 | Timing | 1453 |
+| 25 | Timing | 1487 |
 | 25 | The baseball in the strike zone (the pitch-location target) does not look like ours | 94 |
-| 24 | Trails | 1451 |
+| 24 | Trails | 1485 |
 | 24 | The ball's size on screen | 92 |
-| 23 | The ball marker after a taken pitch is a must | 1450 |
+| 23 | The ball marker after a taken pitch is a must | 1484 |
 | 23 | Side by side: the prototype on the owner's iPhone against your first iPhone build | 64 |
-| 22 | Look at the pictures | 1448 |
+| 22 | Look at the pictures | 1482 |
 | 22 | First iPhone build: what the web session sees in it | 55 |
 | 21 | `port/NOTIFICATIONS.md` (new): push notifications, a must before launch, nothing to build now | 53 |
-| 21 | Center marker default is the crosshair | 1446 |
-| 20 | The ball cannot be seen | 1445 |
+| 21 | Center marker default is the crosshair | 1480 |
+| 20 | The ball cannot be seen | 1479 |
 | 20 | Player portraits must look good and cost nothing in play | 51 |
 | 19 | `flight_cases.json` is regenerated (BUILD 999), as you asked | 49 |
-| 19 | The rings are not filled | 1444 |
-| 18 | The pitch-location marker is missing | 1443 |
+| 19 | The rings are not filled | 1478 |
+| 18 | The pitch-location marker is missing | 1477 |
 | 18 | Prototype changes in BUILD 997–999 to copy | 47 |
-| 17 | The timing circle is missing. This is the core of the hitting feel | 1442 |
+| 17 | The timing circle is missing. This is the core of the hitting feel | 1476 |
 | 17 | Reply to your delivery / swing / bat report (28 Nov) | 41 |
 | 16 | `port/DEVICES_AND_PERFORMANCE.md` (new) | 39 |
-| 16 | Default camera is wrong | 1441 |
+| 16 | Default camera is wrong | 1475 |
 | 15 | Field markings and bases | 37 |
 | 14 | Where the hitter stands in the box | 35 |
 | 13 | `port/HAPTICS.md` (new): vibration on iPhone | 33 |
 | 12 | Ruling on your crosshair question (item 4) | 31 |
 | 11 | `PORT_SPEC_FLOW.md` (new) and `port/ACHIEVEMENTS.md` (new) | 29 |
 | 10 | Prototype changes in BUILD 992–993 to copy | 27 |
-| 10 | Contact feedback panel | 1437 |
+| 10 | Contact feedback panel | 1471 |
 | 9 | Two prototype changes to copy (BUILD 990–991) | 25 |
-| 9 | Timing read-out | 1436 |
+| 9 | Timing read-out | 1470 |
 | 8 | `PORT_SPEC_SHOW.md` (new) | 23 |
-| 8 | Phone controls | 1433 |
+| 8 | Phone controls | 1467 |
 | 7 | `port/SECURITY_AND_LAUNCH.md` (new). Hard requirement from the owner | 21 |
-| 7 | The white "Middle" circle is not in the prototype | 1432 |
+| 7 | The white "Middle" circle is not in the prototype | 1466 |
 | 6 | `port/VISUALS_AND_FILES.md` (new) | 19 |
-| 6 | Taking a pitch | 1431 |
+| 6 | Taking a pitch | 1465 |
 | 5 | The shock ring (the white circle that bursts outward on a great result) | 17 |
-| 5 | Swing and miss replay | 1430 |
+| 5 | Swing and miss replay | 1464 |
 | 4 | `PORT_SPEC_DIFFICULTY_AND_CONTACT_ZONES.md` (new) | 15 |
-| 4 | Pitch rhythm | 1429 |
+| 4 | Pitch rhythm | 1463 |
 | 3 | The pitcher goes through his delivery before the ball is thrown, | 13 |
-| 3 | A swing is never ignored | 1425 |
+| 3 | A swing is never ignored | 1459 |
 | 2 | Sound: add all of it now | 12 |
-| 2 | Keys | 1424 |
+| 2 | Keys | 1458 |
 | 1 | `PORT_SPEC_CONTACT_FEEL.md` (new) | 11 |
-| 1 | Mouse buttons are reversed | 1423 |
+| 1 | Mouse buttons are reversed | 1457 |

@@ -17,6 +17,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D9 | Check whether Locked In and Juice snowball, and whether the team that is behind needs a small Juice bump? | 2 Dec | web | `port/DESIGN_TALKS_LESSONS.md` 2.3 |
 | D10 | The third out / CHANGE SIDES: keep it, or the broadcast-style transition? | 1 Dec | both | review 199 |
 | D11 | For each row in `UNITY_FIRST.md` (things built in Unity first): should the web build be brought up to match, or stay as it is? | 3 Dec | web | `UNITY_FIRST.md` |
+| D12 | New camera cuts so the jet flyover and the laser show are actually seen (three short shots each, after the ball's flight; not in the web build today). Unity builds a first version; add them to the web build too? | 3 Dec | both | review 240, 241 |
 
 ## DECIDED (newest first)
 
