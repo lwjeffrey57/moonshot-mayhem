@@ -1240,7 +1240,7 @@ body.hudlite #hud *{filter:none!important;-webkit-backdrop-filter:none!important
     </div>
     <div id="ldbar" data-t="LOADING: 0%" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading players"><i></i></div><div id="ldtxt"></div>
     <div id="tip" aria-live="polite"><b id="tiph"></b><span id="tipb"></span></div>
-    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1064</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
+    <div id="bld" style="font-size:10px;letter-spacing:.14em;color:rgba(242,245,255,.45)">BUILD 1065</div><div id="tscn" hidden style="position:fixed;left:50%;top:max(2px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;color:#0b0a1a;background:#ffe53b;border-radius:8px;padding:3px 9px;pointer-events:auto;cursor:pointer;white-space:nowrap"></div>
     <div id="opts">
     <button class="tag wkopt" id="wk" type="button"></button>
     <div id="godiag" style="font:700 11px/1.3 var(--hud);letter-spacing:.04em;color:#9aa3c7;margin-top:8px;text-align:center"></div>
@@ -4259,7 +4259,7 @@ function toReady(d){if(S.walkoff&&S.state!=='end'&&S.state!=='over'){S.walkoff=f
   camMode='bat';hud();syncRunners();
   if(S.pcPending){S.pcPending=false;S.state='pchange';S.t=now; // the scene: the man who got knocked out trudges off, then a cut to the mound for the new arm, then the hitter comes up as usual
     S.pcI=false;S.pcW=WALK.on&&MX.pit&&MX.pit.taunts.p_sadwalk?PCW:0;
-    if(S.pcW){const old=BULLPEN[(S.pChanges+BULLPEN.length-1)%BULLPEN.length];flash(.3);{const C=['KNOCKED OUT OF THE GAME!',"HE'S TOAST!",'YOU CHASED HIM!','YOU ROCKED HIM!','YOU SHELLED HIM!','HIT THE SHOWERS, SCRUB!'];let k=(Math.random()*C.length)|0;if(k===S.pcCall)k=(k+1)%C.length;S.pcCall=k;pop(C[k],pdn(old)+' IS DONE','cool',true);badge1('chase');} /* the pitcher you knocked out: one of six calls, never the same one twice running */cheer(.3,2.4);}else pcIntro();
+    if(S.pcW){const old=BULLPEN[((S.pStart||0)+S.pChanges+BULLPEN.length-1)%BULLPEN.length];flash(.3);{const C=['KNOCKED OUT OF THE GAME!',"HE'S TOAST!",'YOU CHASED HIM!','YOU ROCKED HIM!','YOU SHELLED HIM!','HIT THE SHOWERS, SCRUB!'];let k=(Math.random()*C.length)|0;if(k===S.pcCall)k=(k+1)%C.length;S.pcCall=k;pop(C[k],pdn(old)+' IS DONE','cool',true);badge1('chase');} /* the pitcher you knocked out: one of six calls, never the same one twice running */cheer(.3,2.4);}else pcIntro();
     return;}
   if(S.forceWalk&&S.bi>=0){S.wuBi=-9;S.wwBi=-9;} /* a new inning, or the sides have just changed: the man leading off ALWAYS gets his walk-up, whatever the setting */
   if((WALK.on||S.forceWalk)&&(S.fresh||S.forceWalk)&&S.bi>=0&&walkWant()&&MX.clip&&MX.clip.intros[WALK.by[curBatter().name]]){if(bodyMissing()){S.wuPend=performance.now();try{const b=curBatter().body;MX.batLoad(b);MX.batBoost(b);}catch(e){}}else startWalkup();}} /* NO WALK-UP OVER AN EMPTY BOX: if his own body is still downloading, his card, his music and his walk wait for it (a short quiet beat on the field) instead of playing with nobody there */

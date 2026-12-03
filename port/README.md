@@ -47,6 +47,7 @@ Use: before porting a system, read its file end to end and treat every bold line
 
 - `SATELLITE_SHOW.md`, `EARTH_SHOW_AND_BLUE_FIRE.md`: the satellite show, the Earth show, and how the ball, glow and blue trail are drawn on every Overdrive homer camera, measured in a rig (3 Dec, review 263 to 265).
 - `PROPS_OUTSIDE_THE_PARK.md`: every model prop beyond the stands with its place, turn, scale and hit box (3 Dec, review 266).
+- `CPU_PITCHER_DEFEAT_AND_CHANGES.md`: the CPU pitcher's defeated clips and the Krakens pitching change scene, second by second (3 Dec, review 267, 268).
 - `BADGES_BUILD_SHEET.md`: the achievement plate, its animation, queue and sound, and the trophy case tiles, checked in a rig (3 Dec, review 261).
 - `MOON_HOPS.md`: the Moon hop rule, odds, the MOON HOP! call and how to force one (3 Dec, review 260).
 - `ORBIT_HOMER_SHOW.md`, `SPIN_KICK.md`, `PLATE_CELEBRATION_CAMERAS.md`: cameras, ball path, trail and root rules for the orbit homer, the spin kick and every plate celebration, read from the code and spot-checked in a rig (3 Dec, review 257 to 259).

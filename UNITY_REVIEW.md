@@ -669,6 +669,43 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+268. **Answer to Q32, and BUILD 1065: the Krakens pitching change end to end. Full sheet: `port/CPU_PITCHER_DEFEAT_AND_CHANGES.md` (new). Stills `phone_115` to `phone_120`, `pc_68`. One bug found and fixed here: the IS DONE line named the wrong pitcher.**
+
+    The rule (`setBatter`, line 4016): regular games only, from the fourth hitter on, at most two a game. It fires when three runs are charged to the arm on the mound (`S.runs - S.pRuns0 >= 3`), or on a one-time coin flip at the first hitter of the third inning. Hits and innings pitched are not counted. The new arm is the next in `BULLPEN` order from the starter; he comes in at heat 0.667, or 40% of the time already in Overdrive when that is free.
+
+    The scene is 5.5 s (state `pchange`, `PCW` 2.8 + `PCH` 2.7, line 4270). Seconds from its start:
+
+    | When | What | Measured in the rig (phone) | Line |
+    |---|---|---|---|
+    | 0 | `flash(.3)`. One of six calls, never the same twice running: KNOCKED OUT OF THE GAME!, HE'S TOAST!, YOU CHASED HIM!, YOU ROCKED HIM!, YOU SHELLED HIM!, HIT THE SHOWERS, SCRUB! Second line `<NAME> IS DONE`. Class `cool`, the long 3.2 s version. Trophy `chase` | call up at 0.4 s, hud class `pcut` (top cards hidden) | 4262 |
+    | 0 to 2.8 | The old pitcher walks off toward the third-base side on `p_sadwalk`, 0.75 units a second. The camera is in front of him and goes with him | camera (-3.3, 1.2, -16.1) at 0.4 s, (-4.7, 1.3, -15.6) at 2.5 s (`phone_115`, `phone_116`) | 4270 |
+    | 2.8 | `pcIntro`: the body is swapped for the new arm on the mound (no walk-in). Call PITCHING CHANGE, class `hot`, long. Boo and an organ sting. Camera cuts to (1.3, 1.3, -14.2) looking at (0, 2.2, -18.4), fixed. His card `#walk.pc.pcp`: number, name, THROWS LEFT or RIGHT, KRAKENS PITCHER, and NOW PITCHING on the line under it | camera (1.5, 1.4, -14.2) at 3.1 s; card read "48 LEE THROWS LEFT KRAKENS PITCHER NOW PITCHING" (`phone_117`) | 4527 |
+    | 3.05 to 4.55 | One warm-up pitch: wind-up from 3.05, release at 4.05, in the mitt at 4.55 | wind-up at 4.0 s, follow-through at 4.3 and 4.8 s (`phone_118` to `phone_120`) | 4527 |
+    | 5.5 | Ends straight into the next hitter's walk-up | state went to `walkup` | 4270 |
+
+    Skipping: the first tap skips the walk-off, the second skips the new arm (line 5340). Not in the CPU change: no walk-in, no `p_loosen` or `p_spell`, no NOW PITCHING callout (those at line 1842 are for the player's own pitcher). On the phone the PITCHING CHANGE call sits above the card and the card above his head; nothing covers him.
+
+    **BUILD 1065, the fix:** the IS DONE line looked up the old pitcher without counting who started, so it only named the right man when MAC started. Seen in the rig: CARLOS was pulled and it read MAC IS DONE. Line 4262 now reads `BULLPEN[((S.pStart||0)+S.pChanges+BULLPEN.length-1)%BULLPEN.length]`. Verified in the rig after the fix: CARLOS IS DONE. Check that Unity's `KnockedOutCall` names the man who was actually on the mound.
+
+    Not confirmed: the odds and the three-run rule were not exercised (the rig forced the change with `DBG.pc`); sounds are from the code; the lens in the stills is the rig's wide one.
+
+267. **Answer to Q31: the CPU pitcher's defeated clips. Three clips, one fixed camera, four moments. Same sheet: `port/CPU_PITCHER_DEFEAT_AND_CHANGES.md`.**
+
+    The clips are `MX.pit.defs` (line 6041): every `d_` clip except `d_mad`, `d_disbelief` and `d_slam`, which leaves `d_1`, `d_2`, `d_3`, each 3.40 s. One is drawn at random each time, with no no-repeat rule; it plays once from the start and holds its last frame. The code does not say what each looks like.
+
+    The camera for every one of his close-ups (line 6909): position (1.3, 1.25, -15.4), look-at (0, 1.25, -18.4), fixed, the normal lens. The hud gets class `pcut`, which hides the top bar and the cards, and the callout sits above his head (anchor (0, 2.3, -18.4)).
+
+    | Moment | When it plays | How long he is on camera | Line |
+    |---|---|---|---|
+    | Homer, instead of the trot | 35% of homers that get a trot; never with the loser sign or the moonwalk | 2.5 s, then the plate celebration 2.8 s. GONE! and the distance stay up | 4155 |
+    | After the hitter's loser sign | every time the hitter does `p_loser` | cut to him 2.1 s into the taunt, for 2.15 s; his clip restarts on the cut (`phone_77`, `pc_58`) | 4164 |
+    | After a big hit (state `pdef`) | a hit that scores a run, or a triple: 40%, never twice running | 2.0 s, then the next batter | 5213 |
+    | A no-doubter | he sags on the mound from 1.3 s after contact, but the camera is on the hitter | not on camera by this rule | |
+
+    He has no clip of his own for a walk-off or for being pulled (the pull uses `p_sadwalk`, item 268). A tap ends the whole trot, or the `pdef`, at once. For the other side of it, his strikeout celebration is a random `p_` taunt with the camera on him from 1.6 s to 3.5 s after the strikeout (line 6886).
+
+    Confirmed in the rig: the loser-sign cut to the pitcher, camera at z = -15.4 (item 259's runs). Not confirmed: the `pdef` scene and the homer cut were not staged for this answer; which of `d_1` to `d_3` is which; the odds.
+
 266. **Answer to Q29: every model prop outside the park, with its place, turn, scale and hit box. Full sheet: `port/PROPS_OUTSIDE_THE_PARK.md` (new). Stills `pc_63` to `pc_67`.** Web axes: plate near the origin, center field is -z, y up, meters.
 
     Twelve model files (each a `.txt` of base64 GLB in the repo root, loaded in `propsLoad`, lines 4583 to 4612): tower, rocket, sat, mc, soda, fuel, ufo, dome, dugout, dish, lander, vboard. Every model is normalized to 1 unit on its biggest side, so **its scale is its size in meters**, hand-picked, never fitted at run time. They make 21 placed props.
