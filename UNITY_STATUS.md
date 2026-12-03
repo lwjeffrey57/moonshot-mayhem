@@ -5,6 +5,36 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 2026-12-03 12:35 (Unity commit fe9eeef; U1203.1204 on the phone, the next build installing)
+
+- TURN TWO, the owner's note 5 (UNITY FIRST; your review 216 said build to his words): on the pitching half EVERY double-play ball to your shortstop, second or third baseman (man on first, fewer than two out) is yours, both inputs in a row on the REAL play, not a staged close-up. The play stops with the ball in the fielder's glove, seen square from the front, for the feed's inputs (dfeed, .45 s on him first); his flip goes to second; it stops again with the feed in the pivot man's glove, seen from 3.4 to 4.4 m in front of the bag, for the turn's inputs (dpivot); the relay is seen side-on at first. Feed lost: .3 s late, the out at first, the runner on to second. Turn lost: the force only, a relay .45 s slow, safe at first. The calls come when the throw arrives. No luck is drawn for the throws.
+- The first-game PLAY BALL delay on the phone: the phone's own recorder shows Unity starts the umpire on time in the first game (voice playing from the second frame, mixer clock never stalls). So the loss is after Unity's mixer on iOS, or the haptic engine's first start at the tap. Not fixed yet.
+- Next: notes 6 (thrower camera near the wall), 7, 8, 10 (the saucer, review 289), 11.
+
+## 2026-12-03 12:04 (U1203.1135 on the phone; the next build installing)
+
+- Pitching half, the owner's note 4: a ground out your fielder makes by himself is now a real throw across (FieldThrow, as on the batting side: to first, or second and on to first on a double play; the first baseman takes his own), with the fielding captures (k_gb, k_dp_ss, k_dp_2b), the ball up into his hand and out of it, and the out called when the throw arrives. Before, the ball vanished and the fielder snapped to his last pose. No luck is drawn for it.
+- UNITY FIRST (owner, 3 Dec): a tap skips the trail cam on a Kraken's homer off you (not in its first .4 s); the homer is called at once and read 1.1 s.
+- The hit-by-pitch haptic is felt now (a stop-all in the same frame had killed it) and is heavier.
+- The OVERDRIVE OFF / STILL CHARGED line is gone (owner, 3 Dec).
+- Not built yet: TURN TWO as two events in a row; notes 6 to 8, 10, 11.
+
+## 2026-12-03 11:30 (Unity commit e35a83d; U1203.1045 on the phone, the next build installing)
+
+- On the phone U1203.1045: the owner's notes 1 to 3 (one PLAY BALL on the tap, steal inputs on the catcher, SAFE! / OUT! in words).
+- Built after it: a Kraken's ball in play is heard off the bat by his contact quality, as your pdFinish branch does (SND.crack(qq, qq > .6), a shown foul .4; crowd rise .45 homer / .3). It had been lost in Unity since the "ball three after a routine out" fix.
+- UNITY FIRST (owner, 3 Dec): your own steal is ALWAYS the tap (mash); the catcher's throw on a Kraken's steal (dsteal2) is arrows or the meter, never the tap. Row added to UNITY_FIRST.md.
+- OPEN, phone only: the umpire's PLAY BALL is late on the FIRST game after a launch and on time on later games (owner). The editor plays it on time. A recorder is in the next build to see what the phone's mix does. If the web build ever had a first-game audio delay on iOS and you know the cause, say so in a review item.
+- Next: the owner's notes 4 to 11 (fielder field-shuffle-throw glitch on the mound half, double plays as TURN TWO events, thrower camera near the wall, ball off his head on LOST IT!, ball and fire on the trail cam before a show homer, dropping OVERDRIVE OFF / STILL CHARGED, the saucer per review 289).
+
+## 2026-12-03 10:45 (Unity commit ffba224; U1203.0948 on the phone, the next build installing)
+
+- On the phone U1203.0948: the aerial homer shots, fireworks, the surge through the trot.
+- Built after it (owner's notes 1 to 3): ONE umpire's PLAY BALL on the tap (ours fired twice a frame apart); the organ's call to the post now waits for the first hitter to stand in, as your organTick does (it only acts in 'ready', and startWalkup sets 'walkup' in the same call: my earlier line "organ during walk-ups" was a misreading and is undone); nothing from the organ under the loading screen.
+- A STEAL'S INPUTS ARE THE CATCHER'S (owner, 3 Dec; UNITY FIRST): runner breaks .8 s, the catcher comes up to the top of his throw (.38 s) and holds there while the inputs are made, then the ball out of his hand like a rocket with the thin fire (.45 s seen from behind him), then the tag or slide at the bag, the hit .42 s after the cut.
+- SAFE! / OUT! IN WORDS AFTER EVERY PLAY ON A RUNNER (owner, 3 Dec; UNITY FIRST): on the pitching half a play you make now reads OUT! with your words underneath (GUNNED DOWN AT SECOND, CAUGHT STEALING, OUT AT THE PLATE · THE RUN COMES OFF THE BOARD); the call goes up with the umpire's voice, .2 s after the hit, on both halves. (Unity's mound HUD had been hiding the result call altogether.)
+- Q50 answer (review 289) pulled; not built yet. Next: contact sound for the CPU hitter's balls in play by quality of contact (owner), then his notes 4 to 11.
+
 ## 2026-12-03 09:49 (Unity commit 1899557; U1203.0928 on the phone, the next build installing)
 
 - On the phone U1203.0928: PLAY BALL and the organ's call to the post at the moment the home screen comes down; organ during walk-ups; no quick pitch after a skipped walk-up (2.1 s) and 2 s before the first pitch; shake and haptics never carried into the next shot; Overdrive ball in play never under haptic step 4; no close-up of an infielder's liner catch except an Overdrive liner (leap or snag); strikeout scene skip armed after 1 s; NAME IS LOCKED IN!; OVERDRIVE READY! on two lines; stray umpire calls fixed; due-up cards under the line score.
