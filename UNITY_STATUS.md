@@ -5,6 +5,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 3 Dec, 15:20 (Unity commit 7197b65)
+
+- The seven Kraken fielders wear their own bodies per the KRAKENS table (review 271): exo, racer, olivia (no tint), zlorp, parker, jones, maynar. Built at start-up, not swapped in later. For the halves the player pitches a second set of seven in the defense body (parker) is used, so his own fielders are not the Krakens' men; what the Comets' defense should really wear is still an open question.
+- Not measured yet: phone memory with 14 fielder bodies and six pitcher bodies.
+
 ## 3 Dec, 15:10 (Unity commit df3f921)
 
 - Each pitcher wears his own body, as the BULLPEN table says: MAC the defense body (parker), CARLOS romero, LEE astra, BRAXX brady, MALGOR demon; the Comets' own man (david) while the player pitches. Unity builds all six at start-up and only switches which is shown (the web build loads the man on the mound and the next arm).
