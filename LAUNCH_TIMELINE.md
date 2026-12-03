@@ -58,6 +58,8 @@ Market before launch, small at first, building to launch day. The build comes fi
 | Fri 15 Jan | Launch day: best clip pinned with the download link; testers asked to post and rate. | Owner | OPEN |
 | 15 to 29 Jan | Daily posts, reply to every comment, share players' clips. | Owner | OPEN |
 
+**Guerrilla play (owner, 3 Dec):** reply with clips from the game under viral baseball posts, and comment steadily under MLB and the top baseball accounts. How to do it so it works and the account does not get flagged: match the clip to the post (a bench-clearing post gets the brawl clip, a monster homer gets the 500 footer); be funny first and never paste a link in the reply (the name is on the profile and the end card); a few good replies a day beat fifty copies; never use MLB, team or player names, logos or footage in our own clips or imply any tie to them. Starts with the first teaser on 11 Dec; goes hard from 8 Jan when there is a link to land on.
+
 Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come from the Unity build once it looks right; the web prototype's show moments are fine as early teasers if the owner is happy with the look.
 
 ## Log
@@ -68,3 +70,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 3 Dec, night: **the owner moved the date to Friday 15 January** ("let's go with jan 15"). Table reworked: freeze Tue 29 Dec, test build to friends Fri 1 Jan, to Apple Fri 8 Jan, live Fri 15 Jan. The first four rows (5, 7 and 11 Dec) did not move: the extra time is spent at the back, not the front.
 - 3 Dec: owner set the social voice (stunned-viewer captions, "what kinda baseball game is this bro"). Written above; nothing to build until the clips on 29 Dec.
 - 3 Dec: marketing plan added at the owner's request. Build first, marketing alongside in his own time.
+- 3 Dec: owner added the guerrilla play (clip replies under viral baseball posts). Written into the marketing plan.
