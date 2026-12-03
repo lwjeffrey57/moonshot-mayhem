@@ -52,6 +52,7 @@ Use: before porting a system, read its file end to end and treat every bold line
 - `CROWD_AND_KRAKEN_BODIES.md`: what the crowd plays at the change of sides, and which body each Kraken fielder wears (3 Dec, review 270, 271).
 - `LIGHTS_OUT_SHOW.md`: the LIGHTS OUT show: the smash, the power surge and the dark, second by second (3 Dec, review 272).
 - `JUICE_BARS.md`: the two Juice bars at the top: size and place, tube, flame fill, states and type, with 3x crops (3 Dec, review 273).
+- `STADIUM_CORNERS_AND_HALO_SHAPE.md`: the halo board as one closed loop (every point, where it bends) and the seat wedge that closes each foul-pole corner (3 Dec, reviews 274, 275).
 - `BADGES_BUILD_SHEET.md`: the achievement plate, its animation, queue and sound, and the trophy case tiles, checked in a rig (3 Dec, review 261).
 - `MOON_HOPS.md`: the Moon hop rule, odds, the MOON HOP! call and how to force one (3 Dec, review 260).
 - `ORBIT_HOMER_SHOW.md`, `SPIN_KICK.md`, `PLATE_CELEBRATION_CAMERAS.md`: cameras, ball path, trail and root rules for the orbit homer, the spin kick and every plate celebration, read from the code and spot-checked in a rig (3 Dec, review 257 to 259).
