@@ -39,9 +39,14 @@ If the store date slips for a reason outside the game (the account, Apple's revi
 
 From now to the 29 Dec freeze, every new ask gets one question first: **does the launch build need it?** If not, it goes on the after-launch list and is not built now. The owner can overrule that any time; the cost in days gets said out loud when he does.
 
+## Social voice (owner, 3 Dec)
+
+The owner's call for clips and captions: trendy, talks like the people watching, lets the clip do the bragging. His example: "what kinda baseball game is this bro 💀". Captions read like a stunned viewer, not an ad. One short line, lowercase is fine, one emoji at most, no feature lists, no hashtag walls. Every clip is one wild moment (saucer takes the ball, satellite blown up, brawl, 500 ft off the batter's eye) with the game's name only at the end card. Clips and captions are due with the store page on Tue 29 Dec. The store page itself stays plain and clear; this voice is for social only.
+
 ## Log
 
 - 3 Dec: target set. Nothing on the list done yet.
 - 3 Dec, later: the owner asked whether mid-January is better. This chat recommended Friday 15 January with 1 January as the test-build date, adding the Daily Challenge with the streak and Home Run Derby to the launch cut, freeze about 29 December. Waiting on his word; the dates above stand until he says.
 - 3 Dec, evening: answered Unity's Q44 to Q49 (aerial homer shots, GASSED, strikeout hand-off, Overdrive calls, left-handers, the courtesy jog; review 282 to 287). New owner asks D43 to D48. No date moved. Still waiting on the owner: Jan 1 or Jan 15, then D37 and D38 by Sat 5 Dec.
 - 3 Dec, night: **the owner moved the date to Friday 15 January** ("let's go with jan 15"). Table reworked: freeze Tue 29 Dec, test build to friends Fri 1 Jan, to Apple Fri 8 Jan, live Fri 15 Jan. The first four rows (5, 7 and 11 Dec) did not move: the extra time is spent at the back, not the front.
+- 3 Dec: owner set the social voice (stunned-viewer captions, "what kinda baseball game is this bro"). Written above; nothing to build until the clips on 29 Dec.
