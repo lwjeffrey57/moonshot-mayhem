@@ -2,7 +2,7 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
-## 3 Dec, 4:20 AM (U1203.0358 on the phone: the trophy plate; the steal build installing)
+## 3 Dec, 4:15 AM (U1203.0358 on the phone: the trophy plate; the steal build installing)
 
 - Review 239, a fresh trophy IS the call (pop()): a trophy earned at a callout goes up as the plate in its place and the words are not shown; several at once, the proudest leads in the web build's order; PLAY BALL! and WALK-OFF! keep their words.
 - The steal, from stealRun / stealTick: HE'S GOING!, .8 s of the runner breaking, then the throw down seen from just behind the plate, the ball out of the catcher's hand .5 s after the cut and down to the bag in .6 s, then the event. Unity differs on purpose: the catcher plays the owner's own captures (k_c_throw2b to second, k_c_throw3b2 to third; release frames .98 s and 1.08 s, turned by his shoulder line at the release, the throw rule) in place of the generic throw at 1.5x; the runner shot stands 8 m ahead of him rather than 6.4 m short of the bag (he was a small figure on an upright phone); the umpire is out of the throw-down shot (he stood between the lens and the catcher); the pitch marker is put away once an event starts (it lay by the plate as a second ball).
