@@ -669,6 +669,27 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+232. **The ball into the first baseman's glove on the force at first: what is agreed, what is new, what is still to come** (owner, 3 Dec: "Reference other Claude about how we discussed showing the ball go into the glove on the force out animations at first with the 1B stretching out to get the ball").
+   **Nothing newer was agreed than what you have.** The rules on record, all still standing:
+   - **BUILD 1005 (item 106 area, `UNITY_ANSWERS_2DEC` 4.5):** in the events at first (MAKE THE PLAY on defense, BEAT IT OUT on offense), the man at the bag is squared to the throw and stretches toward it. No ball in the picture during the inputs. It always ends in his glove and rides there for the rest of the play.
+   - **Item 215 (owner, 2 Dec, "as always please make sure we do right by showing the ball going into the glove"):** the ball never glitches or teleports into a glove; we see it go in.
+   - **Item 108:** on ordinary ground outs (no event) the first baseman breaks to the bag, squares to the throw and stretches. That is right for the port even though the prototype never did it.
+   - **Item 219, line 2:** the same no-glitch rule for every catch.
+   **The exact web numbers** (`index.html` BUILD 1061, lines 4413, 4442 to 4462):
+   - `f_stretch` starts .8 s into the clip and plays at 1.75x, then holds on its last frame (he stays stretched with the glove out).
+   - The ball is placed at the glove's pocket: 60% of the way from the hand to the middle knuckle, the same pocket as item 109.
+   - On the defense event the ball is drawn only from the moment the stretch is 98% done (the catch frame). Out: in at .4 s. Safe: .56 s (the runner beat it).
+   - **The honest gap: that means the web build shows the ball already IN the glove, not going in.** With item 215, the owner wants the arrival seen.
+   **So build it this way (this is the new part):**
+   1. **During the inputs:** no ball, as now.
+   2. **The moment the inputs are done:** the ball appears on its real throw line, coming from the thrower's side (white, no flame trail), for the **last 0.25 s of its flight** (about 7 to 9 m out on an infield throw). It arrives in the pocket on the stretch's catch frame (time the stretch to the ball, not the ball to the stretch).
+   3. **Then it rides in the glove** to the end of the play.
+   4. **Safe:** the same arrival, landing in the glove a beat after the runner's foot hits the bag (.56 s against .4 s), so the call reads.
+   5. **Throwing rule:** the line the ball comes in on is the thrower's real line to the bag (item 207); the first baseman's chest and stretch face that line.
+   **Camera:** the event's cut to the bag (side-on, 5 m out, 1.25 m up, `UNITY_ANSWERS_2DEC` 4.5). The glove side faces the camera wherever you can choose: shoot from the home-plate side of the bag so the pocket, not the back of the glove, is seen. Do NOT slow it down: the out call lands at .42 s as now. (Slow motion was never agreed; ask the owner if you think it helps.)
+   **Ordinary ground outs, no event:** keep the chase camera; do NOT add a cut to the bag. That would slow every routine out, and no cut was agreed. But the first baseman's stretch and the ball going into his glove must read wherever the camera sees first base: no ball popping into a glove, no throw arriving at an empty hand.
+   **His own capture:** there is **no captured first-base catch clip yet.** The owner's 18 park clips (item 203) have no first-baseman catch. It is on his capture list (`port/ANIMATIONS_TO_CAPTURE.md` #11 "first baseman fielding a ground ball by the base and stepping on first", #24 "the scoop"). Until he films one, use `f_stretch`. When it comes, it replaces `f_stretch` at the bag with the same rules: catch frame matched to the ball, glove facing the throw line.
+
 231. **The achievement badge look, matched exactly** (owner, 2 Dec: "achievement badges still don't look like the web version"). Full sheet: **`port/SHOW_BUILD_SHEETS.md` section 12** (the plate `#bdg`: markup line 1170, CSS lines 680 to 692; `badge(id)` line 5284; the trophy case `bdgOpen` line 5288, CSS lines 693 to 700; all 149 badges with id, name, what it takes and icon). Stills: `phone_47` (normal plate), `phone_48` (the bigger lead plate), `phone_49` (a long name wrapping), `phone_50` (the trophy case).
    - **The key thing:** in the web build **the plate IS the call when a badge is fresh.** When a feat earns a badge for the first time in a game, the callout for that moment is not shown; a bigger "lead" plate goes up in its place (drawn at 269 x 92 pt on the phone, against 239 x 82 for an ordinary plate, from one 292 x 100 design). So the player sees SPACE JUNK, LIGHTS OUT, NEXT STOP: EARTH and FIRST CONTACT as plates, not the words DIRECT HIT!, LIGHTS OUT!, LEFT ORBIT! or ABDUCTED!.
    - Copy the plate's look, its slide-in, the four-tone chime and buzz, the queue (one at a time, never during an event or a reaction close-up, dropped after 9 s but still kept in the trophy case), and the ACHIEVEMENT UNLOCKED / ACHIEVEMENT wording, all from section 12.
