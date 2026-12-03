@@ -17,13 +17,13 @@ await p.addInitScript(()=>{window.__mmManual=true;});await p.goto('http://local.
 await p.waitForFunction('window.__mm&&__mm.MX.ready&&__mm.MX.pit&&__mm.RUN.list.length===4',{timeout:90000});
 await p.waitForTimeout(9000);
 const cam=()=>{const m=__mm,c=m.camera,T=m.TROT,d=new c.position.constructor();c.getWorldDirection(d);return JSON.stringify({st:m.S.state,clip:T.clip,cele:!!T.cele,cut:!!T.cut,mw:!!T.mw,pcut:!!T.pcut,celT:T.celT,e:+(m.now()-m.S.t).toFixed(2),pos:c.position.toArray().map(v=>+v.toFixed(2)),dir:d.toArray().map(v=>+v.toFixed(3)),fov:+c.fov.toFixed(1)});};
-console.log(await p.evaluate(([CLIP,FL])=>new Promise(res=>{try{const m=__mm,S=m.S,D=m.DBG;window.__rr=m.renderer.render;m.renderer.render=()=>{};m.newGame();D.auto=true;D.shot='hr';D.admire='admire';D.cel=CLIP;if(FL==='loser')D.loser=true;if(FL==='mw')D.mw=true;
+console.log(await p.evaluate(([CLIP,FL])=>new Promise(res=>{try{const m=__mm,S=m.S,D=m.DBG;window.__rr=m.renderer.render;m.renderer.render=()=>{};m.newGame();D.auto=true;D.shot='hr';D.admire='admire';D.cel=CLIP;if(FL==='loser')D.loser=true;if(FL==='mw')D.mw=true;if(FL==='las'||FL==='lasmw')D.laser=true;if(FL==='lasmw')D.mw=true;
  let g=0;while(g++<20000&&!(S.state==='trot'&&m.TROT.R))m.sim(1/60);res('trot after '+g+' '+S.state+' celT '+m.TROT.celT+' mw '+m.TROT.mw+' pcut '+m.TROT.pcut);}catch(e){res(String(e.stack).slice(0,400));}}),[CLIP,FL]));
 const to=async(t)=>p.evaluate(t=>{const m=__mm,S=m.S;let g=0;while(g++<3000&&S.state==='trot'&&m.now()-S.t<t)m.sim(1/60);},t);
 const shot=async tag=>{await p.evaluate(()=>{const m=__mm;m.renderer.render=window.__rr;m.step(1,1/120);m.renderer.render=()=>{};});console.log(tag,await p.evaluate(cam));await p.screenshot({path:`${OUT}/cel_${PC?'pc':'ph'}_${CLIP}${FL?'_'+FL:''}_${tag}.jpg`,type:'jpeg',quality:72,timeout:60000});};
 const celT=await p.evaluate(()=>__mm.TROT.celT);
 await to(1.6);await shot('trot');
-if(FL==='mw'){await to(celT-1.6);await shot('moonwalk');}
+if(FL==='mw'||FL==='lasmw'){await to(celT-1.6);await shot('moonwalk');}
 await to(celT+1.0);await shot('plate');
 if(FL==='loser'){await to(celT+3.0);await shot('pitcher');}
 await b.close();})();

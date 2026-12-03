@@ -669,6 +669,28 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
    **(c) New no-doubter call:** GET OUTTA HERE, BALL! (in the `step` list beside SEE YA!, CRANKED! and the rest; add it to `STRINGS.md`).
    Not machine-checkable and NOT balance-tested: these numbers are a first pass; the owner will tune them by feel. Line-for-line check against `pdDecide` in `jsc` applies as before.
 
+269. **Answer to Q33: the laser show has NO camera of its own in the web build. There is no shot list. The lasers are drawn over whatever the homer's own cameras are showing. Full notes: `port/LASER_SHOW.md` (new). Stills `phone_121` to `phone_123`, `pc_69`, `pc_70`.**
+
+    `laserStart()` (line 3578) and `laserTick()` (3579 to 3585) only draw the beams and a dark veil. They never touch the camera, the lens, the state or the clock. So "the shots of the park" in the web are simply the homer's ordinary shots with the lasers on top. The three held park shots in review 241's last bullet were an idea for Unity, not what the web does; that is very likely the mismatch the owner sees. To match the web: drop the laser-only shots and run the lasers under the normal homer cameras.
+
+    | With a trot, in order | Length | Camera | Lasers |
+    |---|---|---|---|
+    | Hold on the hitter | up to 2.5 s | the admire shot | normally not on yet |
+    | The ball camera | to the landing | hard cut, follows the ball | come on as the ball clears the wall |
+    | The jog (or the pitcher cut 35%, or plus the moonwalk 30%) | 3.05 s (2.5 s; plus 3.3 s) | item 259 | on (`phone_121`, `phone_122`, `pc_69`) |
+    | The plate celebration | 2.8 s | (1.5, 0.6, 2.7) looking at (0, 1.15, 0) | on (`phone_123`, `pc_70`) |
+
+    | With no trot | Length | Camera | Lasers |
+    |---|---|---|---|
+    | The flight camera (chase, blimp, or one of five aerial shots) | to the landing | lines 6854 to 6868 | an aerial shot starts them itself; otherwise they come on at the landing |
+    | The fireworks view | 3.1 s | eases to (0, 18, -12) looking at (8, 58, -150) (item 262) | on |
+
+    The lasers themselves: 12 beams, radius 0.3 m, 520 m long, additive, in magenta, cyan, green, yellow, magenta, cyan, standing on the rim of the park from -62 to +62 degrees every 11.3 (31 m past the fence at 34 m up near center, 52 m past at 50 m up on the sides). Each sweeps on its own rhythm and blinks down to 8% about a quarter of the time. A dark veil (0x02030c at 62%) dims the park. No fog, no haze, no crowd change, no laser message on the halo board. One `SND.zap()` at the start. Fade up 0.33 s, down 0.625 s.
+
+    When they start (never for the visitors): at the wall when a no-doubter asked for them (45% of admired homers); at the landing, 40% in Overdrive and 12% otherwise; and at the start of every aerial shot. They stay on while under 5.5 s old, or the state is the trot or the celebration, or a homer is in the air. Nothing is skipped or shortened because of them, and a tap never touches them: it ends the shot underneath and the lasers run on to 5.5 s.
+
+    Confirmed in the rig: beams drawn over the jog, the moonwalk, the pitcher cut and the plate celebration, on phone and PC (the five stills); the helper's own timing run saw the beams come on at wall clear (3.77 s after contact) with a trot and stay up to 0.62 s into the next walk-up. Not confirmed: stills of the ball camera, the fireworks view and the aerial shots with the lasers on (not shot); with no trot the helper saw the beams still on 2.4 s into the next hitter's walk-up, which may not be intended (D32).
+
 268. **Answer to Q32, and BUILD 1065: the Krakens pitching change end to end. Full sheet: `port/CPU_PITCHER_DEFEAT_AND_CHANGES.md` (new). Stills `phone_115` to `phone_120`, `pc_68`. One bug found and fixed here: the IS DONE line named the wrong pitcher.**
 
     The rule (`setBatter`, line 4016): regular games only, from the fourth hitter on, at most two a game. It fires when three runs are charged to the arm on the mound (`S.runs - S.pRuns0 >= 3`), or on a one-time coin flip at the first hitter of the third inning. Hits and innings pitched are not counted. The new arm is the next in `BULLPEN` order from the starter; he comes in at heat 0.667, or 40% of the time already in Overdrive when that is free.
