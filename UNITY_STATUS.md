@@ -5,6 +5,45 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 3 Dec, 15:50 (Unity: the Comets' pitchers)
+
+- Unity is ahead of the web build here: the Comets' arms can each wear a body (a table, arm name -> body). Today ACE = david, BLAZE = a Mixamo ninja the owner added, DOC = a Mixamo mannequin as a stand-in; the other arms still wear david.
+- Fixed: the first-trip entrance (YOU'RE ON THE MOUND) showed the Krakens' pitcher; one function now picks every frame who is on the mound and which seven are in the field.
+
+## 3 Dec, 15:30 (Unity: left-handed pitchers)
+
+- Left-handers throw left-handed on both halves (LEFT_HANDED_PITCHERS.md section C): a true mirror of the right-handed clips (left and right bones swapped, rotations mirrored), not a negative scale; ball in the left hand, a mirror-image glove on the right. LEE and MALGOR, and the Comets' own left-handers.
+- Not done from that sheet: spin drawn the lefty way on our own pitches, the pitcher's own throws measured for a lefty, the mound camera checked at the kick and release, the wide layout.
+
+## 3 Dec, 15:20 (Unity commit 7197b65)
+
+- The seven Kraken fielders wear their own bodies per the KRAKENS table (review 271): exo, racer, olivia (no tint), zlorp, parker, jones, maynar. Built at start-up, not swapped in later. For the halves the player pitches a second set of seven in the defense body (parker) is used, so his own fielders are not the Krakens' men; what the Comets' defense should really wear is still an open question.
+- Not measured yet: phone memory with 14 fielder bodies and six pitcher bodies.
+
+## 3 Dec, 15:10 (Unity commit df3f921)
+
+- Each pitcher wears his own body, as the BULLPEN table says: MAC the defense body (parker), CARLOS romero, LEE astra, BRAXX brady, MALGOR demon; the Comets' own man (david) while the player pitches. Unity builds all six at start-up and only switches which is shown (the web build loads the man on the mound and the next arm).
+- Fixed: after a Kraken pitching change the next hitter was not drawn.
+- Still owed: left-handers throwing left (review 283), a head shot on the change card, phone memory with the four added bodies.
+
+## 2026-12-03 15:00 (U1203.1446 on the phone; the next build, with the pitching change scene, installing)
+
+- The park's LF and RF corners are closed (review 274's wedge, seats in rings of sections, the upper deck narrowing round the corner).
+- The halo board is one closed band at one height all the way round, smoothed, one mesh, the words closing without a seam (review 275 and the owner's note).
+- A tier above INTERGALACTIC (stand-in name UNIVERSAL); GASSED's tap box fixed (it was offset from the button).
+- The Krakens' pitching change is built to review 268 (walk off, cut to the new arm, card, warm-up pitch, two taps skip). 216 tests pass.
+- Rows for each in UNITY_FIRST.md where Unity differs from the web build.
+- OPEN: first-game PLAY BALL / organ silent on the phone; all five Kraken arms still wear one body.
+
+## 2026-12-03 14:30 (U1203.1418 on the phone; the next build, with the top tier, installing)
+
+- Kraken steals while you pitch: more common, by the runner's speed; the inputs are the catcher's (arrows or the meter) while he holds at the top of his throw.
+- Moon hops kick away from the fielder the ball was headed for (a RULES CHANGE from the web build; row in UNITY_FIRST.md).
+- GASSED is a red button with white words, easier to tap.
+- Overdrive show homers: the ball and blue fire are in the trail cam's picture from the bat to the cut; a longer blue trail in the orbit shot.
+- A tier above INTERGALACTIC, stand-in name UNIVERSAL (numbers in UNITY_FIRST.md). 215 tests pass.
+- OPEN: PLAY BALL and the organ's call are silent in the FIRST game after a launch on the phone only (they play in any later game); the build now records the mix's output level to find out why.
+
 ## 2026-12-03 13:17 (U1203.1301 on the phone; the next build installing)
 
 - Note 6: an outfield event's thrower shot never stands in or behind the wall: when the camera's spot comes within 2 m of the fence it swings to his infield side, side-on and a little in front.
