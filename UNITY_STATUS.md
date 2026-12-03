@@ -2,7 +2,7 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
-## 3 Dec, 4:10 AM (U1203.0319 on the phone; the next build installing)
+## 3 Dec, 3:45 AM (U1203.0319 on the phone; the next build installing)
 
 - Review 239, the callout audit: diffed part C against the Unity code. Built the Play Ball gaps: HIT AND RUN (the steal on and the ball put in play: HIT AND RUN! read-out in green, no double play, on a ground out the runner takes the next base and the out reads ... · RUNNER MOVES UP); OFF THE POLE! / FAIR BALL · HOME RUN when a homer rings the pole (both halves); THAT'S GONE... .9 s before a Kraken homer clears; COMEBACKER! / THE PITCHER HAS IT · GOING FOR TWO ahead of BREAK UP THE PLAY when the pitcher fields it; STOP IT ON GREEN on the Showdown's needle; the PITCHER / OVERDRIVE ACTIVE tag over the pitcher's highest joint (podTagPos), red with a white edge, breathing.
 - Unity differs on purpose: the tag waits until the pitcher's reveal close-up is over (it fell under PITCHER OVERDRIVE!), and on a phone it takes the room left of the batter's card and shrinks to fit rather than run under the card.
