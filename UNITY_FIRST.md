@@ -6,6 +6,7 @@ Web session: before answering "what does the web build do", check this list. If 
 
 | Date | What Unity has that the web build does not | Kind (rule / number / look / flow) | Owner's words, if any | Web build should match? (yes / no / ask him) | Web status |
 |---|---|---|---|---|---|
+| 3 Dec | The trophy case keeps BACK pinned at the bottom of the screen (the web build's is after the 149th tile); a release build leaves out the five friend-invite trophies until accounts exist (nothing coming soon), and its counts say N OF 144. | flow | | ask him | not in web |
 | 3 Dec | The ball rests in the catcher's mitt (true size, in the pocket) on every pitch not put in play, from the frame it arrives until the next pitch (review 251's plan). | look | "always have the ball go in the mitt on pitches that don't get put in play" | yes | not in web |
 | 3 Dec | Outfielders wear a bigger glove than infielders (29 cm against 21). | look | "glove is still a little small on outfielders" | ask him | not in web |
 | 3 Dec | An outfield event's thrower plays his own charge-and-crow-hop capture (picked up on its pickup frame, held through the inputs, then the hop and throw), the camera following his hips from behind. | look | "the weird skip looking thing vs the fluid crowhop from the mocap" | yes | not in web |

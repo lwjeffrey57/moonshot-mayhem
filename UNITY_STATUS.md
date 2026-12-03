@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 3 Dec, 2:05 AM (U1203.0151 on the phone: squad, profile, trophies)
+
+- Built from review 248: sheet 5 PROFILE (name box with the phone's keyboard, `mm_name`, `named`; level bar; the last seven days; twelve lifetime slabs; ACHIEVEMENTS; CELEBRATIONS with the signature `mm_sig`, now played on the first trot of every game, as CEL_SIG / S.sigG; tested), sheet 6 THE TROPHY CASE (12.4: distance card with the seven rungs, every trophy with its emoji, gold when earned, gray at half strength when not), sheet 14 the explainer cards (tone gradients, glow, GOT IT; thru cards high, no button). The PROFILE tab and the level pill now open PROFILE on home.
+- Next from 248: the hands-on HOW TO PLAY / HOW TO PITCH guides (12, 13), then the loading screen (227).
+
 ## 3 Dec, 1:35 AM (U1203.0110 on the phone; the next build installing)
 
 - Built from review 250: the halo ring runs foul pole to foul pole on plain dark posts over the Cove, one smooth curve (the fence averaged over 12 degrees, no corners at the wall's slants), edge-color rules .44 m, faint scan lines every 4 px; the seat spill only over seats. Not yet: the ribbon behind the plate joined to the ring at the corners.
