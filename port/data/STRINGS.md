@@ -674,7 +674,7 @@ All capitalized text in the prototype (callouts, labels, button text, plates, hi
 - GET OFF ME, BALL!
 - NUKED!
 - SMELL YA, BALL!
-- YOU WENT YA YA!
+- YOU WENT YA-YA!
 - YEETED!
 - GO, BALL!
 - GET OUT, BALL!
@@ -1142,7 +1142,6 @@ All capitalized text in the prototype (callouts, labels, button text, plates, hi
 - ERROR · LOST IT IN THE LIGHTS
 - ERROR · MISJUDGED IT
 - ERROR · OFF HIS CHEST
-- ERROR · CLANKED IT
 - FOUL OUT
 - SNAGGED BY THE PITCHER
 - LINE OUT

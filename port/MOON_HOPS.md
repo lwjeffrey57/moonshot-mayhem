@@ -2,6 +2,8 @@
 
 > **Checked in a running game (3 Dec, BUILD 1064, rig `tools/checks/hop.js`).** The rest of this page was read from the code by a helper. What the rig confirmed and what it did not is in `UNITY_REVIEW.md` item 260.
 
+> **RULE CHANGE, BUILD 1066 (owner, 3 Dec):** a Moon hop now only happens on a ball that left the bat at **25 degrees or lower, or 50 degrees or higher** (sharp grounders, liners, really high flies). Never on a routine fly. One more test on the hop line: `(la0<=25||la0>=50)`, where `la0` is the launch angle worked out from the ball's starting velocity at the top of `simulate`. Everything else below is unchanged. Checked on the flight model (`tools/checks/hopla.js`): hops at -10, 5, 15, 25, 50 and 60 degrees; none at 26, 35, 45, 49. See `UNITY_REVIEW.md` item 278.
+
 All line numbers are `index.html` lines as of this look-up. Units in the flight model are meters and seconds (gravity `G=9.8`, line 4744; bases at 19.4, so 90 feet is 27.4 m).
 
 Short version: a Moon hop is one line of code inside the flight model (`simulate`, line 4808). On a bounce it turns the ball sideways and kicks it up higher. Nothing else in the game knows about it: the fielders are not told, there is no special misplay, no sound. The play is then judged on the bent path like any other ball.
