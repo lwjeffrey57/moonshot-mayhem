@@ -671,7 +671,7 @@ The owner is rested and about to play on his iPhone. Before he does, he asked fo
 
 232. **The ball into the first baseman's glove on the force at first: what is agreed, what is new, what is still to come** (owner, 3 Dec: "Reference other Claude about how we discussed showing the ball go into the glove on the force out animations at first with the 1B stretching out to get the ball").
    **Nothing newer was agreed than what you have.** The rules on record, all still standing:
-   - **BUILD 1005 (item 106 area, `UNITY_ANSWERS_2DEC` 4.5):** in the events at first (MAKE THE PLAY on defense, BEAT IT OUT on offense), the man at the bag is squared to the throw and stretches toward it. No ball in the picture during the inputs. It always ends in his glove and rides there for the rest of the play.
+   - **BUILD 1005 (the note at the end of an earlier item, search "BUILD 1005, the force at first base"; and `port/UNITY_ANSWERS_2DEC.md` 4.5):** in the events at first (MAKE THE PLAY on defense, BEAT IT OUT on offense), the man at the bag is squared to the throw and stretches toward it. No ball in the picture during the inputs. It always ends in his glove and rides there for the rest of the play.
    - **Item 215 (owner, 2 Dec, "as always please make sure we do right by showing the ball going into the glove"):** the ball never glitches or teleports into a glove; we see it go in.
    - **Item 108:** on ordinary ground outs (no event) the first baseman breaks to the bag, squares to the throw and stretches. That is right for the port even though the prototype never did it.
    - **Item 219, line 2:** the same no-glitch rule for every catch.
