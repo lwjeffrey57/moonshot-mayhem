@@ -17,6 +17,8 @@ Ask the web session for: pictures from the running game, rulings on anything unc
 
 | Q | Date | Asked by (chat) | Question, in one line | Status | Answer |
 |---|---|---|---|---|---|
+| Q8 | 2 Dec | owner's queue (Unity, U1202.2008) | The LASER SHOW after a homer: when it starts against the homer's own animation and camera, how long, which camera angles it is shown from and in what order (cuts or a move), where the beams stand, the house lights down, the sound; owner: "how to do the laser show after homer animation and how to show it from different angles" | OPEN | |
+| Q7 | 2 Dec | owner's queue (Unity, U1202.2008) | The JET FLYOVER: exactly when it starts against the homer (clearing the wall, the trot, the celebration), which camera shots show it and when the game cuts to them (from below, from above, chase), how long each, and when the jet roar starts so it is heard with the jets on screen. Owner: "our models and smoke look great but I don't see them enough because they're not timed correctly". Ours today: half a second after the wall, 4.6 s over the park, no cut to it | OPEN | |
 | Q6 | 2 Dec | owner's queue | The bat flip, drop and held finish: exact rules | ANSWERED | item 238 |
 | Q5 | 2 Dec | owner's queue | Lights after homers: what else sells it | ANSWERED | item 237 |
 | Q4 | 2 Dec | owner's queue | Charging the mound: clip, rate, distance, easing | ANSWERED | item 236 |
