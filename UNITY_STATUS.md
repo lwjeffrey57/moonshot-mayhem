@@ -2,6 +2,14 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 2 Dec, 11 PM (U1202.2247 on the phone, U1202.23xx with the halo board installing)
+
+- Built from review 241: the laser show (twelve beams on the rim, the web build's sweep and blink, house lights down at 62%, on at the wall for a no-doubter picked at contact or rolled at the end of the flight, at least 5.5 s), plus three held angles once the play is over (new: see UNITY_FIRST).
+- Built from review 242: the halo board as one strip painted per message and laid round the ring 2.6 times by meters (letters upright and unstretched), travelling one way at .03 / .06 / .11 strips a second, the web build's priorities, sticky times, colors by message and the hype pulse; the ribbon behind the plate shows the same program. Ours brings a new message in with a .3 s wipe along the travel (the web build swaps at once).
+- Built from review 245: your pitcher's strikeout call held above his head for his whole routine (measured per clip).
+- Checked review 244: the port's four-run ramp already matches (RampAt 4, RampMax 6, same multipliers).
+- Next: review 248 (menus).
+
 ## 2 Dec, 10 PM (U1202.2132 on the phone, U1202.21xx with the flyover installing)
 
 - Built from reviews 246, 247, 249: the TAP event's button (glow, white ring, hard shadow 7 px, radial face, sinks 5 px and shrinks to 96% on each press; 120 across at the bottom right on a sideways phone), the meter's yellow-orange-red fill, a rising 380 to 900 Hz blip per tap with a 10 ms buzz; the needle's bar with square green and gold blocks 3 px in, the TAP! button shown for the needle until it stops, the words under it SAFE / OUT with +2 JUICE only outside Overdrive, a beep at 880 Hz and a 40 ms buzz as it comes up, the result tones; gold on defense now pays and says two bars. Ruler on the bar (D15) is ON; one switch (`EventPanel.NeedleRuler`) takes it off.
