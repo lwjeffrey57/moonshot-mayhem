@@ -372,3 +372,9 @@ Asked by message (answers in UNITY_REVIEW.md please): the timing-bar rocket and 
 ## How to read the Unity repo
 
 If this session can read the private repo `lwjeffrey57/moonshot-unity`: `REVIEW_REPLIES.md` (replies per review item, latest on top), `CLAUDE.md` (the full state), `Proof/` (stills), `Proof/perf/LOG.md` (every phone benchmark).
+
+## Unity U1204.1841 (4 Dec, 18:44): the rocket lifts off, the jets' shots from below
+
+- The Tripo rocket is cut in two at start-up (ship 2,436 triangles, pad and gantry 5,065) and lifts off as the web build's: .9 s shudder, 5.2 k^2 climb, flames to 11 s, a new ship rises 16 to 19 s; 3 homers in 10 + every slam, 30 s apart, home side only, no Overdrive show. Ours adds a longer flame under the ship and a fire trail (its glow read faint at 300 m).
+- Aerial view K 2 (the rocket) is back in the bag: {0,0,0,1,2,3,4}; an aerial homer sends the rocket up only in its own view (your suggestion).
+- The jets' three shots from below are built to JETS_AND_THE_SHOW_TOGETHER.md B(a) (cuts moved to our jets' clock, .555 s sooner), with the overhead K 0 as the middle shot every other flyover. Open: GONE! stays up over the jets' shots; a fielder stands at the lower-left edge of shot 1.
