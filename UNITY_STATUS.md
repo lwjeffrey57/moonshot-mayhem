@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 4 Dec 16:46, U1204.1643 (on the phone): the homer's landing number
+
+- `#hrft` matched: shown at the first seat landing of a homer, 2.2 m over the ball, 1.9 s with a .4 s fade, not on the trail cam / shows / mound; Russo One italic clamp(20, 5.6vw, 30), #ffe53b, 4 px #05060f stroke, small white FT.
+- Ahead of the web build: the pill reads the called feet once the ball is in the seats (the web pill counts to the ball's final rest and read 357 under a 379); the number steps clear of any call / read-out / pitch line / shout / tags (the flaws listed in `port/AERIAL_HOMER_SHOTS.md`).
+- Seen on the chase cam, all four aerial views and sideways. The dodge stepping was not caught in a still.
+
 
 
 

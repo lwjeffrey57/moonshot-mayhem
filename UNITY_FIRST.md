@@ -55,3 +55,5 @@ Web session: before answering "what does the web build do", check this list. If 
 
 Add new rows at the top.
 | 3 Dec | The Comets' pitchers wear their own bodies (table arm -> body; the web build has david for every arm) | Unity `StandIns.CometArms` |
+| 4 Dec | Homer landing number: the distance pill reads the called feet once the ball is in the seats (web pill counts to the final rest: 357 under a 379) | Unity `HudView.HrLandedFt` |
+| 4 Dec | Homer landing number steps clear of calls, the read-out and other words (web: inside OUTTA HERE! sideways, over the read-out on aerial K3) | Unity `BattingHud.HrFtDodge` |
