@@ -7,7 +7,7 @@ Original arcade baseball game in one file: `index.html` (three.js r128). This re
 The chat that built this ran too long and was retired. Everything it knew is in this repo. Read in this order:
 
 1. This file.
-2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D57; D36 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
+2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D57; D36, D56, D57 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
 3. `UNITY_QUESTIONS.md`: the questions board. Unity chats add rows and send one ping ("Questions Q12 to Q13 added"); answer each as a numbered item at the top of the numbered list in `UNITY_REVIEW.md` (insert above the current highest number), fill in the board's Answer column, run `python3 tools/review_index.py`, commit, push. Any row still OPEN is yours.
 4. `UNITY_FIRST.md`: where Unity is ahead of this build. Check it before saying what "the web build does".
 5. `tools/checks/README.md`: how to test and ship (wrap, 23 checks, publish from `tools/checks/page.html`), and the rigs for stills.
