@@ -5,6 +5,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 09:57 (Unity commit 81a4f98, phone build in progress): the strikeout that snapped to the next batter
+
+- Owner's note: after a swing-and-miss strikeout the game "quickly snaps to the next batter walking into the box", worst on very late swings.
+- Cause, a Unity-only bug (proven by a test): the "flight was skipped by a tap" flag outlived its play, so every result after a tapped-through flight ended at once until the next ball in play, the strikeout scene with it. Cleared now when a pitch reaches the mitt and when the next man is set up. The web build is not affected.
+- Also: the sulk waits for a bat that is still coming through; a press while the scene has the picture and before the skip arms is nothing; a skip keeps the picture on the scene for the tenth of a second until the walk-up cuts in (this covers flaw C2 of `port/STRIKEOUT_AND_THE_NEXT_MAN.md`; ahead of the web build). Skip still arms 1 s into the scene (web: .15 s).
+- Not built: section D of that sheet (waiting on D45). Seen and left: the beaten man's card stays up over the pitcher's shot (web hides it).
+- 223 tests pass.
+
 ## 4 Dec, 09:17 (Unity commit 2d7371b, phone build in progress): OFF THE LIGHTS, both homers (review 296, Q54 done)
 
 - The owner took all thirteen recommended choices of D52 ("you can use all the recommended").
