@@ -24,6 +24,7 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 | Fri 18 Dec | First-time experience in. Home Run Derby playable on his phone. | Unity chat | OPEN |
 | Wed 23 Dec | Daily Challenge with the streak playable on his phone. Every placeholder sound replaced or cleared. | Unity chat | OPEN |
 | Tue 29 Dec | **Feature freeze.** Nothing new after this, fixes only. Rig switches and debug menus stripped. | Unity chat | OPEN |
+| Mon 28 Dec | **Upright and sideways review (owner, 4 Dec).** Every screen and every play looked at both ways on a phone, and on PC: how it looks, the inputs, the UI. Checklist below. Anything that fails is fixed before the freeze or the app is locked to upright for launch. | Unity chat shoots the stills both ways; web chat checks them against the list; owner plays both ways | OPEN |
 | Tue 29 Dec | Store page drafted: name, description, screenshots, age rating, privacy policy. First clips cut for social. | Web chat drafts, owner approves | OPEN |
 | Fri 1 Jan | **Test build (TestFlight) in the hands of 5 to 10 people**, at least three who have never seen the game. | Owner invites, Unity builds | OPEN |
 | Thu 7 Jan | Testers' must-fix list closed. One pass with a lawyer done. | Unity chat, owner | OPEN |
@@ -34,6 +35,25 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 If the store date slips for a reason outside the game (the account, Apple's review), the fallback for 15 Jan is the game in more hands through a public test link, with the store launch the day Apple clears it.
 
 **What the two extra weeks are for, and nothing else:** the Daily Challenge with the streak and Home Run Derby (a reason to come back tomorrow), a week of testers before Apple instead of three days, and clips for social. The cut is still the owner's to confirm (D37).
+
+## Upright and sideways checklist (owner, 4 Dec: add to the prelaunch list)
+
+Run on a phone held upright, the same phone held sideways, and a PC window. One still of each item both ways, then the owner plays a full game each way.
+
+1. **Nothing covers a player or a control.** Calls, chips, cards, badges and the read-out against the hitter, pitcher, catcher, the strike zone, the buttons, the stick and PAUSE.
+2. **Nothing is cut off or off screen**, including under the notch, the home bar and rounded corners (safe areas), on the smallest and largest phones.
+3. **Every button is reachable with the thumbs** in both grips and big enough to hit (44 points or more); the stick and the swing buttons do not sit under each other.
+4. **Inputs feel the same both ways:** swing timing, aim, the pitch wheel, the release tap, the mash in events, swipes on menus. Left-handed hitter layouts too.
+5. **Every camera frames its subject both ways:** batting, mound, ball in flight, events at a bag, strikeout, walk-ups, celebrations, the aerial and show shots.
+6. **Text is readable both ways** and the biggest calls fit the screen width.
+7. **Every screen:** home, team select, settings, pause, result screens, Derby, the Daily Challenge, the first-time experience, loading.
+8. **Turning the phone mid-game** does not break the layout, lose a tap, restart a scene or move the camera wrongly; turning it during a pitch or an event is safe.
+9. **Performance** holds both ways.
+10. **Clips for social:** the upright view is the one that gets posted, so it gets the first and hardest look.
+
+Known sideways flaws already found in the web build, for Unity to make sure it does not repeat: the GASSED chip on the strike zone (review 286), OUTTA HERE! across the scoreboard and PAUSE on aerial shots (285), the ratings card over the runner on a hit by pitch (277), the aim stick's ring over the batter card (290), the Showdown banner wider than the phone (D6).
+
+If sideways cannot pass by 28 Dec, lock the launch build to upright and bring sideways back in an update. That is the owner's call that day.
 
 ## The rule for new requests until the freeze
 
@@ -75,3 +95,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 3 Dec: owner added the guerrilla play (clip replies under viral baseball posts). Written into the marketing plan.
 - 3 Dec: owner added content generation (record polished gameplay, pick the most viral clips). Written into the marketing plan.
 - 4 Dec: answered Unity's Q50 to Q53 (saucer, body ratings, team select, the comebacker; review 289 to 294). New owner asks D49 to D51. Team select (D50) is the first request that could cost launch days; waiting on his ruling. No date moved.
+- 4 Dec: owner added an upright and sideways review to the prelaunch list. Dated Mon 28 Dec, the day before the freeze, with a ten-point checklist.
