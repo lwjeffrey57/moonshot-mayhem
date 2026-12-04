@@ -5,6 +5,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 11:00 (Unity commit 030c7ad, phone build U1204.1057): a hitter who beats out a grounder while you pitch is shown beating it out
+
+- Owner's note: pitching, a grounder his shortstop fielded by himself was scored a base hit with nothing to show why. He wants the same "beat it out" camera and callout as when you beat one out batting, so it does not read as a glitch or as unfair.
+- Built: on the pitching half a single on the ground fielded by an infielder (not the first baseman, not the pitcher) is the race to first: a real throw across, the runner a step ahead of it, the first-base camera of the batting half (cut .45 s after the throw starts), nothing called until the throw gets there, then SAFE! with BEAT THE THROW under it (1.4 s), mitt and the umpire's SAFE. No event follows that play. No luck is drawn for the throw.
+- Wider than the batting half: it races for any such grounder that goes for a hit, not only the ones the judging marks as an infield hit. Ahead of the web build (which calls BASE HIT).
+- Checked: a test over 60 halves, two held stills (the runner at the bag, the call). Not seen: the ball in the frame, motion, sound.
+
 ## 4 Dec, 10:41 (Unity commit 09bf307, phone build in progress): the very late swing that was never seen
 
 - Owner's note: on harder tiers and faster pitches he sees WAY LATE but the hitter does not swing. His rule: the player must never feel the game missed his input, even when he was late or pressed the wrong button.
