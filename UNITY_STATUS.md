@@ -9,7 +9,8 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 - Owner's note: he had not seen ONE CPU steal while pitching. Cause in Unity: once speeds came off the roster cards no Kraken reached the top step of the steal odds, Crash's "half as often" perk was on for every catcher, and no steal was tried before the first pitch to a hitter: about one steal every six or seven games.
 - Fixed on his yes: the chance a pitch is one smooth curve by the runner's speed (2.5% slow, 6% average, 12% quick, 25% for a club's burners), a little more on harder settings and less on ROOKIE; Crash's perk only when Crash catches; he may go on the first pitch to a hitter; the throw's difficulty is his speed plus a little luck; after a force at second the man on first is the hitter.
-- Counted over 120 three-half games a club: Krakens about one steal every two games with Crash catching, one a game with another catcher; every club runs. A change from the web build's `pdStealTry` numbers.
+- LIFTED the same hour on the owner's yes (commit 42619ff, phone build U1204.1339): 4% a pitch (slow) to 45% (burners), cap 50%. Counted: Krakens .94 steals a game with Crash catching, 1.61 with another catcher. Also fixed: a steal on the first pitch after a TURN TWO was settled as the double play.
+- (before the lift) Counted over 120 three-half games a club: Krakens about one steal every two games with Crash catching, one a game with another catcher; every club runs. A change from the web build's `pdStealTry` numbers.
 
 ## 4 Dec, 12:34 (phone build U1204.1232): the owner ruled on the achievement plate (answers D29 in part and D54 a)
 
