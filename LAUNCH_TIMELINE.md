@@ -96,3 +96,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 3 Dec: owner added content generation (record polished gameplay, pick the most viral clips). Written into the marketing plan.
 - 4 Dec: answered Unity's Q50 to Q53 (saucer, body ratings, team select, the comebacker; review 289 to 294). New owner asks D49 to D51. Team select (D50) is the first request that could cost launch days; waiting on his ruling. No date moved.
 - 4 Dec: owner added an upright and sideways review to the prelaunch list. Dated Mon 28 Dec, the day before the freeze, with a ten-point checklist.
+- 4 Dec: Q54 answered (homer off the lights, review 296, D52 opened). No dated row moved. Still waiting on the owner for D37 and D38, due Sat 5 Dec.
