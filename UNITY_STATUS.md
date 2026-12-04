@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 4 Dec 17:15, U1204.1712 (on the phone): base umpires (review 205)
+
+- Three base umpires (first, second, third) in the plate umpire's body. Calls are the owner's captures: `k_ump_out` for routine outs (both outs of a double play), `k_ump_out_hot` for an event at a bag the defense wins, and `u_safe` (from `ely_clips.min.json`) for a beaten throw or an event the runner wins. Each call's strike frame (fastest hands) lands on the umpire's voice. No base umpire at the plate.
+- Placement: re-placed only at a camera cut. He takes a spot round the bag where he is in the picture, never within 5 m of the lens and never in front of the play.
+- Seen: SAFE at first on a beaten throw (mound half), the excited OUT on a caught stealing at second. Not seen: a routine out call on screen, double plays, motion. Phone cost not measured.
+
 ## 4 Dec 16:46, U1204.1643 (on the phone): the homer's landing number
 
 - `#hrft` matched: shown at the first seat landing of a homer, 2.2 m over the ball, 1.9 s with a .4 s fade, not on the trail cam / shows / mound; Russo One italic clamp(20, 5.6vw, 30), #ffe53b, 4 px #05060f stroke, small white FT.
