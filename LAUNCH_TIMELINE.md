@@ -74,3 +74,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 3 Dec: marketing plan added at the owner's request. Build first, marketing alongside in his own time.
 - 3 Dec: owner added the guerrilla play (clip replies under viral baseball posts). Written into the marketing plan.
 - 3 Dec: owner added content generation (record polished gameplay, pick the most viral clips). Written into the marketing plan.
+- 4 Dec: answered Unity's Q50 to Q53 (saucer, body ratings, team select, the comebacker; review 289 to 294). New owner asks D49 to D51. Team select (D50) is the first request that could cost launch days; waiting on his ruling. No date moved.
