@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 4 Dec 17:35 (pushed; phone build next): off his head and over the wall is a home run (RULES CHANGE)
+
+- The ground-rule misplay (the outfielder's knock-out close-up) is a HOME RUN when he comes down within 7 m of the fence (a taller wall counts as farther: +1.5 m a meter over 3.4 m). No luck drawn. It becomes `Bases` 4 with the tag OFF HIS HEAD, and the call is OFF HIS HEAD! · OVER THE WALL · HOME RUN on both halves. It stays a hit in flight, so there is no homer show or trot. Farther out it stays a ground-rule double.
+- Picture: a homer arcs off his head over the wall's top. A double drops off him to the dirt and hops on, so it never carries over. The web build shows the same flaw the owner saw (the ball over the wall, scored a double).
+- About 1 misplay in 9 is now a homer. Not seen: motion, the mound half's picture.
+
 ## 4 Dec 17:15, U1204.1712 (on the phone): base umpires (review 205)
 
 - Three base umpires (first, second, third) in the plate umpire's body. Calls are the owner's captures: `k_ump_out` for routine outs (both outs of a double play), `k_ump_out_hot` for an event at a bag the defense wins, and `u_safe` (from `ely_clips.min.json`) for a beaten throw or an event the runner wins. Each call's strike frame (fastest hands) lands on the umpire's voice. No base umpire at the plate.
