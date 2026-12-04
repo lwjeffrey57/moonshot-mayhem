@@ -5,6 +5,32 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 10:41 (Unity commit 09bf307, phone build in progress): the very late swing that was never seen
+
+- Owner's note: on harder tiers and faster pitches he sees WAY LATE but the hitter does not swing. His rule: the player must never feel the game missed his input, even when he was late or pressed the wrong button.
+- Cause 1, a Unity-only bug (reproduced, then tested): a press handled in the same frame the ball reached the mitt was a swing for no frame at all, so WAY LATE was said and nothing was drawn. The bat that arrives after the mitt is now a swing the picture always shows.
+- Cause 2: after a taken pitch the step-out (starts .2 s after the mitt) covered a late cut half way through. The step-out now waits until the bat is through.
+- No rule or number changed. 228 tests pass. Seen in a held still; not yet on the phone with a real thumb.
+- For the web session to look at (not touched here): a press less than .07 s before the catch gets no contact check, so at the top tiers a swing pressed up to about .04 s BEFORE the plate is already WAY LATE. Is that intended?
+
+## 4 Dec, 09:57 (Unity commit 81a4f98, phone build in progress): the strikeout that snapped to the next batter
+
+- Owner's note: after a swing-and-miss strikeout the game "quickly snaps to the next batter walking into the box", worst on very late swings.
+- Cause, a Unity-only bug (proven by a test): the "flight was skipped by a tap" flag outlived its play, so every result after a tapped-through flight ended at once until the next ball in play, the strikeout scene with it. Cleared now when a pitch reaches the mitt and when the next man is set up. The web build is not affected.
+- Also: the sulk waits for a bat that is still coming through; a press while the scene has the picture and before the skip arms is nothing; a skip keeps the picture on the scene for the tenth of a second until the walk-up cuts in (this covers flaw C2 of `port/STRIKEOUT_AND_THE_NEXT_MAN.md`; ahead of the web build). Skip still arms 1 s into the scene (web: .15 s).
+- Not built: section D of that sheet (waiting on D45). Seen and left: the beaten man's card stays up over the pitcher's shot (web hides it).
+- 223 tests pass.
+
+## 4 Dec, 09:17 (Unity commit 2d7371b, phone build in progress): OFF THE LIGHTS, both homers (review 296, Q54 done)
+
+- The owner took all thirteen recommended choices of D52 ("you can use all the recommended").
+- Built, the Overdrive show: cut at 1.1 s to the fixed side camera, its aim keeping the ball on screen; smash at 3.0 s (all lamps dark in one frame, three bursts, arcs, .1 s hit-stop, no white flash); no OUTTA HERE!; horn with GONE! (runs, no feet) at 4.7 s; park dark until the next hitter, lights back with a double blink; lasers off; halo board; a tap before the smash jumps to it; trophy `lamp`.
+- **Owner's change, 4 Dec: the ball is a straight line shot into the lamps, never a bending rope** (row in UNITY_FIRST.md).
+- **09:29, Unity commit a073b96, on the phone as U1204.0927: the owner extended it to EVERY Overdrive show homer (Earth, saucer, satellite, orbit, lamps): real flight until the cut, then one straight line at one speed to the show's end point. Seen in stills for all five.**
+- Built, the plain clang: one hit test; mast = OFF THE LIGHT TOWER!, lamp head (above 79 m) = LIGHTS OUT! with that bank out and the trophy; one call; picture leaves .75 s after; PROJECTED with GONE!; ball-riding camera always. Note: with Unity's towers a lamp-head clang needs about 100 m/s off the bat, so real play shows only the mast clang and the show.
+- Seen in stills, upright: flight, smash, the dark, GONE!, mast clang, head clang. Four new tests (223 pass).
+- Not built: the plate shown every game once earned (shows only when new; words otherwise), the pre-cut tilt of the tower into the top third, the bat-flip hold cap, scoreboard HOME RUN / LIGHTS OUT, boards kept bright under the dark. Not seen: sideways, motion. Not heard.
+
 ## 4 Dec, 08:10 (Unity commit 16376cb, on the phone as U1204.0808): the comebacker, D51 built
 
 - The owner's four calls are in: the liner off the bat in slow motion (35% for .12 s) then a hard cut to the man; your pitcher always the snag, an infielder always the leap; the pitcher's words COMEBACKER! (heads-up), SNAGGED IT! / COMEBACKER · +1 JUICE, OFF THE PITCHER! / BASE HIT · HE WORE IT; the catch rate unchanged. The heads-up word (SCREAMER! / COMEBACKER!) now stays up through the .35 s run-in until the inputs appear.
