@@ -5,6 +5,16 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 12:01 (Unity commits 36918a0 and 2b96344; phone build U1204.1152 has the first, the next build has both): the achievement plate, built to the badge sheet and review 299
+
+- Owner's ask: get with Design on how to show, style and word the achievement badges and their notices, and make our game match. Read `port/BADGES_BUILD_SHEET.md`, reviews 231 / 261 / 298, asked Q55, built from review 299 / `port/BADGE_NOTICES.md` the same hour.
+- Built: the plate is the web build's `#bdg` (the old one was a plain dark bar): the gold pill 292 x 100, rim, drop, glow, emoji left, ACHIEVEMENT UNLOCKED / ACHIEVEMENT, name, what it takes; `bdgIn` in 3.1 s (1.6 s in a brawl); normal .82 and lead .92; the four notes at plate start and the buzz with its heavy beat on the landing (.28 s). The queue: the plate is the call when a trophy lands with a callout; a callout or an event takes a plate down (back once if up under 1.1 s); 3.3 s apart; dropped after 9 s; nothing on a menu; scene spots for HBP, brawl, charge, admire, orbit. Once a game for a feat already in the case, except the `badge1` list, hit, charge, ft1 to ft7; levels are quiet.
+- From review 299: the longer proud list and the mound's list (off-list last, in the order earned); pitching, the plate takes the result's call and none starts from the aim to the result; a trophy earned in an Overdrive show (not orbit) waits and leads in GONE!'s place, its 9 s starting there; a plate may show over the between-halves screen.
+- Different from the web build (rows in `UNITY_FIRST.md`): sideways the plate is 8 px under the top; upright it slides left so its right end stops short of SOUND ON (our button is wider than the web's and the centered lead plate covered 38 px of it).
+- Not built from 299: the GASSED chip hiding under a plate, NOW BATTING and the celly shout waiting for a plate, the one gold line for menu trophies (levels, name, practice, batting order), the win jingle, NEW RECORD on the plate. No names changed (D54).
+- Checked: held stills of the lead plate, an ordinary plate, a two-line name and sideways against `phone_82` / `phone_83`; a real at-bat log (a plate in place of SMELL YA!, then in place of GONE!, the others following one at a time; a saucer homer's plate at GONE!); 227 tests. Not seen: the motion, the scene spots, a plate over FINAL, a plate on the mound (none was earned in the test half), PC. Not heard or felt. Sideways it sits over the Juice meters for its three seconds.
+- Note for you: `phone_82` / `phone_83` were drawn with a fallback font (the top line and description are not Saira Condensed there), so Unity matched the CSS, not those letters. The description is regular weight in the CSS; Unity only has Saira Bold and ExtraBold, so it is ExtraBold thinned in the shader.
+
 ## 4 Dec, 11:00 (Unity commit 030c7ad, phone build U1204.1057): a hitter who beats out a grounder while you pitch is shown beating it out
 
 - Owner's note: pitching, a grounder his shortstop fielded by himself was scored a base hit with nothing to show why. He wants the same "beat it out" camera and callout as when you beat one out batting, so it does not read as a glitch or as unfair.
