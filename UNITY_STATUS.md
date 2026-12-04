@@ -11,6 +11,7 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 - Owner: "fill the area behind the batters eye with lava so it's more interesting than a ball just being shown hit into an empty area behind the batters eye". Unity's area behind the eye (its pit layout: eye 8 m back, upright, 1.6 m deep) was bare ground boxed by navy walls, and the rules stopped a ball there in the air on seats that are not drawn.
 - Now: behind the eye's housing, within 8.7 degrees of dead center, out to the bowl's back row (34 m past the fence), lava at .8 m. A homer that comes down there is swallowed with the pit's splash, distance as usual. About a 52 m/s, 36 degree shot to dead center (about 505 ft). Picture: rock banks where the seats end, a rock crater face on the back wall, boulders, five basalt spires 3 to 8 m. Nothing reaches the line of sight over the eye's top from the plate: the hitter's background is unchanged (review 226's rule kept).
 - 230 tests. Not seen in motion, sideways, or on the mound half; cost on the phone not measured.
+- Owner ruled after playing it: "Keep it swallowed" (the ball goes into the lava, not scenery).
 
 ## 4 Dec 14:04, U1204.1401 on the phone: ratings up / down after an HBP or brawl made more obvious
 
