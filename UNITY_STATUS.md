@@ -5,6 +5,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 07:52 (Unity commit 041ac92): the comebacker / MAKE THE CATCH (review 294, Q53)
+
+- Built: a liner back at your own pitcher is MAKE THE CATCH on the mound every time (it was no event at all in Unity), in the pitcher's own body: ready through the inputs, the snag or the leap in turn, or off him and down (back 1.2 m, on the dirt). Glove to ball at the catch frame: snag 9 cm, leap 6 cm.
+- Built from section C of `port/COMEBACKER_PRESENTATION.md` for both cases, without waiting: run-in .35 s (not 1.5); a miss has no mitt pop, flash or gold sparks (boom and dust); the liner rises to the glove (from 1.2 m for the snag, 1.7 m for the leap); the loose ball comes back toward the plate, bounces, rolls and stays in the picture; no GUNNED DOWN badge on a catch; the crowd held through the inputs, up on the catch, down on the miss; iPhone haptic at the hit; upright, the man stands in the gap above the TAP button / pad.
+- NOT built, waiting on the owner (D51): the .12 s of slow motion at contact, pitcher = snag / infielder = leap, the pitcher's own words, the catch rate. Also not built from C: the ball in at .30 s (still .42), the zoom punch, landing / show the ball / fist pump, the get-up after a miss, tap to skip the result, the held heads-up word, the held mound view at contact.
+- Seen in stills, upright only: pitcher snag, leap, miss at 2.2 s, the inputs. Not seen: a lefty, sideways, the infielder's case after the changes, motion, sound. Not on the phone yet.
+
 ## 4 Dec, 06:50 (Unity commit 549fc1e)
 
 - Fixed on the pitching half: after a Kraken hit the fielders' clock jumped to the end of time once the ball stopped, so the outfielder was never seen fielding it and appeared on the last frame of his throw clip somewhere else. The play's real clock now runs through the hold, as on the batting half; a hit with no event gets the same picture-only throw back in (released on the clip's own release frame, the hold waits .7 s after the release, 5 s at most); with an event coming he holds the ball on the pickup frame.
