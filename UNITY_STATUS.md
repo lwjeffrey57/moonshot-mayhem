@@ -5,6 +5,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 4 Dec 14:04, U1204.1401 on the phone: ratings up / down after an HBP or brawl made more obvious
+
+- Owner: the green / red "need to be more obvious" (Q56 asked). Built from #statfx / #pop.sup / .sdn / hbpEnd and beyond: SHAKEN UP / LOST THE BRAWL! in #ff4d2e (Unity had them in the hot orange); a glow of the call's color behind it; edge glow deeper and brighter with a burst at the start and a .2 color wash for the first fifth of a second; 16 arrows, bigger on a phone, breaking round his card; card change marks bigger and its bottom line green / red; ratings down now has the roar let go, the crowd's drop and a buzz. Mound: WON / LOST THE BRAWL! green / red. Ahead of the web build: the opening wash, the call glow, the arrows breaking round the card.
+
 ## 4 Dec, 13:31 (Unity commit be5207d; phone build to follow): CPU runners steal on you again
 
 - Owner's note: he had not seen ONE CPU steal while pitching. Cause in Unity: once speeds came off the roster cards no Kraken reached the top step of the steal odds, Crash's "half as often" perk was on for every catcher, and no steal was tried before the first pitch to a hitter: about one steal every six or seven games.
