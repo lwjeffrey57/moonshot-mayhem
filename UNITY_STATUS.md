@@ -5,6 +5,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 08:10 (Unity commit 16376cb, on the phone as U1204.0808): the comebacker, D51 built
+
+- The owner's four calls are in: the liner off the bat in slow motion (35% for .12 s) then a hard cut to the man; your pitcher always the snag, an infielder always the leap; the pitcher's words COMEBACKER! (heads-up), SNAGGED IT! / COMEBACKER · +1 JUICE, OFF THE PITCHER! / BASE HIT · HE WORE IT; the catch rate unchanged. The heads-up word (SCREAMER! / COMEBACKER!) now stays up through the .35 s run-in until the inputs appear.
+- Seen in stills (upright): the heads-up word, SNAGGED IT!, OFF THE PITCHER!. Not seen: the slow motion itself, a lefty, sideways, the infielder's case re-shot. Still not built from review 294: ball in at .30 s, zoom punch, landing / fist pump, the get-up after a miss, tap to skip, the mound view held with no lens change at contact.
+
 ## 4 Dec, 07:52 (Unity commit 041ac92): the comebacker / MAKE THE CATCH (review 294, Q53)
 
 - Built: a liner back at your own pitcher is MAKE THE CATCH on the mound every time (it was no event at all in Unity), in the pitcher's own body: ready through the inputs, the snag or the leap in turn, or off him and down (back 1.2 m, on the dirt). Glove to ball at the catch frame: snag 9 cm, leap 6 cm.
