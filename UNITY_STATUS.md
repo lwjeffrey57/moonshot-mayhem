@@ -5,6 +5,15 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 09:17 (Unity commit 2d7371b, phone build in progress): OFF THE LIGHTS, both homers (review 296, Q54 done)
+
+- The owner took all thirteen recommended choices of D52 ("you can use all the recommended").
+- Built, the Overdrive show: cut at 1.1 s to the fixed side camera, its aim keeping the ball on screen; smash at 3.0 s (all lamps dark in one frame, three bursts, arcs, .1 s hit-stop, no white flash); no OUTTA HERE!; horn with GONE! (runs, no feet) at 4.7 s; park dark until the next hitter, lights back with a double blink; lasers off; halo board; a tap before the smash jumps to it; trophy `lamp`.
+- **Owner's change, 4 Dec: the ball is a straight line shot into the lamps, never a bending rope** (row in UNITY_FIRST.md).
+- Built, the plain clang: one hit test; mast = OFF THE LIGHT TOWER!, lamp head (above 79 m) = LIGHTS OUT! with that bank out and the trophy; one call; picture leaves .75 s after; PROJECTED with GONE!; ball-riding camera always. Note: with Unity's towers a lamp-head clang needs about 100 m/s off the bat, so real play shows only the mast clang and the show.
+- Seen in stills, upright: flight, smash, the dark, GONE!, mast clang, head clang. Four new tests (223 pass).
+- Not built: the plate shown every game once earned (shows only when new; words otherwise), the pre-cut tilt of the tower into the top third, the bat-flip hold cap, scoreboard HOME RUN / LIGHTS OUT, boards kept bright under the dark. Not seen: sideways, motion. Not heard.
+
 ## 4 Dec, 08:10 (Unity commit 16376cb, on the phone as U1204.0808): the comebacker, D51 built
 
 - The owner's four calls are in: the liner off the bat in slow motion (35% for .12 s) then a hard cut to the man; your pitcher always the snag, an infielder always the leap; the pitcher's words COMEBACKER! (heads-up), SNAGGED IT! / COMEBACKER · +1 JUICE, OFF THE PITCHER! / BASE HIT · HE WORE IT; the catch rate unchanged. The heads-up word (SCREAMER! / COMEBACKER!) now stays up through the .35 s run-in until the inputs appear.
