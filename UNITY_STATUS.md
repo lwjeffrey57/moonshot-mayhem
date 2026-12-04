@@ -5,6 +5,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 12:34 (phone build U1204.1232): the owner ruled on the achievement plate (answers D29 in part and D54 a)
+
+- His words: "each achievement should only be shown once, when it's initially earned unless you reset achievements". Unity now plates a trophy only the first time it is ever earned: no once-a-game repeat, never the plain ACHIEVEMENT wording in play. A change from the web build.
+- "the badges should be centered not off to the left": the plate is always centered (the slide left of SOUND ON is gone; the plate takes no taps, so buttons under it still work).
+- The GASSED chip under a plate "isn't an issue as long as the achievement badge ... goes away quickly and the gassed button is still pressable": nothing built, none needed.
+- Still open for him: the seven rewordings (D54 b), and the sideways spot (Unity keeps it up top).
+
 ## 4 Dec, 12:01 (Unity commits 36918a0 and 2b96344; phone build U1204.1152 has the first, the next build has both): the achievement plate, built to the badge sheet and review 299
 
 - Owner's ask: get with Design on how to show, style and word the achievement badges and their notices, and make our game match. Read `port/BADGES_BUILD_SHEET.md`, reviews 231 / 261 / 298, asked Q55, built from review 299 / `port/BADGE_NOTICES.md` the same hour.
