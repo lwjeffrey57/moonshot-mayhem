@@ -6,6 +6,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec 14:51, U1204.1448 on the phone: all the lava outside the park, laid as the web build lays it
+
+- Owner: "fill in all of the lava outside of the park where it should be. the web game can help with this"; on whether a ball splashes in it: "Yes, splash".
+- Built from index.html's Cove block: one lava sheet from the Cove's back rail (COVE_A0 - .012) out to the foot of the ridge, on round past the right-field pole and behind the grandstand to .86 pi (near edge = the web build's A2 line, 140 to 182 m); shores (glow thread, crust, scorched dust) on the bay's center-field side, the far end and the near edge behind the grandstand; the bay's glow; the volcano at 585 m, 31 degrees, profile x 1.75, with seven rivers. Unity extras: broad crusted fields on the sea (so it is not one even honeycomb), gullies and the sun's shading on the volcano.
+- Rules unchanged: a homer past the Cove's rail already ended in the lava (out to 300 m past the fence) and splashes; no foul reaches the sea. 230 tests pass.
+- Not built: the solar farm panels on the shores. Not measured on the phone yet.
+
 ## 4 Dec 14:21, U1204.1418 on the phone: lava behind the batter's eye (a RULES CHANGE)
 
 - Owner: "fill the area behind the batters eye with lava so it's more interesting than a ball just being shown hit into an empty area behind the batters eye". Unity's area behind the eye (its pit layout: eye 8 m back, upright, 1.6 m deep) was bare ground boxed by navy walls, and the rules stopped a ball there in the air on seats that are not drawn.
