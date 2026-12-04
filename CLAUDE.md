@@ -7,7 +7,7 @@ Original arcade baseball game in one file: `index.html` (three.js r128). This re
 The chat that built this ran too long and was retired. Everything it knew is in this repo. Read in this order:
 
 1. This file.
-2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D58; D36, D56, D57 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
+2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D59; D36, D56, D57 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
 3. `UNITY_QUESTIONS.md`: the questions board. Unity chats add rows and send one ping ("Questions Q12 to Q13 added"); answer each as a numbered item at the top of the numbered list in `UNITY_REVIEW.md` (insert above the current highest number), fill in the board's Answer column, run `python3 tools/review_index.py`, commit, push. Any row still OPEN is yours.
 4. `UNITY_FIRST.md`: where Unity is ahead of this build. Check it before saying what "the web build does".
 5. `tools/checks/README.md`: how to test and ship (wrap, 23 checks, publish from `tools/checks/page.html`), and the rigs for stills.
@@ -17,7 +17,7 @@ Who is who: this session is the web build ("the other Claude" / "Moonshot Mayhem
 
 How to spend effort: big look-ups (a table of every callout, a build sheet per screen) go to a helper agent with a tight brief and a draft file; check its key numbers against the code before publishing. Stills go in `port/look/` as small JPEGs numbered on from the highest there (`phone_191`, `pc_82` today; the menu stills are in `port/look/ui/`).
 
-State on 3 Dec: BUILD 1066 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE; 1066: Moon hops only at 25 degrees or lower or 50 or higher, no ERROR · CLANKED IT, YA-YA with a hyphen). Review items run to 313. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
+State on 3 Dec: BUILD 1066 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE; 1066: Moon hops only at 25 degrees or lower or 50 or higher, no ERROR · CLANKED IT, YA-YA with a hyphen). Review items run to 314. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
 
 ## The owner
 
