@@ -5,6 +5,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 13:31 (Unity commit be5207d; phone build to follow): CPU runners steal on you again
+
+- Owner's note: he had not seen ONE CPU steal while pitching. Cause in Unity: once speeds came off the roster cards no Kraken reached the top step of the steal odds, Crash's "half as often" perk was on for every catcher, and no steal was tried before the first pitch to a hitter: about one steal every six or seven games.
+- Fixed on his yes: the chance a pitch is one smooth curve by the runner's speed (2.5% slow, 6% average, 12% quick, 25% for a club's burners), a little more on harder settings and less on ROOKIE; Crash's perk only when Crash catches; he may go on the first pitch to a hitter; the throw's difficulty is his speed plus a little luck; after a force at second the man on first is the hitter.
+- Counted over 120 three-half games a club: Krakens about one steal every two games with Crash catching, one a game with another catcher; every club runs. A change from the web build's `pdStealTry` numbers.
+
 ## 4 Dec, 12:34 (phone build U1204.1232): the owner ruled on the achievement plate (answers D29 in part and D54 a)
 
 - His words: "each achievement should only be shown once, when it's initially earned unless you reset achievements". Unity now plates a trophy only the first time it is ever earned: no once-a-game repeat, never the plain ACHIEVEMENT wording in play. A change from the web build.
