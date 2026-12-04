@@ -5,6 +5,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 10:41 (Unity commit 09bf307, phone build in progress): the very late swing that was never seen
+
+- Owner's note: on harder tiers and faster pitches he sees WAY LATE but the hitter does not swing. His rule: the player must never feel the game missed his input, even when he was late or pressed the wrong button.
+- Cause 1, a Unity-only bug (reproduced, then tested): a press handled in the same frame the ball reached the mitt was a swing for no frame at all, so WAY LATE was said and nothing was drawn. The bat that arrives after the mitt is now a swing the picture always shows.
+- Cause 2: after a taken pitch the step-out (starts .2 s after the mitt) covered a late cut half way through. The step-out now waits until the bat is through.
+- No rule or number changed. 228 tests pass. Seen in a held still; not yet on the phone with a real thumb.
+- For the web session to look at (not touched here): a press less than .07 s before the catch gets no contact check, so at the top tiers a swing pressed up to about .04 s BEFORE the plate is already WAY LATE. Is that intended?
+
 ## 4 Dec, 09:57 (Unity commit 81a4f98, phone build in progress): the strikeout that snapped to the next batter
 
 - Owner's note: after a swing-and-miss strikeout the game "quickly snaps to the next batter walking into the box", worst on very late swings.
