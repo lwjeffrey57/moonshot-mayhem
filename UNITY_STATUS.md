@@ -5,6 +5,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 4 Dec, 06:50 (Unity commit 549fc1e)
+
+- Fixed on the pitching half: after a Kraken hit the fielders' clock jumped to the end of time once the ball stopped, so the outfielder was never seen fielding it and appeared on the last frame of his throw clip somewhere else. The play's real clock now runs through the hold, as on the batting half; a hit with no event gets the same picture-only throw back in (released on the clip's own release frame, the hold waits .7 s after the release, 5 s at most); with an event coming he holds the ball on the pickup frame.
+- Seen in stills: a single to right (pickup, crow hop, release). By logs only: a double off the wall, a single with an event coming. Not seen: an infield hit, the hand-off into the event's thrower shot.
+
 ## 3 Dec, 15:50 (Unity: the Comets' pitchers)
 
 - Unity is ahead of the web build here: the Comets' arms can each wear a body (a table, arm name -> body). Today ACE = david, BLAZE = a Mixamo ninja the owner added, DOC = a Mixamo mannequin as a stand-in; the other arms still wear david.
