@@ -3,6 +3,13 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+## 4 Dec 23:12 (Unity d4ae51c; phone build next): the back wall and the halo board are solid (RULES CHANGE)
+
+- Owner: a homer went through the stadium's back wall behind the batter's eye; asked for the halo board "solid all around".
+- Behind the eye, the crater face, the back wall and the halo board are one solid back: a homer that reaches it comes off and drops into the lava. Foul pole to foul pole, the halo board (26.5 to 33.5 m up, its face 34.25 m behind the averaged fence) is solid: a ball comes off it into the seats or the Cove. Its 2 m cap is a floor: a ball bounces, rolls and drops off an edge (off the back = left the park). A ball coming back off a light tower hits the board's back and drops behind it.
+- The called distance is where it would have come down, as off the towers. Thud, buzz and dust at the hit.
+- 845 of 11,564 test homers went through the back before; none now. About 1 in 11 test homers (speeds 50 to 82 m/s, launch 24 to 50) now comes off the board. The recorded prototype flights still run with it off and match.
+
 ## 4 Dec 22:10 (Unity c7cb793): trail cam feet counter color
 
 - Checked against `dftDom`: Unity's counter uses the same stops (white to 350, yellow 410, orange 470, red 530, blood red 1,134, fire from 530) and shows them on device builds. Real homers: 415 ft ends yellow, 529 ft orange, 603 ft red for about 2.9 s. Nothing changed in the picture; a `logTape` rig aid was added. Q63 can still be answered if the web counter has a look Unity is missing.
