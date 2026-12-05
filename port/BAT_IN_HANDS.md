@@ -2,6 +2,12 @@
 
 Owner, 5 Dec: "We also need to do a deep dive into the bat in the models hands". Seen every pitch, so this is a launch item, not polish. Work is Unity's (models, rigs, animation); this sheet is the brief.
 
+## What he sees (owner, 5 Dec)
+"the bat clips through the hands badly on the Tripo models. And in the mixamo models it's clipping too. Not angled correctly in certain walk ups or batting stances". He suggested it may be a job for a Fable session.
+- Tripo bodies: worst; the bat passes through the hands.
+- Mixamo bodies: clipping too, and the bat sits at the wrong angle in some walk-ups and stances.
+Start with the Tripo bodies, then the Mixamo walk-ups and stances one by one.
+
 ## What the web build does (reference only, it is a placeholder)
 - The fingers are posed once into a fixed grip from a table of finger-bone rotations (`GRIP`, about line 5693 in `index.html`, applied in `setupModel`).
 - The bat hangs off the batter's root, not off a hand bone, and is placed each frame. So hands and bat can drift apart in a swing.

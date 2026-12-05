@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- BAT IN HANDS, what you see: the bat clips badly through the hands on the Tripo models, and clips on the Mixamo models too, with the wrong angle in some walk-ups and stances. Added to the brief; a fresh chat on Fable for it when the Mac is back.
 - NEW ASK: a deep dive into the bat in the hitter's hands (grip, hands on the handle, bat staying in the hands through every phase, lefties). Brief in port/BAT_IN_HANDS.md, queued for Unity.
 - YOUR CALL: the name stays Moonshot Mayhem, with Moonshot Legends as the backup. Next step: file the trademark this month.
 - YOUR CALL: backup name is Moonshot Legends. First check is clean; the nearby "Moonshot Games" filings go to the lawyer along with the main name.
