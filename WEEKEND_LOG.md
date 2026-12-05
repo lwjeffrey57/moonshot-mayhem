@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- Campaign chat: the campaign's core is now in the Unity game's code, hidden (Unity commit 7b205f7). No build and nothing on screen yet; Mac only, 292 tests pass (45 of them the campaign's). Next: wiring it up.
 - Campaign chat (your fourth talk, on seeing yourself get better): every run ends with a grade, S to D, and a best score per league. Mac only, 45 checks pass; nothing in the game yet. Answered as review 324: the grade counts how you played too (homers, perfect contacts, strikeouts), not just results; no grade in regular games for now (after-launch list).
 - Campaign chat (your ask: a quick draft at the start of every run): three picks before the map, each a choice of three hitters from the other clubs; KEEP MY TEAM skips it in one tap. Mac only, 44 checks pass; nothing in the game yet. Answered as review 323: picks are sidegrades (within 2 overall), hitters only for now, and your first run gets just one pick.
 - Campaign chat (your third roguelike talk, on variety): every pick of three now has at least one card that changes what you do, not just a number. Mac only, 43 checks pass; nothing in the game yet. I said yes to a new card kind, PLAY CALLS, built from plays already in the game: HIT AND RUN, SEND HIM (first to third on a single) and a second DRILL HIM in a half, each once a game (review 322). A double steal isn't in the game yet, so it goes on the after-launch list.
