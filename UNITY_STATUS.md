@@ -2,6 +2,14 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+
+## U1204.2049 (4 Dec, 20:49): the rocket is seen
+
+- After a homer that sends the rocket up, 2.8 s of the trot / result picture is the rocket climbing off its pad (camera high over the left side of the outfield), after the jets' shots, never the scoring shot or the plate. Not in the web build (its rocket is never aimed at).
+- The aerial views (not the rocket's own) and the fireworks view after a far homer turn up to 35 degrees to keep the climbing ship in frame; the rocket may go up on aerial homers too.
+- Jets shot 1: fielders out of the picture for that shot; the homer's call is cleared when the jets' shots begin (review 240 / JETS_AND_THE_SHOW_TOGETHER: no calls over the jets).
+- Test scenes: HOMER WITH THE ROCKET, HOMER FROM THE AIR WITH THE ROCKET.
+
 ## 4 Dec 17:35 (pushed; phone build next): off his head and over the wall is a home run (RULES CHANGE)
 
 - The ground-rule misplay (the outfielder's knock-out close-up) is a HOME RUN when he comes down within 7 m of the fence (a taller wall counts as farther: +1.5 m a meter over 3.4 m). No luck drawn. It becomes `Bases` 4 with the tag OFF HIS HEAD, and the call is OFF HIS HEAD! · OVER THE WALL · HOME RUN on both halves. It stays a hit in flight, so there is no homer show or trot. Farther out it stays a ground-rule double.
