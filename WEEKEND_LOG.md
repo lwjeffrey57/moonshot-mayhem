@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALL: push for Game Center at launch: sign-in with no effort, a daily challenge leaderboard and a few more boards, free on Apple's servers. Posted for Unity as review 328. Money guide written (`MONEY_GUIDE.md`).
 - Coming-soon leagues on the menu: left open (D62). Apple can reject placeholders; you remember a game that showed locked sagas, so we'll look for a way.
 - YOUR CALL: free to play, making money from day one: optional ads alternating with ads between games (with guardrails), the MVP Pass (no ads plus perks), and a cosmetic store. Never pay to win. Written up in `port/MONETIZATION.md`; posted for the Unity chats as review 327.
 - YOUR CALL: Batting Practice is in the launch build too. Posted for the Unity chats as review 326.
