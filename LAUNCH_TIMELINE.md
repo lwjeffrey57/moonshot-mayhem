@@ -16,7 +16,7 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 
 | By | What | Who | Status |
 |---|---|---|---|
-| Sat 5 Dec | Rule on the launch cut (D37). Say where the Apple account and the company stand (D38). Rule on the new player's first game (D20 to D24). | Owner | OPEN |
+| Sat 5 Dec | Rule on the launch cut (D37). Say where the Apple account and the company stand (D38). Rule on the new player's first game (D20 to D24). | Owner | D37 RULED 5 Dec (with the Lunar League added); D38 and D20 to D24 OPEN |
 | Sat 5 Dec | If not started: D-U-N-S number and company; a trademark search on "Moonshot Mayhem", "Krakens", "Comets". | Owner | OPEN |
 | Mon 7 Dec | Unity's honest read on the dates below, and its list of what is built and what is not for the launch build. | Unity chat | OPEN |
 | Mon 7 Dec | The rights list: every sound, model, clip and font marked keep (with proof) or replace. | Web chat drafts, owner confirms | OPEN |
@@ -101,3 +101,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 4 Dec: owner ruled the campaign (D56, D57, relayed from the Unity campaign chat): four leagues as roguelike runs, Unity's five clubs canon, ships in the first update after launch. Unity is building the core now, kept out of release builds. Not on the launch path; no date moved.
 - 5 Dec: before leaving, owner ruled D60 (daily run and heat, first update) and gave the campaign chat the go to move its draft into the Unity project, hidden in release builds. D37 and D38 still open: Sat 5 Dec slips. The web chat coordinates the Unity chats this weekend (messaging the Mac sessions approved today); owner will send his weekly usage %, and everything winds down at 80%.
 - 5 Dec: owner ruled the campaign into the launch build: the Lunar League only (4 clubs to beat, 4 or 5 stops each, boss game last, harder each club), Galactic, Intergalactic and Universal teased as coming soon. This adds work before the 29 Dec freeze; the Unity chats' Mon 7 Dec read must now include it. Stops reuse game slices and Derby, so building those well serves both. Rest of D37 (Derby, daily challenge, first-time experience at launch) still to confirm.
+- 5 Dec: D37 ruled: the launch build is the three-inning game, the park, the first-time experience, settings, the Daily Challenge with streak, Home Run Derby, and the Lunar League campaign. D38 (Apple account) still open: he asked how hard switching from personal to company is later; told him it can be done, and that a personal account shows his legal name as the seller.

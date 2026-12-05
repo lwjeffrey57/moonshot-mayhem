@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALL: the launch build is the three-inning game, Home Run Derby, the daily challenge with the streak, the first-time experience, settings, and the Lunar League campaign. Posted for every Unity chat as review 325.
 - YOUR CALL (from the road): the campaign ships at launch with one league, the Lunar League (4 clubs to beat, 4 or 5 stops each, the boss game last, each club harder), with the other three leagues teased as coming soon. Passed to the campaign chat.
 - Campaign chat: the campaign's core is now in the Unity game's code, hidden (Unity commit 7b205f7). No build and nothing on screen yet; Mac only, 292 tests pass (45 of them the campaign's). Next: wiring it up.
 - Campaign chat (your fourth talk, on seeing yourself get better): every run ends with a grade, S to D, and a best score per league. Mac only, 45 checks pass; nothing in the game yet. Answered as review 324: the grade counts how you played too (homers, perfect contacts, strikeouts), not just results; no grade in regular games for now (after-launch list).
