@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALL: moon hops on both sides; when you pitch, a hop hurts your defense and the fielder gets eaten up. You said they don't work properly in Unity now: flagged for a fix (review 339).
 - YOUR CALLS: fast broadcast-style change of sides; keep GASSED and get a better stamina bar (Unity mocks up options for you); every club playable in Play Ball at launch; Unity counts the models, stances and the rest that needs (Monday). Review 338.
 - YOUR CALL: big innings and blowouts: the CPU never gets catch-up hitting; after a big inning they bring in their best reliever (tougher, at most one level above yours); up 10 after two innings is a MERCY RULE win with bonus XP; no cap on runs in an inning. Review 337.
 - YOUR CALL: try the new perfect-swing look (flash ring, sharper crack, buzz, a tiny freeze, the rocket stays); keep it only if it beats what we have. Review 336.

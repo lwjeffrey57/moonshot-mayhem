@@ -24,3 +24,4 @@ Who runs this: one Unity chat, started by the web-build chat once every chat in 
 
 ## Added 5 Dec (owner)
 - **The Overdrive blue flame** on the timing bar and the ball does not match the web build yet; it must look at least as good.
+- **Moon hops** don't work properly in Unity (owner, 5 Dec). Match the web rule (review 339), then add the defensive side.
