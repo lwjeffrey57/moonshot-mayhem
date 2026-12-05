@@ -21,3 +21,6 @@ Who runs this: one Unity chat, started by the web-build chat once every chat in 
 - Every throw follows one line to the target (CLAUDE.md design rules).
 - No phone installs while the owner is away: test on the Mac and label it "Mac, not the phone".
 - Questions go on `UNITY_QUESTIONS.md` as usual. Report each finished step to the web-build chat with send_message.
+
+## Added 5 Dec (owner)
+- **The Overdrive blue flame** on the timing bar and the ball does not match the web build yet; it must look at least as good.
