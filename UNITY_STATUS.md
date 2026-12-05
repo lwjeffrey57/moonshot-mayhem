@@ -3,6 +3,13 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+## 4 Dec 21:47 (pushed d599695; phone build next): home runs carry further, scaled by contact (RULES CHANGE)
+
+- Every ball is flown and judged exactly as before. Only a ball still a home run after the judge (robs included) is flown a second time, harder off the bat with drag x .6 from the top of its arc, so it comes down (1 + s) times as far. s = ((quality - .82) / .18)^2 x (.55 + .45 x on-time) x (power 1, contact .7); the CPU hitter's uses his contact quality. Owner: "add the incremental further distances ... don't necessarily delete home runs that wouldn't have gone as far"; "scale it"; "don't screw up the balls in play".
+- 24,000 balls: half the homers unchanged; 9 in 10 under 497 -> 666 ft; longest 675 -> 1,053 ft; perfect contact about 1.5x.
+- No luck is drawn: the second flight is seeded from the ball, and the camera pick, the celebration roll and the second-board-homer let-go read the regular flight. With the carry on or off, every play of the game is the same.
+- Cameras: same mix as before (picked on the regular distance). Then a carried homer of 600 ft or more given an aerial view, or out of the park given the blimp, rides the trail cam instead; a carried 385 ft+ homer given the chase camera rides the trail cam (the chase camera flew into the outfield building).
+
 ## U1204.2049 (4 Dec, 20:49): the rocket is seen
 
 - After a homer that sends the rocket up, 2.8 s of the trot / result picture is the rocket climbing off its pad (camera high over the left side of the outfield), after the jets' shots, never the scoring shot or the plate. Not in the web build (its rocket is never aimed at).
