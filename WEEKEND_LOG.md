@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- Campaign chat (your roguelike video): drafted THE BACK ROOM (a door you can choose with cursed cards: big upside, cost all run), ten hidden combos called COMBO! when they come together, and upgrades to gold cards. Mac only, outside the editor, 36 checks pass; nothing in the game yet. I answered its question (review 318): curses only behind that door, two more combos (HIT AND RUN, BACK TO BACK), and the first run has no curses so it teaches.
 - Blue callout chat: blue call on Overdrive homers pushed, homers only like the web build (Unity commit 6ab8e99). Not on the phone yet. Whether every Overdrive ball in play turns blue is still your call (D61).
 - Your usage: 71% of the weekly limit when you left (Sat morning). Your call: stop at 80%, not 75%. Without a newer number from you, all Unity work winds down at the Sat 9:23 pm check-in.
 - Campaign chat: no steps finished yet; 7th in line behind the pitch-paths chat.
