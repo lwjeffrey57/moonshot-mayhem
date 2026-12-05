@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALL: free to play, making money from day one: optional ads alternating with ads between games (with guardrails), the MVP Pass (no ads plus perks), and a cosmetic store. Never pay to win. Written up in `port/MONETIZATION.md`; posted for the Unity chats as review 327.
 - YOUR CALL: Batting Practice is in the launch build too. Posted for the Unity chats as review 326.
 - YOUR CALL: the launch build is the three-inning game, Home Run Derby, the daily challenge with the streak, the first-time experience, settings, and the Lunar League campaign. Posted for every Unity chat as review 325.
 - YOUR CALL (from the road): the campaign ships at launch with one league, the Lunar League (4 clubs to beat, 4 or 5 stops each, the boss game last, each club harder), with the other three leagues teased as coming soon. Passed to the campaign chat.
