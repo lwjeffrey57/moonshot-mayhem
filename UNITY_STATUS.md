@@ -3,6 +3,10 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+## 5 Dec 00:18, U1205.0015 (on the phone): the owner's Tripo umpire
+
+- Every umpire (plate and bases) wears the owner's Tripo umpire model. Base umpires keep clear of every player in the shot at each cut; with no call to make they go out of the picture rather than stand behind the play.
+
 ## 4 Dec 23:55 (Unity 5c07d82; phone build next): SAFE! / OUT! and the umpire on every play at a bag
 
 - Owner: the call and the umpire's voice on every play at a bag, whoever is safe or out.
