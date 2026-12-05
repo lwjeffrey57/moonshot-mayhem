@@ -4,6 +4,34 @@ Owner, 3 Dec: "how we go about handling new player first experience. What they s
 
 This is a design need, not a build order. Nothing here is built until he says so. It is on the launch plan (`UNITY_MASTER_PLAN.md` section J, `BACKLOG.md` "Before going public") so it cannot be forgotten, and it tells whoever designs the app's screens what the first ten minutes must do.
 
+## THE WALK-OFF OPENER (owner, 5 Dec: this replaces steps 2 to 5 for a brand-new player)
+
+The owner, in his words: early success and "a very big wow moment as a hook" are "unbelievably important"; the hitting is different from MLB The Show, so the first thing a player does must make him think "wow, I'm pretty good at this game, actually"; it must read for someone who only vaguely knows baseball as well as for diehards; it can be "blatantly obvious that it is an easy kind of tutorial", with the difficulty ramping after. His scene: bottom of the ninth, tied, three outs to win it; hitting only; great hitters with great ratings and cards; easy timing and easy pitches; a homer very likely; the player made to tap OVERDRIVE so it triggers one of the special Overdrive homer shows; if he somehow fails, he never feels bad.
+
+### The asks before play: none
+Tap the icon, a short splash, straight into the opener. No terms screen (Apple's standard terms; links in Settings and the store page), no name, no notification ask, no tracking ask, no Game Center screen (Apple's own "Welcome back" banner only). Each ask comes later, at its own moment:
+- **Notifications:** our own screen first, when it obviously helps him ("Want a heads-up when tomorrow's challenge drops, so your streak stays alive?"), after his first Daily Challenge or the start of a streak; Apple's one-time box only if he says yes. "Not now" saves Apple's ask for later.
+- **Tracking ("allow tracking?"):** right before the first ad, which the ad guardrails put on day two (`port/MONETIZATION.md`). No reward or pressure for a yes (Apple rejects that). A no only lowers what an ad pays.
+- **Age:** one neutral question ("What year were you born?", a scroll wheel) at the first natural break before any ad, so younger players get kid-safe ads and no tracking prompt. Worth a lawyer's check once there is money.
+
+### The opener, beat by beat (about 90 seconds to 2 minutes)
+1. **The scene (about 5 s, skippable after the first second).** Night game, lights on, crowd loud. The board: BOTTOM 9TH · TIED 3-3. One line, plain words for anyone: **ONE RUN WINS IT.**
+2. **Batter one, his best contact man** (gold card, high ratings). One instruction only, on the real screen: the timing ring and "SWING WHEN IT TURNS GREEN" (aim is held for him or wide open). Slow pitches down the middle, a very wide window. Contact = a clean single (THAT'S IT!). A miss is a strike; strike three cannot happen in the opener: after two strikes a miss becomes a foul ("FOUL · STILL ALIVE"), and each miss slows the pitch and widens the window.
+3. **Juice fills on the hit**, all the way, with a quick bright fill.
+4. **Batter two, his slugger** (best power card in the game). Before the pitch the game stops and points at the lit **OVERDRIVE** button: "TAP OVERDRIVE". Nothing moves until he taps it (forced, as the owner asked).
+5. **The pitch: a meatball, slowed**, window wider still. Any contact in it is the walk-off homer, played as one of the **special Overdrive homer shows**, full and uncut (the best one; the web build's admire camera and show order are the reference). Same miss rule as above: never strike three, the window keeps widening until he connects.
+6. **The walk-off.** WALK-OFF! The team mobs him at the plate, fireworks, the board: FINAL · YOU WIN.
+7. **The reward and the honest ramp (one screen, a beat each):** his first trophy plate (WALK-OFF HERO), experience and LEVEL 2, and one line: **"THAT WAS THE EASY ONE. THE PITCHERS GET NASTIER FROM HERE."** One bright button: **PLAY BALL** (his first real game, hitting only, D22). Now, and only now: his name ("What do we put on the scoreboard?", pre-filled from Game Center or ROOKIE, skippable).
+
+### If he somehow fails
+He can't lose the opener: no strike three, no outs, the window widens with every miss. If after about six misses he still hasn't connected, the next swing is auto-timed (the batter does it) and the show plays anyway, with no "you failed" word anywhere. Never a fail screen.
+
+### Rulings this settles (5 Dec)
+- **D20:** straight to the plate, through the opener. Menu after.
+- **D21:** the first homer is guaranteed: it is the opener's walk-off.
+- **D22:** the first game is hitting only; pitching is taught in game two.
+- Still open: **D23** (which modes open on day one) and **D24** (length of the first real game after the opener).
+
 ## The one test
 
 **A stranger downloads the game, and inside 60 seconds of opening it he has squared up a baseball and felt like a hitter. Inside 5 minutes he has hit one out and seen the park go off. He closes the app knowing what he wants to do tomorrow.**
