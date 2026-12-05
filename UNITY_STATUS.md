@@ -4,6 +4,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 5 Dec 06:05, U1205.0601 (built; NOT on the phone: it did not answer): tunneled pitches, rule A
+
+- Owner: "pre pitch trajectories nasty, responsive and tunnel-able". Measured: ACE's fastball could tunnel with none of his pitches from sensible spots (first pitch a strike, second within 10 in of the zone); moving the 45% checkpoint earlier did not change that. Cause: the break is drawn big to read from behind the mound (BreakBoost, LateBreak, lean), so a slider leaves the hand aimed about 4 ft from where it finishes, plus the curve's hump.
+- RULE CHANGE (owner picked "rule A"): the tunnel check reads the lane with 30% of the break, the hump kept. Random practical pairs that tunnel 4% -> 17%; ACE FB>SL 21%, FB>CB 0%. Thresholds unchanged (4.7 / 11.8 in at the checkpoint, 7 / 17 in apart at the plate, over .35).
+- Picture: the line you saw for the last pitch to this hitter stays as a faint ghost under the new one and turns green when this pitch would tunnel (the brain's own rule). The drawn shapes are unchanged; the preview's break is the thrown break at full power (4% more).
+
 ## 5 Dec 05:24, U1205.0522 (on the owner's phone): more props past the outfield, with hit boxes
 
 - Owner: "add more tripo assets to the outfield with hitboxes". Added the web build's computer-only domes B and D and dish 3 (PROPS_OUTSIDE_THE_PARK.md table 1, rows 10, 12, 15): 13 hit boxes now.
