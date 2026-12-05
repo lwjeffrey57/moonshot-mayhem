@@ -23,5 +23,5 @@ Base running and defense
 Calls, sound, look
 - SAFE!/OUT! and the umpire voice on every bag play (U1204.2354). Volume drops at low iPhone levels (U1204.2216). STRIKE ONE!, BALL TWO, FOUL, WHIFF!, WALK and PITCHING CHANGE are yellow (U1205.0035). Pitching change card with head shots for all 5 clubs. Pitcher waits 2.4 s after Overdrive is ready, not 20 s (U1205.0224). Strikeout fix (U1204.0958). New lower bowl seating (U1204.0938). Real umpire model behind the plate and at every base (U1205.0015). Lava outside the park made lighter: worst frame 15.7 ms, less memory. BATS card shows the hitter's side.
 Waiting on you
-- 3D roster expansion chat: run it now on the current model, or wait for the Wednesday reset?
+- 3D roster expansion chat: you said wait. It holds until next Wednesday's reset (told it Sat).
 
