@@ -3,6 +3,11 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+
+## 5 Dec 00:59, U1205.0059 (on the owner's phone)
+
+- A ball off the wall: the outfielder now goes to where the ball really is. RULES CHANGE (no luck drawn, bases unchanged): on a ball that got past him (wall or not), the pickup time is the first moment his own run (react + distance / speed) meets the rolling ball, and the pickup spot is the ball there; it used to be the ball's spot .75 s (.5) after it passed him, with the ball held there for him. Picture: the ball rolls on its path up to that spot (never frozen mid-roll), the yellow circle stops under it (never rolls past and snaps back). Your build may want the same; the web's circle has the same disagreement if it follows the ball to rest.
+
 ## 5 Dec 00:18, U1205.0015 (on the phone): the owner's Tripo umpire
 
 - Every umpire (plate and bases) wears the owner's Tripo umpire model. Base umpires keep clear of every player in the shot at each cut; with no call to make they go out of the picture rather than stand behind the play.
