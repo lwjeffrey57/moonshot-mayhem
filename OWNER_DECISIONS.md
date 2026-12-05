@@ -23,6 +23,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D65 | The stamina bar: where it sits and how it looks. Unity mocks up options (recommended to try: a thin bar along the bottom of the pitcher's name plate, green to yellow to red, pulsing red at GASSED; or a ring around his head shot); he picks from stills | 5 Dec | review 338 | Launch build |
 | D66 | How many player models, stances, walk-ups, celebrations and reactions the launch build needs, now that every club is playable (Play Ball and the Lunar League). Unity counts what exists and what is missing (Monday read); recommended: shared pools per action, varied by player, not one of each per man | 5 Dec | review 338 | Launch build |
 | D67 | Copy and lore review: he reads every line the player sees (callouts, badge names, halo board lines, menus, league and team lore) and marks keep, change or cut. His words, 5 Dec: "I owe you a copy/lore review". Needs a single sheet of all the words to read. | 5 Dec | both | review 344 |
+| D68 | The game's name. First check found no trademark on "Moonshot Mayhem", but Indoor Baseball (an arcade baseball game on consoles and Steam, April 2026) has a mode with that exact name. Recommended: keep the name, grab the handles, and move the lawyer pass up to December with this one question; pick a backup name to have in the drawer. | 5 Dec | launch | `port/TRADEMARK_CHECK.md` |
 
 ## DECIDED (newest first)
 
