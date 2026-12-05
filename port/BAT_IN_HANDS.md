@@ -1,0 +1,19 @@
+# The bat in the hitter's hands: deep dive (asked 5 Dec)
+
+Owner, 5 Dec: "We also need to do a deep dive into the bat in the models hands". Seen every pitch, so this is a launch item, not polish. Work is Unity's (models, rigs, animation); this sheet is the brief.
+
+## What the web build does (reference only, it is a placeholder)
+- The fingers are posed once into a fixed grip from a table of finger-bone rotations (`GRIP`, about line 5693 in `index.html`, applied in `setupModel`).
+- The bat hangs off the batter's root, not off a hand bone, and is placed each frame. So hands and bat can drift apart in a swing.
+
+## What to check in Unity, every hitter, both sides (righty and lefty)
+1. Both hands on the handle, stacked, bottom hand at the knob, no gap and no overlap through the bat.
+2. Fingers wrapped round the handle, not flat or poking through.
+3. The bat attached to the hands (top hand drives, bottom hand follows by IK), so it never slides out mid-swing.
+4. Every phase: stance, load, swing, follow-through, bat flip, drop on the walk to first, celebrations, walk-ups, and holding it on deck or at the plate between pitches.
+5. Lefties: mirrored grip, not a right-hander's grip flipped.
+6. Bat size and look the same in every camera (design rule).
+7. Every body type: the grip has to fit big and small hands across all the models.
+
+## Deliverable
+Stills of each phase, righty and lefty, on at least three bodies, and a short list of what's wrong and the fix for each. Owner signs off on the stills.

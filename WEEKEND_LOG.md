@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- NEW ASK: a deep dive into the bat in the hitter's hands (grip, hands on the handle, bat staying in the hands through every phase, lefties). Brief in port/BAT_IN_HANDS.md, queued for Unity.
 - YOUR CALL: the name stays Moonshot Mayhem, with Moonshot Legends as the backup. Next step: file the trademark this month.
 - YOUR CALL: backup name is Moonshot Legends. First check is clean; the nearby "Moonshot Games" filings go to the lawyer along with the main name.
 - NAME CHECK (first pass, not legal advice): no trademark on Moonshot Mayhem, but an arcade baseball game called Indoor Baseball has a mode with that exact name. Krakens: keep the look away from Seattle's. Comets: low risk. Details: port/TRADEMARK_CHECK.md. New call D68.
