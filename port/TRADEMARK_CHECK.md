@@ -26,3 +26,10 @@ Recommendation: keep the name for now, grab the social handles (cheap, holds our
 - Justia trademark records for MOONSHOT GAMES, MOONSHOT THE GAME, VANCOUVER KRAKENS, HOUSTON COMETS and others.
 - Indoor Baseball store pages (Xbox, PlayStation, Steam 3434700, Deku Deals).
 - itch.io: gludge-games.itch.io/moonshot-mayhem, 01ryan.itch.io/scrappy2.
+
+## Backup name ideas (5 Dec, none checked yet)
+
+Nothing was on file before today. Ideas, keeping the moon and the homer:
+- Keeps "Moonshot": MOONSHOT LEGENDS (matches the working tagline), MOONSHOT LEAGUE, MOONSHOT SLUGGERS.
+- Drops it: LUNAR LEAGUE BASEBALL, ORBIT BALL, BIG FLY GALAXY.
+Note: anything with "Moonshot" still sits near the MOONSHOT GAMES filings; a lawyer weighs that too.
