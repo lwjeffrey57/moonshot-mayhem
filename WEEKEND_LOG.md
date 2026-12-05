@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- PHONE: the Unity app says "no longer available" on your iPhone (Sat afternoon). Most likely the 7-day signing on a free Apple account ran out (you installed it last weekend). Fix: reinstall from the Mac when you're home; the Mac is offline anyway. A paid Apple Developer account (D38) makes it last a year and opens TestFlight for friends.
 - YOUR CALLS: hit by pitch gets the low camera, close to the web feel; strikeouts are fine for now, but big celebrations and taunts go in before launch; foul pole is a homer above the wall and a live ball below it (or the pole stops at the wall with a painted line if that doesn't play right). Tagline parked. Review 341.
 - USAGE: 73% (owner, Sat afternoon). Stop line stays 80%. Mac still offline, so the Unity chats aren't using any of it right now.
 - MAC OFFLINE: since about 9:40 am Eastern Saturday the Unity chats show "computer unreachable". Nothing is running there; the rocket and haptics asks are queued and start when the Mac is back (awake, Claude app open, Remote Control on).
