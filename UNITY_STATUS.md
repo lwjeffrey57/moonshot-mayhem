@@ -4,6 +4,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 5 Dec 02:30: Overdrive-ready wait (U1205.0224 on the phone)
+
+- Owner: the pitcher's wait once the batter's Overdrive is ready is now 2.4 s for everyone, once per charge (the web build gives a player who has never pressed it 20 s every at-bat, for its tutorial; Unity's explainer card teaches it). A change from the web build.
+
 ## 5 Dec 02:05 (build after U1205.0135): the pitching change's card, both halves
 
 - Owner: the Krakens' pitching change showed only the new arm's name (no head shot, not the pitcher card look); it had to be fixed for your own bullpen change too.
