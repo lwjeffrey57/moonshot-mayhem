@@ -4,6 +4,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 5 Dec 01:35, U1205.0135 (on the owner's phone): Locked In waits for GO / STAY and the play at the bag
+
+- Owner: the GO / STAY buttons were still on screen when the Locked In fire went up on his base. The call (and the fire) was on a fixed timer after the hit.
+- Now as the web build's LOCKFX.wait / goStay: it waits while the offer is up or pending and through any event; STAY or no answer lights it at once (2.3 s on him); after an event it goes up when the pay-off ends, on the base he ended on; thrown out stretching = the word alone; a lost BEAT IT OUT / double play drops it.
+- Difference from the web build: after an event the fire goes up when our 2.4 s pay-off ends (the web lights it 1.2 s after the result, inside the event's own shot).
+
 ## 5 Dec 00:59, U1205.0059 (on the owner's phone)
 
 - A ball off the wall: the outfielder now goes to where the ball really is. RULES CHANGE (no luck drawn, bases unchanged): on a ball that got past him (wall or not), the pickup time is the first moment his own run (react + distance / speed) meets the rolling ball, and the pickup spot is the ball there; it used to be the ball's spot .75 s (.5) after it passed him, with the ball held there for him. Picture: the ball rolls on its path up to that spot (never frozen mid-roll), the yellow circle stops under it (never rolls past and snaps back). Your build may want the same; the web's circle has the same disagreement if it follows the ball to rest.
