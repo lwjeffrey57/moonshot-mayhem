@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALLS: halo board goes hype for your strikeouts and never cheers their homers; tick marks on the needle bar, and a full polish of the QTE screens before launch; crowd roar cut at the INNING call; the three jet shots from below go in now, the all-together show after launch. NEW FOR YOU: a copy and lore review (D67); I'll put every line on one sheet for you. Review 344.
 - TAGLINE: your working line is "Hit moonshots. Become a legend." Not locked yet.
 - YOUR CALLS: Overdrive homers blue and fat all the way, no plain tags on show homers; badge plates only repeat for the big ones and seven names fixed; the courtesy jog as recommended, with wall-ball pacing left to your work with the Unity chats. Off-the-lights: ask again later. Review 343.
 - YOUR CALLS: all five aerial homer shots stay (blimp, rocket and crane most often, the above-the-ball one shorter); comebackers get the slow-motion beat, the snag and the new calls. Review 342.

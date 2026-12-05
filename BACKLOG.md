@@ -39,6 +39,7 @@ Recordings to find or make (the game currently fakes most of these by reshaping 
 - More organ riffs and a chant or two.
 
 ## Home-run show (the soul of the game)
+- **All the show pieces on one homer (owner, 5 Dec, D41).** Jets, lights, lasers and aerial shots playing together on one timeline. After launch; the three from-below jet shots go in for launch.
 North star for these: the over-the-top screen animations a bowling alley plays after a strike. Loud, silly, instantly readable, a
 different one each time, and a reason to want the next one. Reserved for no-doubters and Overdrive homers so they stay a reward.
 - Built so far: power surge / short circuit, ball leaves orbit, satellite knocked out, laser show, lights out (smashed light tower), walk-off.
