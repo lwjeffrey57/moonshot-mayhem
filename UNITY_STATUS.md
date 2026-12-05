@@ -402,3 +402,7 @@ If this session can read the private repo `lwjeffrey57/moonshot-unity`: `REVIEW_
 
 - The board as drawn is hit: its case and the MOONSHOT PARK sign, not the truss (`Ballpark.BoardEntry`); flight untouched; known at contact. Camera stops ~28 m short .8 s before and watches it go in (ball 1.1% of the screen); flight ends .6 s after (no added time). Hit-stop .1 s, glass crack + the owner's metal bang, medium thump, the board shorts out (eye's zap reused), sign letters die left to right, a dead-pixel hole kept until the next homer. GONE! PROJECTED, no OUTTA HERE!. Kraken homers on the mound half too (no trophy). The old rule that hid the board within 60 m of the camera is gone (it hid the board before every ball got there).
 - Unity-first: the camera stop and the hole (rows owed in UNITY_FIRST.md).
+
+## Unity U1204.2241 (4 Dec): Overdrive homer calls in blue fire
+
+Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball judged a homer is in flight, GONE! and the trot, every big call and the plate shout are #eafaff on a #04102a drop with the three upward blue flames and the odCallTxt flicker (six 33 ms frames), sub chip #8fe8ff with a #58d6ff rim. Homers only (D48 not ruled). One change from the web build: the homer feet in the chip stay yellow (owner, 2 Dec). Not yet seen: show calls in blue, the flicker in motion.
