@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALLS: stop polishing the web game, focus on Unity, keep a tab on what the web did right; the campaign token stays but failing ANY stop costs one (new name coming, D64); player names as recommended; streak gifts are cosmetic flames and trails; blue Overdrive call on every ball in play. Passed to Unity (review 333).
 - YOUR CALL (for now): the home screen's top spot shows what to do now (contract, today's challenge, or your League run); then LUNAR LEAGUE, PLAY BALL, HOME RUN DERBY, BATTING PRACTICE. Revisit when the UI is worked out. Review 332.
 - YOUR DESIGN: five ROOKIE CONTRACTS (quick checklists) walk a new player through the game; finishing one opens the next right away, at their own pace; the first one starts the streak. All modes shown from day one; only the Lunar League waits until they've pitched. Review 331.
 - YOUR CALLS: the first real game is quick (about five minutes); right after it, the daily habit starts (DAY 1 of the streak, then the notification ask); reminders come at the time each player usually plays. The opener's Overdrive show is still open (D63). Review 330.
