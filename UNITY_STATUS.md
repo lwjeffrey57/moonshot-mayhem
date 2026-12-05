@@ -4,6 +4,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 5 Dec 05:24, U1205.0522 (on the owner's phone): more props past the outfield, with hit boxes
+
+- Owner: "add more tripo assets to the outfield with hitboxes". Added the web build's computer-only domes B and D and dish 3 (PROPS_OUTSIDE_THE_PARK.md table 1, rows 10, 12, 15): 13 hit boxes now.
+- The rocket HAS hit boxes here (D31 / review 266 says the web's has none): three upright cylinders (ship, pad, gantry) at 84%; the ship's is off while it is up after a lift-off, and it never lifts off under a homer that hits it.
+- OFF THE IRONWORK! on the timing line, yellow, with 26 sparks, shake, mitt + falling square tone, buzz, as propBounce. No Derby bonus table (Derby parked).
+- Unity first: the trail cam stops .6 s before a prop hit and backs off along the ball's line to see the whole prop (70 m upright, 45 m wide, over any stands), then watches it ring off and drop.
+- With the carried homers: 26 in 1,000 homers ring off a prop in the air (18 the soda can). Not done: the video board (owner: not wanted), the Tripo light towers (owner: parked, "make them look better soon").
+
 ## 5 Dec 02:30: Overdrive-ready wait (U1205.0224 on the phone)
 
 - Owner: the pitcher's wait once the batter's Overdrive is ready is now 2.4 s for everyone, once per charge (the web build gives a player who has never pressed it 20 s every at-bat, for its tutorial; Unity's explainer card teaches it). A change from the web build.
