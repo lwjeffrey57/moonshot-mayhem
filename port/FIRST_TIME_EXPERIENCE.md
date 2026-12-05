@@ -30,7 +30,9 @@ He can't lose the opener: no strike three, no outs, the window widens with every
 - **D20:** straight to the plate, through the opener. Menu after.
 - **D21:** the first homer is guaranteed: it is the opener's walk-off.
 - **D22:** the first game is hitting only; pitching is taught in game two.
-- Still open: **D23** (which modes open on day one) and **D24** (length of the first real game after the opener).
+- **D24:** the first real game is short, about five minutes (owner: "quick is good"; the game is known for pace of play: a lunch break, before a meeting, and something to sink time into too).
+- **After the first game:** the Daily Challenge and DAY 1 of the streak, then the notification ask (rules in `port/NOTIFICATIONS.md`, 5 Dec section).
+- Still open: **D23** (which modes open on day one) and **D63** (which special Overdrive show plays in the opener: not picked until the shows are fully ported and any new ones are made).
 
 ## The one test
 

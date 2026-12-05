@@ -134,3 +134,9 @@ Nothing to build. Keep the game's events easy to hook later: the daily challenge
 - **A home-screen widget** (after launch): the streak, today's challenge and the next reward at a glance, opening straight into the challenge. It reminds without sending anything.
 - **The player picks the reminder time.** One reminder a day at most, at the hour he chose, off by default until he says yes. No timing from tracking where he is, what network he is on or whether his phone is on silent: none of that is collected.
 
+## Ruled 5 Dec (owner): the daily rhythm and reminders at the player's own time
+
+- **The habit starts on day one.** Right after a new player's first real game (after the walk-off opener), the home screen shows the Daily Challenge with STARTS YOUR STREAK on it. Beating (or just playing) it stamps **DAY 1** with the flame, and a one-line card says how the streak works: one action a day keeps it alive (the Daily Challenge, or any game), and what day 3 and day 7 bring.
+- **The notification ask moves up** to that moment: our own screen first ("Want a heads-up when tomorrow's challenge drops, so your streak stays alive?"), Apple's box only on yes. This replaces "after 5 games across 3 days" for the notification ask only; the rating ask keeps its own rules above.
+- **The reminder comes at the time he usually plays** (owner: "send people the notifications ... at the times that they're most likely to, based off of their daily routines"). Learned on the phone from the hours he opens the game (the last week or so of sessions), sent a little before that hour, and only if today's streak action isn't done yet. Nothing leaves the phone, and nothing else is used (no location, network or other apps). He can see and change the time in Settings, which settles the 30 Nov line above: learned by default, his to override. One reminder a day at most; the existing stop-after-a-week-away rule stands.
+
