@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR DESIGN: five ROOKIE CONTRACTS (quick checklists) walk a new player through the game; finishing one opens the next right away, at their own pace; the first one starts the streak. All modes shown from day one; only the Lunar League waits until they've pitched. Review 331.
 - YOUR CALLS: the first real game is quick (about five minutes); right after it, the daily habit starts (DAY 1 of the streak, then the notification ask); reminders come at the time each player usually plays. The opener's Overdrive show is still open (D63). Review 330.
 - YOUR DESIGN: the first five minutes. No questions before play; then the WALK-OFF OPENER: bottom of the ninth, tied, your best hitters, easy pitches, a single, then you're made to tap OVERDRIVE and hit a walk-off homer with a special Overdrive show. You can't fail it. Written up at the top of `port/FIRST_TIME_EXPERIENCE.md`; posted for Unity as review 329.
 - YOUR CALL: push for Game Center at launch: sign-in with no effort, a daily challenge leaderboard and a few more boards, free on Apple's servers. Posted for Unity as review 328. Money guide written (`MONEY_GUIDE.md`).

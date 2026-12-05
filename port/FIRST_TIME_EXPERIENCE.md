@@ -32,7 +32,21 @@ He can't lose the opener: no strike three, no outs, the window widens with every
 - **D22:** the first game is hitting only; pitching is taught in game two.
 - **D24:** the first real game is short, about five minutes (owner: "quick is good"; the game is known for pace of play: a lunch break, before a meeting, and something to sink time into too).
 - **After the first game:** the Daily Challenge and DAY 1 of the streak, then the notification ask (rules in `port/NOTIFICATIONS.md`, 5 Dec section).
-- Still open: **D23** (which modes open on day one) and **D63** (which special Overdrive show plays in the opener: not picked until the shows are fully ported and any new ones are made).
+- Still open: **D63** (which special Overdrive show plays in the opener: not picked until the shows are fully ported and any new ones are made).
+
+## THE ROOKIE CONTRACTS (owner, 5 Dec): the first-time checklist and the daily habit
+
+His idea: an easy, quick checklist like contracts; the tutorial counts as day one's challenge so the streak starts right there; rewards with visuals, haptics and sound; a reason to come back tomorrow; never locked out when he has 30 minutes and wants to keep going.
+
+- **Five ROOKIE CONTRACTS, each a short checklist (about five minutes).** Finishing one opens the next straight away: they go at the player's own pace, never one per calendar day.
+  1. Walk it off (the opener, ticked by itself) · play your first game.
+  2. Pitch your first inning (pitching taught here) · try Home Run Derby.
+  3. Your first stop in the Lunar League.
+  4. Beat a real Daily Challenge.
+  5. CONTRACT COMPLETE: the big reward (a bat skin to show off).
+- **The streak is separate and counts once a day.** Finishing any contract (or the Daily Challenge, or a game) is that day's streak action. CONTRACT 1 stamps DAY 1 with the flame. A player who blasts through all five on day one has nothing held back; tomorrow's streak action is simply the Daily Challenge.
+- **Every ticked box:** a stamp, a sound and a haptic tap (`port/HAPTICS.md`, review 298 for the jingle). Each finished contract names the next one in one line ("NEXT: YOUR FIRST PITCH"), and at the end of a session one line says what tomorrow brings for the streak.
+- **Modes (was D23):** every mode tile is shown from day one, each with one line on what it is ("HOME RUN DERBY: 10 swings. How far can you hit it?") and a NEW tag until tried. Open at once: the three-inning game, Batting Practice, Home Run Derby, the Daily Challenge. The **Lunar League opens once he has pitched** (its boss games need it). Nothing else is locked.
 
 ## The one test
 
