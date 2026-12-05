@@ -3,6 +3,10 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+## 4 Dec 22:10 (Unity c7cb793): trail cam feet counter color
+
+- Checked against `dftDom`: Unity's counter uses the same stops (white to 350, yellow 410, orange 470, red 530, blood red 1,134, fire from 530) and shows them on device builds. Real homers: 415 ft ends yellow, 529 ft orange, 603 ft red for about 2.9 s. Nothing changed in the picture; a `logTape` rig aid was added. Q63 can still be answered if the web counter has a look Unity is missing.
+
 ## 4 Dec 21:47 (pushed d599695; phone build next): home runs carry further, scaled by contact (RULES CHANGE)
 
 - Every ball is flown and judged exactly as before. Only a ball still a home run after the judge (robs included) is flown a second time, harder off the bat with drag x .6 from the top of its arc, so it comes down (1 + s) times as far. s = ((quality - .82) / .18)^2 x (.55 + .45 x on-time) x (power 1, contact .7); the CPU hitter's uses his contact quality. Owner: "add the incremental further distances ... don't necessarily delete home runs that wouldn't have gone as far"; "scale it"; "don't screw up the balls in play".
