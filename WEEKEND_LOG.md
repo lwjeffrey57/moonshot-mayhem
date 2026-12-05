@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR SCREENSHOT: OUTTA HERE! on your iPhone (BUILD 1066) is saved for Unity as phone_192, so they can match how the orange calls look on a real phone. Review 346.
 - YOUR CALLS: jet shots take the trot's place, still skippable, and the jet trails stay in the sky for the next batter if you skip; halo board gets a tight rounding at the 420 corner and the upper deck tapers at the poles; a final stadium polish before launch (seating, lower bowl). Lasers: revisit later. Review 345.
 - YOUR CALLS: halo board goes hype for your strikeouts and never cheers their homers; tick marks on the needle bar, and a full polish of the QTE screens before launch; crowd roar cut at the INNING call; the three jet shots from below go in now, the all-together show after launch. NEW FOR YOU: a copy and lore review (D67); I'll put every line on one sheet for you. Review 344.
 - TAGLINE: your working line is "Hit moonshots. Become a legend." Not locked yet.
