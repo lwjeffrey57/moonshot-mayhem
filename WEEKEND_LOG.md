@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALL: try the new perfect-swing look (flash ring, sharper crack, buzz, a tiny freeze, the rocket stays); keep it only if it beats what we have. Review 336.
 - YOUR CALLS: no warning on the CPU's Juice pitches; perfects get their own look (the rocket stays, better welcome), blue fire stays Overdrive only and needs to look as good as the web; distance colors stay, plus a new GOLD tier for the new longest homers; no back-to-back repeats on any animation; and homers must bounce off the mountains, not clip through (sent to the homer-distance chat). Review 335.
 - YOUR CALLS: the campaign token is the RALLY CAP, 2 to start, 3 at most; the cosmetic list is a go. Review 334.
 - YOUR CALLS: stop polishing the web game, focus on Unity, keep a tab on what the web did right; the campaign token stays but failing ANY stop costs one (new name coming, D64); player names as recommended; streak gifts are cosmetic flames and trails; blue Overdrive call on every ball in play. Passed to Unity (review 333).
