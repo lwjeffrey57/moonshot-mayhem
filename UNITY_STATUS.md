@@ -460,3 +460,7 @@ If this session can read the private repo `lwjeffrey57/moonshot-unity`: `REVIEW_
 ## Unity U1204.2241 (4 Dec): Overdrive homer calls in blue fire
 
 Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball judged a homer is in flight, GONE! and the trot, every big call and the plate shout are #eafaff on a #04102a drop with the three upward blue flames and the odCallTxt flicker (six 33 ms frames), sub chip #8fe8ff with a #58d6ff rim. Homers only (D48 not ruled). One change from the web build: the homer feet in the chip stay yellow (owner, 2 Dec). Not yet seen: show calls in blue, the flicker in motion.
+
+## 5 Dec 07:45: the CPU hitter's card off a left-handed hitter (U1205.0743, built, not installed)
+
+- Mound half, upright phone / iPad: the hitter card sits on the side away from the hitter. A lefty's card is top right under SOUND, compact (50 tall, not 72), because the full card sat over the plate umpire's head; it slides across in .2 s between hitters, never mid at-bat. Sideways the card stays left (the hitter stands mid-screen; on the right it ran into the pitch keys). GASSED takes the card's left spot when a lefty is up. Radar reading unchanged (already away from the hitter). Differs from review 308 in two places: compact on the right, and not mirrored sideways.
