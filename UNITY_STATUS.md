@@ -378,3 +378,8 @@ If this session can read the private repo `lwjeffrey57/moonshot-unity`: `REVIEW_
 - The Tripo rocket is cut in two at start-up (ship 2,436 triangles, pad and gantry 5,065) and lifts off as the web build's: .9 s shudder, 5.2 k^2 climb, flames to 11 s, a new ship rises 16 to 19 s; 3 homers in 10 + every slam, 30 s apart, home side only, no Overdrive show. Ours adds a longer flame under the ship and a fire trail (its glow read faint at 300 m).
 - Aerial view K 2 (the rocket) is back in the bag: {0,0,0,1,2,3,4}; an aerial homer sends the rocket up only in its own view (your suggestion).
 - The jets' three shots from below are built to JETS_AND_THE_SHOW_TOGETHER.md B(a) (cuts moved to our jets' clock, .555 s sooner), with the overhead K 0 as the middle shot every other flyover. Open: GONE! stays up over the jets' shots; a fielder stands at the lower-left edge of shot 1.
+
+## 4 Dec 19:30, U1204.1928: the ball through the scoreboard (review 307)
+
+- The board as drawn is hit: its case and the MOONSHOT PARK sign, not the truss (`Ballpark.BoardEntry`); flight untouched; known at contact. Camera stops ~28 m short .8 s before and watches it go in (ball 1.1% of the screen); flight ends .6 s after (no added time). Hit-stop .1 s, glass crack + the owner's metal bang, medium thump, the board shorts out (eye's zap reused), sign letters die left to right, a dead-pixel hole kept until the next homer. GONE! PROJECTED, no OUTTA HERE!. Kraken homers on the mound half too (no trophy). The old rule that hid the board within 60 m of the camera is gone (it hid the board before every ball got there).
+- Unity-first: the camera stop and the hole (rows owed in UNITY_FIRST.md).
