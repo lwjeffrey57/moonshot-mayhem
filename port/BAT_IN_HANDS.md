@@ -26,3 +26,11 @@ Stills of each phase, righty and lefty, on at least three bodies, and a short li
 
 ## Plan (5 Dec)
 Fable isn't available to him until Wed 9 Dec. Until then (once the Mac is back), a regular Unity chat does the survey only: stills of every body, walk-up and stance where the bat clips or sits at the wrong angle, ranked worst first. The fix starts Wednesday in a fresh Fable chat, using that list.
+
+## How the fix should work (for the Fable chat; confirm causes in the survey first)
+1. Bat parented to the top hand bone with a per-body offset, so it can't drift.
+2. Bottom hand pulled onto the handle (just above the knob) by two-bone arm IK every frame.
+3. A grip pose per body: fingers curled round the handle. Suspicion to confirm: the Tripo auto-rigs may have no working finger bones (mitten hands). If so, re-rig the hands with finger bones; fallback, batting-glove meshes to hide what's left.
+4. Mixamo walk-ups and stances with a bad bat angle: a correction per clip.
+5. A test that measures hand-to-handle distance every frame of every batting clip and fails on any gap or overlap, so new walk-ups can't bring it back.
+6. Owner signs off on stills: every phase, righty and lefty, several bodies.
