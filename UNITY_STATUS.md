@@ -4,6 +4,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 5 Dec 02:05 (build after U1205.0135): the pitching change's card, both halves
+
+- Owner: the Krakens' pitching change showed only the new arm's name (no head shot, not the pitcher card look); it had to be fixed for your own bullpen change too.
+- Now ONE pitcher card for both, in the walk-up card's look: head shot, number, club and hand, name, overall on the tier stone, VELO / CONTROL / BREAK letter grades on the pitchers' own scale (pgv), his pitches on the bottom line. Head shots for every arm on all five clubs (25), each taken in the body he pitches in.
+- Differences from the web build: the CPU card carries ratings and an overall (owner's word); your own change's card has a head shot; sideways the CPU card sits bottom left (the web's over-the-head spot sat on the PITCHING CHANGE call there).
+
 ## 5 Dec 01:35, U1205.0135 (on the owner's phone): Locked In waits for GO / STAY and the play at the bag
 
 - Owner: the GO / STAY buttons were still on screen when the Locked In fire went up on his base. The call (and the fire) was on a fixed timer after the hit.
