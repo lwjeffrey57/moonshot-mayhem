@@ -3,6 +3,14 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+## 4 Dec 23:55 (Unity 5c07d82; phone build next): SAFE! / OUT! and the umpire on every play at a bag
+
+- Owner: the call and the umpire's voice on every play at a bag, whoever is safe or out.
+- TURN TWO had no umpire voice (it settles outside the event pay-off): now the force at second when the flip gets there, OUT or SAFE at first on the relay, with the base umpires. A late feed now reads OUT! · LATE FEED · OUT AT FIRST (it read SAFE!).
+- Pitching half: no "out" said at the crack any more. A ground out is voiced when the throw gets there (with the OUT! words); a play that goes to an event waits for the event's call.
+- BREAK UP THE PLAY: the umpire at second always calls the force out; won / lost is called at first.
+- Everything else (events both halves, beat-outs, ground outs batting) already had words + voice; now all logged.
+
 ## 4 Dec 23:12 (Unity d4ae51c; phone build next): the back wall and the halo board are solid (RULES CHANGE)
 
 - Owner: a homer went through the stadium's back wall behind the batter's eye; asked for the halo board "solid all around".
