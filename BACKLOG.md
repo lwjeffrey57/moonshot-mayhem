@@ -63,6 +63,7 @@ different one each time, and a reason to want the next one. Reserved for no-doub
 - Challenges.
 
 ## Gameplay
+- **Lefty vs lefty (owner, 5 Dec: "Left vs right we can do after").** A same-side edge for the pitcher by the numbers. Not at launch. Notes: `port/LEFT_HANDED_PITCHERS.md`, review 283 and 340.
 - **More Juice pitch types.** BUILT: Freeze Frame, Double Trouble, Riser, Gear Shift, Boomerang, Knuckler, Sky Drop (thirteen in all).
   Still open: a sound for each, tuning how hard each is, checking every trail on a phone. Before: Meteor, Zig-Zag, Corkscrew, and the Overdrive-only Supernova, Ghost Ball and Black Hole. Each new one
   needs its own movement, colour, trail shape and (eventually) sound. Ideas to start from: a pitch that stops dead and restarts, one that

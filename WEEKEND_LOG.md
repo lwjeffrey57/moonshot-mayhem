@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALLS: the big rocket gets a hit box; lefty vs lefty waits until after launch; menu taps get a tick and a buzz, and Unity does a full haptics pass across the game and sends you a list to feel on the phone. Review 340.
 - UNITY STATUS (Sat late morning): five builds are done and waiting only for the phone to be on the home WiFi: U1205.0601 tunneled pitches (fastball to slider tunnels, fastball to curve doesn't), U1205.0634 halo board lighting, U1205.0648 rotating home card with your progress, U1205.0709 faster break-up lead-in with the batter kept off first, U1205.0743 lefty hitter card moved top right. Also done: Tripo domes and dish with their own hitboxes (U1205.0522, on phone), Tripo umpire behind the plate and at the bases (U1205.0015, Mac only). Campaign pushed the hidden league-menu switch and ad-break notes. The blue-call chat still has homers only; the all-Overdrive-balls ruling is sent.
 - YOUR CALL: moon hops on both sides; when you pitch, a hop hurts your defense and the fielder gets eaten up. You said they don't work properly in Unity now: flagged for a fix (review 339).
 - YOUR CALLS: fast broadcast-style change of sides; keep GASSED and get a better stamina bar (Unity mocks up options for you); every club playable in Play Ball at launch; Unity counts the models, stances and the rest that needs (Monday). Review 338.
