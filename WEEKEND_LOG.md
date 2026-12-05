@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- USAGE: 73% (owner, Sat afternoon). Stop line stays 80%. Mac still offline, so the Unity chats aren't using any of it right now.
 - MAC OFFLINE: since about 9:40 am Eastern Saturday the Unity chats show "computer unreachable". Nothing is running there; the rocket and haptics asks are queued and start when the Mac is back (awake, Claude app open, Remote Control on).
 - YOUR CALLS: the big rocket gets a hit box; lefty vs lefty waits until after launch; menu taps get a tick and a buzz, and Unity does a full haptics pass across the game and sends you a list to feel on the phone. Review 340.
 - UNITY STATUS (Sat late morning): five builds are done and waiting only for the phone to be on the home WiFi: U1205.0601 tunneled pitches (fastball to slider tunnels, fastball to curve doesn't), U1205.0634 halo board lighting, U1205.0648 rotating home card with your progress, U1205.0709 faster break-up lead-in with the batter kept off first, U1205.0743 lefty hitter card moved top right. Also done: Tripo domes and dish with their own hitboxes (U1205.0522, on phone), Tripo umpire behind the plate and at the bases (U1205.0015, Mac only). Campaign pushed the hidden league-menu switch and ad-break notes. The blue-call chat still has homers only; the all-Overdrive-balls ruling is sent.
