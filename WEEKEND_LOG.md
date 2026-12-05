@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALL: backup name is Moonshot Legends. First check is clean; the nearby "Moonshot Games" filings go to the lawyer along with the main name.
 - NAME CHECK (first pass, not legal advice): no trademark on Moonshot Mayhem, but an arcade baseball game called Indoor Baseball has a mode with that exact name. Krakens: keep the look away from Seattle's. Comets: low risk. Details: port/TRADEMARK_CHECK.md. New call D68.
 - YOUR SCREENSHOT: OUTTA HERE! on your iPhone (BUILD 1066) is saved for Unity as phone_192, so they can match how the orange calls look on a real phone. Review 346.
 - YOUR CALLS: jet shots take the trot's place, still skippable, and the jet trails stay in the sky for the next batter if you skip; halo board gets a tight rounding at the 420 corner and the upper deck tapers at the poles; a final stadium polish before launch (seating, lower bowl). Lasers: revisit later. Review 345.

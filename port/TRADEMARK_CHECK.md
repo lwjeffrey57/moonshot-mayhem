@@ -33,3 +33,7 @@ Nothing was on file before today. Ideas, keeping the moon and the homer:
 - Keeps "Moonshot": MOONSHOT LEGENDS (matches the working tagline), MOONSHOT LEAGUE, MOONSHOT SLUGGERS.
 - Drops it: LUNAR LEAGUE BASEBALL, ORBIT BALL, BIG FLY GALAXY.
 Note: anything with "Moonshot" still sits near the MOONSHOT GAMES filings; a lawyer weighs that too.
+
+## Backup picked: MOONSHOT LEGENDS (owner, 5 Dec)
+
+First pass (web search, not legal advice): no trademark, game or app found under "Moonshot Legends". Nearby: MOONSHOT GAMES is registered for downloadable game software (Moonwell Studios, registered 2021; Dreamhaven, the studio, has newer filings and an EU mark). That sits near any "Moonshot" name, Mayhem or Legends alike; put it to the lawyer in the same question.
