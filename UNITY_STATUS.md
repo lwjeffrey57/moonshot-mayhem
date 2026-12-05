@@ -4,6 +4,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 5 Dec 07:58, U1205.0758 (built, not yet on the phone)
+
+- The same wall-ball fix on the pitching half: after the ball-in-play shot the ball keeps rolling on its own path to where your fielder meets it (it froze mid-roll and was not drawn until it showed in his hand), and the yellow circle is drawn on that half too (foot of the wall under the hit, then under the ball, stopping where he takes it).
+
 ## 5 Dec 06:05, U1205.0601 (built; NOT on the phone: it did not answer): tunneled pitches, rule A
 
 - Owner: "pre pitch trajectories nasty, responsive and tunnel-able". Measured: ACE's fastball could tunnel with none of his pitches from sensible spots (first pitch a strike, second within 10 in of the zone); moving the 45% checkpoint earlier did not change that. Cause: the break is drawn big to read from behind the mound (BreakBoost, LateBreak, lean), so a slider leaves the hand aimed about 4 ft from where it finishes, plus the curve's hump.
