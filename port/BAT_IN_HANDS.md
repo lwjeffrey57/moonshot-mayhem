@@ -23,3 +23,6 @@ Start with the Tripo bodies, then the Mixamo walk-ups and stances one by one.
 
 ## Deliverable
 Stills of each phase, righty and lefty, on at least three bodies, and a short list of what's wrong and the fix for each. Owner signs off on the stills.
+
+## Plan (5 Dec)
+Fable isn't available to him until Wed 9 Dec. Until then (once the Mac is back), a regular Unity chat does the survey only: stills of every body, walk-up and stance where the bat clips or sits at the wrong angle, ranked worst first. The fix starts Wednesday in a fresh Fable chat, using that list.

@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- BAT IN HANDS plan: Fable is out until Wednesday. A regular chat makes the list of every bad grip and angle first; Fable does the fix from Wednesday.
 - BAT IN HANDS, what you see: the bat clips badly through the hands on the Tripo models, and clips on the Mixamo models too, with the wrong angle in some walk-ups and stances. Added to the brief; a fresh chat on Fable for it when the Mac is back.
 - NEW ASK: a deep dive into the bat in the hitter's hands (grip, hands on the handle, bat staying in the hands through every phase, lefties). Brief in port/BAT_IN_HANDS.md, queued for Unity.
 - YOUR CALL: the name stays Moonshot Mayhem, with Moonshot Legends as the backup. Next step: file the trademark this month.
