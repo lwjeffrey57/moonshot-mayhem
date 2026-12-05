@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALLS: hit by pitch gets the low camera, close to the web feel; strikeouts are fine for now, but big celebrations and taunts go in before launch; foul pole is a homer above the wall and a live ball below it (or the pole stops at the wall with a painted line if that doesn't play right). Tagline parked. Review 341.
 - USAGE: 73% (owner, Sat afternoon). Stop line stays 80%. Mac still offline, so the Unity chats aren't using any of it right now.
 - MAC OFFLINE: since about 9:40 am Eastern Saturday the Unity chats show "computer unreachable". Nothing is running there; the rocket and haptics asks are queued and start when the Mac is back (awake, Claude app open, Remote Control on).
 - YOUR CALLS: the big rocket gets a hit box; lefty vs lefty waits until after launch; menu taps get a tick and a buzz, and Unity does a full haptics pass across the game and sends you a list to feel on the phone. Review 340.
