@@ -5,6 +5,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 5 Dec 08:17, no build: the campaign core is in the game's code (hidden)
+
+- Commit 7b205f7 in the Unity repo: `Campaign.cs`, `CampaignRun.cs`, `CampaignTonight.cs`, `CampaignBook.cs` in `Core/Game`, with 45 campaign tests; 292 edit-mode tests pass on the Mac. Not on the phone.
+- What the player sees: nothing yet. No screen, no save key and no build reads it (D60 "Go now, hidden"; D57 first update).
+- Since the last status: the draft at the start of every run (Q75) and the run grade S to D with a best per league (Q76), both built; Q70 to Q76 still open.
+- Next: wiring per WIRING.md, gated off in release builds.
+
 ## 5 Dec 07:58, U1205.0758 (built, not yet on the phone)
 
 - The same wall-ball fix on the pitching half: after the ball-in-play shot the ball keeps rolling on its own path to where your fielder meets it (it froze mid-roll and was not drawn until it showed in his hand), and the yellow circle is drawn on that half too (foot of the wall under the hit, then under the ball, stopping where he takes it).
