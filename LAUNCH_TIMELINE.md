@@ -27,6 +27,7 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 | Mon 28 Dec | **Upright and sideways review (owner, 4 Dec).** Every screen and every play looked at both ways on a phone, and on PC: how it looks, the inputs, the UI. Checklist below. Anything that fails is fixed before the freeze or the app is locked to upright for launch. | Unity chat shoots the stills both ways; web chat checks them against the list; owner plays both ways | OPEN |
 | Tue 29 Dec | Store page drafted: name, description, screenshots, age rating, privacy policy. First clips cut for social. | Web chat drafts, owner approves | OPEN |
 | Fri 1 Jan | **Test build (TestFlight) in the hands of 5 to 10 people**, at least three who have never seen the game. | Owner invites, Unity builds | OPEN |
+| Thu 31 Dec | Trademark filed on "Moonshot Mayhem" (backup: Moonshot Legends), by the owner or a flat-fee lawyer. | Owner | OPEN |
 | Thu 7 Jan | Testers' must-fix list closed. One pass with a lawyer done. | Unity chat, owner | OPEN |
 | Fri 8 Jan | **Sent to Apple for review.** | Owner, with the Unity chat | OPEN |
 | 9 to 14 Jan | Cushion for one send-back and a second review. | | |

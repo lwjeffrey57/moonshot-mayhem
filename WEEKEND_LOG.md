@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALL: the name stays Moonshot Mayhem, with Moonshot Legends as the backup. Next step: file the trademark this month.
 - YOUR CALL: backup name is Moonshot Legends. First check is clean; the nearby "Moonshot Games" filings go to the lawyer along with the main name.
 - NAME CHECK (first pass, not legal advice): no trademark on Moonshot Mayhem, but an arcade baseball game called Indoor Baseball has a mode with that exact name. Krakens: keep the look away from Seattle's. Comets: low risk. Details: port/TRADEMARK_CHECK.md. New call D68.
 - YOUR SCREENSHOT: OUTTA HERE! on your iPhone (BUILD 1066) is saved for Unity as phone_192, so they can match how the orange calls look on a real phone. Review 346.
