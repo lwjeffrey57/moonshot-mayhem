@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sat 5 Dec
 
+- YOUR CALLS: Overdrive homers blue and fat all the way, no plain tags on show homers; badge plates only repeat for the big ones and seven names fixed; the courtesy jog as recommended, with wall-ball pacing left to your work with the Unity chats. Off-the-lights: ask again later. Review 343.
 - YOUR CALLS: all five aerial homer shots stay (blimp, rocket and crane most often, the above-the-ball one shorter); comebackers get the slow-motion beat, the snag and the new calls. Review 342.
 - PHONE: the Unity app says "no longer available" on your iPhone (Sat afternoon). Most likely the 7-day signing on a free Apple account ran out (you installed it last weekend). Fix: reinstall from the Mac when you're home; the Mac is offline anyway. A paid Apple Developer account (D38) makes it last a year and opens TestFlight for friends.
 - YOUR CALLS: hit by pitch gets the low camera, close to the web feel; strikeouts are fine for now, but big celebrations and taunts go in before launch; foul pole is a homer above the wall and a live ball below it (or the pole stops at the wall with a painted line if that doesn't play right). Tagline parked. Review 341.
