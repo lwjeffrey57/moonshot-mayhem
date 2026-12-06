@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- LOST IN THE LIGHTS: better, but the fielder looks like he grabs it bare-handed right as it lands. Fix: he loses it, it lands and bounces, then he finds it and picks it up (glove or bare hand by height, review 215). Review 356; fielding lane, after the wall ball wrap-up. Home card chat parked (Unity afaa5b1, Handover/home_card.md) and archived.
 - TODAY'S ORDER (yours): 1) Juice pitch trail (review 355, violet unless you say otherwise; PITCHING lane started), 2) wall ball wrap-up (stills and the bases check). Haptics saved for later, stopped before any work.
 - QUEUE: bat-in-hands survey skipped (your call) before it started; its chat stopped. The Wed Fable chat will do a short survey of its own before fixing. Still open: your Juice pitch trail message was cut off; the color proposal (violet) waits on the rest.
 - QUEUE: home progress card moved down the queue (your call); its chat told to save, write Handover/home_card.md and stop. Started the HITTING lane on the bat-in-hands survey (session_0188FLK2wcRJS6h2FB9Bqgaw, Opus, medium effort, survey only; Fable fixes from Wed).
