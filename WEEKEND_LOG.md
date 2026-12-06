@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- CANVA, MORE SCREENS: came back broken (garbled and overlapping text, stray lines, a giant lightning bolt over the pitcher card): https://canva.link/mdazwg25vc68cqz, still port/look/ui/brand_polish_more.jpg. Not usable. Lesson: Canva's generator does single cards and art well, multi-part screens badly.
 - ON YOUR PHONE: build U1206.1356 (installed): the violet Juice pitch trail (review 355; Unity 3a3cd46; stills Proof/B/dec6/juice_plasma/), the sulk walk with feet on the ground for all ten pitcher bodies (review 362; 9af8be3; some bodies were floating 7 to 16 cm; Proof/C/dec6/sulk_walk/), and the wall ball fix. No clip of the trail yet.
 - CANVA POLISH OF OUR EXISTING LOOK (from your screenshots): https://canva.link/ugbpn6pbalatlqf; still port/look/ui/brand_polish_existing.jpg. Full HUD, batter card, Overdrive card, pitcher card.
 - ORDER (yours): after the Juice trail and sulk walk: 1) GO / NO buttons sooner, no pause (fielding chat), 2) crosshair on way-late swings (hitting chat), then the rest of the fielding line.
