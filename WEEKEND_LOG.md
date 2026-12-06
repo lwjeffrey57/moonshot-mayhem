@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ADDED: scoreboard revamp (a living video board that's part of the park) and a real spectacle for balls off it, kept in the world instead of a screen effect. PRELAUNCH_LIST.md item 63.
 - YOUR CALL: the special Overdrive homers and the really long ones are MOONSHOTS in the game, with badges and challenges built on them. New call D83 on the exact line (my pick: a special show or 550 ft+) and renaming the MOONSHOT difficulty level so the word means one thing. Pre-launch item 62.
 - YOUR CALLS: iPhone only at launch (runs on iPad), rated 12+, not made for kids, yes to the ad package, launch with the Overdrive shows that are polished by the freeze. Campaign: one tap into the next, harder run with the rewards shown; screens are next and must look great; less player-swap and stat cards, more game-changing twists and SHOP stops. Review 347.
 - DEEP SWEEP of our chats and every note in both projects: added pre-launch items 50 to 61 (support page, App Store forms, crash reports, accessibility, clips and a preview video, tester form, light towers, marketing setup, an update plan, my promises to you, your Rokoku videos, stale-note pointers); new calls D79 to D82 (devices, which Overdrive shows ship, the age question, the ad package); after-launch ideas onto BACKLOG.md; your 5 Dec sound rule recorded.
