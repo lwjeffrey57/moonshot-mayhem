@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- OVERDRIVE HOMERS: no blue wash on the distance pill, and the afterglow must fade out fully when the show ends (your still phone_199). Also flagged: PAUSED sits on top of the batter card. Review 365; shows lane.
 - PLACARDS v1 in Canva (https://canva.link/5mop03k5tga6pyq; still port/look/ui/placards_canva_v1.jpg): batter, batter with Overdrive, pitcher, pitcher gassed. On-brand; needs one consistent system before Unity builds to it (name color, badge shape, same layout tired or fresh).
 - TIMING CHECK DONE (Unity bd81212, measure only): in the game clock perfect = bat on ball at the plate on every pitch; but the phone's screen lag (estimated 15 to 25 ms) is bigger than the perfect window from ALL-STAR up, so a swing perfect to the eye can score a hair late. Your call D91 (measure the lag, then shift the window). PLACARDS: mocking batter and pitcher placards in Canva.
 - PERFECT TIMING CHECK started (your yes): the hitting lane measures, per pitch and speed, whether perfect timing lands when you see the ball reach the plate. Measure only, no changes. Session_0188FLK4Bkk6ZKkABrtvgv6C.
