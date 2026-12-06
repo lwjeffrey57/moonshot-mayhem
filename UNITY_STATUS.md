@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 6 Dec, 18:53: review 372 (part), the stands (Unity 49d5bc4; Mac only, nothing changed on screen)
+- Tried and shown to the owner: the upper deck down the LF line folding away on one even sweep (one low bowl, the ribbon running into the halo board as one top line). He KEPT the upper deck (overhead shots look good with it; a proper retro upper deck wanted later). The fold is a switch (two numbers), off today: the picture is as before.
+- His real ask for 372: fewer odd creases in the lower bowl, especially at the foul poles; the seats painted evenly like the web build; the web's camera flashes in the crowd. Owed next turn on the editor. On 353 he means the sightline past the outfield walls (about half way up today's seats, or what suits how many balls leave the park).
+- 298 pass. Stills Proof/G/dec6/review372.
+
 ## 6 Dec, 18:33: review 371, GO / NO up earlier (Unity eb07e94; ON THE PHONE: U1206.1830)
 - On a base hit to the outfield the send / hold buttons now come up while the ball is still on its way, the moment it is surely a hit (past every infielder's reach and on the ground, off the wall, or coming down below the tallest outfielder's catch height); they still go on his pickup frame. A GO / NO tapped early is held and acted on when the hit is applied. Tag-ups unchanged.
 - Windows (up to gone, man on first): single 0.19 -> 0.91 s, gapper 0.43 -> 2.68 s, wall ball 1.19 -> 3.64 s; pickup, release and throw unchanged. Luck order: the GO FOR TWO? draw now comes at that moment (UNITY_FIRST row added).
