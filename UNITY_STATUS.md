@@ -5,6 +5,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 6 Dec: blue Overdrive call on every ball in play (review 333.5), Unity commit 82df4d2
+
+- Any ball put in play off the Overdrive bat (not fouls) gets the blue call look, from contact until the next hitter walks up; was homers only, as the web build's odhr. Seen on the Mac in a still (an Overdrive single: BELTED! in blue). Mac, not the phone: no phone build this weekend.
+
 ## 5 Dec 08:17, no build: the campaign core is in the game's code (hidden)
 
 - Commit 7b205f7 in the Unity repo: `Campaign.cs`, `CampaignRun.cs`, `CampaignTonight.cs`, `CampaignBook.cs` in `Core/Game`, with 45 campaign tests; 292 edit-mode tests pass on the Mac. Not on the phone.
