@@ -8,7 +8,7 @@ The chat that built this ran too long and was retired. Everything it knew is in 
 
 1. This file.
 1b. `DISPATCHER_HANDOVER.md` (6 Dec): where the dispatcher work stands, what is queued for Unity, schedules to move. Then `LANES.md` and `HOW_WE_WORK.md`.
-2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D82; D2, D3, D10, D12, D13, D15, D16, D18, D19, D20 to D24, D26, D28, D30, D31, D33, D35, D36, D37, D39, D40, D41, D43, D44, D45, D46, D47, D50, D51, D54, D56, D57, D60, D68, D70 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
+2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D82; D2, D3, D10, D12, D13, D15, D16, D18, D19, D20 to D24, D26, D28, D30, D31, D33, D35, D36, D37, D39, D40, D41, D43, D44, D45, D46, D47, D50, D51, D54, D56, D57, D60, D68, D70, D79 to D82 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
 3. `UNITY_QUESTIONS.md`: the questions board. Unity chats add rows and send one ping ("Questions Q12 to Q13 added"); answer each as a numbered item at the top of the numbered list in `UNITY_REVIEW.md` (insert above the current highest number), fill in the board's Answer column, run `python3 tools/review_index.py`, commit, push. Any row still OPEN is yours.
 4. `UNITY_FIRST.md`: where Unity is ahead of this build. Check it before saying what "the web build does".
 5. `tools/checks/README.md`: how to test and ship (wrap, 23 checks, publish from `tools/checks/page.html`), and the rigs for stills.
@@ -18,7 +18,7 @@ Who is who: this session is the web build ("the other Claude" / "Moonshot Mayhem
 
 How to spend effort: big look-ups (a table of every callout, a build sheet per screen) go to a helper agent with a tight brief and a draft file; check its key numbers against the code before publishing. Stills go in `port/look/` as small JPEGs numbered on from the highest there (`phone_192`, `pc_82` today; the menu stills are in `port/look/ui/`).
 
-State on 3 Dec: BUILD 1066 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE; 1066: Moon hops only at 25 degrees or lower or 50 or higher, no ERROR · CLANKED IT, YA-YA with a hyphen). Review items run to 346. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
+State on 3 Dec: BUILD 1066 (1064: the plate shout is celly words only, ball words are homer calls; 1065: the pitching change names the right pitcher on IS DONE; 1066: Moon hops only at 25 degrees or lower or 50 or higher, no ERROR · CLANKED IT, YA-YA with a hyphen). Review items run to 347. Two flaws found in this build and not fixed, waiting on him: OUTTA HERE! and the horn landing mid-show on Overdrive shows (D7); the Showdown banner wider than a phone at its stamp (D6). Twice-daily performance check: scheduled task `trig_016vy1Qu6uEhATSg35bqvizV` reports into this chat (moved 3 Dec on his say-so; the old one, `trig_01AZLWCtuTkPxBrzjx8uAZq6`, is switched off, not deleted). If this chat is ever retired, make a new one in the new chat and switch this one off.
 
 ## The owner
 

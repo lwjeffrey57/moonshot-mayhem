@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- YOUR CALLS: iPhone only at launch (runs on iPad), rated 12+, not made for kids, yes to the ad package, launch with the Overdrive shows that are polished by the freeze. Campaign: one tap into the next, harder run with the rewards shown; screens are next and must look great; less player-swap and stat cards, more game-changing twists and SHOP stops. Review 347.
 - DEEP SWEEP of our chats and every note in both projects: added pre-launch items 50 to 61 (support page, App Store forms, crash reports, accessibility, clips and a preview video, tester form, light towers, marketing setup, an update plan, my promises to you, your Rokoku videos, stale-note pointers); new calls D79 to D82 (devices, which Overdrive shows ship, the age question, the ad package); after-launch ideas onto BACKLOG.md; your 5 Dec sound rule recorded.
 - ADDED: a size and loading plan (measure first; aim for a first download under about 200 MB, the rest in the background; quick loads; a performance check on every build). PRELAUNCH_LIST.md item 49.
 - ADDED: a full haptics sweep (contact, wall balls, the ball landing, catches, no-doubters, Overdrive, the crowd-shake), a real stadium light show that goes properly dark, and a halo board revamp with full-ribbon animations like MAKE SOME NOISE and GET UP timed to big moments. PRELAUNCH_LIST.md items 46 to 48.
