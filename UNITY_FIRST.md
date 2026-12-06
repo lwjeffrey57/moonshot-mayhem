@@ -61,5 +61,6 @@ Add new rows at the top.
 | 3 Dec | The Comets' pitchers wear their own bodies (table arm -> body; the web build has david for every arm) | Unity `StandIns.CometArms` |
 | 4 Dec | Homer landing number: the distance pill reads the called feet once the ball is in the seats (web pill counts to the final rest: 357 under a 379) | Unity `HudView.HrLandedFt` |
 | 4 Dec | Homer landing number steps clear of calls, the read-out and other words (web: inside OUTTA HERE! sideways, over the read-out on aerial K3) | Unity `BattingHud.HrFtDodge` |
+| 6 Dec | Wall balls: the fielder picks the ball up where his own run first meets the rolling ball (web: .75 s after the ball stops, so he arrives late and the circle snaps back) | Unity wall-ball pickup, review 349 |
 
 - 5 Dec: Overdrive ready, the pitcher waits 2.4 s for everyone (web: 20 s every at-bat until a player first presses it). Owner's call.
