@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 6 Dec, 17:31: review 365, Overdrive homer leftovers (Unity 408cf7e; ON THE PHONE: U1206.1728)
+- The blue haze left on screen after an Overdrive homer (phone_199) was the soft blue cloud behind the bag shout: it was never switched off when the shout ended. It now goes with the shout, and nothing is left on screen or under the pause screen. The call's wide blue haze no longer reaches over the FT pill (it stops under it). The hitter card is off while paused, so PAUSED is clear of it.
+- Found on the way (from 82df4d2): the blue rim of the Overdrive sub chip flipped in front of the chip every other frame, a solid cyan bar over "552 FT · +1 RUN" half the time. Fixed.
+- 297 pass. Stills Proof/shows/dec6/review365 (during, the trot call, after the shout, next pitch, a real pause). Not seen: sideways, motion, the phone.
+- U1206.1728 also carries pre-launch item 9 (b1d99cb) and GO / NO placed clear of the fielder (0911de7). The blue Overdrive calls (82df4d2) were already on the phone in U1206.1511.
+
 ## 6 Dec, 16:52: pre-launch item 9, outfielders flat out once the ball is past them (Unity b1d99cb; Mac only, not on the phone)
 - Chase speed 1.35 x fly-ball pace (26 to 28 ft/s) only on a ball past him / off the wall; catch range and flights untouched. Extra bases since 349: 269 of 2,490 -> 0, none held, outs unchanged. Pickups LF line 5.88 -> 4.99 s, gap 6.91 -> 5.41 s, RF line 5.86 -> 5.01 s; mound wall double 6.55 -> 5.20 s, ball in hand the moment he gets there.
 - 297 pass. Stills Proof/C/dec6/item9 (gap and line, both halves). Not seen: motion, sideways, phone. UNITY_FIRST row added.
