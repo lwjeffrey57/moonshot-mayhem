@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- DEEP SWEEP of our chats and every note in both projects: added pre-launch items 50 to 61 (support page, App Store forms, crash reports, accessibility, clips and a preview video, tester form, light towers, marketing setup, an update plan, my promises to you, your Rokoku videos, stale-note pointers); new calls D79 to D82 (devices, which Overdrive shows ship, the age question, the ad package); after-launch ideas onto BACKLOG.md; your 5 Dec sound rule recorded.
 - ADDED: a size and loading plan (measure first; aim for a first download under about 200 MB, the rest in the background; quick loads; a performance check on every build). PRELAUNCH_LIST.md item 49.
 - ADDED: a full haptics sweep (contact, wall balls, the ball landing, catches, no-doubters, Overdrive, the crowd-shake), a real stadium light show that goes properly dark, and a halo board revamp with full-ribbon animations like MAKE SOME NOISE and GET UP timed to big moments. PRELAUNCH_LIST.md items 46 to 48.
 - ADDED: more follow-through shots at the plate with swag that fits the swing (golf finish on low pitches, one-handed reach, bat flips, bat drops, a hop out of the box on a no-doubter), each player with his own style. PRELAUNCH_LIST.md item 45.
