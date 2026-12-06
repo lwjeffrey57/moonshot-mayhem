@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- YOUR STANDING RULE: assign work to agents the moment it makes sense, without asking first (unless you say otherwise). Written into CLAUDE.md.
 - YOUR CALL: the coded screen mockups work for now; they're the design target for the screens and campaign lanes (port/ui_kit/).
 - MORE SCREENS, CODED: the Lunar League sideways (a road trip through the four clubs; a stop laid side by side), the locker, the store with the MVP Pass, the profile with trophies, settings: https://claude.ai/artifact/58AW4JfnzuKyfpzrsrWN94; source port/ui_kit/moonshot_screens_3.html.
 - MORE ON 369 (yours): the glitch shows around the moment the ball would have landed, or right after it hits him and before he collapses; in the close-up it must be smooth. Passed to the fielding chat: frame-step that window, one smooth blend into the stagger and fall. Also: the center fielder jump happens mostly when you're on defense, likely a spot where the two halves were built differently; fix at a shared source.

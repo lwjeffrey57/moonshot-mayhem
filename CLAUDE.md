@@ -31,6 +31,8 @@ Where Canva fits and where it doesn't (dispatcher's split, 6 Dec, owner asked fo
 
 **Phone build updates (owner's standing rule, 6 Dec):** "Update me whenever a new iPhone build ships and what's included." Every lane chat that installs a phone build sends the dispatcher one line: the build tag and every review item or fix in it. The dispatcher tells the owner right away (a push notification when he may be away): the tag, what's in it in plain words, what to try first, and what isn't checked yet; and logs it. Owner, 6 Dec: "After each ship, lmk what is being worked on next and when to expect the next build": every build note also says what the editor is on now, what's next in line, and a time guess for the next build (say it's a guess).
 
+**Assign without asking (owner's standing rule, 6 Dec):** "from now on assign things to agents the moment it makes more sense to do so unless stated otherwise". When a job is ready for a lane (brief written, no ruling of his missing), start or message the lane chat right away (auto mode, prep off the editor, join the queue) instead of asking him first; tell him after. Still ask first when it needs his ruling, changes the editor order he set, or would push usage past the stop line.
+
 ## Keep him on the clock (owner's standing rule, 3 Dec)
 
 "Keep me accountable on this chat to timeline and things we gotta get done. We gotta get this thing launched and in people's hands without delay." He wants the game special, but shipped. So:
