@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- CANVA POLISH OF OUR EXISTING LOOK (from your screenshots): https://canva.link/ugbpn6pbalatlqf; still port/look/ui/brand_polish_existing.jpg. Full HUD, batter card, Overdrive card, pitcher card.
 - ORDER (yours): after the Juice trail and sulk walk: 1) GO / NO buttons sooner, no pause (fielding chat), 2) crosshair on way-late swings (hitting chat), then the rest of the fielding line.
 - TUNNELING to Fable (your call): a Fable chat from Wed 9 Dec audits the whole mechanic (is the rule baseball-true and measured from real pitch paths, what it does to the CPU hitter, the TUNNELED! call and anti-cheese), reports in plain words, then fixes on your yes. Review 367.
 - BRAND: three directions, each shown as batter card, pitcher card, score bug, home screen and the MOONSHOT! callout, plus the five rating tiers (ruby 90+, diamond 85, gold 80, silver 75, bronze). Side by side: port/look/ui/brand_three_directions.jpg and brand_tier_emblems.jpg. Canva: Launch Day https://canva.link/07fg7j97euy0f22 (tiers https://canva.link/dn6xf3xxtuz5f31), Mission Control https://canva.link/zoan9iph7gh4tvi (tiers https://canva.link/4umpf4zr0x3ebgt), Night Game Neon https://canva.link/c6iotrb28gt0evr (tiers https://canva.link/vik10e2h5qtp0ng). Your pick pending.
