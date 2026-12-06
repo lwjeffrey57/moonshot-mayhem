@@ -107,3 +107,5 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 5 Dec: D38 leaning: his own name on the Apple account for now (company later if he wants). Not done and not this weekend; stays OPEN until he signs up.
 - 5 Dec: making money ruled for launch (`port/MONETIZATION.md`): optional ads alternating with between-game ads, the MVP Pass, a cosmetic store, all at launch, never power. Adds Unity work before the freeze (ads, purchases, store, Pass screens) and owner tasks that hang on D38: paid apps agreement, bank and tax info, Small Business Program, an ad network account and a simple website with the privacy policy. D38 is now blocking money as well as testers.
 - 5 Dec: Game Center added to the launch build as a push (sign-in, Daily Challenge leaderboard, two or three more boards). Needs the Apple account to set up in App Store Connect.
+
+- 6 Dec (night): the rights list and the model and stance count, both due Mon 7 Dec, were done a day early by a Unity audit chat (Docs/audit/RIGHTS.md, COUNTS.md). Owner calls D92 to D94 opened.
