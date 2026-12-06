@@ -37,3 +37,9 @@ Note: anything with "Moonshot" still sits near the MOONSHOT GAMES filings; a law
 ## Backup picked: MOONSHOT LEGENDS (owner, 5 Dec)
 
 First pass (web search, not legal advice): no trademark, game or app found under "Moonshot Legends". Nearby: MOONSHOT GAMES is registered for downloadable game software (Moonwell Studios, registered 2021; Dreamhaven, the studio, has newer filings and an EU mark). That sits near any "Moonshot" name, Mayhem or Legends alike; put it to the lawyer in the same question.
+
+## More backups checked (6 Dec, first pass, not legal advice)
+- MOONSHOT MADNESS: nothing found under that name. Note: "Madness" in sports leans on March Madness, which the NCAA guards; low risk for a baseball game, but the lawyer should hear it.
+- MOONSHOT SLUGGERS: nothing found under that name. Note: Nintendo's Mario Super Sluggers (2008) is a baseball game; the overlap is one common word, low risk. "Sluggers" is so plain it's harder to own as a mark.
+- New for every Moonshot name: MOONSHOT is registered to Moonshot Bats, LLC for sporting goods (bats, class 28), and MAGNIFICENT MOONSHOT is a plastic-baseball mark. Physical goods, not games, so low risk, but it's baseball, so the lawyer should weigh it with the MOONSHOT GAMES filings.
+- His order (6 Dec): Moonshot Mayhem first; backups Moonshot Legends, Moonshot Madness, Moonshot Sluggers. The App Store subtitle can say "Arcade Baseball" so the name doesn't have to.
