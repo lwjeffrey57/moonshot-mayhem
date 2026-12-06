@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ON YOUR PHONE: build U1206.1356 (installed): the violet Juice pitch trail (review 355; Unity 3a3cd46; stills Proof/B/dec6/juice_plasma/), the sulk walk with feet on the ground for all ten pitcher bodies (review 362; 9af8be3; some bodies were floating 7 to 16 cm; Proof/C/dec6/sulk_walk/), and the wall ball fix. No clip of the trail yet.
 - CANVA POLISH OF OUR EXISTING LOOK (from your screenshots): https://canva.link/ugbpn6pbalatlqf; still port/look/ui/brand_polish_existing.jpg. Full HUD, batter card, Overdrive card, pitcher card.
 - ORDER (yours): after the Juice trail and sulk walk: 1) GO / NO buttons sooner, no pause (fielding chat), 2) crosshair on way-late swings (hitting chat), then the rest of the fielding line.
 - TUNNELING to Fable (your call): a Fable chat from Wed 9 Dec audits the whole mechanic (is the rule baseball-true and measured from real pitch paths, what it does to the CPU hitter, the TUNNELED! call and anti-cheese), reports in plain words, then fixes on your yes. Review 367.
