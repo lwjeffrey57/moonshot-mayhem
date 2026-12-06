@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- PERFECT TIMING CHECK started (your yes): the hitting lane measures, per pitch and speed, whether perfect timing lands when you see the ball reach the plate. Measure only, no changes. Session_0188FLK4Bkk6ZKkABrtvgv6C.
 - MARKET RESEARCH: you played "Slugfest" (your word: "pretty mid"; not much fun; the gameplay doesn't feel good enough; a couple of camera shots done well). Takeaway for us: feel first. Notes in port/MARKET_NOTES.md.
 - ALLOW LIST DONE (Unity 32f6eb3 + 0d89650, 51 rules, you approved): tests, safe git, phone builds, code edits under Assets/Docs/Handover/tools, stills, messaging the dispatcher. No deletes, sudo, installs or force pushes. Chats started before it may still prompt once; new chats load it.
 - SETUP (you said yes): a setup chat is making a standing allow list for the Unity chats (tests, safe git, phone installs, messaging me; never deletes or force pushes); you approve it once. New lane habits: a status line before any long wait; hand over at half memory. In LANES.md.

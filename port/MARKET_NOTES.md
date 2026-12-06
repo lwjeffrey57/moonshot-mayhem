@@ -13,3 +13,6 @@ Takeaways for Moonshot Mayhem:
   - "pretty smooth no doubter in the box animations". The bar for our follow-throughs and no-doubter reactions (pre-launch item 45): smooth blends, no snaps.
   - "ballparks are built cleanly and the shots down the lines for foul balls is pretty decent". Clean, readable park geometry (item 70, the stadium polish) and a good down-the-line foul camera (item 4).
 - Earlier open question: which shots worked for him and why (the idea behind them, not the shot), and what exactly felt off (timing, contact, pace, control).
+
+## Home Run Derby (owner, 6 Dec)
+His words: "The hr derby was mid too. No baseball game does hr derby too well tbh but I want to be different there". Already planned: pre-launch items 6 (Derby polish: its own homer presentation, a satisfying multiplier, RNG), 7 (arcade and bracket modes), 76 (the TV-style spray chart), 62 (a moonshot bonus). Dispatcher's ideas to make ours different, for his pick: see the 6 Dec chat; to be written into a Derby brief once he chooses.
