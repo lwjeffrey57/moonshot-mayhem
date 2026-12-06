@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- PRESENTATION IDEAS: a menu of new ways to show the same moments and new things to see (rare 1-in-50 variants, ball-cam, silence then the roar, firework shells that write GONE, a highlight reel after every game, and more). port/PRESENTATION_IDEAS.md; item 75.
 - ADDED: the Duolingo-style streak at launch (already designed 28 Nov) with the evening push you described: usual time, about 9 pm, and about 11 pm for streaks of 7+, three a day at most. Item 74.
 - ADDED: a rewarded follow-us spot (within Apple's and the platforms' rules), collecting emails with a reward (and a website sign-up before launch), and an email marketing plan modeled on Duolingo and the top games. Items 71 to 73; new call D85.
 - ADDED: skybox revamp (a brighter Earthrise that stands out, a sky full of stars and the Milky Way, NASA photos allowed with each source checked). Item 70.
