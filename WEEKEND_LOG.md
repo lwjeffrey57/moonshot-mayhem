@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ASSIGNED (your new rule): SHOWS lane (3) for the moon hop (374) plus the callout recheck; AUDIT lane, no editor, for Monday's lists (rights, counts, network/privacy, licenses, honest dates); baserunning gets the plate umpire (363/364) after the trot; art gets the rocket hit box after the glow; screens gets the pitch-speed tag after its three.
 - YOUR STANDING RULE: assign work to agents the moment it makes sense, without asking first (unless you say otherwise). Written into CLAUDE.md.
 - YOUR CALL: the coded screen mockups work for now; they're the design target for the screens and campaign lanes (port/ui_kit/).
 - MORE SCREENS, CODED: the Lunar League sideways (a road trip through the four clubs; a stop laid side by side), the locker, the store with the MVP Pass, the profile with trophies, settings: https://claude.ai/artifact/58AW4JfnzuKyfpzrsrWN94; source port/ui_kit/moonshot_screens_3.html.
