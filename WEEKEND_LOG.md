@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- MORE SCREENS, CODED: the Lunar League sideways (a road trip through the four clubs; a stop laid side by side), the locker, the store with the MVP Pass, the profile with trophies, settings: https://claude.ai/artifact/58AW4JfnzuKyfpzrsrWN94; source port/ui_kit/moonshot_screens_3.html.
 - MORE ON 369 (yours): the glitch shows around the moment the ball would have landed, or right after it hits him and before he collapses; in the close-up it must be smooth. Passed to the fielding chat: frame-step that window, one smooth blend into the stagger and fall. Also: the center fielder jump happens mostly when you're on defense, likely a spot where the two halves were built differently; fix at a shared source.
 - ON YOUR PHONE: U1206.1830: GO / NO up sooner on sure hits, gone at the pickup (review 371, eb07e94); hitter callouts matched to the web (review 351, 3408181). Editor: center fielder jump, then halo glow, homer trot (+ phone build), stands, comebacker.
 - MOON HOP (yours): audit and perfect it. It isn't always clear, the MOON HOP! call goes missing (especially on defense), it may sit in the wrong spot, and it needs its own sound. Fix: a clear dust burst and kick at the hop, the fielder eaten up when it beats him, the call every time at the hop spot on both halves, an original recognizable hop sound. Review 374; shows lane with fielding, about half a day to a day.

@@ -1,0 +1,169 @@
+<title>Moonshot Screens Three</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Saira+Condensed:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: more of the game's own screens, as they'd ship
+   IDEA the Lunar League as a road trip when you turn the phone; the locker room for everything you own
+   PICTURE two sideways phones (league road trip, a stop), then four upright: locker, store, profile, settings
+   COLOUR night navy, royal blue panels, gold, launch orange, cyan; Moon Rocks pale grey
+   TYPE Russo One + Saira Condensed (the game's fonts)
+   LAYOUT laptop: title, the two wide phones, then a wrapping row of tall phones; phone: snap carousels */
+:root{color-scheme:dark;--bg:#070a1c;--ink:#f4f6ff;--mute:#a9b3e6;--panel:#1a2a9c;--panel2:#0f1866;--gold:#ffe53b;--orange:#ff8a3a;--cyan:#8fe8ff;--green:#39ff6a;--red:#ff5a3c;--rock:#d9dce8;--r:12px;--sh:0 3px 0 #000}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Saira Condensed",Arial Narrow,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Russo One",Impact,sans-serif;margin:0 0 6px}
+h2{font:400 22px "Russo One",Impact,sans-serif;margin:34px 0 0}
+.lede{color:var(--mute);margin:0;max-width:62ch;font-size:17px}
+.row{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.shot{flex:0 0 300px;display:flex;flex-direction:column;gap:10px}.shot.w{flex-basis:620px}
+.cap{font-weight:700;font-size:16px}.cap span{display:block;font-weight:500;color:var(--mute);font-size:14px;line-height:1.35}
+.phone{position:relative;width:300px;height:620px;border-radius:38px;border:8px solid #22263d;overflow:hidden;background:radial-gradient(120% 70% at 50% 10%,#24357c 0,#0b1240 55%,#050818 100%)}
+.phone.wide{width:620px;height:300px}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 12%,#fff8,transparent),radial-gradient(1px 1px at 70% 20%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 40%,#fff5,transparent),radial-gradient(1px 1px at 85% 55%,#fff6,transparent),radial-gradient(1px 1px at 12% 70%,#fff5,transparent)}
+.p{position:absolute;background:linear-gradient(var(--panel),var(--panel2));border:2px solid #fff;border-radius:var(--r);box-shadow:var(--sh)}
+.disp{font-family:"Russo One",Impact,sans-serif;font-style:italic;letter-spacing:-.01em}
+.lab{font-weight:800;font-size:11px;letter-spacing:.06em;color:var(--mute)}
+.top{left:10px;right:10px;top:12px;padding:4px 10px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.phone:not(.wide) .top{top:34px}
+.caps i{display:inline-block;width:16px;height:12px;margin-left:3px;border-radius:8px 8px 2px 2px;background:var(--red);border:1.5px solid #000}.caps i.off{background:#ffffff22}
+.rocks{color:var(--rock);font-weight:800}.rocks b{display:inline-block;width:10px;height:10px;border-radius:40% 50% 45% 55%;background:var(--rock);margin-right:4px;border:1px solid #000}
+.ground{position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(#5a5d6c,#2c2e38);clip-path:polygon(0 30%,20% 10%,45% 25%,70% 5%,100% 22%,100% 100%,0 100%)}
+.trip{position:absolute;inset:0}
+.cl{position:absolute;top:70px;width:118px;text-align:center}
+.cl .disc{width:58px;height:58px;margin:0 auto;border-radius:50%;border:3px solid #fff;box-shadow:var(--sh);display:grid;place-items:center;font:400 14px "Russo One",Impact,sans-serif;font-style:italic;color:#111}
+.cl .nm{font:400 13px "Russo One",Impact,sans-serif;font-style:italic;margin-top:5px}
+.cl .st{font-weight:700;font-size:11px;color:var(--mute)}
+.cl.done .disc{filter:grayscale(.7);opacity:.6}.cl.now .disc{box-shadow:0 0 0 5px #ff8a3a77,var(--sh)}
+.pips{display:flex;gap:3px;justify-content:center;margin-top:4px}.pips i{width:9px;height:9px;border-radius:50%;background:#ffffff33}.pips i.on{background:var(--gold)}.pips i.now{background:var(--orange)}
+.go{position:absolute;text-align:center;border:2px solid #fff;border-radius:14px;box-shadow:var(--sh);font:400 18px "Russo One",Impact,sans-serif;font-style:italic;padding:9px 0;background:linear-gradient(#ffb35a,#ff6a1a);color:#111}
+.go small{display:block;font:700 12px "Saira Condensed",sans-serif;font-style:normal;color:#111a}
+.go.alt{background:linear-gradient(var(--panel),var(--panel2));color:#fff}
+.sitw{left:14px;width:300px;top:52px;bottom:14px;padding:12px 14px;border-left:8px solid var(--orange)}
+.sitw h3{margin:0;font:400 26px/1 "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold)}
+.sitw p{margin:6px 0 0;font-weight:700;font-size:15px;line-height:1.3}
+.pay{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}.pay span{border:1.5px solid var(--rock);border-radius:999px;padding:0 9px;font-weight:800;font-size:13px}.pay span.risk{border-color:var(--red);color:var(--red)}
+.dealw{left:328px;right:14px;top:52px;padding:10px 12px;background:linear-gradient(#3a0d1d,#170511);border-color:var(--red)}
+.dealw .k{font:400 12px "Russo One",Impact,sans-serif;font-style:italic;color:var(--red)}
+.dealw h4{margin:0;font:400 22px "Russo One",Impact,sans-serif;font-style:italic}
+.dealw p{margin:2px 0 0;font-weight:700;font-size:13.5px;color:#ffd7d7}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:8px}.yn div{text-align:center;border:2px solid #fff;border-radius:10px;padding:4px 0;font:400 14px "Russo One",Impact,sans-serif;font-style:italic}.yn .y{background:linear-gradient(#ff7a92,#b3002d)}.yn .n{background:#141b55}
+.tabs{position:absolute;left:10px;right:10px;top:76px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.tabs span{text-align:center;border:2px solid #ffffff55;border-radius:999px;font:400 11px "Russo One",Impact,sans-serif;font-style:italic;padding:3px 0;color:var(--mute)}.tabs span.on{border-color:#fff;background:#fff;color:#111}
+.grid{position:absolute;left:10px;right:10px;top:110px;display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.item{border:2px solid #ffffff44;border-radius:10px;background:linear-gradient(#22348f,#0e1550);padding:6px 4px;text-align:center;height:104px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;position:relative}
+.item b{font:400 11.5px/1.05 "Russo One",Impact,sans-serif;font-style:italic}.item span{font-weight:700;font-size:10.5px;color:var(--mute)}
+.item.eq{border-color:var(--gold);box-shadow:0 0 0 2px #ffe53b55}.item.eq::before{content:"ON";position:absolute;top:4px;right:5px;font:400 9px "Russo One",Impact,sans-serif;color:var(--gold)}
+.item.lock{opacity:.5}
+.sw{position:absolute;left:50%;top:14px;transform:translateX(-50%);width:64px;height:40px}
+.bat{position:absolute;left:4px;top:16px;width:58px;height:8px;border-radius:2px 6px 6px 2px;transform:rotate(-24deg)}
+.preview{position:absolute;left:10px;right:10px;top:458px;padding:8px 10px;display:flex;justify-content:space-between;align-items:center}
+.store{left:10px;right:10px;padding:10px 12px}
+.pass{top:76px;border-color:var(--gold);background:linear-gradient(#3b2a00,#120b00)}
+.pass h3{margin:0;font:400 24px "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold)}
+.pass ul{margin:6px 0 8px;padding:0;list-style:none;font-weight:700;font-size:13.5px}.pass li{padding:2px 0;border-top:1px solid #ffffff1f}
+.buy{display:flex;justify-content:space-between;align-items:center}.buy .pr{font:400 18px "Russo One",Impact,sans-serif;font-style:italic}
+.btn{border:2px solid #000;border-radius:999px;padding:4px 14px;font:400 13px "Russo One",Impact,sans-serif;font-style:italic;background:var(--gold);color:#111;box-shadow:var(--sh)}
+.feat{top:300px}
+.feat .row2{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:6px}
+.feat .row2 div{border:2px solid #ffffff44;border-radius:10px;padding:8px 6px;text-align:center;background:#0e1550}
+.feat b{font:400 13px "Russo One",Impact,sans-serif;font-style:italic;display:block}.feat .c{font-weight:800;font-size:12px;color:var(--rock)}
+.fine{position:absolute;left:12px;right:12px;bottom:18px;font-weight:600;font-size:11.5px;color:var(--mute);text-align:center;line-height:1.3}
+.prof{left:10px;right:10px;top:76px;padding:12px;display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:center}
+.ring{width:62px;height:62px;border-radius:50%;background:conic-gradient(var(--gold) 0 68%,#ffffff22 0);display:grid;place-items:center}.ring b{width:50px;height:50px;border-radius:50%;background:var(--panel2);display:grid;place-items:center;font:400 18px "Russo One",Impact,sans-serif;font-style:italic}
+.prof .nm{font:400 22px/1 "Russo One",Impact,sans-serif;font-style:italic}.prof .t{font-weight:800;font-size:13px;color:var(--gold)}
+.stats{left:10px;right:10px;top:178px;padding:8px 10px;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:4px}
+.stats b{display:block;font:400 20px "Russo One",Impact,sans-serif;font-style:italic}
+.troph{left:10px;right:10px;top:262px;padding:8px 10px}
+.tg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}
+.tg div{height:56px;border-radius:10px;border:2px solid #ffffff44;display:grid;place-items:center;font:400 10px/1.05 "Russo One",Impact,sans-serif;font-style:italic;text-align:center;padding:2px;background:#0e1550}
+.tg div.got{border-color:var(--gold);background:radial-gradient(circle at 50% 30%,#5a4a10,#1a1406);color:var(--gold)}
+.set{left:10px;right:10px;top:76px;padding:4px 12px}
+.sr{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-top:1px solid #ffffff22;font-weight:700;font-size:15px}.sr:first-child{border:0}
+.tog{width:44px;height:24px;border-radius:999px;background:#ffffff33;position:relative;border:2px solid #000}.tog::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff}
+.tog.on{background:var(--green)}.tog.on::after{left:22px}
+.seg{display:flex;border:2px solid #fff;border-radius:999px;overflow:hidden}.seg span{padding:1px 9px;font-weight:800;font-size:12px}.seg span.on{background:#fff;color:#111}
+.note{margin-top:28px;color:var(--mute);font-size:15px;max-width:74ch}
+@media(max-width:700px){.row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.shot{scroll-snap-align:center}}
+</style>
+
+<div class="band">
+<h1>More screens</h1>
+<p class="lede">Part three, in the same look: the Lunar League sideways (a road trip through the league), then the locker for cosmetics, the store with the MVP Pass, your profile with trophies, and settings.</p>
+
+<h2>Sideways</h2>
+<div class="row">
+<div class="shot w"><div class="phone wide"><div class="stars"></div><div class="ground"></div>
+<div class="p top"><span class="disp">LUNAR LEAGUE · TIER 2</span><span class="caps lab">RALLY CAPS <i></i><i></i><i class="off"></i></span><span class="rocks"><b></b>34</span></div>
+<svg class="trip" viewBox="0 0 604 284" aria-hidden="true"><path d="M70 100 C 140 140, 170 60, 222 100 S 320 140, 374 100 S 470 60, 526 100" fill="none" stroke="#ffffff44" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/><path d="M70 100 C 140 140, 170 60, 222 100 S 290 125, 300 118" fill="none" stroke="#ff8a3a" stroke-width="4" stroke-linecap="round"/></svg>
+<div class="cl done" style="left:12px"><div class="disc" style="background:#2aa3a3">KRA</div><div class="nm">KRAKENS</div><div class="st">CLEARED</div></div>
+<div class="cl now" style="left:164px"><div class="disc" style="background:#ffc93b">THU</div><div class="nm">THUNDER</div><div class="pips"><i class="on"></i><i class="on"></i><i class="now"></i><i></i><i></i></div></div>
+<div class="cl" style="left:316px"><div class="disc" style="background:#e8434d">ACE</div><div class="nm">ACES</div><div class="st">5 STOPS</div></div>
+<div class="cl" style="left:468px"><div class="disc" style="background:#8a6a4a">MAM</div><div class="nm">MAMMOTHS</div><div class="st">TITLE GAME</div></div>
+<div class="go" style="left:150px;right:150px;bottom:14px">OPEN THUNDER MAP<small>Stop 3 of 5 · On the Line</small></div>
+</div><div class="cap">League road trip (sideways)<span>Turn the phone and the whole league fits: four clubs left to right, your spot glowing, stops as dots. Tap a club for its map.</span></div></div>
+
+<div class="shot w"><div class="phone wide"><div class="stars"></div>
+<div class="p top"><span class="disp">STOP 3 OF 5</span><span class="caps lab">RALLY CAPS <i></i><i></i><i class="off"></i></span><span class="rocks"><b></b>34</span></div>
+<div class="p sitw"><div class="lab">ON THE LINE</div><h3>WALK IT OFF</h3><p>Bottom 9th, down 1, two outs. Runner on second.</p><div class="pay"><span>+10 ROCKS</span><span>+120 XP</span><span class="risk">FAIL: LOSE A CAP</span></div></div>
+<div class="p dealw"><div class="k">DEAL OFFERED</div><h4>DRY TANK</h4><p>No Juice this stop. Win it anyway: +6 rocks.</p><div class="yn"><div class="y">TAKE IT</div><div class="n">NO DEAL</div></div></div>
+<div class="go" style="left:328px;right:14px;bottom:14px">STEP IN</div>
+</div><div class="cap">A stop (sideways)<span>Same card, same words, laid side by side: the situation on the left, the deal and the button on the right, both thumbs in reach.</span></div></div>
+</div>
+
+<h2>Upright</h2>
+<div class="row">
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">LOCKER</span><span></span><span class="rocks" style="color:var(--gold)">★ 1,240</span></div>
+<div class="tabs"><span class="on">BATS</span><span>TRAILS</span><span>CELEBS</span><span>CARDS</span></div>
+<div class="grid">
+<div class="item eq"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#8a5a2a,#e0a060)"></i></div><b>CLASSIC ASH</b><span>Starter</span></div>
+<div class="item"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#222,#666)"></i></div><b>MIDNIGHT</b><span>Owned</span></div>
+<div class="item"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#b8860b,#ffe27a)"></i></div><b>GOLD WRAP</b><span>Clear Tier 2</span></div>
+<div class="item"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#d9dce8,#fff)"></i></div><b>MOON ROCK</b><span>Owned</span></div>
+<div class="item lock"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#3a1a6a,#a070ff)"></i></div><b>NEBULA</b><span>MVP Pass</span></div>
+<div class="item lock"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#0a4a2a,#3ae08a)"></i></div><b>CRATER CAMO</b><span>800 ★</span></div>
+<div class="item"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#6a0a0a,#ff4a3a)"></i></div><b>LAVA</b><span>Owned</span></div>
+<div class="item lock"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#123,#4af)"></i></div><b>COMET</b><span>30-day streak</span></div>
+<div class="item lock"><div class="sw"><i class="bat" style="background:linear-gradient(90deg,#555,#ddd)"></i></div><b>CHROME</b><span>1,200 ★</span></div>
+</div>
+<div class="p preview"><span class="lab">EQUIPPED</span><span class="disp">CLASSIC ASH</span></div>
+<div class="go alt" style="left:16px;right:16px;bottom:20px">BACK</div>
+</div><div class="cap">Locker<span>Everything you own in one place, by kind. Gold edge is equipped. Locked items say exactly how to get them: a run, a streak, the pass or stars.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">STORE</span><span></span><span class="rocks" style="color:var(--gold)">★ 1,240</span></div>
+<div class="p store pass"><div class="lab" style="color:#ffd76a">SEASON 1 · 42 DAYS LEFT</div><h3>MVP PASS</h3><ul><li>Nebula bat and trail</li><li>Double daily XP</li><li>Gold card frames for your lineup</li><li>+1 reroll every run</li></ul><div class="buy"><span class="pr">$4.99</span><span class="btn">GET IT</span></div></div>
+<div class="p store feat"><div class="lab">TODAY'S PICKS · NEW IN 6H</div><div class="row2"><div><b>CRATER CAMO</b><span class="c">800 ★</span></div><div><b>MOONSHOT CELEBRATION</b><span class="c">1,000 ★</span></div><div><b>ORBIT TRAIL</b><span class="c">600 ★</span></div><div><b>CHROME BAT</b><span class="c">1,200 ★</span></div></div></div>
+<div class="fine">Cosmetics only. Nothing here changes how a player hits or pitches. Stars are earned by playing.</div>
+</div><div class="cap">Store<span>The MVP Pass on top with exactly what it gives, then today's picks. Cosmetics only, said plainly at the bottom.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">PROFILE</span><span></span><span class="lab">STREAK 7</span></div>
+<div class="p prof"><div class="ring"><b>12</b></div><div><div class="nm">JAYHAWK</div><div class="t">MOON MASHER</div><div class="lab">340 XP TO LV 13</div></div></div>
+<div class="p stats"><div><b>47</b><span class="lab">HOMERS</span></div><div><b>553</b><span class="lab">LONGEST FT</span></div><div><b>12</b><span class="lab">MOONSHOTS</span></div></div>
+<div class="p troph"><div class="lab">TROPHIES · 9 OF 40</div><div class="tg"><div class="got">FIRST<br>HOMER</div><div class="got">500 FT<br>CLUB</div><div class="got">WALK-<br>OFF</div><div class="got">TIER 1<br>CLEAR</div><div>CYCLE</div><div>600 FT<br>CLUB</div><div>PERFECT<br>GAME</div><div>DERBY<br>CHAMP</div></div></div>
+<div class="go alt" style="left:16px;right:16px;bottom:20px">BACK</div>
+</div><div class="cap">Profile<span>Level ring, your title, the three numbers people brag about, then trophies: gold when earned, plain when not.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">SETTINGS</span><span></span><span></span></div>
+<div class="p set">
+<div class="sr"><span>Music</span><span class="tog on"></span></div>
+<div class="sr"><span>Sound effects</span><span class="tog on"></span></div>
+<div class="sr"><span>Haptics</span><span class="tog on"></span></div>
+<div class="sr"><span>Difficulty</span><span class="seg"><span>ROOKIE</span><span class="on">PRO</span><span>MOONSHOT</span></span></div>
+<div class="sr"><span>Color-blind mode</span><span class="tog"></span></div>
+<div class="sr"><span>Units</span><span class="seg"><span class="on">FT</span><span>M</span></span></div>
+<div class="sr"><span>Language</span><span class="lab">ENGLISH ›</span></div>
+<div class="sr"><span>Notifications</span><span class="lab">STREAK ONLY ›</span></div>
+<div class="sr"><span>Restore purchases</span><span class="lab">›</span></div>
+<div class="sr"><span>Credits and licenses</span><span class="lab">›</span></div>
+</div>
+<div class="go alt" style="left:16px;right:16px;bottom:20px">DONE</div>
+</div><div class="cap">Settings<span>Short and plain: sound, haptics, difficulty, color-blind mode, units, language, notifications, and the two things Apple requires.</span></div></div>
+</div>
+
+<p class="note">Sample names, prices and numbers. "Stars" stands in for the earned currency's real name. Every screen is coded with the game's fonts and colors, so the screens lane can measure straight off it.</p>
+</div>
