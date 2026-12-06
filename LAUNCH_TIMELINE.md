@@ -18,7 +18,7 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 |---|---|---|---|
 | Sat 5 Dec | Rule on the launch cut (D37). Say where the Apple account and the company stand (D38). Rule on the new player's first game (D20 to D24). | Owner | D37 RULED 5 Dec (with the Lunar League added); D38 and D20 to D24 OPEN |
 | Sat 5 Dec | If not started: D-U-N-S number and company; a trademark search on "Moonshot Mayhem", "Krakens", "Comets". | Owner | Search: FIRST PASS DONE 5 Dec by the web chat (`port/TRADEMARK_CHECK.md`); one close use found, lawyer pass recommended this month (D68). D-U-N-S and company: OPEN. |
-| Mon 7 Dec | Unity's honest read on the dates below, and its list of what is built and what is not for the launch build. | Unity chat | OPEN |
+| Mon 7 Dec | Unity's honest read on the dates below, and its list of what is built and what is not for the launch build. | Unity chat | DONE early (6 Dec, Unity Docs/audit/DATES.md): must-haves are about 4x one editor's hours; cut decision D95 |
 | Mon 7 Dec | The rights list: every sound, model, clip and font marked keep (with proof) or replace. | Web chat drafts, owner confirms | DONE early (6 Dec, Unity Docs/audit/RIGHTS.md); owner confirms via D92, D93 |
 | Fri 11 Dec | A full three-inning game, both halves, on his phone (checkpoint 3). | Unity chat; owner plays it that weekend | OPEN |
 | Fri 18 Dec | First-time experience in. Home Run Derby playable on his phone. | Unity chat | OPEN |
@@ -109,3 +109,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 5 Dec: Game Center added to the launch build as a push (sign-in, Daily Challenge leaderboard, two or three more boards). Needs the Apple account to set up in App Store Connect.
 
 - 6 Dec (night): the rights list and the model and stance count, both due Mon 7 Dec, were done a day early by a Unity audit chat (Docs/audit/RIGHTS.md, COUNTS.md). Owner calls D92 to D94 opened.
+- 6 Dec (night): AT RISK: the honest dates read says the must-have list is about four times what one editor can finish by the 29 Dec freeze. 15 Jan holds only with a cut (D95) or a second editor.

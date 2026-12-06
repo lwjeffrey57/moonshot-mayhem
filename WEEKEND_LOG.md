@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- DATES READ DONE (Monday deliverable, early; Unity Docs/audit/DATES.md): the must-have list is about 4x what one editor can do by the freeze (about 740 h vs about 315 h). Proposed "launch A" cut of about 205 h. Your call D95 (cut, move dates, or add a second editor on your PC). All five audit lists done.
 - YOUR CALL D94: no up-yours celebration; it comes out (archived, not deleted). Twerk stays. Given to the shows chat's line.
 - LICENSES DONE (Unity Docs/audit/LICENSES.md): 3 free-for-apps fonts, 7 Unity packages carrying 5 open-source notices, no outside plugins. One gap: the Liberation Sans license text isn't in the project yet (easy add). Ready for the credits screen. Audit chat on the honest dates read last.
 - NETWORK CHECK DONE (Unity Docs/audit/NETWORK.md): today the game makes zero network calls and has no third-party SDKs, so the privacy label would be "Data Not Collected". That changes once the ad package (ruled yes 6 Dec), crash reports and Game Center go in: the label gets redone then. Owed: watch a real release build with a network monitor, confirm the privacy manifest, strip unused web modules.
