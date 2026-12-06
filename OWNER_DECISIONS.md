@@ -27,6 +27,11 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 | D71 | Card packs (rip-open packs, MLB The Show style). Recommended: after launch. It's a big system (odds, duplicates, economy), and Apple makes games show the odds for paid packs. Launch with a set number of player cards earned through play; add packs in an early update. | 6 Dec | launch / after | `PRELAUNCH_LIST.md` item 14 |
 | D72 | The "unlimited" mode (endless levels, each different, straight into the next, like his Mahjong game). Recommended for launch: make Derby arcade the endless one, with each round adding a new twist (a different pitcher, wind, a stadium effect, a multiplier target), and build THE TOWER as the first big update. | 6 Dec | launch / after | `PRELAUNCH_LIST.md` item 11 |
 | D73 | A mascot to guide new players through the menus. Recommended: after launch; the first-time experience and the Rookie Contracts teach the game at launch. | 6 Dec | after | `PRELAUNCH_LIST.md` item 15 |
+| D74 | The yellow fielding circle on a ball off the wall keeps rolling, then snaps back to the pickup spot. On 4 Dec he said "don't start on this". Go now? Recommended: yes, it's small and seen often. | 6 Dec | Unity | `port/LIST_GAPS_DRAFT.md` |
+| D75 | The Juice pitch's key fire: look A or look B (Unity has asked several times). | 6 Dec | Unity | `port/LIST_GAPS_DRAFT.md` |
+| D76 | Foul-ball sounds from the stands: keep or cut. His last word was "kinda mid", leaning toward cutting. Recommended: cut for launch. | 6 Dec | both | `BACKLOG.md` |
+| D77 | Purchases at launch: the launch cut (D37) lists purchases after launch, but the money plan the same day puts the MVP Pass and the cosmetic store at launch, and the pre-launch list treats cosmetics as launch work. Recommended: purchases ARE at launch (MVP Pass and cosmetic store); D37's word covers card packs and accounts only. | 6 Dec | launch | D37, `port/MONETIZATION.md` |
+| D78 | Name clash: a trophy is already called ROOKIE CONTRACT, the same as the new tutorial checklists. Recommended: rename the trophy in the copy review (D67). | 6 Dec | both | `port/LIST_GAPS_DRAFT.md` |
 
 ## DECIDED (newest first)
 

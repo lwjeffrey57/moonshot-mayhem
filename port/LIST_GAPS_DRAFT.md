@@ -1,0 +1,48 @@
+# List gaps: items on a list somewhere that nobody has decided, started or finished (draft, 6 Dec)
+
+**Count: 11 gaps, 14 probably covered (worth a glance).**
+
+Checked against: `PRELAUNCH_LIST.md`, `OWNER_DECISIONS.md`, `WEEKEND_LOG.md`, `DISPATCHER_HANDOVER.md`, `UNITY_REVIEW_INDEX.md`, and the Unity notes on what was built. `LAUNCH_TIMELINE.md` was checked too, as a second look (it is not on the covered list, but it carries the store and rights rows). Each gap was searched with two or three different keywords and turned up nothing in those files. Unity paths are in `/home/user/moonshot-unity` (read-only). "CLAUDE.md (Unity)" means that repo's CLAUDE.md.
+
+## Gaps
+
+| # | Item (plain words) | Source (file:line) | Why uncovered (what was searched) | Lane |
+|---|---|---|---|---|
+| 1 | On a liner off the wall, the yellow fielding circle keeps rolling, then snaps back to where the outfielder picks the ball up. Seen in normal games. The owner said "don't start on this" (4 Dec) and never gave the go. | CLAUDE.md (Unity):869 | "yellow circle", "fielding circle", "snap back": the only hit is review 67, an old item about where the circle sits. Not the same as PRELAUNCH item 9 (the outfielder getting to the wall faster). No D row. | FIELDING |
+| 2 | Fire on the Juice pitch keys: look A (flames lean up, in the game now) or look B (an even ring)? Asked "several times in reports, never answered." | CLAUDE.md (Unity):600; `UNITY_PLAYTEST_QUEUE.md`:28 (item 23) | "key fire", "pitch keys", "Juice keys", "flames lean", "even ring": nothing. PRELAUNCH item 2 is the bat flames, not the pitch keys. No D row. | PITCHING |
+| 3 | Older and smaller iPhones have never been tested. No frame-rate floor (60 fps was proposed) and no quality setting. Unity memory on his phone went from about 170 MB (30 Nov) to 320 MB (4 Dec) with the new Tripo clubs; older iPhones have 3 to 4 GB. | `port/DEVICES_AND_PERFORMANCE.md`:9, 52, 55; Unity `REVIEW_REPLIES.md`:44 ("no older phone measured"); Unity `Proof/perf/LOG.md` | "older phone", "oldest", "60 fps", "quality setting", "memory": nothing. The timeline's 28 Dec row checks performance only on his own phone, both ways. | SCREENS AND APP |
+| 4 | App icon and logo. The store needs an icon, and nobody has made one. The branding session he asked for (29 Nov) has not happened: "No logo, no app icon." | `port/BRANDING.md`:1, 12, 17; `BACKLOG.md`:8 | "app icon", "icon", "logo", "brand": review 168 only says a session is coming. The timeline's store-page row (29 Dec) lists name, description, screenshots, age rating and privacy policy, but no icon. | SCREENS AND APP (art from ART AND STADIUM) |
+| 5 | An in-app licenses and credits screen. Required by the font license (SIL Open Font License for Russo One and Saira Condensed) and for open-source code. | Unity `Docs/ASSETS_AND_LICENSES.md`:7; Unity `REVIEW_REPLIES.md`:44 ("no credits / licenses screen"); `port/SECURITY_AND_LAUNCH.md`:37 | "credits", "licenses screen", "third-party", "font license": nothing. The 7 Dec rights list clears the assets but does not cover a screen in the app. | SCREENS AND APP |
+| 6 | Watch a real release build on a phone with a network monitor, to confirm it makes no calls on launch. Apple's privacy labels depend on it. | Unity `Docs/DATA_AND_NETWORK.md`:9; Unity `REVIEW_REPLIES.md`:44 | "network monitor", "privacy label", "network check": nothing. The privacy policy is on the timeline (29 Dec); this check is not. Game Center and the ads now add network calls too. | SCREENS AND APP |
+| 7 | Tripo put made-up lettering on some Bugz jerseys. It has to be repainted before release. | Unity `Docs/ASSETS_AND_LICENSES.md`:52 | "lettering", "jersey", "repaint": nothing. Not part of D49 (which bodies to replace) or PRELAUNCH item 10 (lighting). | ART AND STADIUM |
+| 8 | Make the web repo private before marketing starts. He said "eventually". Social clips start with the store page on 29 Dec, and the Unity notes call this repo PUBLIC. | `BACKLOG.md`:10; CLAUDE.md (Unity):227 | "private", "public repo", "make it private": nothing. | SCREENS AND APP (owner task) |
+| 9 | Sounds from the stands on foul balls (glass, dog, cat, alarm, baby): keep them or cut them? His verdict was "kinda mid", leaning toward cutting, after more playtesting. | `BACKLOG.md`:11; Unity `Assets/Game/Audio/PLACEHOLDER_AUDIO.md` ("Sounds from the stands") | "foul-ball sounds", "stands", "gag": only review 94, which is the old build note. The rights list would clear their license, not decide whether they stay. No D row. | SHOWS AND CAMERAS |
+| 10 | Optional pitching camera from behind the plate (his reference: the big console game's view). "We'll need it eventually." Likely after launch. | CLAUDE.md (Unity):740 | "behind the plate", "pitching camera", "catcher cam": nothing. PRELAUNCH item 21 (pitching polish) does not name it. | PITCHING |
+| 11 | Fielding stats per fielder (range, hands, arm) feeding reach, errors and throw speed. "At some point we may need to also consider." Likely after launch. | CLAUDE.md (Unity):738 | "arm strength", "fielding stats", "fielder ratings": nothing. | FIELDING |
+
+## Probably covered, worth a glance
+
+| Item | Source | Closest match found |
+|---|---|---|
+| Overdrive at the plate: the blue border flames "look like heartbeats", and he can't hear the heartbeat (playtest queue item 13). Unity built tunnel vision for it on 30 Nov. He never signed off, and the item is still under "After the plan". | `UNITY_PLAYTEST_QUEUE.md`:24 | PRELAUNCH item 2 (bat flames), D3 (blue fire stays Overdrive only). Nothing on the border. |
+| The pitch's path line before the throw "doesn't look like ours" (queue item 20). Unity made two passes on 30 Nov. Not signed off. | `UNITY_PLAYTEST_QUEUE.md`:26 | PRELAUNCH item 21 (pitching polish); review 118. |
+| Lefties in the box: no slide toward the plate, a normal spot, the camera mirrored. "Still owed, not now." | CLAUDE.md (Unity):594 | PRELAUNCH item 20 (handedness); the lefty card and bat flip are built (5 Dec). Not the box itself. |
+| Left-handed throwers in the field and lefty pitchers throwing left (every fielding clip is measured right-handed). | CLAUDE.md (Unity):322 | PRELAUNCH items 20 and 32 (throwing hand, handedness). Covered if those items include mirrored fielding. |
+| A catcher and a plate man for each club (today one house body plays both). | CLAUDE.md (Unity):316, 322 | D49 (bodies), D66 (model count), PRELAUNCH item 20. |
+| What your defense wears on the pitching half (asked of Design, no answer found). | CLAUDE.md (Unity):194 | D49 and D66. |
+| Every asset's license: Mixamo terms, Tripo terms per model, the clips, and the fireworks sounds (site unrecorded). | Unity `Docs/ASSETS_AND_LICENSES.md`:13 to 53 | Timeline 7 Dec rights list and 23 Dec "every placeholder sound replaced or cleared". Make sure the Tripo models and the fireworks site are on that list. |
+| The loading-screen rocket is the phone's emoji; "a licensed rocket is owed before release". | CLAUDE.md (Unity):237 | The rights list (sounds, models, clips, fonts). Emoji and icons are not named there. |
+| Debug code is switched off in a release build, not compiled out; no release build has been inspected on the phone. | Unity `Docs/DATA_AND_NETWORK.md`:50; Unity `REVIEW_REPLIES.md`:44 | Timeline 29 Dec: "Rig switches and debug menus stripped"; TestFlight on 1 Jan. |
+| A guard against changing the phone's date to save a streak or replay a daily (needs a server clock). Matters now that the Daily Challenge leaderboard is on Game Center. | `BACKLOG.md`:238 | Review 300 (no dodging on resume). Nothing on the clock itself. |
+| Pitching sound feedback: perfect and good releases have no sound of their own. | `BACKLOG.md`:213; `PITCHING_PLAN.md` (Unity) "Needs sound and haptics" | PRELAUNCH item 21 ("more rewarding"); the haptics pass (D16). |
+| QTE sounds are synth stand-ins: a rising ding per arrow, a build-up for the mash meter, a tension tick for the needle. | `BACKLOG.md`:133 | PRELAUNCH item 31 (QTE screens and inputs) and the rights list. |
+| The Showdown leftovers from review 229: the blue-left / red-right edge glow, the first-Showdown explainer check. | CLAUDE.md (Unity) 461 | D6 (the Showdown banner). |
+| Home vs away crowd, organ pieces for special moments, an Overdrive look that changes the scene (NFL Street's Gamebreaker). Listed under "Next up" and "Reminders" but not marked after launch. Probably not launch needs. | `BACKLOG.md`:9, 21, 22 | Nothing found. Ask whether they go under after launch. |
+
+## Notes found on the way (not gaps, but contradictions)
+
+- D37 (the launch cut, 5 Dec) lists "purchases" and "My Squad" as after launch. The MAKING MONEY ruling the same day puts the MVP Pass and the cosmetic store at launch. PRELAUNCH items 13 and 24 also treat the cards and cosmetics as launch work. One of these needs fixing.
+- Unity `Docs/campaign_draft/DESIGN.md`:237 still says the campaign is "hidden from release builds until whole (D57: the first update)". He moved the Lunar League into the launch build on 5 Dec.
+- A trophy is named ROOKIE CONTRACT ("Joined with a friend's invite code", Unity `Docs/STRINGS_IN_THE_GAME.md`:7), and the five tutorial checklists are now also called ROOKIE CONTRACTS. Worth putting into the copy review (D67).
+- Settled, not a gap: tags and slides at the bases with the catcher's throw on steals, listed as open on 2 Dec, are built in Unity (CLAUDE.md (Unity):436, 825).
+- Settled, not a gap: the old "ask again" about the scoreboard homer's reach. Unity answered it (the board is reachable now; CLAUDE.md (Unity):551), but the question still sits in that file's "ASK THE OWNER AGAIN" list at line 599.

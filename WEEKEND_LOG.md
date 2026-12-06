@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- CROSS-CHECK of every list in both projects: 11 things had fallen through the cracks. Added to the pre-launch list as items 35 to 43 (older iPhones, app icon and logo, credits screen, network check, Bugz jerseys, repo private, trimming Unity's huge instructions file, and two after-launch items); new calls D74 to D78. Also: Unity's campaign notes still say the campaign waits until after launch; they need updating to your 5 Dec call. Full read: port/LIST_GAPS_DRAFT.md.
 - ADDED: gloves (size, angle, right hand, no palm through the mitt at first base); umpires (better spots, right size, one for plays at the plate); hands in close shots (the tag-out fist pump that looks like a chop). PRELAUNCH_LIST.md items 32 to 34.
 - ADDED: comebacker QTE animations another pass; double plays smoother (camera, fielding, the flip, the turn at second with your jump-throw over a sliding runner); QTE screens and inputs revised. PRELAUNCH_LIST.md items 29 to 31.
 - ADDED: smoother fielding (glove meets the ball, the transfer and throw, outfield angles), using your original Rokoku Vision iPhone videos as reference; and the advance and hold buttons timed into the live play instead of a pause. PRELAUNCH_LIST.md items 27 and 28.

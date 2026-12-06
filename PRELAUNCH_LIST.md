@@ -40,6 +40,15 @@ Everything he named that he wants hammered before launch, by lane, with the disp
 | 32 | Fielding gloves: right size, right angle, on the right hand for every body; no hand through the glove (first base catch: his palm shows through the mitt, as if catching bare-handed); throwing hand correct; handedness checked across the board | FIELDING + ART | Fable | A |
 | 33 | Umpires: better spots on plays at the bases, in QTEs and on the result screens; check their size against the players; add one for plays at the plate (likely missing). The players stay the stars: an umpire only adds, never blocks or throws off a shot | BASERUNNING + SHOWS | Opus | A |
 | 34 | Hands in close shots: a pass on how hands look in every celebration and close-up. Example: after a tag out, the fist pump shows an open throwing hand, so it reads as a weird chop. Fists closed, hands posed to match the move (goes with items 1 and 32: one hand-posing system for bat, glove and celebrations) | ART + FIELDING | Fable | A |
+| 35 | Older iPhones: test beyond his own phone, set a frame-rate floor and a quality setting; memory went from about 170 MB to 320 MB after the new Tripo clubs (found in the 6 Dec cross-check) | SCREENS | Opus | A |
+| 36 | App icon and logo; the branding session he asked for on 29 Nov hasn't happened | owner + ART | - | A (the store page needs it) |
+| 37 | Licenses and credits screen in the app (the font license calls for one) | SCREENS | Opus, lower effort | A |
+| 38 | Network check of a real release build on a phone: no calls at launch beyond what the privacy label says | SCREENS | Opus | A |
+| 39 | Bugz jerseys: repaint the made-up Tripo lettering | ART | Opus | A |
+| 40 | Make the web repo private before social clips start (about 29 Dec) | owner | - | A |
+| 41 | Unity's main instructions file is about 380 KB (roughly 95,000 tokens loaded by every Unity chat at start). Trim to a short core and move the rest into notes read on demand | first Unity chat when the Mac is back | Opus | A (usage) |
+| 42 | Behind-the-plate camera when pitching ("we'll need it eventually") | SHOWS | Opus | C |
+| 43 | Fielding ratings per fielder (range, hands, arm) | FIELDING | Opus | C |
 
 Already on the list from earlier: haptics across the game, the QTE screen polish, the stadium polish (seating, lower bowl), timing by pitch location (D69).
 
