@@ -7,4 +7,9 @@ His words: "honestly it was pretty mid", "i didn't really find it too fun", "the
 Takeaways for Moonshot Mayhem:
 - Feel is the moat. Hitting timing and contact feedback (sound, haptics, the ball off the bat) come before more content.
 - Cameras can carry a moment, but only on top of play that already feels good.
-- Open: which shots worked for him and why (the idea behind them, not the shot), and what exactly felt off (timing, contact, pace, control).
+- What felt off (his words): "i always remember the timing feeling weird as a kid. i get they're throwing hard but you have to like swing right out of the hand but the ball doesn't really match? idk timing is weird". LESSON: the moment you must swing has to match what you see. Our perfect window should land when the ball visibly reaches the hitting zone, at every pitch speed, on a phone. Proposed check for the HITTING lane (measure only, change nothing without his say): the perfect-timing moment vs. the ball's on-screen arrival for each pitch type and speed; ties in with D69 (timing by pitch location).
+- What worked (his words), as ideas for our own versions, never copies:
+  - "a cool ball trail cam that like starts from the outfield, the ball flies to it and then it quickly spins around and watches it go into the stands". Idea: an incoming-then-whip camera, the ball coming at the lens and the camera turning to follow it out. Goes on the homer camera list (pre-launch item 4) as our own take (our park, our moon, our timing).
+  - "pretty smooth no doubter in the box animations". The bar for our follow-throughs and no-doubter reactions (pre-launch item 45): smooth blends, no snaps.
+  - "ballparks are built cleanly and the shots down the lines for foul balls is pretty decent". Clean, readable park geometry (item 70, the stadium polish) and a good down-the-line foul camera (item 4).
+- Earlier open question: which shots worked for him and why (the idea behind them, not the shot), and what exactly felt off (timing, contact, pace, control).
