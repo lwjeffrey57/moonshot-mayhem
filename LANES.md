@@ -33,3 +33,8 @@ Small jobs (stills, surveys, text changes, test runs) go out at a lower effort o
 
 ## When to use Fable instead of Opus (dispatcher's rule of thumb)
 Fable when any of these hold: the job is fine-grained body or animation math (hands on the bat, IK, throwing lines); it decides how the game feels (hitting timing, contact); it's a bug Opus has tried twice and not fixed; it touches many systems at once (a new show tying cameras, sound and effects). Everything else: Opus. Small chores: lower effort or a smaller model. The owner can overrule any pick.
+
+## Two habits for every lane chat (dispatcher, 6 Dec, owner said yes)
+- Before waiting on a long run (tests, a phone build), post one plain line: what's running and when you'll be back ("Testing, back in about 20 minutes"), so an idle-looking chat isn't mistaken for a stuck one.
+- One job at a time; hand over at about half memory, not later.
+- A standing allow list in the Unity repo's .claude/settings.json covers tests, safe git, phone installs and messaging the dispatcher (set up 6 Dec); anything outside it still asks the owner.
