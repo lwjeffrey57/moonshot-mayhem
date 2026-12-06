@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- PUSHING UNITY: a plan for what Unity can do that the browser couldn't (lighting, materials, post-processing, cameras, animation tools, shader fire, a living crowd, replays and one-tap sharing). port/PUSHING_UNITY.md; pre-launch items 64 to 66.
 - ADDED: scoreboard revamp (a living video board that's part of the park) and a real spectacle for balls off it, kept in the world instead of a screen effect. PRELAUNCH_LIST.md item 63.
 - YOUR CALL: the special Overdrive homers and the really long ones are MOONSHOTS in the game, with badges and challenges built on them. New call D83 on the exact line (my pick: a special show or 550 ft+) and renaming the MOONSHOT difficulty level so the word means one thing. Pre-launch item 62.
 - YOUR CALLS: iPhone only at launch (runs on iPad), rated 12+, not made for kids, yes to the ad package, launch with the Overdrive shows that are polished by the freeze. Campaign: one tap into the next, harder run with the rewards shown; screens are next and must look great; less player-swap and stat cards, more game-changing twists and SHOP stops. Review 347.
