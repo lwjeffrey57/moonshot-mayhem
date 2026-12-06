@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- QUEUE: bat-in-hands survey skipped (your call) before it started; its chat stopped. The Wed Fable chat will do a short survey of its own before fixing. Still open: your Juice pitch trail message was cut off; the color proposal (violet) waits on the rest.
 - QUEUE: home progress card moved down the queue (your call); its chat told to save, write Handover/home_card.md and stop. Started the HITTING lane on the bat-in-hands survey (session_0188FLK2wcRJS6h2FB9Bqgaw, Opus, medium effort, survey only; Fable fixes from Wed).
 - HALO BOARD GLOW (Unity): too strong and not the tubes' exact color. Match the upper and lower neon tubes; turn it down with the lights on, keep it near today's strength for the lights-off show. Review 354; art and stadium lane.
 - UPPER SIGHTLINE: you like the web's top half of the screen at the plate better (big Earth filling the sky, board low and clear of the buttons; Unity's planet is small and the MOONSHOT PARK board sits behind PAUSE and SOUND ON). Stills phone_195 (web) and phone_196 (Unity), review 353; art and stadium lane, folded into the skybox revamp (item 70).
