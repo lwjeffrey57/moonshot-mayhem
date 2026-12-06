@@ -2,6 +2,10 @@
 
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
+## Sun 6 Dec
+
+- SET-UP: seven Unity lanes (hitting, pitching, fielding, baserunning, shows and cameras, screens and app, art and stadium), this chat routing; check-ins every day at about 9 am, 3 pm and 9 pm, one report a day at 9 pm. Finished one-off chats get archived (you said yes; reversible). Note: the Sat 9 pm check-in failed to run (access denied); fixed the schedule this morning, watching the next one.
+
 ## Sat 5 Dec
 
 - NEW CALL D69: should perfect timing come earlier on inside pitches and later on outside ones? Recommended: Unity builds it behind a switch, you play both, decide by 18 Dec.
