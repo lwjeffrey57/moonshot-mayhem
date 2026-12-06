@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ADDED: the Duolingo-style streak at launch (already designed 28 Nov) with the evening push you described: usual time, about 9 pm, and about 11 pm for streaks of 7+, three a day at most. Item 74.
 - ADDED: a rewarded follow-us spot (within Apple's and the platforms' rules), collecting emails with a reward (and a website sign-up before launch), and an email marketing plan modeled on Duolingo and the top games. Items 71 to 73; new call D85.
 - ADDED: skybox revamp (a brighter Earthrise that stands out, a sky full of stars and the Milky Way, NASA photos allowed with each source checked). Item 70.
 - ADDED: the app side: Bring a Friend invites (the web build had them in BUILD 933), friend leaderboards and challenge links, and the app essentials (Game Center, rate-the-app ask, iCloud saves, offline play, restore purchases, a widget). Items 67 to 69; new call D84 on invite rewards at launch.
