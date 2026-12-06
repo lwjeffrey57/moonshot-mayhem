@@ -8,6 +8,8 @@ Owner, 5 Dec: "We also need to do a deep dive into the bat in the models hands".
 - Mixamo bodies: clipping too, and the bat sits at the wrong angle in some walk-ups and stances.
 Start with the Tripo bodies, then the Mixamo walk-ups and stances one by one.
 
+- 6 Dec, owner's words relayed: "For the tripo model it makes their hands do this like wavy thing as it clips through them." So on the Tripo models the bat doesn't only pass through the hands: the hand and finger mesh ripples or bends where the bat goes through. Likely the skin bending around bones the bat is pushing against (skinning weights, or IK pulling the hand off its pose), not only a placement error. The survey must catch this on its own line: which Tripo hitters, which phase (stance, load, swing, follow-through), with a still of each.
+
 ## What the web build does (reference only, it is a placeholder)
 - The fingers are posed once into a fixed grip from a table of finger-bone rotations (`GRIP`, about line 5693 in `index.html`, applied in `setupModel`).
 - The bat hangs off the batter's root, not off a hand bone, and is placed each frame. So hands and bat can drift apart in a swing.
