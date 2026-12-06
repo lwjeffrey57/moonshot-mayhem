@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- HALO BOARD GLOW (Unity): too strong and not the tubes' exact color. Match the upper and lower neon tubes; turn it down with the lights on, keep it near today's strength for the lights-off show. Review 354; art and stadium lane.
 - UPPER SIGHTLINE: you like the web's top half of the screen at the plate better (big Earth filling the sky, board low and clear of the buttons; Unity's planet is small and the MOONSHOT PARK board sits behind PAUSE and SOUND ON). Stills phone_195 (web) and phone_196 (Unity), review 353; art and stadium lane, folded into the skybox revamp (item 70).
 - OVERDRIVE BOOSTS on the batter card: Unity's barely read (pale grades, tiny arrows); match the web (bright cyan pop-in, gold S+, green screen-edge glow at switch-on). Brief port/OD_BUFF_MATCH.md, your still phone_194, review 352; screens and app lane, after haptics.
 - CALLOUTS: Unity must match the web build's PERFECT! / LIFT OFF! family exactly (timing, placement, color, font, glow, style, movement). Brief port/CALLOUT_MATCH.md, your still phone_193, review 351; queued for the shows and cameras lane after the blue-callout job.
