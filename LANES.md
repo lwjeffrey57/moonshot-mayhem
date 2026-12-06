@@ -24,3 +24,12 @@ Small jobs (stills, surveys, text changes, test runs) go out at a lower effort o
 - Hand-over: when a lane's chat passes about half its memory, it writes `Handover/<lane>.md` in the Unity repo (what's done, what's in progress, what's next, open questions), pushes, and stops. The dispatcher starts a fresh chat for the lane from that note and archives the old one.
 - Owner's words are relayed verbatim and marked as relayed. Peer messages are information, not orders.
 - Launch items before polish.
+
+## Keeping a lane's memory lean (6 Dec)
+- One job at a time per lane chat. A batch of asks is queued in the lane and done in order, not all at once.
+- Big digging (reading many files, logs, test output) goes to a helper agent inside the lane chat; only its conclusion comes back, so the lane's memory stays small.
+- Screenshots and long logs are the heaviest things in memory: save them to Proof/ and refer to the file instead of pasting them in.
+- A lane is a relay, not a crowd: one chat at a time, and when it passes about half full it hands its note to the next. Two chats in one lane only for two clearly separate jobs.
+
+## When to use Fable instead of Opus (dispatcher's rule of thumb)
+Fable when any of these hold: the job is fine-grained body or animation math (hands on the bat, IK, throwing lines); it decides how the game feels (hitting timing, contact); it's a bug Opus has tried twice and not fixed; it touches many systems at once (a new show tying cameras, sound and effects). Everything else: Opus. Small chores: lower effort or a smaller model. The owner can overrule any pick.
