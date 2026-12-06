@@ -40,10 +40,11 @@ Claim social handles (Moonshot Mayhem and Moonshot Legends); tester names (5 to 
 ## Monday 7 Dec deliverables
 The sound and rights list (red, yellow, green, with Drive source and a remake prompt per sound; Drive search results were saved in the old session only, so search Drive again), Unity's read on dates, stamina bar mockups, the model and stance count.
 
-## Scheduled tasks (move them to the new chat)
-- `trig_01JJmZX5fd8FNyzr5nH9qLhR` "Unity lanes check-in", 9:23 am, 3:23 pm, 9:23 pm ET daily, bound to this session. Its Sat 9:23 pm run failed (access denied); it was re-saved Sun morning.
-- `trig_016vy1Qu6uEhATSg35bqvizV` the performance check, twice daily, bound to this session.
-To move: create the same tasks bound to the new session (create_trigger with the same prompt and cron), then disable these two (update_trigger enabled=false). Don't delete them.
+## Scheduled tasks (moved at the hand-off, 6 Dec)
+- A scheduled task can't be bound to a chat that is limited to the owner's trusted devices (the trust card does that), which is why both old ones failed with "access denied". So:
+- **Performance check:** new task `trig_0187r779eQFcHcmuvmPddJqt`, same times (2:17 am and 2:17 pm ET). It starts a fresh session each time and writes its findings to `PERF_LOG.md` (newest on top), with a push notification to him. Read PERF_LOG.md at the start of each working session.
+- **Lanes check-in:** can't run on its own any more, because a fresh session can't message the Mac chats without the trust card. The master chat does the check-in whenever he messages it. Ask him if he wants another way (for example, a Unity chat on the Mac keeping its own timer).
+- Old tasks `trig_016vy1Qu6uEhATSg35bqvizV` and `trig_01JJmZX5fd8FNyzr5nH9qLhR` are switched off, not deleted.
 
 **Pin the master (owner's standing rule, 6 Dec):** the current master design chat is always the pinned one in the project folder. At every hand-over the new chat titles itself "Moonshot Mayhem Design (master)", retitles the old one "... (retired <date>, use master)", and asks the owner to unpin the old and pin the new (no tool can pin a chat; he does it in the app).
 
