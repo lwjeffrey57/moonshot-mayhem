@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- SCREEN MOCKUPS, CODED (your yes): seven phone screens in our polished look (at the plate, batter card with Overdrive and the five tiers, pitcher card fresh and gassed, home, pause, results, Derby): https://claude.ai/artifact/MFGSJ1jLb2euk52r7wMLoA; source port/ui_kit/moonshot_ui_kit.html. On your yes it becomes the screens lane's design target.
 - CANVA, MORE SCREENS: came back broken (garbled and overlapping text, stray lines, a giant lightning bolt over the pitcher card): https://canva.link/mdazwg25vc68cqz, still port/look/ui/brand_polish_more.jpg. Not usable. Lesson: Canva's generator does single cards and art well, multi-part screens badly.
 - ON YOUR PHONE: build U1206.1356 (installed): the violet Juice pitch trail (review 355; Unity 3a3cd46; stills Proof/B/dec6/juice_plasma/), the sulk walk with feet on the ground for all ten pitcher bodies (review 362; 9af8be3; some bodies were floating 7 to 16 cm; Proof/C/dec6/sulk_walk/), and the wall ball fix. No clip of the trail yet.
 - CANVA POLISH OF OUR EXISTING LOOK (from your screenshots): https://canva.link/ugbpn6pbalatlqf; still port/look/ui/brand_polish_existing.jpg. Full HUD, batter card, Overdrive card, pitcher card.

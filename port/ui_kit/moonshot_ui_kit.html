@@ -1,0 +1,162 @@
+<title>Moonshot UI Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Saira+Condensed:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game's own screens, shown as they'd ship
+   IDEA the game's real HUD and menus, polished: one family of panels
+   PICTURE six phone screens side by side, each a finished in-game moment
+   COLOUR night navy ground, royal blue panels, gold, launch orange, Overdrive cyan
+   TYPE Russo One display + Saira Condensed labels (the game's own fonts)
+   LAYOUT laptop: title strip then a row of phones that wraps; phone: snap carousel */
+:root{color-scheme:dark;--bg:#070a1c;--ink:#f4f6ff;--mute:#a9b3e6;--panel:#1a2a9c;--panel2:#0f1866;--edge:#ffffff;--gold:#ffe53b;--orange:#ff8a3a;--cyan:#8fe8ff;--green:#39ff6a;--red:#ff5a3c;--r:12px;--sh:0 3px 0 #000}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Saira Condensed",Arial Narrow,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Russo One",Impact,sans-serif;margin:0 0 6px;letter-spacing:-.01em}
+.lede{color:var(--mute);margin:0;max-width:60ch;font-size:17px}
+.row{display:flex;gap:28px;flex-wrap:wrap;justify-content:flex-start;margin-top:28px}
+.shot{flex:0 0 300px;display:flex;flex-direction:column;gap:10px}
+.cap{font-weight:700;font-size:16px}.cap span{display:block;font-weight:500;color:var(--mute);font-size:14px;line-height:1.35}
+.phone{position:relative;width:300px;height:620px;border-radius:38px;border:8px solid #22263d;overflow:hidden;background:radial-gradient(120% 70% at 50% 18%,#2a3d8a 0,#0b1240 55%,#050818 100%);box-shadow:0 0 0 1px #000}
+.field{position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(#6d7080,#3a3c48);clip-path:polygon(0 30%,100% 30%,100% 100%,0 100%)}
+.earth{position:absolute;width:120px;height:120px;border-radius:50%;left:150px;top:150px;background:radial-gradient(circle at 35% 35%,#9fd3ff,#2a6cc4 45%,#103070 75%);opacity:.9}
+.dim::after{content:"";position:absolute;inset:0;background:rgba(5,8,24,.62)}
+.p{position:absolute;background:linear-gradient(var(--panel),var(--panel2));border:2px solid var(--edge);border-radius:var(--r);box-shadow:var(--sh)}
+.disp{font-family:"Russo One",Impact,sans-serif;font-style:italic;letter-spacing:-.01em}
+.lab{font-weight:800;font-size:11px;letter-spacing:.06em;color:var(--mute)}
+/* score bug */
+.bug{left:12px;top:40px;width:104px;padding:6px 8px;font-size:15px}
+.bug .r{display:flex;justify-content:space-between}.bug .com{color:var(--orange)}
+.bug .ft{display:flex;justify-content:space-between;border-top:1px solid #ffffff44;margin-top:3px;padding-top:3px;font-size:12px;color:var(--gold)}
+.outs i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ffffff33;margin-left:2px}.outs i.on{background:var(--gold)}
+/* juice meters */
+.juice{left:122px;width:92px;padding:4px 6px}
+.juice .lab{display:block}
+.seg{display:grid;grid-template-columns:repeat(8,1fr);gap:2px;margin-top:3px}.seg b{height:9px;border-radius:2px;background:#ffffff22}
+.blue b.on{background:linear-gradient(#bfe7ff,#2f7dff)}.fire b.on{background:linear-gradient(#ffd36b,#ff4a1a)}
+.diamond{position:absolute;right:18px;top:46px;width:34px;height:34px;transform:rotate(45deg);border:2px solid #fff;background:#2a8a3a;border-radius:6px;box-shadow:var(--sh)}
+.diamond i{position:absolute;width:9px;height:9px;background:#fff;border-radius:2px}
+.btn{position:absolute;border-radius:999px;border:2px solid #000;box-shadow:var(--sh);font:400 13px "Russo One",Impact,sans-serif;font-style:italic;text-align:center;padding:5px 0}
+.pause{right:12px;top:132px;width:84px;background:var(--gold);color:#111}
+.sound{right:12px;top:164px;width:84px;background:#2453ff;color:#fff;border-color:#fff}
+/* swing read */
+.timing{left:24px;right:24px;top:232px;padding:6px 10px;text-align:center}
+.bar{position:relative;height:10px;border-radius:6px;background:linear-gradient(90deg,#2f7dff,#ffe53b 45%,#ffe53b 55%,#ff4a1a);margin-top:5px}
+.bar i{position:absolute;top:-4px;width:4px;height:18px;background:#fff;border:1px solid #000;left:57%}
+.shout{position:absolute;left:0;right:0;top:280px;text-align:center;font-size:44px;color:var(--orange);-webkit-text-stroke:3px #05060f;paint-order:stroke fill;text-shadow:0 4px 0 #05060f}
+.pill{position:absolute;left:30px;right:30px;border-radius:999px;border:2px solid #000;box-shadow:var(--sh);display:flex;overflow:hidden;font:400 14px "Russo One",Impact,sans-serif;font-style:italic}
+.pill b{flex:1;background:var(--gold);color:#111;padding:5px 10px;white-space:nowrap;font-size:13px;font-weight:400}.pill em{background:#141b55;color:#fff;padding:5px 12px;font-style:italic}
+/* player card */
+.card{left:12px;right:12px;padding:10px 12px 10px 18px;border-left:8px solid var(--orange)}
+.card .hd{font-weight:800;font-size:13px;color:var(--gold)}
+.card .nm{font-size:30px;line-height:1}
+.card .gr{display:grid;grid-template-columns:repeat(3,1fr);margin-top:8px;text-align:center}
+.card .gr div{border-left:1px solid #ffffff33}.card .gr div:first-child{border:0}
+.card .gr b{display:block;font:400 26px/1 "Russo One",Impact,sans-serif;font-style:italic;-webkit-text-stroke:1px #05060f;paint-order:stroke fill}
+.up b{color:var(--cyan);text-shadow:0 0 10px #3aa8ff}.up b::after{content:"▲";font-size:11px;vertical-align:10px;color:#58d6ff;margin-left:2px}
+.splus b{color:#ffd23b;text-shadow:0 0 12px #ff8a1e}
+.badge{position:absolute;right:12px;top:10px;width:46px;height:52px;display:grid;place-items:center;font:400 20px "Russo One",Impact,sans-serif;font-style:italic;color:#111;clip-path:polygon(50% 0,100% 18%,100% 62%,50% 100%,0 62%,0 18%)}
+.t-ruby{background:linear-gradient(#ff7a92,#b3002d);color:#fff}.t-diamond{background:linear-gradient(#ffffff,#9fdcff)}.t-gold{background:linear-gradient(#fff07a,#e0a400)}.t-silver{background:linear-gradient(#f4f6fb,#9aa3b8)}.t-bronze{background:linear-gradient(#f3b07a,#9a5524);color:#fff}
+.odband{margin:6px -12px 0 -18px;background:linear-gradient(90deg,#0b3c8f,#2ea3ff);color:#fff;text-align:center;font:400 14px "Russo One",Impact,sans-serif;font-style:italic;letter-spacing:.08em;padding:2px 0}
+.stam{margin-top:6px}.chips{display:flex;gap:5px;margin-top:7px;flex-wrap:wrap}.chips span{border:1.5px solid var(--cyan);border-radius:999px;padding:0 8px;font-weight:800;font-size:12px}
+.gassed{position:absolute;right:70px;top:16px;transform:rotate(-10deg);border:3px solid var(--red);color:var(--red);font:400 18px "Russo One",Impact,sans-serif;padding:0 8px;border-radius:6px}
+.tiers{display:flex;gap:6px;justify-content:center;margin-top:8px}.tiers .badge{position:static;width:40px;height:46px;font-size:16px}
+.tl{display:flex;gap:6px;justify-content:center}.tl span{width:40px;text-align:center;font-weight:800;font-size:10px;color:var(--mute)}
+/* menus */
+.word{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:34px;line-height:.95;color:#fff;-webkit-text-stroke:2px #05060f;paint-order:stroke fill;text-shadow:0 4px 0 #05060f}.word span{color:var(--gold)}
+.prog{left:16px;right:16px;top:140px;padding:10px 12px;display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:center}
+.ring{width:56px;height:56px;border-radius:50%;background:conic-gradient(var(--gold) 0 68%,#ffffff22 0);display:grid;place-items:center}.ring b{width:44px;height:44px;border-radius:50%;background:var(--panel2);display:grid;place-items:center;font:400 15px "Russo One",Impact,sans-serif;font-style:italic}
+.spot{font-weight:800;font-size:15px;line-height:1.2}.spot small{display:block;color:var(--mute);font-weight:600}.dots i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#ffffff44;margin-right:3px}.dots i.on{background:#fff}
+.mbtn{position:absolute;left:16px;right:16px;text-align:center;border:2px solid #fff;border-radius:14px;box-shadow:var(--sh);font:400 20px "Russo One",Impact,sans-serif;font-style:italic;padding:12px 0}
+.b1{top:250px;background:linear-gradient(#ffb35a,#ff6a1a);color:#111;font-size:24px;padding:18px 0}.b2{top:334px;background:linear-gradient(var(--panel),var(--panel2))}.b3{top:396px;background:linear-gradient(var(--panel),var(--panel2))}.b4{top:458px;background:linear-gradient(#141b55,#0b1033);font-size:16px;padding:9px 0}
+.mbtn small{display:block;font:700 12px "Saira Condensed",sans-serif;font-style:normal;color:#111a}
+.b2 small,.b3 small{color:var(--mute)}
+.flame{position:absolute;right:20px;top:528px;font:400 15px "Russo One",Impact,sans-serif;color:var(--orange)}
+.menu{left:28px;right:28px;top:150px;padding:18px 16px;text-align:center}
+.menu h3{margin:0 0 12px;font:400 28px "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold)}
+.menu .mbtn{position:static;margin-top:10px;font-size:17px;padding:9px 0}
+.res{left:16px;right:16px;top:44px;padding:14px;text-align:center}
+.res h3{margin:0;font:400 30px/1 "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold)}
+.res .sc{font:400 44px "Russo One",Impact,sans-serif;font-style:italic}
+.pog{left:16px;right:16px;top:190px;padding:10px 12px 10px 18px;border-left:8px solid var(--orange)}
+.lines{margin:6px 0 0;padding:0;list-style:none;font-weight:700;font-size:14px}.lines li{display:flex;justify-content:space-between;border-top:1px solid #ffffff22;padding:3px 0}
+.xp{left:16px;right:16px;top:368px;padding:10px 12px}
+.xpbar{height:12px;border-radius:8px;background:#ffffff22;overflow:hidden;margin-top:5px}.xpbar i{display:block;height:100%;width:72%;background:linear-gradient(90deg,var(--gold),var(--orange))}
+.reward{display:inline-block;margin-top:8px;border:2px solid var(--gold);border-radius:999px;padding:0 10px;font-weight:800;color:var(--gold)}
+.nb{top:500px}.nb.l{right:156px;background:linear-gradient(#ffb35a,#ff6a1a);color:#111}.nb.r{left:156px;background:linear-gradient(var(--panel),var(--panel2))}
+.dhud{left:12px;right:12px;top:40px;padding:8px 10px;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.dhud b{display:block;font:400 22px "Russo One",Impact,sans-serif;font-style:italic}
+.mult{position:absolute;right:16px;top:110px;font:400 40px "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold);-webkit-text-stroke:2px #05060f;paint-order:stroke fill}
+.heat{left:16px;width:150px;top:120px;padding:6px 8px}
+.note{margin-top:28px;color:var(--mute);font-size:15px;max-width:72ch}
+@media(max-width:700px){.row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.shot{scroll-snap-align:center}}
+</style>
+
+<div class="band">
+<h1>Moonshot Mayhem screens, polished</h1>
+<p class="lede">Our current look, finished: one panel style, one border, one shadow, the game's own fonts and colors. These are coded mockups, so Unity builds them as live UI with the same numbers.</p>
+
+<div class="row">
+
+<div class="shot"><div class="phone">
+<div class="earth"></div><div class="field"></div>
+<div class="p bug"><div class="r disp"><span>▼ 1ST</span><span class="outs"><i class="on"></i><i></i><i></i></span></div><div class="r disp"><span>KRA</span><span>0</span></div><div class="r disp com"><span>COM</span><span>2</span></div><div class="ft disp"><span>1-2</span><span>1 OUT</span></div></div>
+<div class="p juice" style="top:40px"><span class="lab">BATTER JUICE</span><div class="seg blue"><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b></div></div>
+<div class="p juice" style="top:84px"><span class="lab">PITCHER JUICE</span><div class="seg fire"><b class="on"></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b><b></b></div></div>
+<div class="diamond"><i style="right:3px;top:3px"></i></div>
+<div class="btn pause">II PAUSE</div><div class="btn sound">SOUND ON</div>
+<div class="p timing"><span class="disp" style="font-size:15px">A HAIR LATE · SQUARED UP</span><div class="bar"><i></i></div><div class="lab" style="display:flex;justify-content:space-between"><span>EARLY</span><span>LATE</span></div></div>
+<div class="shout disp">LIFT OFF!</div>
+<div class="pill" style="top:350px"><b>BARRELED · 131 MPH</b><em>448 FT</em></div>
+<div class="pill" style="top:390px;left:60px;right:60px"><b style="background:#141b55;color:#fff;text-align:center">FASTBALL · 93 MPH</b></div>
+</div><div class="cap">At the plate<span>Score bug, Juice meters, buttons and the swing read as one family. The shout stays the game's own.</span></div></div>
+
+<div class="shot"><div class="phone">
+<div class="earth"></div><div class="field"></div>
+<div class="p card" style="top:40px"><div class="hd">#3 · 2B · BATS R</div><div class="nm disp">VREL</div><div class="badge t-gold">81</div><div class="gr"><div><b>A</b><span class="lab">PWR</span></div><div><b>B+</b><span class="lab">CON</span></div><div><b>A-</b><span class="lab">SPD</span></div></div></div>
+<div class="p card" style="top:180px"><div class="hd">#3 · 2B · BATS R</div><div class="nm disp">VREL</div><div class="badge t-gold">81</div><div class="odband">OVERDRIVE</div><div class="gr"><div class="splus"><b>S+</b><span class="lab">PWR</span></div><div class="up"><b>A</b><span class="lab">CON</span></div><div class="up"><b>A</b><span class="lab">SPD</span></div></div></div>
+<div class="p" style="left:12px;right:12px;top:340px;padding:10px"><div class="lab" style="text-align:center">RATING TIERS</div><div class="tiers"><div class="badge t-bronze">70</div><div class="badge t-silver">77</div><div class="badge t-gold">81</div><div class="badge t-diamond">87</div><div class="badge t-ruby">92</div></div><div class="tl"><span>BRONZE</span><span>SILVER</span><span>GOLD</span><span>DIAMOND</span><span>RUBY</span></div></div>
+</div><div class="cap">Batter card<span>Normal, then Overdrive: a full-width band, cyan boosts with arrows, a gold S+. Same badge shape for every tier.</span></div></div>
+
+<div class="shot"><div class="phone">
+<div class="earth"></div><div class="field"></div>
+<div class="p card" style="top:40px"><div class="hd">#66 · RHP</div><div class="nm disp">CARLOS</div><div class="badge t-bronze">74</div><div class="stam"><span class="lab">STAMINA</span><div class="seg blue"><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b></div></div><div class="chips"><span>FASTBALL</span><span>SINKER</span><span>SPLITTER</span></div></div>
+<div class="p card" style="top:196px"><div class="hd">#66 · RHP</div><div class="nm disp">CARLOS</div><div class="badge t-bronze">74</div><div class="stam"><span class="lab">STAMINA</span><div class="seg fire"><b class="on"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="chips"><span>FASTBALL</span><span>SINKER</span><span>SPLITTER</span></div><div class="gassed">GASSED</div></div>
+</div><div class="cap">Pitcher card<span>The same card as the batter's. Stamina uses the Juice meter, then turns red and gets the GASSED stamp.</span></div></div>
+
+<div class="shot"><div class="phone">
+<div class="word disp">MOONSHOT<br><span>MAYHEM</span></div>
+<div class="p prog"><div class="ring"><b>12</b></div><div class="spot">NEXT REWARD · 3 TO GO<small>340 XP TO LV 13 · tap for trophies</small><div class="dots"><i class="on"></i><i></i><i></i><i></i></div></div></div>
+<div class="mbtn b1">LUNAR LEAGUE<small>Continue run · Stop 3 of 5</small></div>
+<div class="mbtn b2">PLAY BALL</div>
+<div class="mbtn b3">HOME RUN DERBY</div>
+<div class="mbtn b4">BATTING PRACTICE</div>
+<div class="flame">STREAK 7</div>
+</div><div class="cap">Home<span>The level ring and a turning spotlight on top, then the 5 Dec order: League, Play Ball, Derby, Batting Practice.</span></div></div>
+
+<div class="shot"><div class="phone dim">
+<div class="earth"></div><div class="field"></div>
+<div class="p bug" style="z-index:2"><div class="r disp"><span>▼ 1ST</span></div><div class="r disp"><span>KRA</span><span>0</span></div><div class="r disp com"><span>COM</span><span>2</span></div></div>
+<div class="p menu" style="z-index:2"><h3>PAUSED</h3><div class="mbtn b1" style="font-size:22px;padding:12px 0">RESUME</div><div class="mbtn b2">SETTINGS</div><div class="mbtn b3">SOUND</div><div class="mbtn b4">QUIT GAME</div></div>
+</div><div class="cap">Pause<span>A clean panel in the middle, the score still in view. Nothing sits on the batter card.</span></div></div>
+
+<div class="shot"><div class="phone">
+<div class="p res"><h3>COMETS WIN</h3><div class="sc">5-3</div></div>
+<div class="p pog"><div class="hd" style="font-weight:800;color:var(--gold);font-size:13px">PLAYER OF THE GAME</div><div class="disp" style="font-size:26px">VREL</div><ul class="lines"><li><span>2-for-3</span><span>2 HR</span></li><li><span>Longest</span><span>487 FT</span></li><li><span>Max exit velo</span><span>112 MPH</span></li></ul></div>
+<div class="p xp"><div class="lab">XP +240</div><div class="xpbar"><i></i></div><span class="reward">+1 BAT SKIN</span></div>
+<div class="mbtn nb l" style="font-size:18px">NEXT</div><div class="mbtn nb r" style="font-size:18px">HOME</div>
+</div><div class="cap">Results<span>The win in one look, the player of the game, XP filling and the reward, then one tap on.</span></div></div>
+
+<div class="shot"><div class="phone">
+<div class="earth"></div><div class="field"></div>
+<div class="p dhud"><div><b>2</b><span class="lab">ROUND</span></div><div><b>3/10</b><span class="lab">OUTS</span></div><div><b style="color:var(--gold)">7</b><span class="lab">HOMERS</span></div></div>
+<div class="p heat"><span class="lab">HEAT STREAK</span><div class="seg fire"><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b></b><b></b></div></div>
+<div class="mult disp">x3</div>
+<div class="shout disp" style="top:250px;color:var(--gold);font-size:38px">MOONSHOT!</div>
+<div class="pill" style="top:326px"><b>LONGEST TODAY</b><em>512 FT</em></div>
+</div><div class="cap">Home Run Derby<span>Round, outs and homers up top, the heat streak and multiplier building, the longest homer always in view.</span></div></div>
+
+</div>
+<p class="note">Sample names and numbers. Fonts are Russo One and Saira Condensed, both free for apps. Colors: panels #1A2A9C to #0F1866, white 2px border, orange stripe #FF8A3A, gold #FFE53B, Overdrive cyan #8FE8FF.</p>
+</div>
