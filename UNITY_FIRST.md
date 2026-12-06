@@ -64,5 +64,6 @@ Add new rows at the top.
 | 4 Dec | Homer landing number: the distance pill reads the called feet once the ball is in the seats (web pill counts to the final rest: 357 under a 379) | Unity `HudView.HrLandedFt` |
 | 4 Dec | Homer landing number steps clear of calls, the read-out and other words (web: inside OUTTA HERE! sideways, over the read-out on aerial K3) | Unity `BattingHud.HrFtDodge` |
 | 6 Dec | Wall balls: the fielder picks the ball up where his own run first meets the rolling ball (web: .75 s after the ball stops, so he arrives late and the circle snaps back) | Unity wall-ball pickup, review 349 |
+| 6 Dec | Hitter callouts never touch SOUND ON or the sideways Juice labels (the web's own sideways calls sit on them); otherwise matched to the web (review 351) | Unity 3408181 |
 
 - 5 Dec: Overdrive ready, the pitcher waits 2.4 s for everyone (web: 20 s every at-bat until a player first presses it). Owner's call.
