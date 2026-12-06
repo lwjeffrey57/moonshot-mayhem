@@ -25,6 +25,13 @@ Everything he named that he wants hammered before launch, by lane, with the disp
 | 17 | More taunts and celebrations (strikeouts already ruled for launch, D45) | HITTING + PITCHING | Opus | B |
 | 18 | More batting stances; fix the hands on a stance with a waggle (an earlier Rokoku Vision try) | HITTING | Fable with item 1 | B |
 | 19 | Fielding animations he still owes: the second baseman's turn and flip to second on a double play | FIELDING | owner captures | B |
+| 20 | Every player and card has the right position and handedness (bats and throws) | SCREENS + ART | Opus (lower effort: it's a check) | A |
+| 21 | Pitching polish: more responsive and rewarding; it can stay behind hitting, but close the gap | PITCHING | Opus | A |
+| 22 | TUNNELED: when two pitches tunnel back to back, the trails merge and blend on the zone and a TUNNELED! call comes up. Anti-cheese: the CPU hitter remembers a pair you keep repeating (fastball away, slider off the plate) and starts laying off or sitting on it; the call only the first time a pair works in an at-bat | PITCHING + SHOWS | Opus | Effect B; anti-cheese A (tunneling is already built) |
+| 23 | Stamina: the best UI (D65 mockups), and GASSED gets more punishing every pitch you leave him in, however well he'd pitched (less speed, wider misses, more hittable, stacking) | PITCHING | Opus | A |
+| 24 | Cosmetics system: a store or not, what's free, how often things are given or earned, how many at launch, what kinds. Cheap to make but valued: bat skins, homer ball-trail colors, fireworks colors, card frames, titles under the name, walk-up songs, celebrations, batting gloves and eye black, alternate uniforms. Rule: nothing may look like the Juice or Overdrive colors, so the game's signals stay clear | SCREENS + ART | Fable to design, Opus to build | A (the cosmetic store is in the launch money plan) |
+| 25 | The reward loop: after a Tower level, a Play Ball win, the daily challenge or a campaign stop, a great-looking screen showing XP being earned, the bar filling, how close the next rank and reward are | SCREENS | Opus | A |
+| 26 | Notifications: which ones, when, the wording (`port/NOTIFICATIONS.md`) | SCREENS | Opus | A |
 
 Already on the list from earlier: haptics across the game, the QTE screen polish, the stadium polish (seating, lower bowl), timing by pitch location (D69).
 
