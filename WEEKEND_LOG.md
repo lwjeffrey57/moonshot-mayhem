@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- GUARD RAILS ON (Unity 6751b1b and before; checked): 55 allowed commands so routine work doesn't ask you; blocked no matter what: any change to your owner/ folder, deleting folders, wiping unsaved work, rewriting history, force pushes. Chats keep one plain command per call; long runs in the background.
 - JUICE TRAILS CORRECTED (your words): not one violet trail but a fire trail for every pitch type, each its own color and design (violet = slider). My misread of your cut-off message. Review 368 with a proposed set of eleven; Fable builds it from Wed, after showing you a sheet of all eleven.
 - SCREEN MOCKUPS, CODED (your yes): seven phone screens in our polished look (at the plate, batter card with Overdrive and the five tiers, pitcher card fresh and gassed, home, pause, results, Derby): https://claude.ai/artifact/MFGSJ1jLb2euk52r7wMLoA; source port/ui_kit/moonshot_ui_kit.html. On your yes it becomes the screens lane's design target.
 - CANVA, MORE SCREENS: came back broken (garbled and overlapping text, stray lines, a giant lightning bolt over the pitcher card): https://canva.link/mdazwg25vc68cqz, still port/look/ui/brand_polish_more.jpg. Not usable. Lesson: Canva's generator does single cards and art well, multi-part screens badly.
