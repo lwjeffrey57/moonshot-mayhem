@@ -74,13 +74,35 @@ h1{font:400 clamp(32px,5vw,48px)/1.05 "Russo One",Impact,sans-serif;margin:0 0 6
 .next h4{margin:0;font:400 19px "Russo One",Impact,sans-serif;font-style:italic}
 .next ul{margin:6px 0 0;padding:0;list-style:none;font-weight:700;font-size:14.5px}.next li{display:flex;justify-content:space-between;border-top:1px solid #ffffff22;padding:4px 0}.next li b{color:var(--gold)}
 .harder{margin-top:6px;font-weight:700;font-size:13px;color:#ffb7a8}
+.tiers5{left:14px;right:14px;top:120px;padding:8px}
+.tr{display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:center;padding:7px 4px;border-top:1px solid #ffffff22}.tr:first-child{border:0}
+.tr .n{font:400 22px "Russo One",Impact,sans-serif;font-style:italic;text-align:center}.tr b{font:400 14px "Russo One",Impact,sans-serif;font-style:italic;display:block}.tr span{font-weight:600;font-size:12px;color:var(--mute)}
+.tr.sel{background:#ff8a3a22;border-radius:8px;box-shadow:inset 0 0 0 2px var(--orange)}.tr.lock{opacity:.45}
+.clubs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;position:absolute;left:14px;right:14px;top:430px}
+.cl{border:2px solid #fff;border-radius:10px;padding:6px 2px;text-align:center;font:400 10px/1.1 "Russo One",Impact,sans-serif;font-style:italic;background:linear-gradient(var(--panel),var(--panel2))}.cl i{display:block;width:26px;height:26px;margin:0 auto 4px;border-radius:50%;border:2px solid #000}
+.boss{left:14px;right:14px;top:96px;padding:12px 14px 12px 20px;border-left:8px solid var(--red);background:linear-gradient(#5a0d22,#1d0612)}
+.boss .nm{font:400 30px/1 "Russo One",Impact,sans-serif;font-style:italic}
+.boss .hd{font-weight:800;font-size:13px;color:#ff9aa8}
+.stuff{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}.stuff span{border:1.5px solid #ff9aa8;border-radius:999px;padding:0 8px;font-weight:800;font-size:12px}
+.boss ul{margin:8px 0 0;padding:0;list-style:none;font-weight:700;font-size:14px}.boss li{display:flex;justify-content:space-between;border-top:1px solid #ffffff22;padding:3px 0}.boss li b{color:var(--gold)}
+.vs{position:absolute;left:0;right:0;top:330px;text-align:center;font:400 54px "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold);-webkit-text-stroke:3px #05060f;paint-order:stroke fill}
+.cc{position:absolute;left:0;right:0;top:120px;text-align:center}
+.cc .l1{font:400 34px/1.05 "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold);-webkit-text-stroke:2px #05060f;paint-order:stroke fill;text-shadow:0 4px 0 #05060f}
+.prog4{display:flex;justify-content:center;gap:8px;margin-top:14px}.prog4 i{width:44px;height:44px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;font:400 11px "Russo One",Impact,sans-serif;font-style:italic;background:#141b55}.prog4 i.on{background:linear-gradient(#ffb35a,#ff6a1a);color:#111}
+.loot{left:14px;right:14px;top:300px;padding:10px 12px}
+.loot .it{grid-template-columns:1fr auto}
+.lineup{left:10px;right:10px;top:84px;padding:6px 8px}
+.pl{display:grid;grid-template-columns:22px 1fr auto;gap:6px;align-items:center;padding:5px 2px;border-top:1px solid #ffffff22}.pl:first-child{border:0}
+.pl .o{font:400 14px "Russo One",Impact,sans-serif;color:var(--mute)}.pl b{font:400 14px "Russo One",Impact,sans-serif;font-style:italic}.pl span{font-weight:600;font-size:11.5px;color:var(--mute);display:block}
+.bf{font-weight:800;font-size:11px;border-radius:999px;padding:0 7px;border:1.5px solid var(--cyan);color:var(--cyan);white-space:nowrap}.bf.hurt{border-color:var(--red);color:var(--red)}
+.twrow{position:absolute;left:10px;right:10px;top:452px;display:flex;gap:6px;flex-wrap:wrap}.twrow span{border:1.5px solid var(--gold);color:var(--gold);border-radius:999px;padding:1px 9px;font:400 12px "Russo One",Impact,sans-serif;font-style:italic}
 .note{margin-top:28px;color:var(--mute);font-size:15px;max-width:74ch}
 @media(max-width:700px){.row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.shot{scroll-snap-align:center}}
 </style>
 
 <div class="band">
 <h1>Lunar League screens</h1>
-<p class="lede">The campaign in our polished look: the route map, a stop, a deal, the pick after a stop, the Pro Shop, a Rally Cap save and the run-over screen. Built on the 6 Dec proposal (D88, D89 still open).</p>
+<p class="lede">The campaign in our polished look: the route map, a stop, a deal, the pick after a stop, the Pro Shop, a Rally Cap save, the run-over screen, starting a run, the boss intro, a club cleared and your lineup. Built on the 6 Dec proposal (D88, D89 still open).</p>
 
 <div class="row">
 
@@ -144,6 +166,48 @@ h1{font:400 clamp(32px,5vw,48px)/1.05 "Russo One",Impact,sans-serif;margin:0 0 6
 <div class="go" style="bottom:84px">RUN IT BACK</div>
 <div class="go alt" style="font-size:16px;padding:9px 0">HOME</div>
 </div><div class="cap">Run over<span>One tap into the next tier, with exactly what it pays and the one thing that gets harder.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">LUNAR LEAGUE</span><span class="caps lab">START WITH <i></i><i></i></span><span class="rocks"><b></b>0</span></div>
+<div class="club" style="top:84px"><div class="lab">PICK YOUR TIER</div></div>
+<div class="p tiers5">
+<div class="tr"><div class="n">1</div><div><b>ROOKIE</b><span>Cleared · best 18 stops</span></div><span class="pr">✓</span></div>
+<div class="tr sel"><div class="n">2</div><div><b>PRO</b><span>+25% XP · Gold bat wrap on first clear</span></div><span class="pr">NEW</span></div>
+<div class="tr lock"><div class="n">3</div><div><b>ALL-STAR</b><span>Clear Pro to unlock</span></div><span class="pr">LOCK</span></div>
+<div class="tr lock"><div class="n">4</div><div><b>MVP</b><span>Clear All-Star to unlock</span></div><span class="pr">LOCK</span></div>
+<div class="tr lock"><div class="n">5</div><div><b>HALL OF FAME</b><span>Clear MVP to unlock</span></div><span class="pr">LOCK</span></div>
+</div>
+<div class="clubs"><div class="cl"><i style="background:#2aa3a3"></i>KRAKENS</div><div class="cl"><i style="background:#ffc93b"></i>THUNDER</div><div class="cl"><i style="background:#e8434d"></i>ACES</div><div class="cl"><i style="background:#8a6a4a"></i>MAMMOTHS</div></div>
+<div class="go">START RUN<small>Tier 2 · 4 clubs · boss each</small></div>
+</div><div class="cap">Start a run<span>Pick the tier, see what it pays and the four clubs between you and the title. Locked tiers say how to open them.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">BOSS · STOP 5</span><span class="caps lab">RALLY CAPS <i></i><i class="off"></i><i class="off"></i></span><span class="rocks"><b></b>21</span></div>
+<div class="p boss"><div class="hd">TYCHO THUNDER ACE · #21 · LHP</div><div class="nm">BOOMER KOVAC</div><div class="stuff"><span>98 FASTBALL</span><span>SWEEPER</span><span>SPLITTER</span><span>FULL JUICE</span></div><ul><li><span>Win</span><b>+8 ROCKS · CLUB CLEARED</b></li><li><span>Lose</span><b style="color:var(--red)">LAST CAP</b></li><li><span>His tell</span><b>Sweeper when he's ahead</b></li></ul></div>
+<div class="vs">VS</div>
+<div class="go">PLAY BALL</div>
+</div><div class="cap">Boss intro<span>The club's ace, his stuff and one honest tell, what winning pays and what losing costs. Then straight into the game.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div><div class="moon"></div>
+<div class="cc"><div class="lab">CLUB 2 OF 4</div><div class="l1">THUNDER<br>CLEARED</div><div class="prog4"><i class="on">KRA</i><i class="on">THU</i><i>ACE</i><i>MAM</i></div></div>
+<div class="p loot"><div class="it"><div><b>CLUB BONUS</b><span>Series win</span></div><span class="pr">+15</span></div><div class="it"><div><b>XP</b><span>So far this run</span></div><span class="pr">+640</span></div><div class="it"><div><b>NEXT</b><span>Apollo Aces · 5 stops</span></div><span class="pr">→</span></div></div>
+<div class="go">ON TO THE ACES</div>
+</div><div class="cap">Club cleared<span>A quick, loud moment between clubs: where you are in the league, what you banked, who's next. One tap on.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">LINEUP</span><span class="caps lab">RALLY CAPS <i></i><i></i><i class="off"></i></span><span class="rocks"><b></b>34</span></div>
+<div class="p lineup">
+<div class="pl"><span class="o">1</span><div><b>DASH</b><span>CF · SPD A+</span></div><span class="bf">+SPD</span></div>
+<div class="pl"><span class="o">2</span><div><b>VREL</b><span>2B · PWR A</span></div><span class="bf">+PWR</span></div>
+<div class="pl"><span class="o">3</span><div><b>RAZOR</b><span>CF · CON B+</span></div><span></span></div>
+<div class="pl"><span class="o">4</span><div><b>CRASH</b><span>C · PWR A+</span></div><span class="bf hurt">SLUMP</span></div>
+<div class="pl"><span class="o">5</span><div><b>XENON</b><span>SS · CON A+</span></div><span class="bf">FREE AGENT</span></div>
+<div class="pl"><span class="o">6</span><div><b>NOVA</b><span>3B · PWR B</span></div><span></span></div>
+<div class="pl"><span class="o">7</span><div><b>ORBIT</b><span>1B · CON B</span></div><span></span></div>
+</div>
+<div class="twrow"><span>TAPE MEASURE</span><span>GHOST RUNNER</span></div>
+<div class="go alt">BACK TO MAP</div>
+</div><div class="cap">Lineup mid-run<span>Who you've got: boosts in cyan, setbacks in red, the free agent you signed, and the twists you're carrying.</span></div></div>
 
 </div>
 <p class="note">Sample names and numbers. Every screen is coded with the game's fonts and colors, so the screens lane can measure straight off it. Prices and stop pay from the campaign chat's proposal; the shop and twists wait on D88 and D89.</p>
