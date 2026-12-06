@@ -19,7 +19,7 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 | Sat 5 Dec | Rule on the launch cut (D37). Say where the Apple account and the company stand (D38). Rule on the new player's first game (D20 to D24). | Owner | D37 RULED 5 Dec (with the Lunar League added); D38 and D20 to D24 OPEN |
 | Sat 5 Dec | If not started: D-U-N-S number and company; a trademark search on "Moonshot Mayhem", "Krakens", "Comets". | Owner | Search: FIRST PASS DONE 5 Dec by the web chat (`port/TRADEMARK_CHECK.md`); one close use found, lawyer pass recommended this month (D68). D-U-N-S and company: OPEN. |
 | Mon 7 Dec | Unity's honest read on the dates below, and its list of what is built and what is not for the launch build. | Unity chat | OPEN |
-| Mon 7 Dec | The rights list: every sound, model, clip and font marked keep (with proof) or replace. | Web chat drafts, owner confirms | OPEN |
+| Mon 7 Dec | The rights list: every sound, model, clip and font marked keep (with proof) or replace. | Web chat drafts, owner confirms | DONE early (6 Dec, Unity Docs/audit/RIGHTS.md); owner confirms via D92, D93 |
 | Fri 11 Dec | A full three-inning game, both halves, on his phone (checkpoint 3). | Unity chat; owner plays it that weekend | OPEN |
 | Fri 18 Dec | First-time experience in. Home Run Derby playable on his phone. | Unity chat | OPEN |
 | Wed 23 Dec | Daily Challenge with the streak playable on his phone. Every placeholder sound replaced or cleared. | Unity chat | OPEN |
