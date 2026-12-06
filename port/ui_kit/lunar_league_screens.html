@@ -1,0 +1,150 @@
+<title>Lunar League Screens</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Saira+Condensed:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game's campaign screens, shown as they'd ship
+   IDEA a run through the Lunar League: a branching route of stops up the moon, a shop, a boss, run it back
+   PICTURE six phone screens: map, stop, deal, pick, shop, run over
+   COLOUR the game's night navy, royal blue panels, gold, launch orange, cyan; Moon Rocks in pale moon-grey
+   TYPE Russo One display + Saira Condensed labels (the game's fonts)
+   LAYOUT laptop: title then a wrapping row of phones; phone: a snap carousel */
+:root{color-scheme:dark;--bg:#070a1c;--ink:#f4f6ff;--mute:#a9b3e6;--panel:#1a2a9c;--panel2:#0f1866;--gold:#ffe53b;--orange:#ff8a3a;--cyan:#8fe8ff;--green:#39ff6a;--red:#ff5a3c;--rock:#d9dce8;--r:12px;--sh:0 3px 0 #000}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Saira Condensed",Arial Narrow,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Russo One",Impact,sans-serif;margin:0 0 6px}
+.lede{color:var(--mute);margin:0;max-width:62ch;font-size:17px}
+.row{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
+.shot{flex:0 0 300px;display:flex;flex-direction:column;gap:10px}
+.cap{font-weight:700;font-size:16px}.cap span{display:block;font-weight:500;color:var(--mute);font-size:14px;line-height:1.35}
+.phone{position:relative;width:300px;height:620px;border-radius:38px;border:8px solid #22263d;overflow:hidden;background:radial-gradient(120% 70% at 50% 10%,#24357c 0,#0b1240 55%,#050818 100%)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 12%,#fff8,transparent),radial-gradient(1px 1px at 70% 20%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 40%,#fff5,transparent),radial-gradient(1px 1px at 85% 55%,#fff6,transparent),radial-gradient(1px 1px at 12% 70%,#fff5,transparent)}
+.moon{position:absolute;left:-40px;right:-40px;bottom:-150px;height:260px;border-radius:50%;background:radial-gradient(circle at 50% 20%,#8b8fa0,#4a4d5c 60%,#2a2c36)}
+.p{position:absolute;background:linear-gradient(var(--panel),var(--panel2));border:2px solid #fff;border-radius:var(--r);box-shadow:var(--sh)}
+.disp{font-family:"Russo One",Impact,sans-serif;font-style:italic;letter-spacing:-.01em}
+.lab{font-weight:800;font-size:11px;letter-spacing:.06em;color:var(--mute)}
+.top{left:10px;right:10px;top:34px;padding:6px 10px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.caps i{display:inline-block;width:16px;height:12px;margin-left:3px;border-radius:8px 8px 2px 2px;background:var(--red);border:1.5px solid #000}.caps i.off{background:#ffffff22}
+.rocks{color:var(--rock);font-weight:800}.rocks b{display:inline-block;width:10px;height:10px;border-radius:40% 50% 45% 55%;background:var(--rock);margin-right:4px;border:1px solid #000}
+.club{position:absolute;left:0;right:0;top:78px;text-align:center}.club .disp{font-size:22px;color:var(--gold);-webkit-text-stroke:1.5px #05060f;paint-order:stroke fill}
+.map{position:absolute;inset:0}
+.node{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;font:400 10px "Russo One",Impact,sans-serif;font-style:italic;text-align:center;line-height:1;box-shadow:var(--sh);background:linear-gradient(var(--panel),var(--panel2))}
+.node.done{background:#2a2f55;border-color:#ffffff55;color:#ffffff88}
+.node.now{background:linear-gradient(#ffb35a,#ff6a1a);color:#111;box-shadow:0 0 0 4px #ff8a3a55,var(--sh)}
+.node.shop{border-radius:12px;background:linear-gradient(#e9ecf5,#9aa0b8);color:#111}
+.node.boss{width:62px;height:62px;margin:-31px 0 0 -31px;background:linear-gradient(#ff5a6e,#8f0024);font-size:12px}
+.node.hunch{background:linear-gradient(#5a2f9c,#2a1060)}
+.tag{position:absolute;font-weight:800;font-size:10px;color:var(--mute);transform:translateX(-50%);white-space:nowrap}
+.go{position:absolute;left:16px;right:16px;bottom:22px;text-align:center;border:2px solid #fff;border-radius:14px;box-shadow:var(--sh);font:400 20px "Russo One",Impact,sans-serif;font-style:italic;padding:12px 0;background:linear-gradient(#ffb35a,#ff6a1a);color:#111}
+.go small{display:block;font:700 12px "Saira Condensed",sans-serif;font-style:normal;color:#111a}
+.go.alt{background:linear-gradient(var(--panel),var(--panel2));color:#fff}
+.sit{left:14px;right:14px;top:84px;padding:12px 14px;border-left:8px solid var(--orange)}
+.sit h3{margin:0;font:400 26px/1 "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold)}
+.sit p{margin:6px 0 0;font-weight:700;font-size:15px;line-height:1.3}
+.bases{display:flex;gap:6px;align-items:center;margin-top:8px}.bases i{width:14px;height:14px;transform:rotate(45deg);border:2px solid #fff;display:inline-block}.bases i.on{background:var(--gold)}
+.pay{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.pay span{border:1.5px solid var(--rock);border-radius:999px;padding:0 9px;font-weight:800;font-size:13px}.pay span.risk{border-color:var(--red);color:var(--red)}
+.deal{left:14px;right:14px;top:280px;padding:12px 14px;background:linear-gradient(#3a0d1d,#170511);border-color:var(--red)}
+.deal .k{font:400 13px "Russo One",Impact,sans-serif;font-style:italic;color:var(--red);letter-spacing:.06em}
+.deal h4{margin:2px 0;font:400 24px "Russo One",Impact,sans-serif;font-style:italic}
+.deal p{margin:0;font-weight:700;font-size:14px;color:#ffd7d7}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.yn div{text-align:center;border:2px solid #fff;border-radius:10px;padding:6px 0;font:400 15px "Russo One",Impact,sans-serif;font-style:italic}.yn .y{background:linear-gradient(#ff7a92,#b3002d)}.yn .n{background:#141b55}
+.cards{position:absolute;left:10px;right:10px;top:136px;display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.tw{height:250px;border:2px solid #fff;border-radius:12px;box-shadow:var(--sh);background:linear-gradient(#24379f,#0d1554);padding:8px 7px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.tw .ic{height:64px;border-radius:8px;background:radial-gradient(circle at 50% 40%,#ffffff22,transparent 70%);display:grid;place-items:center;font:400 30px "Russo One",Impact,sans-serif;color:var(--gold)}
+.tw h5{margin:0;font:400 15px/1 "Russo One",Impact,sans-serif;font-style:italic}
+.tw p{margin:0;font-weight:700;font-size:12.5px;line-height:1.25;color:#dfe4ff}
+.tw.gold{border-color:var(--gold);box-shadow:0 0 0 3px #ffe53b55,var(--sh)}.tw.gold h5{color:var(--gold)}
+.tw.pick{transform:translateY(-8px);border-color:var(--orange);box-shadow:0 0 0 3px #ff8a3a77,var(--sh)}
+.hint{position:absolute;left:0;right:0;top:92px;text-align:center;font:400 22px "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold);-webkit-text-stroke:1.5px #05060f;paint-order:stroke fill}
+.reroll{position:absolute;left:0;right:0;top:400px;text-align:center;font-weight:800;color:var(--rock)}
+.shop{left:12px;right:12px;top:118px;padding:8px 10px}
+.it{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;padding:7px 2px;border-top:1px solid #ffffff22}.it:first-child{border:0}
+.it b{font:400 15px "Russo One",Impact,sans-serif;font-style:italic;display:block}.it span{font-weight:600;font-size:12.5px;color:var(--mute)}
+.pr{font-weight:800;color:var(--rock);white-space:nowrap;border:1.5px solid var(--rock);border-radius:999px;padding:0 9px}.pr.no{opacity:.45}
+.save{position:absolute;left:0;right:0;top:170px;text-align:center}
+.save .cap3{width:92px;height:58px;margin:0 auto 14px;background:linear-gradient(#ff7a6a,#c8211a);border-radius:50px 50px 8px 8px;border:3px solid #05060f;position:relative;box-shadow:0 0 30px #ff5a3c88}.save .cap3::after{content:"";position:absolute;right:-34px;bottom:-3px;width:44px;height:14px;background:#c8211a;border:3px solid #05060f;border-radius:0 12px 12px 0}
+.save .l1{font:400 30px/1.05 "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold);-webkit-text-stroke:2px #05060f;paint-order:stroke fill;text-shadow:0 4px 0 #05060f}
+.save .l2{font:400 22px "Russo One",Impact,sans-serif;font-style:italic;color:#fff;-webkit-text-stroke:1.5px #05060f;paint-order:stroke fill;margin-top:4px}
+.over{left:14px;right:14px;top:56px;padding:14px;text-align:center}
+.over h3{margin:0;font:400 28px/1 "Russo One",Impact,sans-serif;font-style:italic;color:var(--gold)}
+.over .sub{font-weight:700;color:var(--mute)}
+.ladder{display:flex;justify-content:center;gap:6px;margin-top:10px}.ladder i{width:34px;height:8px;border-radius:4px;background:#ffffff22}.ladder i.on{background:var(--gold)}
+.next{left:14px;right:14px;top:220px;padding:12px 14px;border-left:8px solid var(--orange)}
+.next h4{margin:0;font:400 19px "Russo One",Impact,sans-serif;font-style:italic}
+.next ul{margin:6px 0 0;padding:0;list-style:none;font-weight:700;font-size:14.5px}.next li{display:flex;justify-content:space-between;border-top:1px solid #ffffff22;padding:4px 0}.next li b{color:var(--gold)}
+.harder{margin-top:6px;font-weight:700;font-size:13px;color:#ffb7a8}
+.note{margin-top:28px;color:var(--mute);font-size:15px;max-width:74ch}
+@media(max-width:700px){.row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.shot{scroll-snap-align:center}}
+</style>
+
+<div class="band">
+<h1>Lunar League screens</h1>
+<p class="lede">The campaign in our polished look: the route map, a stop, a deal, the pick after a stop, the Pro Shop, a Rally Cap save and the run-over screen. Built on the 6 Dec proposal (D88, D89 still open).</p>
+
+<div class="row">
+
+<div class="shot"><div class="phone"><div class="stars"></div><div class="moon"></div>
+<div class="p top"><span class="disp">TIER 1</span><span class="caps lab">RALLY CAPS <i></i><i></i><i class="off"></i></span><span class="rocks"><b></b>34</span></div>
+<div class="club"><div class="lab">CLUB 2 OF 4</div><div class="disp">TYCHO THUNDER</div></div>
+<svg class="map" viewBox="0 34 284 604" aria-hidden="true"><g fill="none" stroke="#ffffff55" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"><path d="M142 520 L92 440 M142 520 L196 440 M92 440 L142 360 M196 440 L142 360 M196 440 L230 360 M142 360 L96 280 M142 360 L196 280 M230 360 L196 280 M96 280 L142 190 M196 280 L142 190"/></g><path d="M142 520 L92 440 L142 360" fill="none" stroke="#ff8a3a" stroke-width="4" stroke-linecap="round"/></svg>
+<div class="node done" style="left:142px;top:486px">AT<br>BAT</div>
+<div class="node done" style="left:92px;top:406px">CAGE</div>
+<div class="node shop" style="left:196px;top:406px">PRO<br>SHOP</div>
+<div class="node now" style="left:142px;top:326px">ON THE<br>LINE</div>
+<div class="node hunch" style="left:230px;top:326px">HUNCH</div>
+<div class="node" style="left:96px;top:246px">AT<br>BAT</div>
+<div class="node" style="left:196px;top:246px">CAGE</div>
+<div class="node boss" style="left:142px;top:156px">BOSS</div>
+<div class="tag" style="left:142px;top:194px">VS. BOOMER KOVAC</div>
+<div class="go" style="bottom:12px;padding:8px 0">PLAY STOP 3<small>On the Line · pays 10 rocks</small></div>
+</div><div class="cap">Route map<span>Four or five stops up the moon to the club's boss. Branches let you pick the shop or a riskier stop. Caps and rocks always on top.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">STOP 3 OF 5</span><span class="caps lab">RALLY CAPS <i></i><i></i><i class="off"></i></span><span class="rocks"><b></b>34</span></div>
+<div class="p sit"><div class="lab">ON THE LINE</div><h3>WALK IT OFF</h3><p>Bottom 9th, down 1, two outs. Runner on second.</p><div class="bases"><i></i><i class="on"></i><i></i><span class="lab" style="margin-left:6px">2 OUTS</span></div><div class="pay"><span>+10 ROCKS</span><span>+120 XP</span><span class="risk">FAIL: LOSE A CAP</span></div></div>
+<div class="p deal"><div class="k">DEAL OFFERED</div><h4>DRY TANK</h4><p>No Juice this stop. Win it anyway and take +6 more rocks.</p><div class="yn"><div class="y">TAKE IT</div><div class="n">NO DEAL</div></div></div>
+<div class="go">STEP IN</div>
+</div><div class="cap">A stop<span>The situation in one card: what you need, what it pays, what failing costs. A deal is offered before you start, never forced.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">CLEARED</span><span class="caps lab">RALLY CAPS <i></i><i></i><i class="off"></i></span><span class="rocks"><b></b>50</span></div>
+<div class="hint">PICK A TWIST</div>
+<div class="cards">
+<div class="tw"><div class="ic">4</div><h5>FOURTH OUT</h5><p>Once a game your inning gets a fourth out.</p></div>
+<div class="tw gold pick"><div class="ic">450</div><h5>TAPE MEASURE</h5><p>A homer over 450 ft scores an extra run.</p></div>
+<div class="tw"><div class="ic">2B</div><h5>GHOST RUNNER</h5><p>Every inning you bat starts with a man on second.</p></div>
+</div>
+<div class="reroll">REROLL · 3 ROCKS</div>
+<div class="go">TAKE TAPE MEASURE<small>Lasts the whole run</small></div>
+</div><div class="cap">The pick<span>Three twists that change how games play, no plain stat cards. Gold edge marks a rare one. One reroll for a few rocks.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p top"><span class="disp">PRO SHOP</span><span class="caps lab">RALLY CAPS <i></i><i></i><i class="off"></i></span><span class="rocks"><b></b>50</span></div>
+<div class="club" style="top:80px"><div class="lab">SPEND YOUR MOON ROCKS · THEY DON'T CARRY OVER</div></div>
+<div class="p shop">
+<div class="it"><div><b>POWER BOOST · VREL</b><span>+1 PWR grade for the run</span></div><span class="pr">8</span></div>
+<div class="it"><div><b>TEAM CONTACT</b><span>+1 CON for the whole lineup</span></div><span class="pr">20</span></div>
+<div class="it"><div><b>TWIST: LAST LICKS</b><span>Down late? Your last inning gets a free runner.</span></div><span class="pr">12</span></div>
+<div class="it"><div><b>FREE AGENT</b><span>Sign one player from a pick of three</span></div><span class="pr">8</span></div>
+<div class="it"><div><b>CLEAR A SETBACK</b><span>Remove one injury or slump</span></div><span class="pr">5</span></div>
+<div class="it"><div><b>RALLY CAP</b><span>Once a run</span></div><span class="pr no">25</span></div>
+</div>
+<div class="go alt">LEAVE SHOP</div>
+</div><div class="cap">Pro Shop<span>One per club map, on a branch you can skip. Rocks earned at stops only, never sold for money, no ads here. Greyed when you can't afford it.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div><div class="moon"></div>
+<div class="save"><div class="cap3"></div><div class="l1">RALLY CAP USED</div><div class="l2">STILL ALIVE</div><div class="lab" style="margin-top:10px">1 CAP LEFT · STOP 4 OF 5</div></div>
+<div class="go">KEEP GOING</div>
+</div><div class="cap">Rally Cap save<span>When a stop is lost and a cap saves the run: the ruled line, big and quick, then straight on. One tap.</span></div></div>
+
+<div class="shot"><div class="phone"><div class="stars"></div>
+<div class="p over"><div class="lab">LUNAR LEAGUE · TIER 1</div><h3>LEAGUE CLEARED</h3><div class="sub">4 clubs · 18 stops · 2 caps used</div><div class="ladder"><i class="on"></i><i></i><i></i><i></i><i></i></div><div class="lab" style="margin-top:6px">TIER 1 OF 5</div></div>
+<div class="p next"><h4>RUN IT BACK · TIER 2</h4><ul><li><span>XP</span><b>+25%</b></li><li><span>First clear</span><b>GOLD BAT WRAP</b></li><li><span>Rank</span><b>ROOKIE → PRO</b></li></ul><div class="harder">Harder: CPU pitchers start with full Juice.</div></div>
+<div class="go" style="bottom:84px">RUN IT BACK</div>
+<div class="go alt" style="font-size:16px;padding:9px 0">HOME</div>
+</div><div class="cap">Run over<span>One tap into the next tier, with exactly what it pays and the one thing that gets harder.</span></div></div>
+
+</div>
+<p class="note">Sample names and numbers. Every screen is coded with the game's fonts and colors, so the screens lane can measure straight off it. Prices and stop pay from the campaign chat's proposal; the shop and twists wait on D88 and D89.</p>
+</div>
