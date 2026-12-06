@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- BUG (yours): no umpire voice and no SAFE!/OUT! after the THROW HIM OUT QTE on defense. Review 375; baserunning chat, with the plate umpire. NEW ASK: a throwing meter with the arrows on throwing QTEs (green strong and on target, yellow slower, red short hop or wide; one tap). Review 376; fielding; launch or first update is your call (D95).
 - STANDS, part one (Unity 49d5bc4): you looked at a version with no upper deck on the left and kept the upper deck (it's now a two-number switch, off). Your real ask, queued as the rest of 372: fewer creases in the lower bowl at the poles, seats painted evenly like the web, and the web's camera flashes in the stands. On 353, the sightline you mean is past the outfield walls. Editor to fielding (center fielder jump).
 - DATES READ DONE (Monday deliverable, early; Unity Docs/audit/DATES.md): the must-have list is about 4x what one editor can do by the freeze (about 740 h vs about 315 h). Proposed "launch A" cut of about 205 h. Your call D95 (cut, move dates, or add a second editor on your PC). All five audit lists done.
 - YOUR CALL D94: no up-yours celebration; it comes out (archived, not deleted). Twerk stays. Given to the shows chat's line.
