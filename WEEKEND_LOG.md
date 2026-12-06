@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ADDED: skybox revamp (a brighter Earthrise that stands out, a sky full of stars and the Milky Way, NASA photos allowed with each source checked). Item 70.
 - ADDED: the app side: Bring a Friend invites (the web build had them in BUILD 933), friend leaderboards and challenge links, and the app essentials (Game Center, rate-the-app ask, iCloud saves, offline play, restore purchases, a widget). Items 67 to 69; new call D84 on invite rewards at launch.
 - PUSHING UNITY: a plan for what Unity can do that the browser couldn't (lighting, materials, post-processing, cameras, animation tools, shader fire, a living crowd, replays and one-tap sharing). port/PUSHING_UNITY.md; pre-launch items 64 to 66.
 - ADDED: scoreboard revamp (a living video board that's part of the park) and a real spectacle for balls off it, kept in the world instead of a screen effect. PRELAUNCH_LIST.md item 63.
