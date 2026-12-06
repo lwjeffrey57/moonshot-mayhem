@@ -6,6 +6,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 6 Dec, 14:53: GO / NO up while he runs it down, gone at his throw, no pause (review 358) (Unity a62668b; Mac only, not on the phone)
+- Batting half: the buttons show as the ball is down, stay up while the outfielder runs it down, close on his pickup frame as he goes into the throw (no answer = hold). 214's held frame and wall camera stop gone. Tag-ups unchanged. Pitching half: the Kraken runner's event starts on the pickup frame (no held frame).
+- 295 tests pass. Stills `Proof/C/dec6/go_no` (wall ball, man on first). Found: his feet sat behind the SEND button while running; fix queued next. Not seen: single, gapper, tag-up clip, sideways, phone.
+
 ## 6 Dec, 14:05: Juice pitch tail (355) and the pulled pitcher's feet (362) (Unity 3a3cd46, 9af8be3; ON THE PHONE: U1206.1356)
 - Every Juice pitch carries the outfielders' fire-throw trail in violet plasma (same dots, thickness, life, follow), with a faint slow crackle; both halves. Overdrive-only pitches unchanged; ball, speeds, timing untouched. Stills `Proof/B/dec6/juice_plasma` (batting view, pitching view, a fire throw). No clip.
 - The pulled pitcher's walk off: feet on the ground for every body. He follows the real mound height; the lowest foot is planted 2 cm over the ground; the no-body-under-ground check no longer counts a body's root, Armature or mesh objects (they floated the Tripo bodies, astra and ninja 7 to 16 cm). All ten pitcher bodies measured 2.0 cm through the whole walk. Stills of MAC `Proof/C/dec6/sulk_walk`. That check is shared: runners, umpires and brawls may now sit up to 7 cm lower (not looked at). CARLOS to recheck when his body lands.
