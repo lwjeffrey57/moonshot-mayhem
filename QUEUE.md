@@ -21,6 +21,7 @@ Guesses, not measured. "Editor hours" = time holding the one shared Unity editor
 | Haptics sweep | 46 (list) | SCREENS | M-L | about a day |
 | RALLY CAP rules (already ruled) | 333, 334 | SCREENS (campaign) | M | half a day |
 | Bat in the hands (Fable, from Wed) | 1 (list) | HITTING | L | 2 to 4 days |
+| Juice pitch fire trails, one per pitch type (Fable, from Wed) | 368 | PITCHING + SHOWS | M-L | a sheet of 11 trails first, then about a day |
 | Tunneling review, then fix (Fable, from Wed) | 367, item 22 | PITCHING | M | half a day for the review; the fix after his yes |
 | Lunar League playable end to end | campaign | SCREENS (campaign) | XL | about 10 editor days after the screens are approved (campaign chat's guess) |
 
