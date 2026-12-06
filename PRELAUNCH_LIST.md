@@ -1,6 +1,6 @@
 # Pre-launch list (owner, Sun 6 Dec, on the drive home)
 
-Everything he named that he wants hammered before launch, by lane, with the dispatcher's recommended tier. Tiers are recommendations until he signs off (D70). Freeze is Tue 29 Dec; launch Fri 15 Jan.
+Everything he named that he wants hammered before launch, by lane, with the dispatcher's recommended tier. Tiers signed off 6 Dec: "those tiers work for now"; he'll move things up or down as we go. Freeze is Tue 29 Dec; launch Fri 15 Jan.
 
 **A = launch needs it. B = in if it fits by the freeze. C = right after launch (first updates).**
 

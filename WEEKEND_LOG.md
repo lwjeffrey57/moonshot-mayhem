@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- YOUR CALL: the tiers stand for now. Added: right positions and handedness everywhere, pitching polish, a TUNNELED! effect with the CPU catching on if you spam a pair, GASSED gets worse every pitch, the cosmetics system, the reward screen after every win, notifications. PRELAUNCH_LIST.md items 20 to 26.
 - YOUR PRE-LAUNCH LIST (on the drive): bat clipping, bat flames and a fire trail, more homer cameras (your low down-the-line Derby shot), Derby polish and modes, daily login reward, wall-ball pacing, Razor-level lighting, an unlimited mode, the campaign, player cards and packs, menus and a mascot, more walk-ups, taunts and stances, the double-play flip you owe. All in PRELAUNCH_LIST.md with lanes and recommended tiers. New calls D70 to D73.
 - SET-UP: seven Unity lanes (hitting, pitching, fielding, baserunning, shows and cameras, screens and app, art and stadium), this chat routing; check-ins every day at about 9 am, 3 pm and 9 pm, one report a day at 9 pm. Finished one-off chats get archived (you said yes; reversible). Note: the Sat 9 pm check-in failed to run (access denied); fixed the schedule this morning, watching the next one.
 
