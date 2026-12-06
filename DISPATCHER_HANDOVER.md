@@ -45,6 +45,8 @@ The sound and rights list (red, yellow, green, with Drive source and a remake pr
 - `trig_016vy1Qu6uEhATSg35bqvizV` the performance check, twice daily, bound to this session.
 To move: create the same tasks bound to the new session (create_trigger with the same prompt and cron), then disable these two (update_trigger enabled=false). Don't delete them.
 
+**Pin the master (owner's standing rule, 6 Dec):** the current master design chat is always the pinned one in the project folder. At every hand-over the new chat titles itself "Moonshot Mayhem Design (master)", retitles the old one "... (retired <date>, use master)", and asks the owner to unpin the old and pin the new (no tool can pin a chat; he does it in the app).
+
 ## Tools and habits
 - Publishing a review item: `python3 tools/pub.py spec.json` with `{"items":[[n,"text"]],"board":{"Qn":"answer"},"open":["| Dn | ... |"]}`, then `python3 tools/review_index.py`, then update the counts in CLAUDE.md. Next review item: **348**. Next decision: **D88**. Next still: phone_193, pc_83.
 - Git: commit, then `git fetch -q origin main && git merge --no-edit -q FETCH_HEAD; git push -q origin HEAD:<this session's branch>; git push -q origin HEAD:main`.
