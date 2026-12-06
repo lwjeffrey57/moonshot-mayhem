@@ -21,6 +21,7 @@ Guesses, not measured. "Editor hours" = time holding the one shared Unity editor
 | Haptics sweep | 46 (list) | SCREENS | M-L | about a day |
 | RALLY CAP rules (already ruled) | 333, 334 | SCREENS (campaign) | M | half a day |
 | Bat in the hands (Fable, from Wed) | 1 (list) | HITTING | L | 2 to 4 days |
+| Tunneling review, then fix (Fable, from Wed) | 367, item 22 | PITCHING | M | half a day for the review; the fix after his yes |
 | Lunar League playable end to end | campaign | SCREENS (campaign) | XL | about 10 editor days after the screens are approved (campaign chat's guess) |
 
 Phone builds: about 20 to 40 min each; batched twice a day if the owner agrees.
