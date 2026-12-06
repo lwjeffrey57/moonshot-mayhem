@@ -67,6 +67,7 @@ Everything he named that he wants hammered before launch, by lane, with the disp
 | 59 | Promises owed to him by the dispatcher: the copy and lore sheet for his review (D67), a short guide to finding a trademark lawyer, the sound and rights list (Mon 7 Dec) | dispatcher | Opus | A |
 | 60 | He uploads his original Rokoku Vision iPhone videos to Drive ("Rokoku originals") before the Fable fielding work | owner | - | A |
 | 61 | Clean up stale notes: put a pointer at the top of every note that a later ruling overruled (campaign in the launch build, ads and purchases at launch, five clubs). Never delete anything (his 6 Dec rule) | dispatcher | Opus, lower effort | A |
+| 62 | MOONSHOTS: the special-show homers and the really long ones become "moonshots" in the game: the MOONSHOT! call, a counter on stats and cards, badges, daily challenges, a Derby bonus. Definition and the rename of the MOONSHOT difficulty level: D83 | SHOWS + SCREENS | Opus | A |
 
 Already on the list from earlier: haptics across the game, the QTE screen polish, the stadium polish (seating, lower bowl), timing by pitch location (D69).
 
