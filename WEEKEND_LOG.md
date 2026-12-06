@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- TODAY'S ORDER (yours): 1) Juice pitch trail (review 355, violet unless you say otherwise; PITCHING lane started), 2) wall ball wrap-up (stills and the bases check). Haptics saved for later, stopped before any work.
 - QUEUE: bat-in-hands survey skipped (your call) before it started; its chat stopped. The Wed Fable chat will do a short survey of its own before fixing. Still open: your Juice pitch trail message was cut off; the color proposal (violet) waits on the rest.
 - QUEUE: home progress card moved down the queue (your call); its chat told to save, write Handover/home_card.md and stop. Started the HITTING lane on the bat-in-hands survey (session_0188FLK2wcRJS6h2FB9Bqgaw, Opus, medium effort, survey only; Fable fixes from Wed).
 - HALO BOARD GLOW (Unity): too strong and not the tubes' exact color. Match the upper and lower neon tubes; turn it down with the lights on, keep it near today's strength for the lights-off show. Review 354; art and stadium lane.
