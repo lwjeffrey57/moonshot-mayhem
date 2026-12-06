@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ADDED: comebacker QTE animations another pass; double plays smoother (camera, fielding, the flip, the turn at second with your jump-throw over a sliding runner); QTE screens and inputs revised. PRELAUNCH_LIST.md items 29 to 31.
 - ADDED: smoother fielding (glove meets the ball, the transfer and throw, outfield angles), using your original Rokoku Vision iPhone videos as reference; and the advance and hold buttons timed into the live play instead of a pause. PRELAUNCH_LIST.md items 27 and 28.
 - YOUR CALL: the tiers stand for now. Added: right positions and handedness everywhere, pitching polish, a TUNNELED! effect with the CPU catching on if you spam a pair, GASSED gets worse every pitch, the cosmetics system, the reward screen after every win, notifications. PRELAUNCH_LIST.md items 20 to 26.
 - YOUR PRE-LAUNCH LIST (on the drive): bat clipping, bat flames and a fire trail, more homer cameras (your low down-the-line Derby shot), Derby polish and modes, daily login reward, wall-ball pacing, Razor-level lighting, an unlimited mode, the campaign, player cards and packs, menus and a mascot, more walk-ups, taunts and stances, the double-play flip you owe. All in PRELAUNCH_LIST.md with lanes and recommended tiers. New calls D70 to D73.
