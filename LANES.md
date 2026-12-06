@@ -40,3 +40,6 @@ Fable when any of these hold: the job is fine-grained body or animation math (ha
 - Before starting a job, send the dispatcher a one-line estimate of editor time; when done, the actual. The dispatcher keeps QUEUE.md.
 - While waiting for the editor, prep everything that doesn't need it: find the code and the cause, write the change and its tests as patches in the scratchpad (never edit the shared working tree while another chat holds the editor), measure what the web build does, and list the stills to shoot. The editor turn is then only apply, compile, test, stills, commit. Prep the next job in your line, too.
 - A standing allow list in the Unity repo's .claude/settings.json covers tests, safe git, phone installs and messaging the dispatcher (set up 6 Dec); anything outside it still asks the owner.
+
+## Graphic design goes through Canva (owner, 6 Dec)
+Branding, placards, cards, UI mockups, store and social art: the dispatcher designs or mocks them in Canva (connected, with its AI) and hands the exported files and specs to the lane. A lane that needs a graphic asks the dispatcher instead of drawing one by hand.

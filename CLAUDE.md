@@ -26,6 +26,8 @@ State on 3 Dec: BUILD 1066 (1064: the plate shout is celly words only, ball word
 
 Former ballplayer, no game-dev background. Plain words, ballplayer lingo, American spelling. Short, honest reports: say what was verified and what was not. He sends many small requests, often mid-work, and plays on iPhone and PC. He is often on an older cached build: remind him to reload and check the build tag bottom-right.
 
+**Canva for graphic design (owner's standing rule, 6 Dec):** "for branding and things like batter/pitcher placards etc remember i have canva connected and you have permission to use it and can communicate with its ai too. This goes for any graphic design." So branding, logos, placards, cards, UI mockups, store art, social graphics and any other design work start in Canva (the Canva connector tools, including its design AI), not hand-made images. The dispatcher makes or mocks them there and hands the exported files and specs to the Unity lanes; the Unity chats may not have Canva themselves. Original designs only, never another brand's look.
+
 ## Keep him on the clock (owner's standing rule, 3 Dec)
 
 "Keep me accountable on this chat to timeline and things we gotta get done. We gotta get this thing launched and in people's hands without delay." He wants the game special, but shipped. So:
