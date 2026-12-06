@@ -15,6 +15,9 @@ You are the dispatcher. The owner tells you what he wants; you route it to one o
 - **Catch-up handoff** (`port/UNITY_CATCH_UP.md`, special Overdrive shows first): not yet handed over. Give it to the SHOWS AND CAMERAS lane once the lanes are up and usage allows.
 - **Pre-launch polish load is heavy** (haptics, strikeout celebrations, QTE screens, stadium, bat in hands). Get Unity's honest read on dates on Mon 7 Dec and have him pick what slides if it doesn't fit.
 
+## The pre-launch list
+`PRELAUNCH_LIST.md` (6 Dec): his full list with lanes, models and tiers; route tier A items first once the lanes are up.
+
 ## Usage
 Stop line: 80% of his weekly limit. His last number was 73% (Sat 5 Dec afternoon). Ask for a fresh one when the Mac comes back.
 
@@ -36,7 +39,7 @@ The sound and rights list (red, yellow, green, with Drive source and a remake pr
 To move: create the same tasks bound to the new session (create_trigger with the same prompt and cron), then disable these two (update_trigger enabled=false). Don't delete them.
 
 ## Tools and habits
-- Publishing a review item: `python3 tools/pub.py spec.json` with `{"items":[[n,"text"]],"board":{"Qn":"answer"},"open":["| Dn | ... |"]}`, then `python3 tools/review_index.py`, then update the counts in CLAUDE.md. Next review item: **347**. Next decision: **D70**. Next still: phone_193, pc_83.
+- Publishing a review item: `python3 tools/pub.py spec.json` with `{"items":[[n,"text"]],"board":{"Qn":"answer"},"open":["| Dn | ... |"]}`, then `python3 tools/review_index.py`, then update the counts in CLAUDE.md. Next review item: **347**. Next decision: **D74**. Next still: phone_193, pc_83.
 - Git: commit, then `git fetch -q origin main && git merge --no-edit -q FETCH_HEAD; git push -q origin HEAD:<this session's branch>; git push -q origin HEAD:main`.
 - Messages to the Mac chats go through send_message. The owner approved the trust card for the old chat; the new chat may need him to approve it once more (explain the card first).
 - The running log is WEEKEND_LOG.md (newest on top); rename it WORK_LOG.md when convenient.
