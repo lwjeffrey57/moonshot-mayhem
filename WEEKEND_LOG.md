@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- PLAYTEST (you, U1206.1728): tag-up GO / NO timing feels fine; leave it as is (review 371 touches only balls in play).
 - GO / NO WINDOW (yours, on U1206.1728): you like the pace but there's not enough time to react. Fix: buttons up as soon as the ball is surely a hit (not at landing), up through the first half of the throw, never under about 1.5 s, thumb-placed; no slow motion. Review 370; next on the editor after the callout match.
 - ON YOUR PHONE: U1206.1728 (installed 5:30 pm): Overdrive haze gone after the show and under pause, no blue over the FT pill, no batter card under PAUSED (review 365, 408cf7e); a flickering cyan bar over the Overdrive run chip fixed on the way; outfielders flat out once the ball is past them (item 9, b1d99cb); GO / NO placed clear of the fielder (0911de7). 297 pass. Not seen: sideways, motion. Editor: shows chat on the callout match (351), about 1 h 15 min.
 - OUTFIELDERS FASTER DONE (item 9; Unity b1d99cb; Mac, on the phone with the next build): once the ball is past them or off the wall they sprint 26 to 28 ft/s (1.35x their fly-ball pace); catch range untouched. The extra bases from the wall ball fix went 269 to 0 of 2,490, outs unchanged. Pickups about 1 to 1.5 s quicker (gap 6.91 to 5.41 s). 297 tests pass; stills Proof/C/dec6/item9. Not seen in motion, sideways or on the phone. Editor to the shows chat: Overdrive fixes, then a phone build, then the callout match.
