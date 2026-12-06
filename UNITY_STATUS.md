@@ -498,3 +498,7 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 ## 6 Dec, 12:58: Unity bd81212, hitting lane: TIMING CHECK (measure only, docs)
 
 - `Docs/TIMING_CHECK.md` in moonshot-unity. Scored perfect = bat on ball at the plate in the game clock on every pitch (0 ms). The perfect tap is 70 ms ahead (SW_T, the ring shows it; same as the web build). Not made up for: screen lag, estimated 15 to 25 ms on a phone, unmeasured; it is bigger than the perfect band from ALL-STAR up. Proposal: measure it, then judge the tap against the picture shown (`SwingDt -= DisplayLag`; would be a rules change). D69 should come after. Nothing in the game changed.
+
+## 6 Dec, 15:14: Unity 7c6eb2c, hitting lane: review 366 (phone build U1206.1511, carries 358 too)
+
+- Way-late swings now show the miss replay too: crosshair where he swung, ball where it crossed, same beat as a whiff. It never holds the next pitch (it goes when the wind-up starts) and is hidden under the strikeout scene. Way early and ordinary whiffs already showed it. Stills Proof/hitting/dec6/review366. 296 tests pass. Seen and left: the pitch-speed tag can sit over the ring on an ordinary whiff.
