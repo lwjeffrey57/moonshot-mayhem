@@ -25,3 +25,6 @@ Guesses, not measured. "Editor hours" = time holding the one shared Unity editor
 | Lunar League playable end to end | campaign | SCREENS (campaign) | XL | about 10 editor days after the screens are approved (campaign chat's guess) |
 
 Phone builds: about 20 to 40 min each; batched twice a day if the owner agrees.
+
+## Estimates from the lanes (6 Dec)
+- 366 crosshair on way-late swings: about 20 min editor (hitting chat); patch prepped. Editor order now: pitching 355, fielding 358, pitching 362, hitting 366.
