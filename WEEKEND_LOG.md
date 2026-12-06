@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ADDED: gloves (size, angle, right hand, no palm through the mitt at first base); umpires (better spots, right size, one for plays at the plate); hands in close shots (the tag-out fist pump that looks like a chop). PRELAUNCH_LIST.md items 32 to 34.
 - ADDED: comebacker QTE animations another pass; double plays smoother (camera, fielding, the flip, the turn at second with your jump-throw over a sliding runner); QTE screens and inputs revised. PRELAUNCH_LIST.md items 29 to 31.
 - ADDED: smoother fielding (glove meets the ball, the transfer and throw, outfield angles), using your original Rokoku Vision iPhone videos as reference; and the advance and hold buttons timed into the live play instead of a pause. PRELAUNCH_LIST.md items 27 and 28.
 - YOUR CALL: the tiers stand for now. Added: right positions and handedness everywhere, pitching polish, a TUNNELED! effect with the CPU catching on if you spam a pair, GASSED gets worse every pitch, the cosmetics system, the reward screen after every win, notifications. PRELAUNCH_LIST.md items 20 to 26.
