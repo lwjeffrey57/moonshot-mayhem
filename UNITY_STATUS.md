@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 6 Dec, 18:13: review 351, the PERFECT! / LIFT OFF! call family matched to #pop (Unity 3408181; Mac only, not on the phone)
+- Measured in index.html: timing, slam keyframes, colors, font, outline and drop already matched. Changed: the spot per kind (21.5% / PERFECT! 16.5% / sharp 17.5% upright; 12.5 / 8 / 8.5% sideways; hot non-sharp 2% lower), size as a share of the screen width (sideways had been three quarters of the web's), the cubic-bezier(.2,1.4,.3,1) inside each slam step, the family glow on yellow / hot / cool words, the gap down to the read-out.
+- Unity ahead (UNITY_FIRST row owed): the call never touches SOUND ON (upright PERFECT! drops under it) and never covers the Juice bars' BATTER / PITCHER words sideways (the web's own sideways calls do); the dark cloud behind big calls stays (owner, 2 Dec).
+- 297 pass. Side-by-sides web vs Unity, upright and sideways (PERFECT!, LIFT OFF!, WHAT A SNAG!, ROPED!): Proof/shows/dec6/review351. NOT DONE: the entrance strips (first try failed), PLAY BALL / HBP / QTE / brawl calls not re-checked at the new spot, the phone.
+
 ## 6 Dec, 17:31: review 365, Overdrive homer leftovers (Unity 408cf7e; ON THE PHONE: U1206.1728)
 - The blue haze left on screen after an Overdrive homer (phone_199) was the soft blue cloud behind the bag shout: it was never switched off when the shout ended. It now goes with the shout, and nothing is left on screen or under the pause screen. The call's wide blue haze no longer reaches over the FT pill (it stops under it). The hitter card is off while paused, so PAUSED is clear of it.
 - Found on the way (from 82df4d2): the blue rim of the Overdrive sub chip flipped in front of the chip every other frame, a solid cyan bar over "552 FT · +1 RUN" half the time. Fixed.
