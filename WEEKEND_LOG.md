@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- YOUR CALL D94: no up-yours celebration; it comes out (archived, not deleted). Twerk stays. Given to the shows chat's line.
 - LICENSES DONE (Unity Docs/audit/LICENSES.md): 3 free-for-apps fonts, 7 Unity packages carrying 5 open-source notices, no outside plugins. One gap: the Liberation Sans license text isn't in the project yet (easy add). Ready for the credits screen. Audit chat on the honest dates read last.
 - NETWORK CHECK DONE (Unity Docs/audit/NETWORK.md): today the game makes zero network calls and has no third-party SDKs, so the privacy label would be "Data Not Collected". That changes once the ad package (ruled yes 6 Dec), crash reports and Game Center go in: the label gets redone then. Owed: watch a real release build with a network monitor, confirm the privacy manifest, strip unused web modules.
 - COUNTS DONE (Monday deliverable, early; Unity Docs/audit/COUNTS.md): 76 bodies across 5 clubs; only 5 batting stances shared by 45 hitters; 9 walk-ups in use (36 exist); ONE pitching delivery for all 25 pitchers (the biggest gap). Two celebrations flagged for the 12+ rating: your call D94.
