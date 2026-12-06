@@ -6,6 +6,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 6 Dec, 14:05: Juice pitch tail (355) and the pulled pitcher's feet (362) (Unity 3a3cd46, 9af8be3; ON THE PHONE: U1206.1356)
+- Every Juice pitch carries the outfielders' fire-throw trail in violet plasma (same dots, thickness, life, follow), with a faint slow crackle; both halves. Overdrive-only pitches unchanged; ball, speeds, timing untouched. Stills `Proof/B/dec6/juice_plasma` (batting view, pitching view, a fire throw). No clip.
+- The pulled pitcher's walk off: feet on the ground for every body. He follows the real mound height; the lowest foot is planted 2 cm over the ground; the no-body-under-ground check no longer counts a body's root, Armature or mesh objects (they floated the Tripo bodies, astra and ninja 7 to 16 cm). All ten pitcher bodies measured 2.0 cm through the whole walk. Stills of MAC `Proof/C/dec6/sulk_walk`. That check is shared: runners, umpires and brawls may now sit up to 7 cm lower (not looked at). CARLOS to recheck when his body lands.
+
 ## 6 Dec, 12:00: wall balls, review 349 (Unity ed26c2b; Mac only, not on the phone)
 - The runners race the pickup the picture shows: bases decided after the fielder's real pickup time (his run meeting the rolling ball), same pickup-to-throw gap as before. 269 of 2,490 balls past an outfielder now give up an extra base, none fewer. Both halves (shared judge). A change from the web build; `Judgment.RaceOnShownPickup` off = the web's race.
 - Stills of a carom, a roller and a dead ball at pickup and release on both halves (`Proof/C/dec6/wall_ball`, `Proof/D/dec6/wall_ball`). Carom hand 14-16 cm from the ball, dead-ball pickup 22-31 cm.
