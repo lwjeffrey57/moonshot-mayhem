@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- LOW LINER CATCHES: through-the-legs glove and a jerk up after the catch. Fix: catch clips picked by height and side, glove tracking limited to a small final touch and never between the legs, a smooth show-the-ball follow-through. Review 359; fielding lane, sixth in today's line. Phone confirmed: connected, trusted, the game opens, signing good to Sun 13 Dec 9:47 am (reminder set for Sat).
 - YOUR RULE CHANGE: GO / NO buttons show as soon as the ball won't be caught, go away when the outfielder starts his throw; no pause between fielding and throwing (smooth pickup into the throw); tag-ups unchanged. Replaces the pause in review 214. Review 358; third in today's order, fielding lane.
 - GLOVE: your still of the first baseman's force-out catch, hand showing through the mitt (phone_197). Review 357, part of pre-launch item 32; fielding lane after lost in the lights.
 - LOST IN THE LIGHTS: better, but the fielder looks like he grabs it bare-handed right as it lands. Fix: he loses it, it lands and bounces, then he finds it and picks it up (glove or bare hand by height, review 215). Review 356; fielding lane, after the wall ball wrap-up. Home card chat parked (Unity afaa5b1, Handover/home_card.md) and archived.
