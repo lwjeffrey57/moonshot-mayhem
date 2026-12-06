@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ON YOUR PHONE: U1206.1830: GO / NO up sooner on sure hits, gone at the pickup (review 371, eb07e94); hitter callouts matched to the web (review 351, 3408181). Editor: center fielder jump, then halo glow, homer trot (+ phone build), stands, comebacker.
 - MOON HOP (yours): audit and perfect it. It isn't always clear, the MOON HOP! call goes missing (especially on defense), it may sit in the wrong spot, and it needs its own sound. Fix: a clear dust burst and kick at the hop, the fielder eaten up when it beats him, the call every time at the hop spot on both halves, an original recognizable hop sound. Review 374; shows lane with fielding, about half a day to a day.
 - GO / NO EARLIER DONE (review 371; Mac, phone build running): buttons come up while the ball is still on its way once it's surely a hit, gone at the pickup as before. Windows with a man on first: single 0.19 to 0.91 s, gapper 0.43 to 2.68 s, wall ball 1.19 to 3.64 s. Tag-ups untouched; 298 pass. Comebacker QTE (373) estimate 2.5 to 3 h.
 - COMEBACKER QTE (yours): keep the flow (ball hit sharply at him, pan to the QTE, then the result), but Unity's jump catch and snag are behind the web in presentation, animation and sound. Match the web's (build sheet port/COMEBACKER_PRESENTATION.md), mix in the snag like the web does, with your Rokoku snag video as reference. Review 373; fielding lane, about a day.
