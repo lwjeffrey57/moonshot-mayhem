@@ -19,7 +19,7 @@ You are the dispatcher. The owner tells you what he wants; you route it to one o
 `PRELAUNCH_LIST.md` (6 Dec): his full list with lanes, models and tiers; route tier A items first once the lanes are up.
 
 ## First job for Unity when the Mac is back
-Trim Unity's CLAUDE.md (about 380 KB) to a short core; move the rest to notes read on demand (pre-launch item 41). Also tell the campaign lane its Docs/campaign_draft/DESIGN.md is stale: the Lunar League is in the launch build (D37, 5 Dec).
+Trim Unity's CLAUDE.md (about 380 KB) to a short core, following `port/UNITY_CLAUDE_TRIM.md` exactly: move, never delete (owner's hard rule, 6 Dec); master sheet first, proof that nothing was lost (pre-launch item 41). Also tell the campaign lane its Docs/campaign_draft/DESIGN.md is stale: the Lunar League is in the launch build (D37, 5 Dec).
 
 ## Usage
 Stop line: 80% of his weekly limit. His last number was 73% (Sat 5 Dec afternoon). Ask for a fresh one when the Mac comes back.

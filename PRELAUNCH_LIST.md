@@ -46,7 +46,7 @@ Everything he named that he wants hammered before launch, by lane, with the disp
 | 38 | Network check of a real release build on a phone: no calls at launch beyond what the privacy label says | SCREENS | Opus | A |
 | 39 | Bugz jerseys: repaint the made-up Tripo lettering | ART | Opus | A |
 | 40 | Make the web repo private before social clips start (about 29 Dec) | owner | - | A |
-| 41 | Unity's main instructions file is about 380 KB (roughly 95,000 tokens loaded by every Unity chat at start). Trim to a short core and move the rest into notes read on demand | first Unity chat when the Mac is back | Opus | A (usage) |
+| 41 | Unity's main instructions file is about 380 KB (roughly 95,000 tokens loaded by every Unity chat at start). Trim to a short core; MOVE, never delete: a byte-for-byte master sheet keeps everything, plus topic files per lane and a check that nothing was lost (`port/UNITY_CLAUDE_TRIM.md`) | first Unity chat when the Mac is back | Opus | A (usage) |
 | 42 | Behind-the-plate camera when pitching ("we'll need it eventually") | SHOWS | Opus | C |
 | 43 | Fielding ratings per fielder (range, hands, arm) | FIELDING | Opus | C |
 

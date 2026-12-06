@@ -37,6 +37,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 6 Dec | TRIM UNITY'S INSTRUCTIONS, NEVER DELETE: "yes, that sounds like a great idea. The only thing is I absolutely do not want to delete any ounce of detail... So if we trim things, I don't want to delete things." A master sheet keeps everything; agents read a short core plus their lane's notes; for more: the hub, then the dispatcher, then him last. No confusion, no extra steps. Applies to every trim in both projects. | `port/UNITY_CLAUDE_TRIM.md` |
 | 6 Dec | PRE-LAUNCH TIERS (was D70): "those tiers work for now. We can reassess as we're working through them and move things up or down as I feel like it's necessary". Items 20 to 26 added the same day (positions and handedness, pitching polish, TUNNELED with anti-cheese, punishing GASSED, cosmetics, the reward loop, notifications). | `PRELAUNCH_LIST.md` |
 | 5 Dec | THE NAME (was D68): "Keep Moonshot Mayhem, Legends as backup". Moonshot Mayhem stays; MOONSHOT LEGENDS is the backup. Next: file the trademark on Moonshot Mayhem this month (about $350 for the games class, or through a flat-fee lawyer who can also glance at the privacy policy and terms); the lawyer weighs the nearby MOONSHOT GAMES filings. | `port/TRADEMARK_CHECK.md` |
 | 5 Dec | ORANGE CALL SCREENSHOT (was D26): he sent one from his iPhone on BUILD 1066, OUTTA HERE! over the halo board's NO DOUBTER ribbon. Saved as `port/look/phone_192.jpg`. | review 346 |
