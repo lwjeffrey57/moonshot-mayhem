@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- He will check the Spanish himself (D86). ANNOUNCER: he wants one, done right (short barks, works with skipping, small size, Lunar League Hall of Famer, Kitzrow meets The Finals energy, original voice). port/ANNOUNCER.md; item 79; D87 open.
 - INTERNATIONAL: he wants it international by launch, Latin America and Japan first. Plan: auto-detect from the phone, units by region, a translation sheet, native checkers. port/LANGUAGES.md; item 78; D86 open.
 - SHARING PLAN: clips recorded as recipes and rendered at a break (no slowdown), upright and branded, one tap to TikTok or Instagram with a caption and your invite code, a highlights locker, a small daily reward. Note: uncleared sounds can get shared clips muted, so the rights list matters here too. port/SHARING.md; item 77.
 - ADDED: a TV-style Derby spray chart: every homer's path drawn from above, one at a time (tap to show all), the longest in its own color, per round and for the whole Derby, CPU rounds simmed with their own charts, shareable. Item 76.
