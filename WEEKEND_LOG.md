@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ALLOW LIST DONE (Unity 32f6eb3 + 0d89650, 51 rules, you approved): tests, safe git, phone builds, code edits under Assets/Docs/Handover/tools, stills, messaging the dispatcher. No deletes, sudo, installs or force pushes. Chats started before it may still prompt once; new chats load it.
 - SETUP (you said yes): a setup chat is making a standing allow list for the Unity chats (tests, safe git, phone installs, messaging me; never deletes or force pushes); you approve it once. New lane habits: a status line before any long wait; hand over at half memory. In LANES.md.
 - WALL BALL DONE (review 349; Unity ed26c2b, Mac only, not on the phone yet): the fielder goes to the ball; stills of a high carom, a roller and a dead ball, both halves (Proof/C/dec6/wall_ball, Proof/D/dec6/wall_ball). Runners now race the pickup you see: about 1 in 9 balls past an outfielder gives up one more base. Your call D90 (keep it; get the outfielder there faster in item 9). Found, not fixed: a one-frame flash of the center fielder on a gap roller (pitching half). That chat handed over (Handover/fielding.md); a fresh fielding chat takes 358, 356, 357, 359 and the flash.
 - YOUR RULE: any umpire on screen for a call is squared to the play (a slight angle for realism is fine). Review 364; covers every base, the plate and the result screens.
