@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- YOUR RULE: any umpire on screen for a call is squared to the play (a slight angle for realism is fine). Review 364; covers every base, the plate and the result screens.
 - UMPIRE AT THE PLATE: missing on plays at home (your still phone_198). Put him where you said, on the crater middle left, facing the play, never blocking the tag, his call on the same frame as SAFE!/OUT!. Review 363; baserunning lane with the trot fix.
 - CARLOS: his body (romero) comes out, archived not deleted; he gets a new body you pick from stills (review 361, art lane). PULLED PITCHER SULK WALK: feet never through the ground, every pitcher body (review 362, pitching lane, next after the Juice trail).
 - HOMER TROT: no runner ever passes through the batter (or anyone) on the trot cams. Fix at the source: keep a gap, the ones behind slow with the ones ahead. Review 360; baserunning lane, next after today's order.
