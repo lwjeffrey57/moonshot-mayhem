@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- Late morning: new master chat up (pinned rule added: the master is always the pinned chat). Your usage stop line moved to 85%. Both scheduled tasks re-made on the new chat (performance check, lanes check-in) and the old ones switched off. The trust card approved, so this chat can message the Mac chats again. Answered Q77 (home progress card, review 348) and Q78 (wall ball pickup, review 349) and sent both to their chats.
 - Morning: Mac back. U1205.0758 installed and re-signed (good to 13 Dec; he signed Xcode back in). First create_session on the Mac worked: "Notes trim" (session_0188FLK4PJX3EPGqAzEQbGQo) is shrinking Unity's CLAUDE.md per port/UNITY_CLAUDE_TRIM.md. 38 finished one-off chats archived (reversible). The three asks queued while the Mac was off (rocket hitbox, haptics, bat survey) never arrived; re-send as lane jobs. Weekly usage resets about Wed 9 Dec morning ET. He is uploading every raw Rokoku mocap phone video to Drive, folder "Rokoku raw" (item 60, feeds item 27 fielding).
 - He will check the Spanish himself (D86). ANNOUNCER: he wants one, done right (short barks, works with skipping, small size, Lunar League Hall of Famer, Kitzrow meets The Finals energy, original voice). port/ANNOUNCER.md; item 79; D87 open.
 - INTERNATIONAL: he wants it international by launch, Latin America and Japan first. Plan: auto-detect from the phone, units by region, a translation sheet, native checkers. port/LANGUAGES.md; item 78; D86 open.
