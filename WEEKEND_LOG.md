@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- MOON HOP AUDIT (shows chat, from the code): the rule matches the web; hops happen on both halves, but when you're on defense there's NO call at all (the check bails out in pitch mode and the mound screen has no hop call); on offense the call is missed after a camera cut; nothing else marks a hop (no dust, sound or fielder reaction); and the campaign's MOON HOP DAY x2 is never read, so it does nothing. Fix approved: call on both halves at the hop spot, dust burst, its own sound, the fielder eaten up, the Moon Hop Day bug. About 1.5 h on the editor, after the trot and plate umpire.
 - ASSIGNED (your new rule): SHOWS lane (3) for the moon hop (374) plus the callout recheck; AUDIT lane, no editor, for Monday's lists (rights, counts, network/privacy, licenses, honest dates); baserunning gets the plate umpire (363/364) after the trot; art gets the rocket hit box after the glow; screens gets the pitch-speed tag after its three.
 - YOUR STANDING RULE: assign work to agents the moment it makes sense, without asking first (unless you say otherwise). Written into CLAUDE.md.
 - YOUR CALL: the coded screen mockups work for now; they're the design target for the screens and campaign lanes (port/ui_kit/).
