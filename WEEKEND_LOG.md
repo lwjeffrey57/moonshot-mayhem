@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ADDED: more follow-through shots at the plate with swag that fits the swing (golf finish on low pitches, one-handed reach, bat flips, bat drops, a hop out of the box on a no-doubter), each player with his own style. PRELAUNCH_LIST.md item 45.
 - ADDED: missing ball flights (pop-ups behind the plate, sky-high pops off a just-missed great swing or a Juice or Overdrive swing under it, and a list of others to check). An audit of every flight first. PRELAUNCH_LIST.md item 44.
 - YOUR CALL: trim Unity's instructions file, but never delete anything. Plan: a byte-for-byte master sheet first, then short lane notes, a check that every line survived, and a set lookup order (notes, master sheet, me, you last). port/UNITY_CLAUDE_TRIM.md.
 - CROSS-CHECK of every list in both projects: 11 things had fallen through the cracks. Added to the pre-launch list as items 35 to 43 (older iPhones, app icon and logo, credits screen, network check, Bugz jerseys, repo private, trimming Unity's huge instructions file, and two after-launch items); new calls D74 to D78. Also: Unity's campaign notes still say the campaign waits until after launch; they need updating to your 5 Dec call. Full read: port/LIST_GAPS_DRAFT.md.
