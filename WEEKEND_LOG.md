@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- GO / NO EARLIER DONE (review 371; Mac, phone build running): buttons come up while the ball is still on its way once it's surely a hit, gone at the pickup as before. Windows with a man on first: single 0.19 to 0.91 s, gapper 0.43 to 2.68 s, wall ball 1.19 to 3.64 s. Tag-ups untouched; 298 pass. Comebacker QTE (373) estimate 2.5 to 3 h.
 - COMEBACKER QTE (yours): keep the flow (ball hit sharply at him, pan to the QTE, then the result), but Unity's jump catch and snag are behind the web in presentation, animation and sound. Match the web's (build sheet port/COMEBACKER_PRESENTATION.md), mix in the snag like the web does, with your Rokoku snag video as reference. Review 373; fielding lane, about a day.
 - CAMPAIGN SCREENS, CODED (your ask): the Lunar League route map, a stop with a deal, the twist pick, the Pro Shop, the Rally Cap save and the run-over screen with RUN IT BACK · TIER 2, in our polished look: https://claude.ai/artifact/7fLxDdcQfptHGxWKGZ8ZJY; source port/ui_kit/lunar_league_screens.html. Built on the 6 Dec proposal (D88, D89 open).
 - STANDS: join the lower bowl and the left field seats into one smooth sweep for now (stadium design not final; built so it's easy to change). Review 372; art chat after the halo glow, behind the homer trot.
