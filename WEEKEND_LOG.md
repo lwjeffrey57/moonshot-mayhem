@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- ADDED: a size and loading plan (measure first; aim for a first download under about 200 MB, the rest in the background; quick loads; a performance check on every build). PRELAUNCH_LIST.md item 49.
 - ADDED: a full haptics sweep (contact, wall balls, the ball landing, catches, no-doubters, Overdrive, the crowd-shake), a real stadium light show that goes properly dark, and a halo board revamp with full-ribbon animations like MAKE SOME NOISE and GET UP timed to big moments. PRELAUNCH_LIST.md items 46 to 48.
 - ADDED: more follow-through shots at the plate with swag that fits the swing (golf finish on low pitches, one-handed reach, bat flips, bat drops, a hop out of the box on a no-doubter), each player with his own style. PRELAUNCH_LIST.md item 45.
 - ADDED: missing ball flights (pop-ups behind the plate, sky-high pops off a just-missed great swing or a Juice or Overdrive swing under it, and a list of others to check). An audit of every flight first. PRELAUNCH_LIST.md item 44.
