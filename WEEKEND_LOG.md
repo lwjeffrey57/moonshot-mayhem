@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- TIMING CHECK DONE (Unity bd81212, measure only): in the game clock perfect = bat on ball at the plate on every pitch; but the phone's screen lag (estimated 15 to 25 ms) is bigger than the perfect window from ALL-STAR up, so a swing perfect to the eye can score a hair late. Your call D91 (measure the lag, then shift the window). PLACARDS: mocking batter and pitcher placards in Canva.
 - PERFECT TIMING CHECK started (your yes): the hitting lane measures, per pitch and speed, whether perfect timing lands when you see the ball reach the plate. Measure only, no changes. Session_0188FLK4Bkk6ZKkABrtvgv6C.
 - MARKET RESEARCH: you played "Slugfest" (your word: "pretty mid"; not much fun; the gameplay doesn't feel good enough; a couple of camera shots done well). Takeaway for us: feel first. Notes in port/MARKET_NOTES.md.
 - ALLOW LIST DONE (Unity 32f6eb3 + 0d89650, 51 rules, you approved): tests, safe git, phone builds, code edits under Assets/Docs/Handover/tools, stills, messaging the dispatcher. No deletes, sudo, installs or force pushes. Chats started before it may still prompt once; new chats load it.
