@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- UMPIRE AT THE PLATE: missing on plays at home (your still phone_198). Put him where you said, on the crater middle left, facing the play, never blocking the tag, his call on the same frame as SAFE!/OUT!. Review 363; baserunning lane with the trot fix.
 - CARLOS: his body (romero) comes out, archived not deleted; he gets a new body you pick from stills (review 361, art lane). PULLED PITCHER SULK WALK: feet never through the ground, every pitcher body (review 362, pitching lane, next after the Juice trail).
 - HOMER TROT: no runner ever passes through the batter (or anyone) on the trot cams. Fix at the source: keep a gap, the ones behind slow with the ones ahead. Review 360; baserunning lane, next after today's order.
 - LOW LINER CATCHES: through-the-legs glove and a jerk up after the catch. Fix: catch clips picked by height and side, glove tracking limited to a small final touch and never between the legs, a smooth show-the-ball follow-through. Review 359; fielding lane, sixth in today's line. Phone confirmed: connected, trusted, the game opens, signing good to Sun 13 Dec 9:47 am (reminder set for Sat).
