@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- YOUR NEXT THREE: 1) center fielder's one-frame jump (fielding chat, after GO / NO and the phone build), 2) halo board glow (new ART lane chat, auto mode), 3) homer trot runners (new BASERUNNING lane chat, auto mode; it does a phone build after). Both new chats prep now and hand the editor along in order.
 - CALLOUT MATCH DONE (review 351; Unity 3408181; Mac only, on the phone with the next build): Unity's PERFECT! / LIFT OFF! family now sits where the web's does per kind, sizes by screen width, slams in with the web's overshoot, and has the family glow. Unity is ahead in one way: its calls never touch SOUND ON or the sideways Juice labels. Side-by-sides Proof/shows/dec6/review351. Not done: entrance clips, and a recheck of PLAY BALL / HBP / QTE / brawl calls at the new spot. Shows chat handed over (Handover/shows.md). Editor now with the fielding chat (GO / NO earlier, 371).
 - PLAYTEST (you, U1206.1728): tag-up GO / NO timing feels fine; leave it as is (review 371 touches only balls in play).
 - GO / NO WINDOW (yours, on U1206.1728): you like the pace but there's not enough time to react. Fix: buttons up as soon as the ball is surely a hit (not at landing), up through the first half of the throw, never under about 1.5 s, thumb-placed; no slow motion. Review 370; next on the editor after the callout match.
