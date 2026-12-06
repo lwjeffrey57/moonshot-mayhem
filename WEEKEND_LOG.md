@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- OVERDRIVE BOOSTS on the batter card: Unity's barely read (pale grades, tiny arrows); match the web (bright cyan pop-in, gold S+, green screen-edge glow at switch-on). Brief port/OD_BUFF_MATCH.md, your still phone_194, review 352; screens and app lane, after haptics.
 - CALLOUTS: Unity must match the web build's PERFECT! / LIFT OFF! family exactly (timing, placement, color, font, glow, style, movement). Brief port/CALLOUT_MATCH.md, your still phone_193, review 351; queued for the shows and cameras lane after the blue-callout job.
 - BAT IN HANDS note (yours): on the Tripo models the hands go wavy where the bat clips through them. Added to port/BAT_IN_HANDS.md for the survey and the Fable fix.
 - CAMPAIGN PROPOSAL in (your ask in review 347): cut the opening draft, plan screen and plain stat cards; add six DEALS, eight run-long twists, a PRO SHOP paid in MOON ROCKS earned at stops (never sold), RUN IT BACK · TIER n with 5 tiers. Your calls: D88 (the proposal) and D89 (RALLY CAP in the shop). Trim proof checked (0 lines lost; Unity's notes now 15 KB). Campaign chat is near full; a fresh one picks up from its HANDOVER.md once the editor frees up. Its guess: about 10 editor days to play the Lunar League end to end on the phone after the screens are approved.
