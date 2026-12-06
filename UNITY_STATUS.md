@@ -5,6 +5,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 6 Dec, 12:00: wall balls, review 349 (Unity ed26c2b; Mac only, not on the phone)
+- The runners race the pickup the picture shows: bases decided after the fielder's real pickup time (his run meeting the rolling ball), same pickup-to-throw gap as before. 269 of 2,490 balls past an outfielder now give up an extra base, none fewer. Both halves (shared judge). A change from the web build; `Judgment.RaceOnShownPickup` off = the web's race.
+- Stills of a carom, a roller and a dead ball at pickup and release on both halves (`Proof/C/dec6/wall_ball`, `Proof/D/dec6/wall_ball`). Carom hand 14-16 cm from the ball, dead-ball pickup 22-31 cm.
+- Found, not fixed: a one-frame flash of the center fielder on a gap roller on the pitching half (handover written).
+
 ## 6 Dec: blue Overdrive call on every ball in play (review 333.5), Unity commit 82df4d2
 
 - Any ball put in play off the Overdrive bat (not fouls) gets the blue call look, from contact until the next hitter walks up; was homers only, as the web build's odhr. Seen on the Mac in a still (an Overdrive single: BELTED! in blue). Mac, not the phone: no phone build this weekend.
