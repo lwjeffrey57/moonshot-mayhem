@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- YOUR CALL D90: keep the wall ball fix and make outfielders faster now. New FIELDING lane (3) chat started on item 9 (quicker read, true angle route to the carom, full speed, pickup straight into the throw), measured against the extra-base count; on the editor right after the current fielding job, ahead of shows.
 - SHOWS: the blue Overdrive calls are done (Unity 82df4d2, Mac; on the phone with the next build). Old shows chat handed over and archived; fresh SHOWS lane (2) started for the Overdrive afterglow and pill (365), then the callout match (351). Fielding chat on the glove (357) with lost in the lights; it hands over after this job (past half memory).
 - ROKOKU VIDEOS IN (pre-launch item 60 done): 24 videos found in your Drive, listed with what each is for in port/ROKOKU_RAW.md (fielding, double plays, comebackers, catcher throws, pitching from the stretch, two lefty hitting moments, three umpire calls). They sit in the main Moonshot folder; the Rokoku Raw subfolder itself is empty.
 - ON YOUR PHONE: U1206.1511: the crosshair and pitch spot on way-late swings (review 366, Unity 7c6eb2c) and GO / NO up sooner with no pause on the pickup (review 358, a62668b); 296 tests pass. Open: on an ordinary whiff the pitch-speed tag can sit over the swing circle (not new). Editor now with the fielding chat.
