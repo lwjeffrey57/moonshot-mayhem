@@ -43,3 +43,6 @@ Fable when any of these hold: the job is fine-grained body or animation math (ha
 
 ## Graphic design goes through Canva (owner, 6 Dec)
 Branding, placards, cards, UI mockups, store and social art: the dispatcher designs or mocks them in Canva (connected, with its AI) and hands the exported files and specs to the lane. A lane that needs a graphic asks the dispatcher instead of drawing one by hand.
+
+## Phone builds (owner, 6 Dec)
+Whoever installs a phone build sends the dispatcher one line: the build tag, then every fix in it by review number. The dispatcher passes it to the owner at once.
