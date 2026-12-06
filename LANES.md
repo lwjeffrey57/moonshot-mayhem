@@ -46,3 +46,8 @@ Branding, placards, cards, UI mockups, store and social art: the dispatcher desi
 
 ## Phone builds (owner, 6 Dec)
 Whoever installs a phone build sends the dispatcher one line: the build tag, then every fix in it by review number. The dispatcher passes it to the owner at once.
+
+## Commands that don't ask the owner (6 Dec, after a day of prompts)
+- Never start a command with `cd ... &&`: a `cd` before any git command ALWAYS asks, allow list or not. Chats already start in ~/moonshot-unity; run `git ...` plainly.
+- One plain command per call: no `;` or `&&` chains, no pipes into tools that aren't allowed, no `for` loops, no `VAR=1` prefixes in front of a script.
+- Read the design repo with plain `gh api repos/lwjeffrey57/moonshot-mayhem/contents/<path>` calls.
