@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Sun 6 Dec
 
+- CROSSHAIR ON WAY-LATE SWINGS: the contact crosshair shows on every swing, way late and way early included, next to where the pitch crossed. Review 366; hitting lane.
 - SCHEDULED TASKS INTO THIS CHAT FAIL (access denied: a trusted-devices chat can't be woken by a schedule). Seen on a reminder at 1:12 pm. So the 3x-a-day lanes check-in (trig_017jvaQXCEg16z4eQr3o4tHs) will likely fail too; check-ins happen when you message the master. The phone re-sign reminder was moved to a fresh-session task with a push to your phone (trig_01VcQz2zGhvy7GnTKttc6d47, Sat 12 Dec 10 am).
 - BRANDING DIRECTIONS in Canva (https://canva.link/cvo9ltkuquokj8a; still port/look/ui/placards_canva_directions.jpg): MISSION CONTROL (flight-readout HUD, gauge ring) and LAUNCH DAY (retro space-race poster, cream name plate, rocket-fin badge, crater texture). Dispatcher's pick: Launch Day as the brand, with Mission Control's gauge ring for live meters. Your call.
 - OVERDRIVE HOMERS: no blue wash on the distance pill, and the afterglow must fade out fully when the show ends (your still phone_199). Also flagged: PAUSED sits on top of the batter card. Review 365; shows lane.
