@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 6 Dec, 18:33: review 371, GO / NO up earlier (Unity eb07e94; ON THE PHONE: U1206.1830)
+- On a base hit to the outfield the send / hold buttons now come up while the ball is still on its way, the moment it is surely a hit (past every infielder's reach and on the ground, off the wall, or coming down below the tallest outfielder's catch height); they still go on his pickup frame. A GO / NO tapped early is held and acted on when the hit is applied. Tag-ups unchanged.
+- Windows (up to gone, man on first): single 0.19 -> 0.91 s, gapper 0.43 -> 2.68 s, wall ball 1.19 -> 3.64 s; pickup, release and throw unchanged. Luck order: the GO FOR TWO? draw now comes at that moment (UNITY_FIRST row added).
+- 298 pass. Stills Proof/C/dec6/review371. Not seen: motion, sideways, a dive-missed hit. U1206.1830 also carries review 351 (3408181, the call family matched to #pop).
+
 ## 6 Dec, 18:13: review 351, the PERFECT! / LIFT OFF! call family matched to #pop (Unity 3408181; Mac only, not on the phone)
 - Measured in index.html: timing, slam keyframes, colors, font, outline and drop already matched. Changed: the spot per kind (21.5% / PERFECT! 16.5% / sharp 17.5% upright; 12.5 / 8 / 8.5% sideways; hot non-sharp 2% lower), size as a share of the screen width (sideways had been three quarters of the web's), the cubic-bezier(.2,1.4,.3,1) inside each slam step, the family glow on yellow / hot / cool words, the gap down to the read-out.
 - Unity ahead (UNITY_FIRST row owed): the call never touches SOUND ON (upright PERFECT! drops under it) and never covers the Juice bars' BATTER / PITCHER words sideways (the web's own sideways calls do); the dark cloud behind big calls stays (owner, 2 Dec).
