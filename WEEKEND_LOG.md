@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: "don't stop the work until i say so". Slow-down reversed: all lanes resume; art on the cap logo repaints (Firefly, Locust) and Bugz jerseys; hitting adds a bat-in-hands survey for Fable.
 - USAGE 86% (yours): stop line now 95%, keeping 5% for Tuesday; resets about Wed 7 am ET. Dispatcher trims to the foreman + campaign (League) + shows (bat fire look); other lanes finish their current patch and wait. Shows Derby burst in (086a2fd): six fireworks shells within half a second and lasers for 1 s as the ball lands, fading over the next pitch.
 - CAMPAIGN L8b + L9 to the Foreman: the sitting man shows on DUE UP ("#19 DRAAK · SUSPENDED TONIGHT"); the BACK ROOM is back on the map with costs in red: ALL IN and SWING FOR THE FENCES always, ALL GAS and HIGH HEAT in full games only, NO BRAKES held back (bases rule not read yet); wiring the ring also turned on the CONTACT set's bigger ring and CHOKE UP's two-strike ring as Core defined them. Next L10.
 - YOUR CALL: Derby keeps a quick burst of lasers and fireworks as the ball lands, never holding up the next pitch. Shows follow-up patch.

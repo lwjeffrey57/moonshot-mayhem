@@ -26,7 +26,7 @@ You are the dispatcher. The owner tells you what he wants; you route it to one o
 Trim Unity's CLAUDE.md (about 380 KB) to a short core, following `port/UNITY_CLAUDE_TRIM.md` exactly: move, never delete (owner's hard rule, 6 Dec); master sheet first, proof that nothing was lost (pre-launch item 41). Also tell the campaign lane its Docs/campaign_draft/DESIGN.md is stale: the Lunar League is in the launch build (D37, 5 Dec).
 
 ## Usage
-Stop line: 95% of his weekly limit (80, 85, 87, then 95 on 7 Dec, keeping 5% for Tue). 86% Mon 7 Dec morning. 74% at 10:30 am Sun 6 Dec; resets about Wed 9 Dec 7 am ET.
+Stop line: 95% of his weekly limit, BUT owner 7 Dec: "don't stop the work until i say so" (he calls the stop himself; tell him the number when asked) (80, 85, 87, then 95 on 7 Dec, keeping 5% for Tue). 86% Mon 7 Dec morning. 74% at 10:30 am Sun 6 Dec; resets about Wed 9 Dec 7 am ET.
 
 ## Owner calls still open
 D1 tagline (working line "Hit moonshots. Become a legend.", not locked), D6/D27/D29/D34 the four small flaws (recommend fix all four in Unity), D9 Juice snowball check, D25 callout families (fold into D67), D32 lasers (revisit), D38 Apple account (his own name, later; it's the biggest blocker), D42 beat-it-out camera, D49 bodies, D52 off the lights (ask later), D62 coming-soon leagues, D63 opener's show, D65 stamina bar, D66 model count, D67 his copy and lore review, D69 timing by pitch location (build behind a switch, he decides by 18 Dec), D74 to D78, D83 moonshot definition, D84 invite rewards, D85 email, D86 languages (Japanese checker), D87 announcer. D77 is effectively answered by D82 (move it). Bring them a few at a time.
