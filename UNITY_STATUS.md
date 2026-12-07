@@ -6,6 +6,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 7 Dec, 09:41: lighting pass LP6, the grandstand's steel catches the lights, HOLD for D95 (Unity 27365a3, patch only; NOT in the game)
+- The ground already had everything LP6 planned for it (the prototype's groundMat plus the overhaul): left alone. Moonshot/Solid gets a _Sheen (0 = unchanged) set on the grandstand's navy steel and fascia. Also: Design's LP5 ruling noted; pitcher and fielder shadows fall away from the pitch path (worked from the sun's angle).
 ## 7 Dec, 09:31: lighting pass LP5, field shadows, HOLD for D95 (Unity 7a27bc1, patch only; NOT in the game)
 - The web's FIELD SHADOWS ported: a shadow-catching sheet over the field and mound reads the sun's shadow map URP already draws (no added pass); fades with LIGHTS OUT. Differences: cast by the sun (falls toward the outfield; the web's rim casts toward the plate), 50 m from the camera, hard edges. Not seen: the shader not yet compiled; anything in the game.
 ## 7 Dec, 09:24: lighting pass LP4, the night-stadium light rig, HOLD for D95 (Unity 0f08779, patch only; NOT in the game)
