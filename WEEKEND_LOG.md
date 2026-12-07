@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR CALL: the PERFECT green lights exactly during perfect (adjusted for screen delay, default ~20 ms until his check measures it) and snaps sharply from yellow to a brighter, thicker green with a pop. Built into 403.
 - YOURS: when to swing for PERFECT isn't clear visually (green timing or contrast vs yellow?). Added to 403: measure when the green is lit vs the real perfect window; propose a green lit exactly during perfect, a sharp yellow-to-green snap.
 - YOURS: you do NOT like the new Juice bars; the web did it best. Screens (3) puts both Juice meters back to the web build's look exactly, first; the rest of the HUD family stays.
 - YOURS: the comebacker QTE when pitching was confusing (high overhead shot, no idea what to do, failed it). Review 404: low camera from behind the mound, slow-mo off the bat, a big plain prompt with the exact input, first-time teaching line, a clear result with a one-line why. Fielding lane.
