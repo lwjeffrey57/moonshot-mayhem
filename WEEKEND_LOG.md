@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: the ball picture in the zone (inside the timing target) covers the crosshair. 402f: crosshair drawn on top with a thin dark outline, the ball picture smaller/~60% opacity; the real pitched ball still on top of the zone markings. Hitting (5), next build.
 - YOUR BASELINE: at PRO, perfect feels a hair too late, more like where an oppo-gap swing should be (your natural on-time swing reads early). Opposite of the screen-lag guess; the timing check measures it, and the delay setting can go either way.
 - PHONE BUILD U1207.1353 (1:59 pm, Foreman 2): ZONE aim option (brackets) with 402d3's white timing ring (being reverted to yellow). 403 applied, compiled; snap-green and timing check work (17 swings, timing_check.txt written); its readout text overlaps the call line and timing bar (fix later). 403's phone build next, with the yellow revert if it arrives in time.
 - YOURS: you don't like the white timing ring; it stays YELLOW in every aim mode. 402d3's white ring held/undone; hitting (5) sends the fix to ride with 403's build.
