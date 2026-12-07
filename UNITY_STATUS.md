@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 7 Dec, 07:54: review 393 prepped as a patch (Unity e99f992, notes only; NOT in the game yet, waiting on the Foreman's editor turn)
+- A few more towering fly balls at the wall, picture only: a fly ball headed for the wall band (12 m short of the fence to 12 m over) may fly a steeper 40-46 degree path that comes down in the same spot. It is kept only if the play judged again with the same luck is the same play; the game's luck is untouched. One setting (TallFly.Chance .9); never no-doubters, Overdrive shows, modes, or two in a row.
+- Same seed, 1,000 swings: homers 12, outs 478, hits 323, average 155.3 ft before and after. 20,000 swings: identical outcomes, tall high-hang share near the wall 27.9% -> 37.2% (up a third). Not a rules change; a Unity-only look.
+- Also: a read-only survey of the bat in the hands for the Fable fix (launch item 1). Not seen: anything in the editor, the two clips, the camera on these balls.
+
 ## 7 Dec, 06:04: ON THE PHONE U1207.0559 (Unity 00f9b43 + tag adc9ba8): the LUNAR LEAGUE Home slide, plus 382 / 373 / 389
 - Why the owner saw no league on U1206.2244: Home's carousel only builds slides for modes it knows by name. Now a LUNAR LEAGUE slide (moon, "ROUGH BUILD · ONLY YOU SEE IT"), never in release builds. To play: swipe Home's carousel right to the last slide, LUNAR LEAGUE, tap PLAY.
 - Also on this build for the first time: 382 (Derby opening pitch .88 s, 71 mph), 373 (MAKE THE CATCH pay-off), 389 (Derby makeover: heat, bonus zones, one twist a round, moonshot +500).
