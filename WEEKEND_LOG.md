@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SHOWS 399 patch to the Foreman (d1cef02): the laser show's three held shots now move (the left-field corner still is a blimp circling the park); a skipped homer's fireworks view no longer settles to a still. OPEN (owner): the jet flyover's three fixed low shots from below were left as they are (full of jets, not park-wide).
 - SHOWS: old shows chat (3) came back and handed 384 (throw-in camera) and 385 (steal crowd sounds) to the Foreman, then archived; SHOWS lane (4), session_0188FLK4Mtgpd7rDTctYg2BS: 399 first, then 386 and the 351 recheck.
 - YOUR CALL: no still overhead park shots on homers; every park-wide shot moves (blimp circle or slow orbit). Review 399, still phone_202; settles the camera half of D32. Fresh SHOWS chat.
 - MEMORY PLAN (art, 693deae, for the Foreman): Tripo bodies are light (~11k verts); the 308 MB came from priming every body at start-up (247 MB now with two clubs). Heavy: store-bought rigs brady, astra, jones, jolleen, romero, alien, drake (22-35k verts). Plan: 1 memory report switch (measure), 2 Optimize Mesh Data on, 3 build ~20 bodies not ~50 at start-up, 4 thin the 7 heavy rigs after D49 marks, 5 textures last. Target under 200 MB.
