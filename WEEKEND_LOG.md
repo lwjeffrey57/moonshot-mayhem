@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.1353 (1:59 pm, Foreman 2): ZONE aim option (brackets) with 402d3's white timing ring (being reverted to yellow). 403 applied, compiled; snap-green and timing check work (17 swings, timing_check.txt written); its readout text overlaps the call line and timing bar (fix later). 403's phone build next, with the yellow revert if it arrives in time.
 - YOURS: you don't like the white timing ring; it stays YELLOW in every aim mode. 402d3's white ring held/undone; hitting (5) sends the fix to ride with 403's build.
 - SCREENS Juice back to the web look, to the Foreman (ea9df52): web tube shape, rim, dividers (4 batter, 3 pitcher), fire inside the tube, JUICE text gold when a bar is ready, OVERDRIVE READY/ON, captions, armed gold rim and Overdrive ice glow, the web's places. Two differences from today: an armed swing keeps the blue fill (web), and sideways the meters move to the web's left spot. Score bug and pills kept.
 - YOURS (to the foreman): "okay maybe don't change the contact zone". Contact-zone change CANCELLED; brackets stay at the true judged radii. Hitting (5) only re-checks BAT PATH stacking and waits for your timing-check numbers.
