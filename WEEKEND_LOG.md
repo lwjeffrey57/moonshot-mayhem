@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CROWD ON YOUR STEALS (yours): a swell when your runner breaks, a roar on SAFE!, a groan on OUT!, bigger for third or home; the reverse when the CPU steals on you. Review 385; shows chat line.
 - OUTFIELD THROW CAMERA (yours, small): cut away a beat sooner after the throw back in, never holding on him frozen at the end of the clip. Review 384; shows chat line.
 - DERBY SPEED: the hitting chat measured it: the Derby already reads 65 mph, but the on-screen mph runs about 1.5x the true flight, so what you feel is the 0.96 s flight. Set to 0.88 s (70 on screen, about 8% quicker), one setting you can nudge to 0.84 s (74, the game's first-at-bat fastball) after you feel it. Rides the next phone build. Also: Q81/Q82 answered (VANTA's perk renamed COMEBACK KID so RALLY CAP stays the campaign's); extras in Play Ball is your call D96.
 - ON YOUR PHONE: U1206.1924: the center fielder's one-frame jump fixed (on the hand-off from his run into the pickup, the clip was turned to his throw while he still faced his run, so his hips jumped about 13 ft for a frame; shared code, both halves; 298 pass); plus the first part of the stands (49d5bc4). Editor to art (halo glow), then baserunning (trot, umpires), then the rest.
