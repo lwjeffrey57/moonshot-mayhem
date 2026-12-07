@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PITCHING 401 plan OK'd: neither Unity nor the web had CPU-hitter Juice (new design mirrored from the player's: Juice x1.35 window / x1.2 exit speed, Overdrive x1.85 / x1.55). 401a rules ~3 h (meter, arms at smart moments, Overdrive last inning within 2 runs, once a game; HIS JUICE WASTED bonus), 401b show ~2.5 h + loaned turn (his bat fire, JUICED/OVERDRIVE tag, 4-bar tube on his card, blue calls). The CPU Overdrive homer show (the mound has no homer show today) to SHOWS as its own job. LATE LIGHTNING was never wired; 401a wires it.
 - YOURS: when you pitch, the CPU hitters use Juice and Overdrive too (bat lights like yours, JUICED/OVERDRIVE on the card, meter on your HUD; Juice ~1 at-bat in 6, Overdrive ~1 game in 4, provisional). Review 401; new PITCHING lane.
 - PHONE BUILD U1207.0952 (Foreman 2): 399 v2 moving laser shots (blimp framed off the bare ground behind home; v1 backed out), 400 bat fire (ignite on the tap, fizzle, swoosh), 400b swoosh dots scattered. Not checked: motion, ignite/fizzle moments, a whiff, sound, phone cost (1,191 dots on a hard hit; benchmark OK'd by the dispatcher). Next: 399c corner fix, 386, 351, screens 390.
 - FOREMAN 2 landed 400 bat fire; its stills read as beads, so shows sent 400b (e4118bd) to smooth it. 399 v2 (20af166) keeps the bare ground behind home out of the blimp shot, landing now. Bat-fire look pass still needs a loaned turn.
