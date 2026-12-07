@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 7 Dec, 05:37: review 389, the Derby makeover (Unity 84f206c + 8610840; Mac only, NOT on the phone yet)
+- HEAT: homers in a row pay x1, x1.5 at 3, x2 at 5, x3 at 8 (one table); any out resets it with one soft note; HEATING UP! / ON FIRE! / MELTDOWN!; HUD "HEAT 5 x2"; crowd a step louder, lights a notch down, trail fire at 3, blue at 5. Steady beat: 1.1 s between pitches in the Derby.
+- BONUS ZONES (flat, on top of the feet): the web's DERBY_T off every prop's own hit box, OFF THE HALO! +300, INTO THE CRATER! +500; 12 soft gold rings; board +400 and lamps +750 as before.
+- ONE TWIST A ROUND, on the opening call: GOLDEN BALL (one of pitches 2-6, x3), LOW GRAVITY (10% more carry, measured 1.10x), LAST SWING MOONSHOT (last out, 450 ft+ doubles the round, once). Moonshot +500 (show homer or 550 ft+, D83 PROVISIONAL). Each a setting on the Derby segment. Pitch and timing window unchanged (382: .88 s, 54c2f62, also not on the phone yet). UNITY_FIRST row.
+- 324 pass. Stills: the three twist cards and heat 5 (Proof/H/dec7/389). Not seen: trail growth (the Derby camera stays on the hitter), the gold pitch in flight, a ring on screen, sound, sideways, the phone. Found: the hit's read-out chip covers the Derby HUD line (pre-existing; Screens).
+
 ## 6 Dec, 23:15: review 373, MAKE THE CATCH / the comebacker pay-off (Unity 0efd04e; Mac only, not on the phone)
 - Web side seen first (a rig copy of BUILD 1066 in a browser at 440 x 956, frames stepped): the camera holds at 5 m through the leap, glove and ball meet at the top at .42 s.
 - Unity: the camera no longer tips up and backs off in the leap (he was small in the frame); it comes in to 5 m and holds, then eases back after the catch. The web's low thump under the hit added (made and missed). Leap and surprised snag in strict turn whoever catches it, first 50/50 (D51's pitcher-always-snag replaced, as 373 asks). The hitter's bar steps aside for the pay-off call (it collided with WHAT A GRAB!). UNITY_FIRST row.
