@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- HITTING 403 at the Foreman (bc668c2): snap-green = PERFECT window (20 ms delay setting, thick green + pop) and the TIMING CHECK in the pause menu (playtest only). 402d3: timing ring WHITE in ZONE/BAT PATH (owner), target dims to blue-grey. FINDING: the old green did NOT match perfect: at PRO green lit 29 ms vs a 62 ms perfect window; from ALL-STAR up green was WIDER than perfect (MOONSHOT 23 ms green vs 9-13 ms perfect); ~2.5 ms early. That explains the feel. Hitting (4) near its limit.
 - YOUR CALL: the PERFECT green lights exactly during perfect (adjusted for screen delay, default ~20 ms until his check measures it) and snaps sharply from yellow to a brighter, thicker green with a pop. Built into 403.
 - YOURS: when to swing for PERFECT isn't clear visually (green timing or contrast vs yellow?). Added to 403: measure when the green is lit vs the real perfect window; propose a green lit exactly during perfect, a sharp yellow-to-green snap.
 - YOURS: you do NOT like the new Juice bars; the web did it best. Screens (3) puts both Juice meters back to the web build's look exactly, first; the rest of the HUD family stays.
