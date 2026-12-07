@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- ART DONE (Mac only, 303 tests): 372 rest 2da9aea (smoother lower bowl; a faint fold at the tight corner fans remains; the web's camera flashes), rocket hit box dae3e69 (proved by a test, only 100 m/s blasts reach it), 380 portraits 092bb9b (70 re-rendered from the in-game bodies; Moonshot > Portraits > Render every portrait, play mode). Editor to CAMPAIGN, told to do a phone build after its patches.
 - SCREENS DONE on the Mac (0fda893, 302 tests; not on the phone yet): 352 batter card built to the mockup, three grade columns; in Overdrive the OVERDRIVE band, every grade a letter up like the web, cyan with blue glow, up arrow, 1.9x pop, S+ in gold; card badge one shape for every tier. Stills Proof/screens/dec6/review352. Pitcher card next, re-queued at the bottom.
 - CAMPAIGN: Moon Hop Day folded into the League patch (HopScale = tonight's park, reset after; boss card names the park only when it changes the hop). All three patches re-checked on 510475f, 58/58; a9be1e0. 3rd in the editor queue.
 - SHOWS DONE on the Mac (510475f, 301 tests; not on the phone yet): 374 moon hop rework, 388 CLOBBERED! as a contact call, the up-yours celly removed. Campaign told to set BallFlight.HopScale = Tonight.Hop when it wires the League night. Editor now SCREENS; shows re-queued for the 351 recheck, 384, 385, 386.
