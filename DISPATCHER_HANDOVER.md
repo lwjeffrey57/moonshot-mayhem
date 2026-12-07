@@ -54,3 +54,7 @@ The sound and rights list (red, yellow, green, with Drive source and a remake pr
 - Messages to the Mac chats go through send_message. The owner approved the trust card for the old chat; the new chat may need him to approve it once more (explain the card first).
 - The running log is WEEKEND_LOG.md (newest on top); rename it WORK_LOG.md when convenient.
 - He's often driving: short, listenable replies, plain words, the clock line at the end.
+
+
+## Stall alarm (7 Dec)
+Scheduled task trig_01Ep7jq1VHGoUq1DRFzwxkPK, hourly at :07 ET, fresh session, push to the owner only when a lane is blocked 30+ min. Read-only.
