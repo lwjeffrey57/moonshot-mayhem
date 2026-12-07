@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR CALL: "shift it": PERFECT 15 ms earlier (one setting, whole window moves), green cue delay 0. 403d, front of the line, own phone build.
 - YOUR TIMING CHECK (phone_203): 19 swings, average 16 ms EARLY, spread 27 ms; PERFECT at PRO 10/19; phone screen delay about 0 ms. Matches your feel. D103: shift perfect ~15 ms earlier as one setting, cue delay to 0.
 - FOREMAN 2: 402f crosshair fix applied (crosshair over the 60% target ball, RING and ZONE), its own phone build ~3:15 pm. FOUND: the real pitched ball goes see-through in its last tenth of flight inside the zone (zone lines and ring show through), likely a near-camera fade; may read as the ball disappearing at contact. 402g to hitting (5), high priority.
 - YOURS: the ball picture in the zone (inside the timing target) covers the crosshair. 402f: crosshair drawn on top with a thin dark outline, the ball picture smaller/~60% opacity; the real pitched ball still on top of the zone markings. Hitting (5), next build.
