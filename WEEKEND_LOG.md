@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- RESUME SAVES plan OK'd (campaign, ~15 editor h, R1-R8): save after each settled pitch for the three-inning game, the Daily and a League game; same pitches after a resume (seeded luck); a RESUME card with END GAME (counts as a loss); a decided game pays on return; Home and the League map come back (not every menu). Derby/Gauntlet later.
 - ART memory steps 2-3 to the Foreman (b74bd07): Optimize Mesh Data on; ~46 skinned bodies at start-up vs ~20 on screen, the cut is sharing bodies (decide after the memory report). Editor-lock hook is live but too broad (blocks git pull in the design clone): setup chat told to narrow it. Art next: cosmetics art for the money lane (8 bat skins, Moon Night uniforms, 3 fireworks sets).
 - DAILY D6 to the Foreman: local reminder (our ask after DAY 1, Apple's box only on YES, one a day, 30 min before his usual hour, 6 pm default, 9 am-9 pm only, cancelled when the day's done, settings toggle + time, Mobile Notifications 2.4.2 pinned, no network). ALL DAILY PATCHES WRITTEN. Resume saves plan next.
 - ART Bugz jerseys to the Foreman (8e93f4e, supersedes art_caps): made-up chest lettering off, Bugz bug-head mark on, includes the Firefly/Locust caps; stills Unity Proof/art/bugz. Left: faint outlines on 6 and 13 at tight zoom, sleeve patch on 12, sleeve marks on 14. Memory steps 2-3 next.
