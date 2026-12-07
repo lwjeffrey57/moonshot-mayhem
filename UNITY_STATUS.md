@@ -2,6 +2,10 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 6 Dec, 19:26: the center fielder's one-frame flash on a gap roller, fixed (Unity, ON THE PHONE: U1206.1924)
+- Cause: on the hand-off from his run into the captured pickup clip, the clip's start offset was turned by his throwing facing while he was still drawn facing the way he ran; on a ball run down toward the wall and thrown back in his hips jumped 4.1 m for one frame. Now the offset turns with the facing he is drawn with. Shared code, both halves; pickup, release and throw unchanged.
+- Before: 4.1 m jump at play clock 3.34 (mound, "41 14 -0.2", twice). After: no jump over .6 m on four mound balls and three batting-half balls. 298 pass. Proof/C/dec6/cf_flash. Not seen: motion, sideways.
+
 ## 6 Dec, 18:53: review 372 (part), the stands (Unity 49d5bc4; Mac only, nothing changed on screen)
 - Tried and shown to the owner: the upper deck down the LF line folding away on one even sweep (one low bowl, the ribbon running into the halo board as one top line). He KEPT the upper deck (overhead shots look good with it; a proper retro upper deck wanted later). The fold is a switch (two numbers), off today: the picture is as before.
 - His real ask for 372: fewer odd creases in the lower bowl, especially at the foul poles; the seats painted evenly like the web build; the web's camera flashes in the crowd. Owed next turn on the editor. On 353 he means the sightline past the outfield walls (about half way up today's seats, or what suits how many balls leave the park).
