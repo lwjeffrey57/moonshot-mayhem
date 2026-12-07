@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SCREENS: 390 pitcher card patch to the Foreman (3309acb). Placed in the arm line's spot under the Juice meter, not the far side (that's where a righty hitter stands, review 308); dispatcher OK. SCREENS lane (2) keeps the lane; the old one told to stop.
 - D49 BODY LINEUP READY (Unity 84df1bd, ~/moonshot-unity/Proof/art/d49_lineup.png, 70 bodies with KEEP/REPLACE boxes). RED FLAGS (rights, launch must-fix): FIREFLY's cap mark reads as a real New York club's interlocking letters; LOCUST's navy cap, red bill and real-looking 'B' plus a human face; WEEVIL is a bird, not a bug. Defense: 4 bodies on 7 fielders (ARKON, EDDIE, TODD, MAC).
 - LEAGUE END TO END PLAN (campaign): 12 patches, ~27 editor h: L1 run stats, L2 run-over/cup screens, L3 title series best of 3, L4 club identities, L5 tonight's park/season wired, L6 pitching bar, L7 dig out, L8 setbacks, L9 back room, L10 six deals, L11 twists (LAST LICKS swapped, dispatcher OK), L12 launch gate. Tiers + first-clear cosmetics OUT pending owner (asked).
 - SCREENS HAND-OVER: old screens chat archived; SCREENS lane (2), session_0188FLJzwWuJfbZupbAzTqFT, writes patches from Handover/screens.md: pitcher card 1.5 h, HUD 2 h, timing bar 0.5, whiff tag 0.5, badges 1, credits 1, color-blind 2, first-time experience ~3 (patch-writing hours).
