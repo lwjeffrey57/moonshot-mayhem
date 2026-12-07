@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SHOWS Derby aerial amended (b35ca3b): ball followed off the bat and into the seats, ends when it lands; blimp, crane, jets, rocket views cut, and also lasers, fireworks, crowd pump (asked the owner whether to keep lasers/fireworks, since item 6 said 'still see the show'); the ball-following trail cam stays.
 - CAMPAIGN L8 SETBACKS to the Foreman, provisional (Campaign.SetbackTuning), dispatcher OKs: THEY SCOUTED YOU = cold-square aiming + contact one step down; SUSPENDED = the order bats eight (no bench bat at launch; the spot shows SUSPENDED); the automatic charge after a plunk never earns a suspension, DRILL HIM into a brawl does (1 in 3); TIRED ARM .085 of the tank per batter (starts at .66, about 4 batters before gassed); CLEAR A SETBACK 5 rocks. Fixed: League mound settings (L3/L4/L6) never reached a game. Next L9.
 - YOUR REFINEMENT: Derby keeps an aerial that follows the ball off the bat into the stands; only the blimp/crowd views after it go. Shows amending.
 - SHOWS: Derby polish to the Foreman (3fa2219): no random events, plunks or mound half in a mode (they were being forced back on every frame), no 5.2 s aerial on a Derby homer (UNITY_FIRST row added). Derby Arcade was already built (10 outs, heat scoring, best saved, RUN IT BACK). Waiting on its loaned look-pass turn for the bat fire.
