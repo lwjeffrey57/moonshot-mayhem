@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SCREENS DONE on the Mac (0fda893, 302 tests; not on the phone yet): 352 batter card built to the mockup, three grade columns; in Overdrive the OVERDRIVE band, every grade a letter up like the web, cyan with blue glow, up arrow, 1.9x pop, S+ in gold; card badge one shape for every tier. Stills Proof/screens/dec6/review352. Pitcher card next, re-queued at the bottom.
 - CAMPAIGN: Moon Hop Day folded into the League patch (HopScale = tonight's park, reset after; boss card names the park only when it changes the hop). All three patches re-checked on 510475f, 58/58; a9be1e0. 3rd in the editor queue.
 - SHOWS DONE on the Mac (510475f, 301 tests; not on the phone yet): 374 moon hop rework, 388 CLOBBERED! as a contact call, the up-yours celly removed. Campaign told to set BallFlight.HopScale = Tonight.Hop when it wires the League night. Editor now SCREENS; shows re-queued for the 351 recheck, 384, 385, 386.
 - PHONE BUILD U1206.2027 (since U1206.1924): review 360 homer trot (men ahead keep their 17.5 m/s lead home, 5 m gap for everyone; two more causes fixed: held men released onto one spot, a lead off second put back at third), review 354 softer halo glow. 300 tests pass. Not seen: motion, sideways. Shows told: slam flyover/rocket shots cover the start of the trot. Editor now SHOWS; baserunning's umpire job (363/364/375) re-queued at the bottom.
