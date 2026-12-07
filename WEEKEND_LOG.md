@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: the comebacker QTE when pitching was confusing (high overhead shot, no idea what to do, failed it). Review 404: low camera from behind the mound, slow-mo off the bat, a big plain prompt with the exact input, first-time teaching line, a clear result with a one-line why. Fielding lane.
 - HITTING (your notes to it): 402d2 ZONE brackets yellow at rest, Overdrive thicker/taller in blue with the ring's swell, Juice orange, outlines only; 402e2 BAT PATH same look, replaces 402c/402e, tilt by hitter side (your yes). Timing check 403 after ZONE ships.
 - YOURS: quick fixes easier to see, not much different in feel (kept). The real gauge: hitting a fastball middle-middle. Review 403: a TIMING CHECK mode (20 middle-middle fastballs, ms early/late after each, a summary) on his phone; if steadily off, propose shifting the scoring by the screen lag (his OK first). Hitting lane after ZONE.
 - YOURS (to the hitting chat): ship ZONE first. 402d re-cut to land alone (ab9514b). 402e BAT PATH to your picture replaces 402c (02af2c5): outlines only, capsule = contact reach, thin ring at the power radius, small white dot = crosshair, tilts with the swing plane, mirrored for lefties. Open: one fixed tilt or mirrored by hand? (your screenshot's tilt is our lefty direction); contact still judged on the circle (D101).
