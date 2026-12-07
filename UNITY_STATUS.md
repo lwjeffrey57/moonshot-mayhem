@@ -4,6 +4,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 7 Dec, 09:24: lighting pass LP4, the night-stadium light rig, HOLD for D95 (Unity 0f08779, patch only; NOT in the game)
+- The web build's HemisphereLight (sky 0xdde4ff, ground 0x4a4a55) becomes a three-color ambient at today's level; the field-side light is warmed toward the web's rim 0xffc890; LIGHTS OUT dims all three. Apply after LP1-LP3b. Proof: lit spheres (software). Not seen: anything in the game.
 ## 7 Dec, 09:22: lighting pass LP3b, Razor's suit lights burn, HOLD for D95 (Unity 582b778, patch only; NOT in the game)
 - The web build's ely_g (512 px, about 150 KB on the phone) as Razor's emission x 1.2, as the web draws it. Apply after LP1-LP3. Not seen: anything in the game.
 ## 7 Dec, 09:19: lighting pass LP3, gloss masks for every body, HOLD for D95 (Unity 56500b8, patch only; NOT in the game)
