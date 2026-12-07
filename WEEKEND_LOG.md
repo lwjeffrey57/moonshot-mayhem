@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: a third aim option, BAT PATH (a long thin capsule along the bat's angle with the sweet-spot dot, tilting with pitch location); toggle is now RING / ZONE / BAT PATH. Added to review 402; ref port/look/ref_pci_c.jpg (cropped to the game view).
 - YOURS: hitting is hard for new players (two people said so); experiment with a zone-style aim (crosshair = sweet spot, inner = power, outer = contact, sized by ratings) as a settings toggle vs today's ring; quick fixes for both: PERFECT flash gold not green, ring fades so it never hides the ball; a HOW TO HIT card. Review 402, hitting (3). Our own look, never the other game's.
 - FOREMAN 2 landed 377 timing bar (e0aa8e5) and the HUD family, batting half (d72b2e9). Bug found: sideways, the hitter's card runs into the PAUSE pill's corner; screens asked to fix first. Next: pitching 401a, 401b, hitting 393.
 - PHONE BUILD U1207.1118 (Foreman 2): 399c blimp edge, 386 HBP cameras + plunk 7.95 to 6.3 s, 390 + 390b pitcher card (bigger GASSED stamp, in the arm line's spot), 351 OD READY! sideways fix. Not checked: motion, the card fading under event names, the bullpen tap from the stamp, a righty hitter, brawl/bag/Showdown calls, sound, phone cost. Next: 377 timing bar.
