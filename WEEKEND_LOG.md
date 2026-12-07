@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CAMPAIGN L8 SETBACKS to the Foreman, provisional (Campaign.SetbackTuning), dispatcher OKs: THEY SCOUTED YOU = cold-square aiming + contact one step down; SUSPENDED = the order bats eight (no bench bat at launch; the spot shows SUSPENDED); the automatic charge after a plunk never earns a suspension, DRILL HIM into a brawl does (1 in 3); TIRED ARM .085 of the tank per batter (starts at .66, about 4 batters before gassed); CLEAR A SETBACK 5 rocks. Fixed: League mound settings (L3/L4/L6) never reached a game. Next L9.
 - YOUR REFINEMENT: Derby keeps an aerial that follows the ball off the bat into the stands; only the blimp/crowd views after it go. Shows amending.
 - SHOWS: Derby polish to the Foreman (3fa2219): no random events, plunks or mound half in a mode (they were being forced back on every frame), no 5.2 s aerial on a Derby homer (UNITY_FIRST row added). Derby Arcade was already built (10 outs, heat scoring, best saved, RUN IT BACK). Waiting on its loaned look-pass turn for the bat fire.
 - SHOWS: 400 bat fire first patch to the Foreman (3787eb9): the tap lights the bat with a flare (whoosh, light tap), it fizzles when it ends, every lit swing leaves a fire swoosh along the barrel (bigger on hard contact, thin on a whiff); look pass in a loaned turn, shared fire API for Fable, phone benchmark planned. Next for shows: Derby polish (no fielders, own homer presentation) and Derby ARCADE (10 outs, most homers).
