@@ -3,6 +3,9 @@
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
 
+
+## 7 Dec, 09:22: lighting pass LP3b, Razor's suit lights burn, HOLD for D95 (Unity 582b778, patch only; NOT in the game)
+- The web build's ely_g (512 px, about 150 KB on the phone) as Razor's emission x 1.2, as the web draws it. Apply after LP1-LP3. Not seen: anything in the game.
 ## 7 Dec, 09:19: lighting pass LP3, gloss masks for every body, HOLD for D95 (Unity 56500b8, patch only; NOT in the game)
 - An import step bakes a gloss mask from each of the 84 body pictures' own colors into its alpha: skin .20, cloth .28-.42, plates and metal up to .70, Bugz and 'Borgz a touch glossier. No new files; memory flat on the phone. Apply after LP1 and LP2.
 - Proof: the rule's python twin on 6 bodies (Proof/art/lighting/lp3_gloss_masks.jpg). Not seen: the C# step run in the editor, the game, the phone. Razor's glow map moved to LP3b.
