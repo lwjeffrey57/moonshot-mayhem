@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR REFINEMENT: Derby keeps an aerial that follows the ball off the bat into the stands; only the blimp/crowd views after it go. Shows amending.
 - SHOWS: Derby polish to the Foreman (3fa2219): no random events, plunks or mound half in a mode (they were being forced back on every frame), no 5.2 s aerial on a Derby homer (UNITY_FIRST row added). Derby Arcade was already built (10 outs, heat scoring, best saved, RUN IT BACK). Waiting on its loaned look-pass turn for the bat fire.
 - SHOWS: 400 bat fire first patch to the Foreman (3787eb9): the tap lights the bat with a flare (whoosh, light tap), it fizzles when it ends, every lit swing leaves a fire swoosh along the barrel (bigger on hard contact, thin on a whiff); look pass in a loaned turn, shared fire API for Fable, phone benchmark planned. Next for shows: Derby polish (no fielders, own homer presentation) and Derby ARCADE (10 outs, most homers).
 - SHOWS: two new homer cameras patch to the Foreman (4dc5c1f): LINE (the owner's low down-the-line shot toward the pole) and WALL (on the warning track, then a crane over the wall); 40% of eligible trail/chase homers, never the same twice running, always moving. Bat flames (400) next. CAMPAIGN L4b (72b76e6): traits in one table Campaign.TraitTuning, Vixens .45 = 56% on the black.

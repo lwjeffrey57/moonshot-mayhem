@@ -76,4 +76,4 @@ Add new rows at the top.
 - 5 Dec: Overdrive ready, the pitcher waits 2.4 s for everyone (web: 20 s every at-bat until a player first presses it). Owner's call.
 | 7 Dec | CLOBBERED! is a hard-contact callout in Unity only (review 388); the web build is frozen | Unity shout pool |
 | 7 Dec | HBP pacing shorter in Unity (review 386): down 2.4 s (fall clip 1.25x), no-fight cut 3.4 s, charge at 4.0 s, walk to first 2.4 s (web: get-up 3.0 s, charge 5.0 s, walk 3.2 s); a no-fight plunk 7.95 s to 6.3 s; three rotating cut orders around the web's hbp shot. Owner asked for it shorter. | Unity shows, shows_386 patch 0ff123a |
-| 7 Dec | Derby homers skip the 5.2 s aerial shot in Unity (Derby polish, prelaunch item 6); random events, plunks and the mound half are off in modes. The web build keeps them. | Unity shows, 3fa2219 |
+| 7 Dec | Derby homers in Unity (owner): an aerial/chase shot following the ball from the bat into the stands is kept; the blimp, crowd and park views after it are cut; random events, plunks and the mound half are off in modes. The web build keeps them. | Unity shows, 3fa2219 + follow-up |
