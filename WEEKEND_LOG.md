@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- HITTING HAND-OVER: the hitting chat (past half memory) keeps the Derby speed (382, 0.88 s) and lands it first; a fresh chat, HITTING lane (2), session_0188FLK4cXW6FeZjN93Urnqg, takes the Derby makeover (389) from Handover/hitting.md, about 1.5 h of editor time, right after 382.
 - DERBY MAKEOVER (yours: "make the other edits"): my picks 1 to 3 from 6 Dec go in with the speed change: a heat streak (homers in a row multiply points, crowd and lights build), bonus zones on the moon and props, and a twist each round (golden ball, low gravity, last-swing moonshot). Review 389; hitting chat preps it now, editor turn after the speed change.
 - CORRECTED (yours): CLOBBERED! is a hard-contact callout (with CRUSHED!, SMOKED!, TATTOOED!, MASHED!...), not a homer shout. SMOKED! is already in the web's pool; the shows chat checks Unity has it.
 - NEW CALLOUT (yours): CLOBBERED! joins the homer shouts (LIFT OFF!, PIMPED IT!, ABSOLUTE TANK!). Review 388; shows chat, tiny.
