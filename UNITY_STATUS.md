@@ -5,6 +5,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 7 Dec, 09:31: lighting pass LP5, field shadows, HOLD for D95 (Unity 7a27bc1, patch only; NOT in the game)
+- The web's FIELD SHADOWS ported: a shadow-catching sheet over the field and mound reads the sun's shadow map URP already draws (no added pass); fades with LIGHTS OUT. Differences: cast by the sun (falls toward the outfield; the web's rim casts toward the plate), 50 m from the camera, hard edges. Not seen: the shader not yet compiled; anything in the game.
 ## 7 Dec, 09:24: lighting pass LP4, the night-stadium light rig, HOLD for D95 (Unity 0f08779, patch only; NOT in the game)
 - The web build's HemisphereLight (sky 0xdde4ff, ground 0x4a4a55) becomes a three-color ambient at today's level; the field-side light is warmed toward the web's rim 0xffc890; LIGHTS OUT dims all three. Apply after LP1-LP3b. Proof: lit spheres (software). Not seen: anything in the game.
 ## 7 Dec, 09:22: lighting pass LP3b, Razor's suit lights burn, HOLD for D95 (Unity 582b778, patch only; NOT in the game)
