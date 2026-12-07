@@ -613,3 +613,6 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 ## 6 Dec, 23:25: Unity 54c2f62, hitting lane: review 382 (not on the phone yet)
 
 - Derby opening pitch .88 s release to plate (was .96): 71 mph on the screen (was 65). One setting `PitchSpeed.DerbyOpenDur`; every level scales from it (level 6 fastball 83 -> 91 mph). Timing window unchanged. 315 tests pass. Rides the next phone build. UNITY_FIRST row already in (e649e50).
+
+## 7 Dec 09:33 (ART lane, unity aabd76d)
+- Docs/TRIPO_SHOPPING.md in the Unity repo: a Tripo shopping list of 13 bodies (WEEVIL first, the seven store-bought rigs, the four repeated defense bodies, CARLOS) with paste-in prompts for original characters, the target (about 10k vertices, one 1024 picture, T-pose) and how to export. Waits on the owner's D49 marks. No game change.
