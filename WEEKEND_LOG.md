@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- HITTING 402a quick fixes at the Foreman (4766751): gold flash #ffb21e, timing ring thins then fades when late, bat ring outline-first (fills 9/10%, Overdrive 14%), ball drawn over everything. Timing/contact untouched. ZONE (402b) next.
 - YOUR ORDER: hitting aim clarity (402) next after the Foreman's current job, as each patch arrives; phone build when the quick fixes land. Screens' whiff tag at the Foreman (47eb1ce).
 - HITTING 402 survey: the player already places the contact point (aim stick/mouse moves the bat ring; snaps to center each pitch); the bat ring is already a PCI (green contact ring + red power core, sized by hitter/count/Juice/difficulty, blue in Overdrive; white crosshair = squared-up circle). The timing ring is a separate yellow ring closing on the target; within 1.2 cm ring and target flash the SAME green as the contact ring. Covering the ball: the filled discs and the late timing ring. Quick fixes: flash gold, timing ring thins and fades at the target, fills down to a faint wash with the ball drawn on top.
 - YOURS: a third aim option, BAT PATH (a long thin capsule along the bat's angle with the sweet-spot dot, tilting with pitch location); toggle is now RING / ZONE / BAT PATH. Added to review 402; ref port/look/ref_pci_c.jpg (cropped to the game view).

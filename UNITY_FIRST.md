@@ -84,3 +84,4 @@ Add new rows at the top.
 | 7 Dec | LOST IT IN THE LIGHTS in Unity: the ball drops beside him, one short bounce, picked up after a beat; GO/NO shown on that play (review 369). | Unity fielding |
 | 7 Dec | Umpire calls in Unity: one call on each event's own instant, the crowd cheer .3 s after the voice so the call is heard (review 375). | Unity baserunning |
 | 7 Dec | CPU hitters on the mound half fill a Juice meter, arm Juice and go Overdrive (review 401; table CpuJuiceTuning in Core/Pitching/CpuBatJuice.cs); the web build's CPU hitters never power up. | Unity pitching, 02dc977 |
+| 7 Dec | Hitting overlay clarity in Unity (review 402a): the on-time flash is gold #ffb21e (was the contact ring's green), the timing ring thins and fades once late, the bat ring is outline-first (fills 9%/10%, Overdrive 14%), the ball draws over every zone drawing. Timing and contact unchanged. | Unity hitting, 4766751 |
