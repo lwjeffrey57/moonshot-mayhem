@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: you might like BAT PATH. 402e4, ship next ASAP: one thin bat-shaped outline (handle to barrel), a solid YELLOW dot at the sweet spot (= the true contact point), crosshair hidden, no outer contact outline (implied); contact math unchanged. Then 403f perfect band.
 - PHONE BUILD U1207.1607 (Foreman 2): your ZONE colors (brackets white, crosshair yellow; f7a1f17), 402g pitched ball solid to the plate, 402e3 BAT PATH. Not checked: ZONE Overdrive after the color change, sideways, BAT PATH lefty/Juice/OD. 403f perfect band next when hitting sends it.
 - YOURS: perfect still not clear (you can't react to a flash shorter than reaction time). NOW: (a) ZONE brackets white, crosshair yellow (Foreman directly, quick build); (b) 403f PERFECT BAND: a green band on the target sized to the real perfect window, shown all the way in; the yellow ring closes onto it; snap/pop kept as confirmation. Hitting (5) unpaused for this one job.
 - YOUR 2ND TIMING CHECK (after the shift, phone_204): 20 swings, average 5 ms LATE (was 16 early), spread 27 ms; PRO 11/20 (was 10/19), ROOKIE 14/20, ALL-STAR 5/20. The shift centered you: 5 ms is within the noise of 20 swings. Keep it; the rest is the natural 27 ms spread.
