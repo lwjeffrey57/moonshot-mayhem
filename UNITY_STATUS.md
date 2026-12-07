@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 7 Dec, 09:14: the lighting and materials pass, plan and first two patches, HOLD for D95 (Unity dc1885e, notes and patches only; NOT in the game)
+- Plan `Docs/LIGHTING_PLAN.md` (items 10 + 64): LP1 post-processing, LP2 one park reflection + Razor's gloss, LP3 gloss masks for every body, LP4 night-stadium light rig, LP5 contact shadows, LP6 park materials, LP7 color grade, LP8 tier hooks. About 27 h ART + 10.5 h editor; core (LP1-3) about 4 h editor.
+- Found: post-processing off; no body has gloss, normal or glow maps (Razor shone on the web from his specular map `ely_s`); park shaders take no shadows. Memory flat by design: gloss goes into the picture's alpha (ASTC same size on the phone).
+- LP1 (bloom above white, light vignette, on a shipped profile asset) and LP2 (128 px probe drawn once; `ely_s` as smoothness in `ely_d`'s alpha) compiled off-editor; HOLD until the owner's D95 call. Not seen: anything in the game, the phone, frame cost.
+
 ## 7 Dec, 07:54: review 393 prepped as a patch (Unity e99f992, notes only; NOT in the game yet, waiting on the Foreman's editor turn)
 - A few more towering fly balls at the wall, picture only: a fly ball headed for the wall band (12 m short of the fence to 12 m over) may fly a steeper 40-46 degree path that comes down in the same spot. It is kept only if the play judged again with the same luck is the same play; the game's luck is untouched. One setting (TallFly.Chance .9); never no-doubters, Overdrive shows, modes, or two in a row.
 - Same seed, 1,000 swings: homers 12, outs 478, hits 323, average 155.3 ft before and after. 20,000 swings: identical outcomes, tall high-hang share near the wall 27.9% -> 37.2% (up a third). Not a rules change; a Unity-only look.
