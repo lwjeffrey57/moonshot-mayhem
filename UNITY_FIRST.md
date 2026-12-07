@@ -69,4 +69,4 @@ Add new rows at the top.
 | 6 Dec | Hitter callouts never touch SOUND ON or the sideways Juice labels (the web's own sideways calls sit on them); otherwise matched to the web (review 351) | Unity 3408181 |
 
 - 5 Dec: Overdrive ready, the pitcher waits 2.4 s for everyone (web: 20 s every at-bat until a player first presses it). Owner's call.
-| 7 Dec | CLOBBERED! is a homer shout in Unity only (review 388); the web build is frozen | Unity shout pool |
+| 7 Dec | CLOBBERED! is a hard-contact callout in Unity only (review 388); the web build is frozen | Unity shout pool |

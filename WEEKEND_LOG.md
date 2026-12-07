@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CORRECTED (yours): CLOBBERED! is a hard-contact callout (with CRUSHED!, SMOKED!, TATTOOED!, MASHED!...), not a homer shout. SMOKED! is already in the web's pool; the shows chat checks Unity has it.
 - NEW CALLOUT (yours): CLOBBERED! joins the homer shouts (LIFT OFF!, PIMPED IT!, ABSOLUTE TANK!). Review 388; shows chat, tiny.
 - USAGE STOP LINE now 87% (yours). Chats wind down cleanly near it.
 - UMPIRES ON OFFENSIVE QTEs too (yours): added to review 375; the baserunning chat covers every QTE, both sides, with a test.
