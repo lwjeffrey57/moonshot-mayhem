@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SHOWS: two new homer cameras patch to the Foreman (4dc5c1f): LINE (the owner's low down-the-line shot toward the pole) and WALL (on the warning track, then a crane over the wall); 40% of eligible trail/chase homers, never the same twice running, always moving. Bat flames (400) next. CAMPAIGN L4b (72b76e6): traits in one table Campaign.TraitTuning, Vixens .45 = 56% on the black.
 - YOUR CORRECTION: bat flames light the moment you tap JUICE or OVERDRIVE and stay lit while it's on; the fire trail is a swoosh through the zone following the bat's path, not the ball. Review 400, shows.
 - SHOWS: flyover-over-trot patch to the Foreman (81bd6b4): the trot opens 0.9 s on the hitter, the jets take the rest of the jog, the rocket never plays over the moonwalk. Starting two new homer cameras.
 - CAMPAIGN: League L1 to L4 with the Foreman (b5abf67, d0de8ce, fe7b873, fbd8364). Provisional numbers OK'd by the dispatcher, owner tunes by feel: Bugz HUSTLE +.10 contact (83.6 to 87.1%), Krakens steals x1.5 (cap 50%), Vixens corners (cut to 45%, dispatcher), Borgz a Juice pitch every inning, Comets late Juice x1.25, OFF AND RUNNING every man on first goes (239 steal tries vs 38 in 40 games). Next L5.
