@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- BUG: owner on U1206.2244 does NOT see LUNAR LEAGUE under MODES (the dev-only gate hides it on his phone build). Campaign chat checking read-only; fix on its next editor turn.
 - FIX IT (owner, 5:25 am): stall alarm on (trig_01Ep7jq1VHGoUq1DRFzwxkPK, hourly at :07 ET, fresh session, pushes only when a lane waits 30+ min); Setup (2) session_0188FLJzhbk53e79CNgddsWN builds the editor lock hook and safe back-out; hitting (2) told to set the 369 edits aside with his OK and land 389.
 - PREVENTION (owner: "how does this never happen again"): hard rule added to LANES.md; three guards need his OK because the safety check blocked me from making them alone: (1) editor lock on Assets/ on the Mac, (2) allow backing out a saved patch without a prompt, (3) an hourly stall alarm pushed to his phone.
 - STALL (about 11:20 pm to now): the new fielding chat (6) wrote its 369 code straight into Assets/ while 7th in line (broke the queue rule); it doesn't compile (FielderBodies.cs 794, 'up' declared twice), so the Derby makeover chat (389, on the editor) can't compile. Both chats tried to back it out; auto mode blocked both, rightly needing the owner. Patch saved in Handover/drafts/369_lights.patch, nothing lost. Owner to approve the back-out. No overnight phone build. 382's commit 54c2f62 holds only its own 4 files. New BASERUNNING lane (2), session_0188FLK... for umpires 363/364/375, told: never edit Assets/ until on top.
