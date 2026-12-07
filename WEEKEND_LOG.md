@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CAMPAIGN L8b + L9 to the Foreman: the sitting man shows on DUE UP ("#19 DRAAK · SUSPENDED TONIGHT"); the BACK ROOM is back on the map with costs in red: ALL IN and SWING FOR THE FENCES always, ALL GAS and HIGH HEAT in full games only, NO BRAKES held back (bases rule not read yet); wiring the ring also turned on the CONTACT set's bigger ring and CHOKE UP's two-strike ring as Core defined them. Next L10.
 - YOUR CALL: Derby keeps a quick burst of lasers and fireworks as the ball lands, never holding up the next pitch. Shows follow-up patch.
 - SHOWS Derby aerial amended (b35ca3b): ball followed off the bat and into the seats, ends when it lands; blimp, crane, jets, rocket views cut, and also lasers, fireworks, crowd pump (asked the owner whether to keep lasers/fireworks, since item 6 said 'still see the show'); the ball-following trail cam stays.
 - CAMPAIGN L8 SETBACKS to the Foreman, provisional (Campaign.SetbackTuning), dispatcher OKs: THEY SCOUTED YOU = cold-square aiming + contact one step down; SUSPENDED = the order bats eight (no bench bat at launch; the spot shows SUSPENDED); the automatic charge after a plunk never earns a suspension, DRILL HIM into a brawl does (1 in 3); TIRED ARM .085 of the tank per batter (starts at .66, about 4 batters before gassed); CLEAR A SETBACK 5 rocks. Fixed: League mound settings (L3/L4/L6) never reached a game. Next L9.
