@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.1843 INSTALLED (Foreman 2, 6a1a0ff): K-zone ball pure white, full opacity (all aim modes). 339 pass. Not seen: ZONE/BAT PATH, sideways. Foreman stopped again (next 401p3).
 - TIMING CHECK 3 (owner, with the PERFECT band, U1207.1824): 20 swings, average 17 ms EARLY of perfect at PRO, spread 23 ms. Perfect by tier: Rookie 15/20, Pro 12/20, All-Star 6, Legend 2, Moonshot 1, Galactic/Intergalactic/Universal 0. History: 16 early (before shift), 5 late (after 403e shift), 17 early (with band). Dispatcher: hold, no new shift; the swing between sessions is his adjusting, and the band may pull swings to its front edge. Re-check after a few days' play. Login calendar screenshot was sent by mistake; D104 parked as a low idea.
 - OWNER: "make the ball in the k zone indicator brighter white. build it and ship it stat". Sent to Foreman 2 as a one-job break in the pause (pure white, full opacity, all PCI modes; nothing else), then stop again.
 - PHONE BUILD U1207.1824 INSTALLED (Foreman 2, e6cb6cd; .1752 also got on on retry): 401a+401b, 404b, 400c_look bigger OD bat flames. 339 pass. Flaw: OD flame thick and bright over the timing ring, partly hides the ball (to judge / fix on resume). Foreman STOPPED: 401p3 backed out (Handover/patches/foreman_bar_under_call.patch lands with it); queue in Handover/foreman.md; lock released. ALL WORK PAUSED until the Wed 9 Dec reset.
