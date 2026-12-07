@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SCREENS color-blind mode at the Foreman (faf6152): sky blue / vermillion for red-green pairs, ruby badge violet, PERFECT gold; UNITY_FIRST row added. Next: first-time experience + Rookie Contracts, ~9 h in 3 patches.
 - HITTING 402c BAT PATH at the Foreman (9d5bdba): toggle RING / ZONE / BAT PATH; capsule along the swing plane (10 deg up top, ~40 low, mirrors for lefties), length = contact reach, width = power reach, red dot = squared up. Still judged on the circle: D101 asks whether the capsule should become the real contact shape. All three 402 patches queued. Hitting next: bat-in-hands survey.
 - HITTING 402b ZONE at the Foreman (7225be2): SETTINGS > HITTING AIM RING/ZONE (RING default, mm_aim); ZONE = four thin contact arcs on the diagonals, four power arcs on the square with a 6% wash, crosshair kept, orange with Juice, blue in Overdrive; same judged sizes. Miss replay and HOW TO PLAY card still in the RING look. BAT PATH next.
 - HITTING 402a quick fixes at the Foreman (4766751): gold flash #ffb21e, timing ring thins then fades when late, bat ring outline-first (fills 9/10%, Overdrive 14%), ball drawn over everything. Timing/contact untouched. ZONE (402b) next.
