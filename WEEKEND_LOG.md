@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- MAC CHECK: M1 MacBook Air, 8 GB RAM, 8 cores, 38% memory free with one editor, 24 GB free disk (88% used). Second editor: no (8 GB). Disk is a watch item. League slide in, 324 pass; campaign doing the phone build.
 - 389 DERBY MAKEOVER LANDED (owner relayed; hitting (2)'s own sends to the dispatcher were refused, trusted device): code went in under campaign's notes commit 84f206c (its staged lines swept in, content exactly the patch), hitting's own 8610840 adds proof and notes; 324 tests; stills Proof/H/dec7/389. No phone build from hitting (its sandbox blocks Temp/Builds). Editor to CAMPAIGN: League slide on Home + phone build carrying 382, 373, 389. Baserunning next.
 - LEAGUE CAUSE: the dev gate was fine; Home's mode carousel only builds slides for modes it knows by name and dropped LUNAR LEAGUE (the chat's checks used the rig switch, never Home). One-line fix ready (Docs/campaign_draft/patches/home_lunar_slide.diff), campaign 2nd in the queue, then a phone build. New LANES rule: prove it from Home.
 - BUG: owner on U1206.2244 does NOT see LUNAR LEAGUE under MODES (the dev-only gate hides it on his phone build). Campaign chat checking read-only; fix on its next editor turn.
