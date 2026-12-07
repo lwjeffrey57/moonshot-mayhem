@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: when to swing for PERFECT isn't clear visually (green timing or contrast vs yellow?). Added to 403: measure when the green is lit vs the real perfect window; propose a green lit exactly during perfect, a sharp yellow-to-green snap.
 - YOURS: you do NOT like the new Juice bars; the web did it best. Screens (3) puts both Juice meters back to the web build's look exactly, first; the rest of the HUD family stays.
 - YOURS: the comebacker QTE when pitching was confusing (high overhead shot, no idea what to do, failed it). Review 404: low camera from behind the mound, slow-mo off the bat, a big plain prompt with the exact input, first-time teaching line, a clear result with a one-line why. Fielding lane.
 - HITTING (your notes to it): 402d2 ZONE brackets yellow at rest, Overdrive thicker/taller in blue with the ring's swell, Juice orange, outlines only; 402e2 BAT PATH same look, replaces 402c/402e, tilt by hitter side (your yes). Timing check 403 after ZONE ships.
