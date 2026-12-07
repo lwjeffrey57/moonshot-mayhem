@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- ART cosmetics to the Foreman (3aaec97, 8902041, 541c222): 8 bat skins via the gem shader (moonrock, neon grid, comet tail styles added), 3 fireworks sets (palette hook), Moon Night for the Krakens (13 players, re-dyed twins that REPLACE the home picture, no extra memory), CosmeticArt.cs with a live Locker swap; ids match the money Catalog. Gaps: CARLOS (his body is being replaced anyway) and M'NAR not dyed. Next: Moon Night for the other four clubs.
 - YOURS: notifications package yes, not finalized (provisional). Foreman lands D6 marked provisional.
 - FOREMAN HAND-OVER: the first foreman reached half memory (Handover/foreman.md, 10cbd0d); Unity Foreman (2) started to take the editor; the first keeps landing until it does.
 - PHONE BUILD U1207.0828 (8:35 am, Foreman): 391 comebackers mix snag and leap, never three in a row; 369 LOST IT IN THE LIGHTS (drops beside him, one short bounce, picked up after a beat; third version passed); 385 crowd on steals (swell at the jump, roar or groan .3 s after the call). Not checked in play: a lights play (luck), the mix, steal sounds by ear, steal of third, mound side, sideways. 392+394 backed out twice (umpire spot not confirmed): loaned turn to baserunning. tools/push.sh is now the only way to push on the Mac. D6 notifications package held for the owner's OK. UNITY_FIRST rows added for 391, 369, 375.
