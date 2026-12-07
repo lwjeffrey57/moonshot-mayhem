@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CAMPAIGN: 395 and 396 patches ready for the Foreman (1b1c24b, 2c31c47). Dispatcher OKs: Rally Cap never shows when his caps are full (3) (19% of eligible shops, 10.7% of all, once a run; no shop repeats); CPU simmed extra half {0,0,1,1,1,2} (scores 2 in 3), tunable; their runner is the batter before the leadoff man; no earned-run note until the stat exists. 397+398 next.
 - YOUR CALLS: D77 yes for now (MVP Pass and cosmetics at launch; what's in them is new D97, to refine later); D88 yes plus a clean slate each run (new club, new cards, base stats, nothing carried over; review 397); D78 rename the trophy in the copy review.
 - YOUR CALL (D96 settled): extra innings with a runner on second each half, tie after the 5th. Review 396, campaign.
 - YOUR CALL (D89 settled): the League shop's stock changes every visit; the Rally Cap is rare (about 1 shop in 5, once a run, moon rocks only). Review 395, campaign.
