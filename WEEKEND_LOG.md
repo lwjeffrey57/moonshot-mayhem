@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SHOWS: 351 recheck sent to the Foreman as a stills shot list (b62b194). Next for shows: flyover-over-trot fix, two new homer cameras (incl. the owner's low down-the-line shot), then prep bat flames + fire trail (one fire-trail system shared with Fable's Juice pitch trails).
 - SHOWS 386 patch to the Foreman (0ff123a): the web's HBP shot with three rotating cut orders, front view kept for the get-up, a no-fight plunk 7.95 s to 6.3 s (faster than the web; UNITY_FIRST row added). Not seen in motion yet.
 - FOREMAN landed: shows 384 (1dc3216), baserunning 363/364/375 umpires (46de7ed; plate play not seen in a still), fielding 387 DP camera (a24a2c6; no stills). 326 pass. Phone build started 7:19 am. Next: 369, 391, 392+394, 385, 399, 390, 393, campaign 395 to L3, art memory report; 357 a loaned turn.
 - SHOWS 399 patch to the Foreman (d1cef02): the laser show's three held shots now move (the left-field corner still is a blimp circling the park); a skipped homer's fireworks view no longer settles to a still. OPEN (owner): the jet flyover's three fixed low shots from below were left as they are (full of jets, not park-wide).
