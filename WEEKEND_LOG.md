@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SHOWS: CPU Overdrive homer show (401 part 3) to the Foreman. WALK-OFF OPENER plan approved (~17 h + 2 h loaned): 329a rules + tests, 329b first-run flow and teaching, 329c show, mob, reward screen, contract tick. Calls: the show can't be tapped away for its first 3 s, then can (owner said 'full and uncut': one number); LEVEL 2 from normal XP; existing mob clips now; reward screen on the plate system, screens reviews.
 - YOURS (told the foreman): keep the PERFECT timing flash GREEN for now (players know green as perfect). 402a's gold flash reverted; the other quick fixes (ring fades, faint fills, ball on top) stay.
 - SCREENS FTE part 1 at the Foreman (401442c: Rookie Contracts rules + save, +6 tests). Dispatcher OKs: WALK IT OFF ticks on first Home until the opener exists; veterans (his phone) get no checklist/NEW tags/League lock, plus a playtest RESET ROOKIE CONTRACTS chip; tile lines set (Daily: "ONE NEW CHALLENGE EVERY DAY. KEEP YOUR STREAK ALIVE"), all to the copy review. WALK-OFF OPENER (329) was unassigned: now SHOWS after 401 part 3, round-the-Moon as the placeholder show (D63 open).
 - YOURS (told the foreman directly): "the ball flights are fine as is ... if it's getting too laborious we can move on". 393 towering flies PARKED (compiled, tests passed, but a tall fly is ~1 in 200 swings and the stills never came); patch kept in Handover/patches/hitting_393.patch. Foreman on 402a, phone build after.
