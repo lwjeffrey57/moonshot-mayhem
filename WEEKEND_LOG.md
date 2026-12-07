@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR 2ND TIMING CHECK (after the shift, phone_204): 20 swings, average 5 ms LATE (was 16 early), spread 27 ms; PRO 11/20 (was 10/19), ROOKIE 14/20, ALL-STAR 5/20. The shift centered you: 5 ms is within the noise of 20 swings. Keep it; the rest is the natural 27 ms spread.
 - PHONE BUILD U1207.1544 (Foreman 2): 403e PERFECT 15 ms earlier (ring and green cue follow; D103) + 403d timing check fix. Not checked: timing check placement, sideways, a human swing. Next (lean): 402g solid ball, 402e3 BAT PATH, then the clean queue.
 - PHONE BUILD U1207.1457 (Foreman 2): 402f crosshair on top of the target ball, all aim modes. Not checked: sideways, BAT PATH; the real ball still ghosts late (402g queued). Waiting on 403e, the perfect shift.
 - YOURS: 95% usage; pause all non-editor lanes, keep the foreman. Paused: screens (3), pitching (2), campaign (7), shows (7), fielding (7) (money, baserunning (2), art already inactive). Hitting (5) only finishes the perfect-shift patch. Stall alarm (trig_01Ep7jq1VHGoUq1DRFzwxkPK) and perf check (trig_0187r779eQFcHcmuvmPddJqt) switched OFF to save usage; turn back on after the Wed reset. Foreman lean: crosshair build, shift build, then only clean patches already waiting.
