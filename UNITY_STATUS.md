@@ -2,6 +2,11 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 7 Dec, 06:04: ON THE PHONE U1207.0559 (Unity 00f9b43 + tag adc9ba8): the LUNAR LEAGUE Home slide, plus 382 / 373 / 389
+- Why the owner saw no league on U1206.2244: Home's carousel only builds slides for modes it knows by name. Now a LUNAR LEAGUE slide (moon, "ROUGH BUILD · ONLY YOU SEE IT"), never in release builds. To play: swipe Home's carousel right to the last slide, LUNAR LEAGUE, tap PLAY.
+- Also on this build for the first time: 382 (Derby opening pitch .88 s, 71 mph), 373 (MAKE THE CATCH pay-off), 389 (Derby makeover: heat, bonus zones, one twist a round, moonshot +500).
+- 324 pass. Stills Proof/F/dec7/lunar_slide (the slide, the tap into the level 1 map). Not seen: the swipe by finger, sideways, the league on the phone itself (installed, not opened).
+
 ## 7 Dec, 05:37: review 389, the Derby makeover (Unity 84f206c + 8610840; Mac only, NOT on the phone yet)
 - HEAT: homers in a row pay x1, x1.5 at 3, x2 at 5, x3 at 8 (one table); any out resets it with one soft note; HEATING UP! / ON FIRE! / MELTDOWN!; HUD "HEAT 5 x2"; crowd a step louder, lights a notch down, trail fire at 3, blue at 5. Steady beat: 1.1 s between pitches in the Derby.
 - BONUS ZONES (flat, on top of the feet): the web's DERBY_T off every prop's own hit box, OFF THE HALO! +300, INTO THE CRATER! +500; 12 soft gold rings; board +400 and lamps +750 as before.
