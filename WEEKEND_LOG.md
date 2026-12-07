@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SCREENS Juice back to the web look, to the Foreman (ea9df52): web tube shape, rim, dividers (4 batter, 3 pitcher), fire inside the tube, JUICE text gold when a bar is ready, OVERDRIVE READY/ON, captions, armed gold rim and Overdrive ice glow, the web's places. Two differences from today: an armed swing keeps the blue fill (web), and sideways the meters move to the web's left spot. Score bug and pills kept.
 - YOURS (to the foreman): "okay maybe don't change the contact zone". Contact-zone change CANCELLED; brackets stay at the true judged radii. Hitting (5) only re-checks BAT PATH stacking and waits for your timing-check numbers.
 - FIELDING 404 to the Foreman (5928a8d): the high shot was the grounder-to-pitcher MAKE THE PLAY falling back to a 17 m shot; now the pitcher's own throw shot, the liner a low over-the-glove-shoulder shot, the ask said before the input, taught once, a miss says why; every comebacker grounder gets the slow-mo. UNITY_FIRST row. Waiting on a loaned turn for clips.
 - YOURS (via the foreman): space the brackets out, outer about 2.5x the inner, and make the CONTACT area match: a contact-math change (contact factor 1.25 to ~1.575: +26% radius, +59% area). HITTING lane (5) builds it as one tunable number, Juice/Overdrive multipliers on top, with a seeded before/after sim (contact, whiffs, exit speed, homers, runs) first.
