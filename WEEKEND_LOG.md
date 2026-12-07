@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR ORDER: hitting aim clarity (402) next after the Foreman's current job, as each patch arrives; phone build when the quick fixes land. Screens' whiff tag at the Foreman (47eb1ce).
 - HITTING 402 survey: the player already places the contact point (aim stick/mouse moves the bat ring; snaps to center each pitch); the bat ring is already a PCI (green contact ring + red power core, sized by hitter/count/Juice/difficulty, blue in Overdrive; white crosshair = squared-up circle). The timing ring is a separate yellow ring closing on the target; within 1.2 cm ring and target flash the SAME green as the contact ring. Covering the ball: the filled discs and the late timing ring. Quick fixes: flash gold, timing ring thins and fades at the target, fills down to a faint wash with the ball drawn on top.
 - YOURS: a third aim option, BAT PATH (a long thin capsule along the bat's angle with the sweet-spot dot, tilting with pitch location); toggle is now RING / ZONE / BAT PATH. Added to review 402; ref port/look/ref_pci_c.jpg (cropped to the game view).
 - YOURS: hitting is hard for new players (two people said so); experiment with a zone-style aim (crosshair = sweet spot, inner = power, outer = contact, sized by ratings) as a settings toggle vs today's ring; quick fixes for both: PERFECT flash gold not green, ring fades so it never hides the ball; a HOW TO HIT card. Review 402, hitting (3). Our own look, never the other game's.
