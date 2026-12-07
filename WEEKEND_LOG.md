@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER: aim felt better after restarting the game. So it builds up over a long session (leak, pile-up of effects, or heat), not the aim code. Queued for after Wed: a long-session soak test on the phone (30+ min of play, frame time and memory every 5 min) to find anything that grows; the flame frame cost is checked in the same run.
 - OWNER: aim feels jumpy again on U1207.1843. Foreman read-only check: NOT in code; ThumbAim.cs unchanged, 405 still in. Only suspect: frame cost of 400c bat-fire licks while Juice/OD armed (BattingPractice.cs `_batFire += rdt * (odB ? 340f : 260f)`, wider spread, 40-dot flare). Fix if so: OD rate back to 260. Asked owner: only with Juice/OD armed, or plain swings too?
 - PHONE BUILD U1207.1843 INSTALLED (Foreman 2, 6a1a0ff): K-zone ball pure white, full opacity (all aim modes). 339 pass. Not seen: ZONE/BAT PATH, sideways. Foreman stopped again (next 401p3).
 - TIMING CHECK 3 (owner, with the PERFECT band, U1207.1824): 20 swings, average 17 ms EARLY of perfect at PRO, spread 23 ms. Perfect by tier: Rookie 15/20, Pro 12/20, All-Star 6, Legend 2, Moonshot 1, Galactic/Intergalactic/Universal 0. History: 16 early (before shift), 5 late (after 403e shift), 17 early (with band). Dispatcher: hold, no new shift; the swing between sessions is his adjusting, and the band may pull swings to its front edge. Re-check after a few days' play. Login calendar screenshot was sent by mistake; D104 parked as a low idea.
