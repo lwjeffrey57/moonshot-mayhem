@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- HIT BY PITCH (yours): use the web's camera shots (hit, getting up, charging the mound), with a few rotating cut orders, keep the front view of him getting up, but shorter and skippable. Review 386; shows chat line.
 - CROWD ON YOUR STEALS (yours): a swell when your runner breaks, a roar on SAFE!, a groan on OUT!, bigger for third or home; the reverse when the CPU steals on you. Review 385; shows chat line.
 - OUTFIELD THROW CAMERA (yours, small): cut away a beat sooner after the throw back in, never holding on him frozen at the end of the clip. Review 384; shows chat line.
 - DERBY SPEED: the hitting chat measured it: the Derby already reads 65 mph, but the on-screen mph runs about 1.5x the true flight, so what you feel is the 0.96 s flight. Set to 0.88 s (70 on screen, about 8% quicker), one setting you can nudge to 0.84 s (74, the game's first-at-bat fastball) after you feel it. Rides the next phone build. Also: Q81/Q82 answered (VANTA's perk renamed COMEBACK KID so RALLY CAP stays the campaign's); extras in Play Ball is your call D96.
