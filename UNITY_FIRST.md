@@ -83,3 +83,4 @@ Add new rows at the top.
 | 7 Dec | Caught comebackers in Unity show the snag or the leap by picture luck, never three of one in a row (review 391); the web build has one look. | Unity fielding |
 | 7 Dec | LOST IT IN THE LIGHTS in Unity: the ball drops beside him, one short bounce, picked up after a beat; GO/NO shown on that play (review 369). | Unity fielding |
 | 7 Dec | Umpire calls in Unity: one call on each event's own instant, the crowd cheer .3 s after the voice so the call is heard (review 375). | Unity baserunning |
+| 7 Dec | CPU hitters on the mound half fill a Juice meter, arm Juice and go Overdrive (review 401; table CpuJuiceTuning in Core/Pitching/CpuBatJuice.cs); the web build's CPU hitters never power up. | Unity pitching, 02dc977 |
