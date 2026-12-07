@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR CALL: no still overhead park shots on homers; every park-wide shot moves (blimp circle or slow orbit). Review 399, still phone_202; settles the camera half of D32. Fresh SHOWS chat.
 - MEMORY PLAN (art, 693deae, for the Foreman): Tripo bodies are light (~11k verts); the 308 MB came from priming every body at start-up (247 MB now with two clubs). Heavy: store-bought rigs brady, astra, jones, jolleen, romero, alien, drake (22-35k verts). Plan: 1 memory report switch (measure), 2 Optimize Mesh Data on, 3 build ~20 bodies not ~50 at start-up, 4 thin the 7 heavy rigs after D49 marks, 5 textures last. Target under 200 MB.
 - SCREENS: 390 pitcher card patch to the Foreman (3309acb). Placed in the arm line's spot under the Juice meter, not the far side (that's where a righty hitter stands, review 308); dispatcher OK. SCREENS lane (2) keeps the lane; the old one told to stop.
 - D49 BODY LINEUP READY (Unity 84df1bd, ~/moonshot-unity/Proof/art/d49_lineup.png, 70 bodies with KEEP/REPLACE boxes). RED FLAGS (rights, launch must-fix): FIREFLY's cap mark reads as a real New York club's interlocking letters; LOCUST's navy cap, red bill and real-looking 'B' plus a human face; WEEVIL is a bird, not a bug. Defense: 4 bodies on 7 fielders (ARKON, EDDIE, TODD, MAC).
