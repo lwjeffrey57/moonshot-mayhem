@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR CALL: comebackers vary, sometimes the snag, sometimes the jump catch, at random. Review 391, fielding.
 - PHONE BUILD U1207.0559 (06:04, tag adc9ba8): League slide on Home (00f9b43; swipe the carousel to the last slide, LUNAR LEAGUE, PLAY), 382 Derby speed, 373 comebacker pay-off, 389 Derby makeover (heat x1/1.5/2/3, 1.1 s beat, zones OFF THE HALO! +300, INTO THE CRATER! +500, 12 gold rings, twists GOLDEN BALL / LOW GRAVITY / LAST SWING MOONSHOT, moonshot +500 provisional on D83). 324 pass. Not seen: swipe by finger, sideways, League opened on the phone. Editor to BASERUNNING (2) umpires.
 - MAC CHECK: M1 MacBook Air, 8 GB RAM, 8 cores, 38% memory free with one editor, 24 GB free disk (88% used). Second editor: no (8 GB). Disk is a watch item. League slide in, 324 pass; campaign doing the phone build.
 - 389 DERBY MAKEOVER LANDED (owner relayed; hitting (2)'s own sends to the dispatcher were refused, trusted device): code went in under campaign's notes commit 84f206c (its staged lines swept in, content exactly the patch), hitting's own 8610840 adds proof and notes; 324 tests; stills Proof/H/dec7/389. No phone build from hitting (its sandbox blocks Temp/Builds). Editor to CAMPAIGN: League slide on Home + phone build carrying 382, 373, 389. Baserunning next.
