@@ -16,3 +16,6 @@ Takeaways for Moonshot Mayhem:
 
 ## Home Run Derby (owner, 6 Dec)
 His words: "The hr derby was mid too. No baseball game does hr derby too well tbh but I want to be different there". Already planned: pre-launch items 6 (Derby polish: its own homer presentation, a satisfying multiplier, RNG), 7 (arcade and bracket modes), 76 (the TV-style spray chart), 62 (a moonshot bonus). Dispatcher's ideas to make ours different, for his pick: see the 6 Dec chat; to be written into a Derby brief once he chooses.
+
+## Vita Mahjong (owner's own reference game, 7 Dec)
+He sent its league-promotion screen (port/look/ref_vita_mahjong_league.jpg): "Silver League end · Ranked 1, promoted to Gold level!", a big gold mascot trophy on a pedestal, the next tier's silver trophy beside it, timers for the next events, then straight on to Level 65 with one tap. What works: a weekly league with promotion gives a reason to come back every day; the trophy is the hero of the screen; the result reads in one line; one tap and you're playing again. Ours would be our own: weekly leagues using our rating tiers (bronze to ruby), ranked by a week's play, with our own trophy (not a copy of the mascot) and the moon behind it. Needs a server or Game Center to group players: likely after launch.
