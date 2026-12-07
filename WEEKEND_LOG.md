@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.1642 (Foreman 2): 403f PERFECT band on the timing target. Not checked: band in ZONE/BAT PATH, Juice/OD, sideways; thin at PRO, may be hard to see. Next: 405 fine aim when it arrives, then 404 and the lean queue.
 - PHONE BUILD U1207.1630 (Foreman 2): 402e4 BAT PATH, one bat-shaped outline + yellow sweet-spot dot (crosshair hidden). Not checked: lefty, Juice/OD, sideways. 403f perfect band applied, its own build next.
 - YOURS: you might like BAT PATH. 402e4, ship next ASAP: one thin bat-shaped outline (handle to barrel), a solid YELLOW dot at the sweet spot (= the true contact point), crosshair hidden, no outer contact outline (implied); contact math unchanged. Then 403f perfect band.
 - PHONE BUILD U1207.1607 (Foreman 2): your ZONE colors (brackets white, crosshair yellow; f7a1f17), 402g pitched ball solid to the plate, 402e3 BAT PATH. Not checked: ZONE Overdrive after the color change, sideways, BAT PATH lefty/Juice/OD. 403f perfect band next when hitting sends it.
