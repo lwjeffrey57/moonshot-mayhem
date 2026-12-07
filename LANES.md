@@ -51,3 +51,6 @@ Whoever installs a phone build sends the dispatcher one line: the build tag, the
 - Never start a command with `cd ... &&`: a `cd` before any git command ALWAYS asks, allow list or not. Chats already start in ~/moonshot-unity; run `git ...` plainly.
 - One plain command per call: no `;` or `&&` chains, no pipes into tools that aren't allowed, no `for` loops, no `VAR=1` prefixes in front of a script.
 - Read the design repo with plain `gh api repos/lwjeffrey57/moonshot-mayhem/contents/<path>` calls.
+
+## Overnight (7 Dec)
+Whoever is last on the editor before about 4:30 am ET does one phone build with everything committed since the last build and tells the dispatcher the tag and contents. Long soaks run only when the queue is otherwise empty.
