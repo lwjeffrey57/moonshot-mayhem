@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CAMPAIGN L11 to the Foreman: seven twists, plain and gold (TwistTuning, provisional); LAST LICKS replaced by CRUNCH TIME (your last inning at the plate starts with Overdrive ready; gold: last two). OK'd: HOT CORNER = their 3B boots your first routine grounder; SECOND LOOK fires on its own on a swinging strike three. L12 next: League shows to all in release with the day-one rule (NEW tag, opens after the first pitched inning; open in the owner's builds), rig switches debug-only.
 - SCREENS HUD family, batting half, to the Foreman (faec9ca): Juice tube 9 segments not the mockup's 8 (Juice comes in three bars, so segments split in thirds); the fire inside the tube kept. Mound HUD next, then the whiff tag.
 - ART rights fix to the Foreman (1f3adaa): FIREFLY's NY-like mark and LOCUST's 'B' are now the Bugz' own bug-head mark, no letters; LOCUST's red bill now Bugz lime. Renders in Unity Proof/art/caps; in-game still owed. Next: Bugz jerseys.
 - CAMPAIGN L10 to the Foreman (a970e8a): LIGHTS OUT (no ring), TWO-STRIKE NIGHT both sides, LOW GRAVITY both sides, SPEED GAME (bottom 2nd, down 0-1, '2 INNINGS'), JUNK NIGHT (0 fastballs in 400 pitches); GREEN LIGHTS held (baserunning). Campaign (3) archived at half memory; CAMPAIGN lane (4) takes L11 twists and L12 launch gate from Handover/campaign_L11_L12_next.md.
