@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PREVENTION (owner: "how does this never happen again"): hard rule added to LANES.md; three guards need his OK because the safety check blocked me from making them alone: (1) editor lock on Assets/ on the Mac, (2) allow backing out a saved patch without a prompt, (3) an hourly stall alarm pushed to his phone.
 - STALL (about 11:20 pm to now): the new fielding chat (6) wrote its 369 code straight into Assets/ while 7th in line (broke the queue rule); it doesn't compile (FielderBodies.cs 794, 'up' declared twice), so the Derby makeover chat (389, on the editor) can't compile. Both chats tried to back it out; auto mode blocked both, rightly needing the owner. Patch saved in Handover/drafts/369_lights.patch, nothing lost. Owner to approve the back-out. No overnight phone build. 382's commit 54c2f62 holds only its own 4 files. New BASERUNNING lane (2), session_0188FLK... for umpires 363/364/375, told: never edit Assets/ until on top.
 - HITTING 382 LANDED (54c2f62, Mac only): Derby opens at 0.88 s release to plate (was 0.96), 71 mph on screen (was 65); one setting PitchSpeed.DerbyOpenDur; the Derby's level 6 rises with it, 83 to 91 mph. Timing window unchanged; 315 tests. Old hitting chat archived; editor to HITTING lane (2) for 389.
 - FIELDING HAND-OVER: chat 5 (session_0188FLK4xHPiFxFLEv7K8cir) handed over (112cb6f) and is archived; FIELDING lane (6), session_0188FLK4v8AYqtPQ6qr8PYaP, takes 369, 387, 357, 359. Editor now HITTING 382.

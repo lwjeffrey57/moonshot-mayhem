@@ -38,6 +38,7 @@ Fable when any of these hold: the job is fine-grained body or animation math (ha
 - Before waiting on a long run (tests, a phone build), post one plain line: what's running and when you'll be back ("Testing, back in about 20 minutes"), so an idle-looking chat isn't mistaken for a stuck one.
 - One job at a time; hand over at about half memory, not later.
 - Before starting a job, send the dispatcher a one-line estimate of editor time; when done, the actual. The dispatcher keeps QUEUE.md.
+- **HARD RULE (after the 7 Dec stall, 6 editor hours lost): a chat that is not on top of Logs/editor_queue.txt NEVER writes anything under Assets/. Not one line. Patches go in the scratchpad only.** Every lane prompt the dispatcher writes must say this in those words. Until the editor-lock guard is built, the dispatcher checks the working copy is clean of other chats' code whenever a lane reports a broken compile, and brings the owner one clear approval instead of letting chats wait.
 - While waiting for the editor, prep everything that doesn't need it: find the code and the cause, write the change and its tests as patches in the scratchpad (never edit the shared working tree while another chat holds the editor), measure what the web build does, and list the stills to shoot. The editor turn is then only apply, compile, test, stills, commit. Prep the next job in your line, too.
 - A standing allow list in the Unity repo's .claude/settings.json covers tests, safe git, phone installs and messaging the dispatcher (set up 6 Dec); anything outside it still asks the owner.
 
