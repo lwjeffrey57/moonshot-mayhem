@@ -26,7 +26,7 @@ Owner, 7 Dec: "start the money work". Built on port/MONETIZATION.md (his 5 Dec r
 | **Homer trails** (4) | Comet, Stardust, Plasma, Rainbow Wake | $1.99 | 2,500 |
 | **Fireworks colors** (3) | Club colors, Gold Rush, Aurora | $0.99 | 1,500 |
 | **Celebrations** (3) | three bat flips / plate cellys from the existing set | $1.99 | 2,500 |
-| **Uniforms** (2) | a "Moon Night" alternate for every club (one item per club, shown in that club's store) | $2.99 | 4,000 |
+| ~~Uniforms~~ | OUT for now (owner, 7 Dec: "haven't decided if we can even properly draw uniforms onto players yet"); the Krakens Moon Night art is parked | | |
 | **Bundles** | Starter Pack (a bat, a trail, 1,000 coins) $4.99; Season Pack (3 items) $9.99 | | |
 
 Cheap to build: bat skins and uniforms are material and color swaps; fire colors and trails reuse the new bat-fire / trail system; celebrations reuse animations we have. All mocked in Canva first (original designs only), then built live in code.
