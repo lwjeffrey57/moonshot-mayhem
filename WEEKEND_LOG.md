@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CAMPAIGN L12 LAUNCH GATE to the Foreman: League in every build with NEW + one line; in release it opens once the player has pitched a half ("NEW · PITCH AN INNING TO OPEN IT", a LOCKED screen explains); playtest builds always open; ROUGH labels off; rig switches inert in release; League save keys listed (mm_book was missing, mm_pitched new); no network. ALL 12 LEAGUE PIECES WRITTEN. Next: campaign on the Daily Challenge + streak + local notifications; baserunning on GREEN LIGHTS, NO BRAKES and the Bugz run-hard half.
 - CAMPAIGN L11 to the Foreman: seven twists, plain and gold (TwistTuning, provisional); LAST LICKS replaced by CRUNCH TIME (your last inning at the plate starts with Overdrive ready; gold: last two). OK'd: HOT CORNER = their 3B boots your first routine grounder; SECOND LOOK fires on its own on a swinging strike three. L12 next: League shows to all in release with the day-one rule (NEW tag, opens after the first pitched inning; open in the owner's builds), rig switches debug-only.
 - SCREENS HUD family, batting half, to the Foreman (faec9ca): Juice tube 9 segments not the mockup's 8 (Juice comes in three bars, so segments split in thirds); the fire inside the tube kept. Mound HUD next, then the whiff tag.
 - ART rights fix to the Foreman (1f3adaa): FIREFLY's NY-like mark and LOCUST's 'B' are now the Bugz' own bug-head mark, no letters; LOCUST's red bill now Bugz lime. Renders in Unity Proof/art/caps; in-game still owed. Next: Bugz jerseys.
