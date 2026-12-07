@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- SHOWS: flyover-over-trot patch to the Foreman (81bd6b4): the trot opens 0.9 s on the hitter, the jets take the rest of the jog, the rocket never plays over the moonwalk. Starting two new homer cameras.
 - CAMPAIGN: League L1 to L4 with the Foreman (b5abf67, d0de8ce, fe7b873, fbd8364). Provisional numbers OK'd by the dispatcher, owner tunes by feel: Bugz HUSTLE +.10 contact (83.6 to 87.1%), Krakens steals x1.5 (cap 50%), Vixens corners (cut to 45%, dispatcher), Borgz a Juice pitch every inning, Comets late Juice x1.25, OFF AND RUNNING every man on first goes (239 steal tries vs 38 in 40 games). Next L5.
 - PHONE BUILD U1207.0718 (7:21 am, Foreman): 384 throw-in hold .45-.60 s (was .70, settles instead of freezing); 363 plate umpire; 364 umpires squared to the play; 375 one umpire call on each event's own instant, cheer .3 s after the voice; 387 TURN TWO camera holds the pivot +.21 s, .8 m farther off. Not checked: plate play still, cheer mix by ear, 387 framing, batting half of 384, sideways. Next: 369, 391, 392+394, 385, 399, 386, 351, 390, 393, campaign 395-L3.
 - SHOWS: 351 recheck sent to the Foreman as a stills shot list (b62b194). Next for shows: flyover-over-trot fix, two new homer cameras (incl. the owner's low down-the-line shot), then prep bat flames + fire trail (one fire-trail system shared with Fable's Juice pitch trails).
