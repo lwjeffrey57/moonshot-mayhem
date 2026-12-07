@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.1302 (Foreman 2): 377 timing bar, the HUD family (batting), 402a hitting quick fixes (green flash kept, ring thins/fades, faint fills, ball on top). Not checked: motion, Overdrive's rings, a possible haze on the ball inside the zone, phone feel. 393 parked. Next: 402b ZONE, 402c BAT PATH, 401a/b, 400c, 401p3, 329a/b, screens.
 - SHOWS 329b to the Foreman (7a4e6e6): splash into the opener for new players only, scene card, SWING WHEN IT TURNS GREEN, the OVERDRIVE stop, 3 s show hold, mm_opener save. Opener hitters: XENON (Diamond 85) then VREL (Gold 81), since BRICKHOUSE is only Silver; dispatcher OK, UNITY_FIRST row. 329c next.
 - SHOWS: CPU Overdrive homer show (401 part 3) to the Foreman. WALK-OFF OPENER plan approved (~17 h + 2 h loaned): 329a rules + tests, 329b first-run flow and teaching, 329c show, mob, reward screen, contract tick. Calls: the show can't be tapped away for its first 3 s, then can (owner said 'full and uncut': one number); LEVEL 2 from normal XP; existing mob clips now; reward screen on the plate system, screens reviews.
 - YOURS (told the foreman): keep the PERFECT timing flash GREEN for now (players know green as perfect). 402a's gold flash reverted; the other quick fixes (ring fades, faint fills, ball on top) stay.
