@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- RESUME R3R4 to the Foreman (3506bc3): 540 saves compared, 0 faults. Finding: the game plays the bottom of the 3rd even when the Comets lead; new owner call D99 (recommended: end it, real-baseball rule).
 - YOUR ORDER: bat flames + swoosh (400) right after the moving blimp shots (399). Foreman told.
 - YOURS: uniforms are not a cosmetic for now (not sure we can draw uniforms onto players properly). Moon Night stopped; the Krakens patch parked; money Catalog drops uniforms; art moves to trail and fire-color presets.
 - ART cosmetics to the Foreman (3aaec97, 8902041, 541c222): 8 bat skins via the gem shader (moonrock, neon grid, comet tail styles added), 3 fireworks sets (palette hook), Moon Night for the Krakens (13 players, re-dyed twins that REPLACE the home picture, no extra memory), CosmeticArt.cs with a live Locker swap; ids match the money Catalog. Gaps: CARLOS (his body is being replaced anyway) and M'NAR not dyed. Next: Moon Night for the other four clubs.
