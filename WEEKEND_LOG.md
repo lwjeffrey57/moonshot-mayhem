@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- FOREMAN (yours: "go foreman yes setup"): Unity Foreman (editor owner), session_0188FLK3UkRE8JHSCrTDZrip, owns the editor from the end of baserunning's umpire turn; lanes write patches only. Setup (2) told your yes for the editor lock.
 - EDITOR IDLE AGAIN (~11:04 to 11:20 am... UTC 11:04-11:20): the old baserunning chat handed the editor to SHOWS, which has been offline since 2:15 am ET; baserunning (2) waited for a "your turn" that couldn't come. Dispatcher skipped SHOWS and gave the editor to baserunning (2). New LANES rule: skip an offline chat on top after 15 min.
 - YOUR CALL: comebackers vary, sometimes the snag, sometimes the jump catch, at random. Review 391, fielding.
 - PHONE BUILD U1207.0559 (06:04, tag adc9ba8): League slide on Home (00f9b43; swipe the carousel to the last slide, LUNAR LEAGUE, PLAY), 382 Derby speed, 373 comebacker pay-off, 389 Derby makeover (heat x1/1.5/2/3, 1.1 s beat, zones OFF THE HALO! +300, INTO THE CRATER! +500, 12 gold rings, twists GOLDEN BALL / LOW GRAVITY / LAST SWING MOONSHOT, moonshot +500 provisional on D83). 324 pass. Not seen: swipe by finger, sideways, League opened on the phone. Editor to BASERUNNING (2) umpires.

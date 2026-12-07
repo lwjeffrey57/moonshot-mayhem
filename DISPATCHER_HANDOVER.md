@@ -58,3 +58,6 @@ The sound and rights list (red, yellow, green, with Drive source and a remake pr
 
 ## Stall alarm (7 Dec)
 Scheduled task trig_01Ep7jq1VHGoUq1DRFzwxkPK, hourly at :07 ET, fresh session, push to the owner only when a lane is blocked 30+ min. Read-only.
+
+## Unity Foreman (7 Dec)
+The editor is owned by one Mac chat, "Unity Foreman (editor owner)" (first: session_0188FLK3UkRE8JHSCrTDZrip). Lanes write patches to Handover/patches/. When it hands over (Handover/foreman.md), start a new Foreman with the same brief.
