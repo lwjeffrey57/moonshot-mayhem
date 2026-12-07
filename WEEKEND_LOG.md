@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- LIGHTING PLAN (art, Unity Docs/LIGHTING_PLAN.md, dc1885e): 8 parts, ~27 h of art writing + only ~10.5 h of editor (audit guessed 30 editor h). The 'as lit as Razor' core LP1-3 (post, park reflection + gloss, gloss masks for every body) is ~4 h of editor. Why Razor shone on the web: his specular map; no Unity body had a gloss map. Memory flat (gloss in the texture alpha); frame budget ≤1 ms new phones, ≤2.5 ms A14/15 (low tier turns post off). LP1+LP2 written, HOLD for the owner.
 - ART light towers to the Foreman (c10c599): one shared model, a see-through lattice mast, a deck and a framed bank of 24 lit lamps tipped toward the field (the old faced the sky), a warm-white glow about a third of the old, hit boxes unchanged. Art next: plan + first patches of the lighting and materials pass, HOLD until D95.
 - ART cosmetics3 queued (4d0a980): 4 bat fire colors (Juice flame only; Overdrive stays blue; Ice Blue a frosty teal, Nebula Purple leans magenta to stay off Overdrive blue and the Juice-pitch violet) and 4 homer trails (homers only, never on Overdrive or the blimp); ids match the money Catalog; compiles clean off-editor. Art next: the stadium light towers' look.
 - RESUME R3R4 to the Foreman (3506bc3): 540 saves compared, 0 faults. Finding: the game plays the bottom of the 3rd even when the Comets lead; new owner call D99 (recommended: end it, real-baseball rule).
