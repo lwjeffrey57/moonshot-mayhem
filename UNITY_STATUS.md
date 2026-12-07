@@ -2,6 +2,12 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 6 Dec, 22:14: reviews 372 rest, 380, the rocket's box (Unity 2da9aea, dae3e69, 092bb9b; Mac only, not on the phone)
+- 372: the lower bowl's seats are built smoother front to back (the bright fold at the poles is gone; a faint diagonal stays where the tight corner fan meets the line seats); the web build's camera flashes in the stands (a few at rest, a storm when the crowd roars). Even seat size round the poles tried and not kept (it shears into streaks on a fan that tight); a wider corner front would cure it but brings back the deck in front of the corner the owner disliked on 4 Dec.
+- Rocket: its hit boxes were built on 4 Dec (ship, pad, gantry); now a test proves a homer at the ship rings off it (OFF THE IRONWORK!) and never passes through; only the biggest blasts reach it.
+- 380: every portrait re-rendered from the bodies as they stand in the game (70 pictures), one click in the editor. Not a build step (it needs play mode).
+- 303 pass. Stills Proof/G/dec6/review372b, rocket_box, review380.
+
 ## 6 Dec, 21:19: review 374 MOON HOP, review 388 CLOBBERED!, p_upyours out (Unity 510475f; Mac only, not on the phone)
 - 374 audit: the rule matches the web (25 / 50 degree gate, bounces 1 to 3, .011, .25 to .55 rad, 1.6x; Unity's kick-away kept). The hop happened on both halves but the mound half never showed it (no call, no tick: the owner's "doesn't show on defense"); the batting call needed the flight state and showed even on a hop he handled.
 - Now on both halves: a tick, its own sound (made in code: a springy boing over a dusty thump, the same every time), moon dust at the bounce, and MOON HOP! only on a hop that went for a hit, anchored at the hop spot (moves with the camera), clear of the ball and of the man it beat. The beaten infielder gets down and stabs at the ball's old line. MOON HOP DAY's x2 is a setting in the flight now (the campaign night is not wired into games yet; campaign lane).
