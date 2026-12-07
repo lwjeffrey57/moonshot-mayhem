@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- NEW CALLOUT (yours): CLOBBERED! joins the homer shouts (LIFT OFF!, PIMPED IT!, ABSOLUTE TANK!). Review 388; shows chat, tiny.
 - USAGE STOP LINE now 87% (yours). Chats wind down cleanly near it.
 - UMPIRES ON OFFENSIVE QTEs too (yours): added to review 375; the baserunning chat covers every QTE, both sides, with a test.
 - HALO GLOW DONE (review 354, Unity 47fe29a; Mac, on the phone with the trot build): the glow takes its color from the tubes every frame (idle red-orange, gold on homers, ice blue on two strikes); with the lights on it's about a third as strong as before, in the dark unchanged. 298 pass. Editor to baserunning (trot, then umpires). Fresh FIELDING lane (5) started on the comebacker, lost in the lights, DP camera, glove, liners; finished chats archived.
