@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.0718 (7:21 am, Foreman): 384 throw-in hold .45-.60 s (was .70, settles instead of freezing); 363 plate umpire; 364 umpires squared to the play; 375 one umpire call on each event's own instant, cheer .3 s after the voice; 387 TURN TWO camera holds the pivot +.21 s, .8 m farther off. Not checked: plate play still, cheer mix by ear, 387 framing, batting half of 384, sideways. Next: 369, 391, 392+394, 385, 399, 386, 351, 390, 393, campaign 395-L3.
 - SHOWS: 351 recheck sent to the Foreman as a stills shot list (b62b194). Next for shows: flyover-over-trot fix, two new homer cameras (incl. the owner's low down-the-line shot), then prep bat flames + fire trail (one fire-trail system shared with Fable's Juice pitch trails).
 - SHOWS 386 patch to the Foreman (0ff123a): the web's HBP shot with three rotating cut orders, front view kept for the get-up, a no-fight plunk 7.95 s to 6.3 s (faster than the web; UNITY_FIRST row added). Not seen in motion yet.
 - FOREMAN landed: shows 384 (1dc3216), baserunning 363/364/375 umpires (46de7ed; plate play not seen in a still), fielding 387 DP camera (a24a2c6; no stills). 326 pass. Phone build started 7:19 am. Next: 369, 391, 392+394, 385, 399, 390, 393, campaign 395 to L3, art memory report; 357 a loaned turn.
