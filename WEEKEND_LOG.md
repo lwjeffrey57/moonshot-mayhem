@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: when you pitch, the CPU hitters use Juice and Overdrive too (bat lights like yours, JUICED/OVERDRIVE on the card, meter on your HUD; Juice ~1 at-bat in 6, Overdrive ~1 game in 4, provisional). Review 401; new PITCHING lane.
 - PHONE BUILD U1207.0952 (Foreman 2): 399 v2 moving laser shots (blimp framed off the bare ground behind home; v1 backed out), 400 bat fire (ignite on the tap, fizzle, swoosh), 400b swoosh dots scattered. Not checked: motion, ignite/fizzle moments, a whiff, sound, phone cost (1,191 dots on a hard hit; benchmark OK'd by the dispatcher). Next: 399c corner fix, 386, 351, screens 390.
 - FOREMAN 2 landed 400 bat fire; its stills read as beads, so shows sent 400b (e4118bd) to smooth it. 399 v2 (20af166) keeps the bare ground behind home out of the blimp shot, landing now. Bat-fire look pass still needs a loaned turn.
 - ART LP8 (quality tiers, c10bdc0, HOLD): High everything; Medium drops field shadows and the sun's shadow pass; Low also drops post-processing; tier from phone memory, steps down once below 50 fps. LIGHTING PASS WRITTEN: 8 held patches, ~10.5 editor h (LP7 color grade waits for his eye, LP5b wide shadows later). Art next: a Tripo shopping list with prompts for him.
