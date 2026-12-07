@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: notifications package yes, not finalized (provisional). Foreman lands D6 marked provisional.
 - FOREMAN HAND-OVER: the first foreman reached half memory (Handover/foreman.md, 10cbd0d); Unity Foreman (2) started to take the editor; the first keeps landing until it does.
 - PHONE BUILD U1207.0828 (8:35 am, Foreman): 391 comebackers mix snag and leap, never three in a row; 369 LOST IT IN THE LIGHTS (drops beside him, one short bounce, picked up after a beat; third version passed); 385 crowd on steals (swell at the jump, roar or groan .3 s after the call). Not checked in play: a lights play (luck), the mix, steal sounds by ear, steal of third, mound side, sideways. 392+394 backed out twice (umpire spot not confirmed): loaned turn to baserunning. tools/push.sh is now the only way to push on the Mac. D6 notifications package held for the owner's OK. UNITY_FIRST rows added for 391, 369, 375.
 - RESUME R1+R2 to the Foreman (save format, resumable luck). Campaign (5) archived at half memory; CAMPAIGN lane (6), session_0188FLK3uuzZg1o5eGytw2Tf, takes R3-R8 from Handover/campaign_resume_next.md.
