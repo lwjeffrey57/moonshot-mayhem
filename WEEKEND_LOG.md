@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.1457 (Foreman 2): 402f crosshair on top of the target ball, all aim modes. Not checked: sideways, BAT PATH; the real ball still ghosts late (402g queued). Waiting on 403e, the perfect shift.
 - YOURS: 95% usage; pause all non-editor lanes, keep the foreman. Paused: screens (3), pitching (2), campaign (7), shows (7), fielding (7) (money, baserunning (2), art already inactive). Hitting (5) only finishes the perfect-shift patch. Stall alarm (trig_01Ep7jq1VHGoUq1DRFzwxkPK) and perf check (trig_0187r779eQFcHcmuvmPddJqt) switched OFF to save usage; turn back on after the Wed reset. Foreman lean: crosshair build, shift build, then only clean patches already waiting.
 - YOUR CALL: "shift it": PERFECT 15 ms earlier (one setting, whole window moves), green cue delay 0. 403d, front of the line, own phone build.
 - YOUR TIMING CHECK (phone_203): 19 swings, average 16 ms EARLY, spread 27 ms; PERFECT at PRO 10/19; phone screen delay about 0 ms. Matches your feel. D103: shift perfect ~15 ms earlier as one setting, cue delay to 0.
