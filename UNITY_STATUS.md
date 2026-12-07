@@ -2,6 +2,10 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+
+## 7 Dec, 09:19: lighting pass LP3, gloss masks for every body, HOLD for D95 (Unity 56500b8, patch only; NOT in the game)
+- An import step bakes a gloss mask from each of the 84 body pictures' own colors into its alpha: skin .20, cloth .28-.42, plates and metal up to .70, Bugz and 'Borgz a touch glossier. No new files; memory flat on the phone. Apply after LP1 and LP2.
+- Proof: the rule's python twin on 6 bodies (Proof/art/lighting/lp3_gloss_masks.jpg). Not seen: the C# step run in the editor, the game, the phone. Razor's glow map moved to LP3b.
 ## 7 Dec, 09:14: the lighting and materials pass, plan and first two patches, HOLD for D95 (Unity dc1885e, notes and patches only; NOT in the game)
 - Plan `Docs/LIGHTING_PLAN.md` (items 10 + 64): LP1 post-processing, LP2 one park reflection + Razor's gloss, LP3 gloss masks for every body, LP4 night-stadium light rig, LP5 contact shadows, LP6 park materials, LP7 color grade, LP8 tier hooks. About 27 h ART + 10.5 h editor; core (LP1-3) about 4 h editor.
 - Found: post-processing off; no body has gloss, normal or glow maps (Razor shone on the web from his specular map `ely_s`); park shaders take no shadows. Memory flat by design: gloss goes into the picture's alpha (ASTC same size on the phone).
