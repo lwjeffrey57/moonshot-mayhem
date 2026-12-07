@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- UMPIRES ON OFFENSIVE QTEs too (yours): added to review 375; the baserunning chat covers every QTE, both sides, with a test.
 - HALO GLOW DONE (review 354, Unity 47fe29a; Mac, on the phone with the trot build): the glow takes its color from the tubes every frame (idle red-orange, gold on homers, ice blue on two strikes); with the lights on it's about a third as strong as before, in the dark unchanged. 298 pass. Editor to baserunning (trot, then umpires). Fresh FIELDING lane (5) started on the comebacker, lost in the lights, DP camera, glove, liners; finished chats archived.
 - DOUBLE PLAY CAMERA (yours): hold the pivot shot a beat longer so you see the second baseman's throw and his jump over the runner, then cut to first; the play's timing doesn't change. Review 387; fielding chat line.
 - HIT BY PITCH (yours): use the web's camera shots (hit, getting up, charging the mound), with a few rotating cut orders, keep the front view of him getting up, but shorter and skippable. Review 386; shows chat line.
