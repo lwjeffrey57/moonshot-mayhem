@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- MAC RESTART (owner, ~11 am): nothing lost; all lanes had pushed. Foreman 2 moving again (lock 592a416a, Assets/ clean, main eed5000); landed before the restart: 351 recheck part 1 + its OD READY! fix, 390 pitcher card; 390b re-applied, then a phone build (399c, 386, 390, 390b, 351 fix), then 377. Campaign (6) archived; CAMPAIGN lane (7) on R5-R8. Setup (2) narrowed the lock hook (eebee08).
 - FOREMAN 2 landed SHOWS 386 HBP cameras + shorter plunk (ad3f585) and 399c blimp corner (a345167); UNITY_FIRST row for 386 already in. Bat-fire phone benchmark waits for the owner's go (it runs on his phone). Next: 351 recheck, screens 390.
 - PITCHING 401a patch ready (02dc977, not compiled; forwarded to Foreman 2 with the ask to send back the 40-game counts). Hook for shows: PitchingDuel.CpuOverdriveHomer. UNITY_FIRST row added. 401b (his bat fire, tag, tube, blue calls) next.
 - SHOWS 401 part 3 estimate: 3-4 h of patch work + a ~45 min loaned turn (an adapter so shows run off the mound duel's play; framed from the defense side, capped at the batting version's length, tap skips after 0.3 s). First: round the Moon and off to the Earth; saucer, satellite, light tower stay plain until built. Starts after the look pass and the 401a hook.
