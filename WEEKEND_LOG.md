@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.1118 (Foreman 2): 399c blimp edge, 386 HBP cameras + plunk 7.95 to 6.3 s, 390 + 390b pitcher card (bigger GASSED stamp, in the arm line's spot), 351 OD READY! sideways fix. Not checked: motion, the card fading under event names, the bullpen tap from the stamp, a righty hitter, brawl/bag/Showdown calls, sound, phone cost. Next: 377 timing bar.
 - RESUME R5-R8 to the Foreman (0732aa6): RESUME card, pay-on-return, last screen (Home / League map), resume soak. END GAME pays no XP and no streak day (provisional). ALL RESUME SAVES WRITTEN.
 - MAC RESTART (owner, ~11 am): nothing lost; all lanes had pushed. Foreman 2 moving again (lock 592a416a, Assets/ clean, main eed5000); landed before the restart: 351 recheck part 1 + its OD READY! fix, 390 pitcher card; 390b re-applied, then a phone build (399c, 386, 390, 390b, 351 fix), then 377. Campaign (6) archived; CAMPAIGN lane (7) on R5-R8. Setup (2) narrowed the lock hook (eebee08).
 - FOREMAN 2 landed SHOWS 386 HBP cameras + shorter plunk (ad3f585) and 399c blimp corner (a345167); UNITY_FIRST row for 386 already in. Bat-fire phone benchmark waits for the owner's go (it runs on his phone). Next: 351 recheck, screens 390.
