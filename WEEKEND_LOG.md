@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR CALL: perfect Play Ball before campaign stops reuse game slices. Proposed bar for "perfected": (1) no open launch bugs from your playtests; (2) a CPU-vs-CPU soak test that plays hundreds of full games on the Mac without an error, a stuck state or a wrong call; (3) a "start from a situation" tool (inning, score, count, outs, runners) that drops into any moment cleanly and is tested on every play type: the campaign's stops are built on it, so building it now serves both.
 - TIMING BAR (yours): on way-late or way-early swings, the PERFECT center hash fades so the eye finds your red marker at the end, which pops a little. Review 377; screens chat, about 20 min.
 ## Sun 6 Dec
 
