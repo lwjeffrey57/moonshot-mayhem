@@ -2,6 +2,10 @@
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
 
+## 6 Dec, 20:27: review 360, nobody on the homer trot catches the man ahead (Unity, building for the phone: U1206.2027)
+- Cause: the web's startTrot sets R.lead (the men ahead keep their lead home at 17.5 m/s); the port placed them but never ported the speed, so they jogged at 10.5 and the hitter ran through the man from first about 2 s into the trot. Now ported, plus a 5 m gap: every man and the hitter are held at least that far behind the man ahead, all the way home, and slow with him.
+- Same complaint, two more found: the men held at third while the hitter admires it were released on top of each other; a man's lead off second was put back at third (drawn 6 m ahead of himself and hidden by the stacking rule). Both fixed. 2 new tests, 300 pass. Not seen: motion, sideways. Every grand slam's flyover and rocket shot take the picture for the first part of the trot; the moonwalk's glide was under the rocket shot (shows lane).
+
 ## 6 Dec, 19:28: campaign lane, reviews 378 / 381 / 333-334 / 383 written OFF the editor (Unity, notes only; nothing in the game yet)
 - Start Play Ball from any situation + the segment contract (`Docs/SEGMENTS.md` in the patch), the RALLY CAP rules (start 2, any missed stop costs one, ON THE LINE pays two TRAIN points), VANTA's perk renamed COMEBACK KID: patches in the private repo's `Docs/campaign_draft/patches/`, waiting on the editor queue.
 - Rules soak off the editor: 3,000 headless games (half random drop-ins), 0 exceptions, 0 stuck, 0 wrong calls. Not seen: the picture, the mound half pitched by the rig, the phone (the rig soak is owed overnight on the editor).
