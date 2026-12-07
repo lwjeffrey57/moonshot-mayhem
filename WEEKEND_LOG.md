@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- DERBY SPEED: the hitting chat measured it: the Derby already reads 65 mph, but the on-screen mph runs about 1.5x the true flight, so what you feel is the 0.96 s flight. Set to 0.88 s (70 on screen, about 8% quicker), one setting you can nudge to 0.84 s (74, the game's first-at-bat fastball) after you feel it. Rides the next phone build. Also: Q81/Q82 answered (VANTA's perk renamed COMEBACK KID so RALLY CAP stays the campaign's); extras in Play Ball is your call D96.
 - ON YOUR PHONE: U1206.1924: the center fielder's one-frame jump fixed (on the hand-off from his run into the pickup, the clip was turned to his throw while he still faced his run, so his hips jumped about 13 ft for a frame; shared code, both halves; 298 pass); plus the first part of the stands (49d5bc4). Editor to art (halo glow), then baserunning (trot, umpires), then the rest.
 - DERBY PITCH SPEED (yours): too slow to pull comfortably; make it a firmer BP fastball to start (about 62 to 68 mph, still straight), one setting so later rounds can go faster. Review 382; hitting chat.
 - MODES AS PLUG-INS (from your question): every mode (Play Ball situations, Derby round, Gauntlet, Cage) is built to one segment contract (setup in, result out), defined now in the campaign chat's situation tool, so dropping a Derby round into the campaign is just "run this segment with this setup". Review 381.
