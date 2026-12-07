@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- EDITOR IDLE AGAIN (~11:04 to 11:20 am... UTC 11:04-11:20): the old baserunning chat handed the editor to SHOWS, which has been offline since 2:15 am ET; baserunning (2) waited for a "your turn" that couldn't come. Dispatcher skipped SHOWS and gave the editor to baserunning (2). New LANES rule: skip an offline chat on top after 15 min.
 - YOUR CALL: comebackers vary, sometimes the snag, sometimes the jump catch, at random. Review 391, fielding.
 - PHONE BUILD U1207.0559 (06:04, tag adc9ba8): League slide on Home (00f9b43; swipe the carousel to the last slide, LUNAR LEAGUE, PLAY), 382 Derby speed, 373 comebacker pay-off, 389 Derby makeover (heat x1/1.5/2/3, 1.1 s beat, zones OFF THE HALO! +300, INTO THE CRATER! +500, 12 gold rings, twists GOLDEN BALL / LOW GRAVITY / LAST SWING MOONSHOT, moonshot +500 provisional on D83). 324 pass. Not seen: swipe by finger, sideways, League opened on the phone. Editor to BASERUNNING (2) umpires.
 - MAC CHECK: M1 MacBook Air, 8 GB RAM, 8 cores, 38% memory free with one editor, 24 GB free disk (88% used). Second editor: no (8 GB). Disk is a watch item. League slide in, 324 pass; campaign doing the phone build.
