@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- DAILY D3 to the Foreman: won -> PLAY BALL in one tap, lost -> TRY AGAIN; won with under 3 stars also PLAY BALL (replay for stars from Home). D4 next.
 - DAILY D5 to the Foreman: Home order (332) + DAY 1 card (330); rewards PROVISIONAL in Streak.Gifts; order is a local table (no network). Rookie Contracts not built anywhere: assigned end to end to SCREENS (2)'s first-time experience job.
 - MONEY plan (3780c3e): nothing existed; Unity IAP 5.6.2 (StoreKit 2 under it, fake store in editor, .storekit test file on the phone, no Apple account needed). M1 purchases + Restore + product list 3 h, M2 coins (50 loss / 75 win / +25 Daily or League, x1.5 MVP) 1.5 h, M3 store + pass screens 6 h, M4 locker 4 h, M5 first 6 cosmetics 8 h, M6 test buy/restore on the phone 1.5 h: ~24 editor h. Security: IAP brings Unity services core; no UGS calls, analytics off, network capture before release.
 - MONEY WORK STARTED (yours: "start the money work"): proposal port/MONEY_PROPOSAL.md (D97: pass $4.99/mo or $29.99/yr with a 7-day trial on yearly; no ads, ad rewards without watching, a monthly MVP-only cosmetic kept forever, +50% coins, gold badge; coins ~50-100 a game; ~24 launch cosmetics; never power). New MONEY lane builds purchases (testable without the Apple account), coins, store and pass screens, locker, first 6 cosmetics, as patches.
