@@ -549,3 +549,7 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 ## 6 Dec, 15:14: Unity 7c6eb2c, hitting lane: review 366 (phone build U1206.1511, carries 358 too)
 
 - Way-late swings now show the miss replay too: crosshair where he swung, ball where it crossed, same beat as a whiff. It never holds the next pitch (it goes when the wind-up starts) and is hidden under the strikeout scene. Way early and ordinary whiffs already showed it. Stills Proof/hitting/dec6/review366. 296 tests pass. Seen and left: the pitch-speed tag can sit over the ring on an ordinary whiff.
+
+## 6 Dec, 21:40: Unity 0fda893, screens lane: review 352 Overdrive boost on the batter card (Mac, not the phone)
+
+- Built to the mockup batter card: three grade columns (grade over PWR / CON / SPD). In Overdrive: a full-width OVERDRIVE band, every grade one letter up per the web cardStats (S+ Power only, Contact and Speed stop at S), boosted letters cyan #8fe8ff with a blue halo, an up arrow and the 1.9x pop (.5 s overshoot), S+ gold, the card edge #58d6ff. One badge shape for every tier on this card (walk-up and menu later). No green #statfx at the switch-on (the web only does that on HBP rating changes). Grades keep their letter colors outside Overdrive (web), the mockup draws them white. 302 tests pass. Proof/screens/dec6/review352.
