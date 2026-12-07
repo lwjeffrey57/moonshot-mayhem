@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1207.1703 (Foreman 2): HITTING 405 fine thumb aim (tests pass, not seen on a thumb) + FIELDING 404 comebacker cameras. Fault: COMEBACKER! call sits over the CPU hitter's card, 404b owed. Next: PITCHING 401a + 401b.
 - Owner: add a check that the infielder-crash-on-liner glitch can't hit CPU fielders either. PRELAUNCH_LIST row 80, FIELDING, tier B; for the fielding lane when it wakes after Wed.
 - PHONE BUILD U1207.1642 (Foreman 2): 403f PERFECT band on the timing target. Not checked: band in ZONE/BAT PATH, Juice/OD, sideways; thin at PRO, may be hard to see. Next: 405 fine aim when it arrives, then 404 and the lean queue.
 - PHONE BUILD U1207.1630 (Foreman 2): 402e4 BAT PATH, one bat-shaped outline + yellow sweet-spot dot (crosshair hidden). Not checked: lefty, Juice/OD, sideways. 403f perfect band applied, its own build next.
