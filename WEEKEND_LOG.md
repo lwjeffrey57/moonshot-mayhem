@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- LEAGUE END TO END PLAN (campaign): 12 patches, ~27 editor h: L1 run stats, L2 run-over/cup screens, L3 title series best of 3, L4 club identities, L5 tonight's park/season wired, L6 pitching bar, L7 dig out, L8 setbacks, L9 back room, L10 six deals, L11 twists (LAST LICKS swapped, dispatcher OK), L12 launch gate. Tiers + first-clear cosmetics OUT pending owner (asked).
 - SCREENS HAND-OVER: old screens chat archived; SCREENS lane (2), session_0188FLJzwWuJfbZupbAzTqFT, writes patches from Handover/screens.md: pitcher card 1.5 h, HUD 2 h, timing bar 0.5, whiff tag 0.5, badges 1, credits 1, color-blind 2, first-time experience ~3 (patch-writing hours).
 - OFF-EDITOR WORK ASSIGNED: ART (D49 body lineup sheet from the 70 portraits; read-only disk-space list, delete nothing; memory cut plan for older iPhones), CAMPAIGN (League end to end as small patches, list first), SCREENS (pitcher card/HUD/timing bar to the Foreman, then credits, color-blind mode, first-time experience screens as patches).
 - CAMPAIGN: 397+398 with the Foreman (0b674a2), after 395 and 396. New club every run from the 5 playable clubs (so the Comets can be an opponent), clean slate (base bars, fresh hand, 0 rocks, 2 caps); new club loads before its map (cards name its own men); D88 marks lifted, prices provisional; NEW SEASON beat on RUN IT BACK, tap skips. Not seen on screen yet (Foreman shoots).
