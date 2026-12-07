@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOUR CALLS: D77 yes for now (MVP Pass and cosmetics at launch; what's in them is new D97, to refine later); D88 yes plus a clean slate each run (new club, new cards, base stats, nothing carried over; review 397); D78 rename the trophy in the copy review.
 - YOUR CALL (D96 settled): extra innings with a runner on second each half, tie after the 5th. Review 396, campaign.
 - YOUR CALL (D89 settled): the League shop's stock changes every visit; the Rally Cap is rare (about 1 shop in 5, once a run, moon rocks only). Review 395, campaign.
 - FOREMAN (yours: "go foreman yes setup"): Unity Foreman (editor owner), session_0188FLK3UkRE8JHSCrTDZrip, owns the editor from the end of baserunning's umpire turn; lanes write patches only. Setup (2) told your yes for the editor lock.
