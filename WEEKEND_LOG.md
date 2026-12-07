@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS (to the foreman): ZONE should follow that PCI layout: our crosshair in the middle, an INNER pair of half-arc brackets left and right = power, an OUTER pair = contact, no top/bottom pieces. 402b (landed 2b9b05b, four quarters) reworked as 402d, lands next. 402c BAT PATH landing.
 - SHOWS 329c to the Foreman (1625e7d): walk-off show, mob (existing clips), reward screen (to screens for review), contract tick; the opener pays what's owed to reach LEVEL 2 (250 XP fresh), not counted as a game; the plate is the WALK-OFF trophy with WALK-OFF HERO as heading. WALK-OFF OPENER FULLY WRITTEN. Mob clip on art's list.
 - PHONE BUILD U1207.1302 (Foreman 2): 377 timing bar, the HUD family (batting), 402a hitting quick fixes (green flash kept, ring thins/fades, faint fills, ball on top). Not checked: motion, Overdrive's rings, a possible haze on the ball inside the zone, phone feel. 393 parked. Next: 402b ZONE, 402c BAT PATH, 401a/b, 400c, 401p3, 329a/b, screens.
 - SHOWS 329b to the Foreman (7a4e6e6): splash into the opener for new players only, scene card, SWING WHEN IT TURNS GREEN, the OVERDRIVE stop, 3 s show hold, mm_opener save. Opener hitters: XENON (Diamond 85) then VREL (Gold 81), since BRICKHOUSE is only Silver; dispatcher OK, UNITY_FIRST row. 329c next.
