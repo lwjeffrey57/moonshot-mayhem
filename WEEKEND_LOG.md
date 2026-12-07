@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- ON YOUR PHONE: U1206.1924: the center fielder's one-frame jump fixed (on the hand-off from his run into the pickup, the clip was turned to his throw while he still faced his run, so his hips jumped about 13 ft for a frame; shared code, both halves; 298 pass); plus the first part of the stands (49d5bc4). Editor to art (halo glow), then baserunning (trot, umpires), then the rest.
 - DERBY PITCH SPEED (yours): too slow to pull comfortably; make it a firmer BP fastball to start (about 62 to 68 mph, still straight), one setting so later rounds can go faster. Review 382; hitting chat.
 - MODES AS PLUG-INS (from your question): every mode (Play Ball situations, Derby round, Gauntlet, Cage) is built to one segment contract (setup in, result out), defined now in the campaign chat's situation tool, so dropping a Derby round into the campaign is just "run this segment with this setup". Review 381.
 - TRIPO PORTRAITS (yours): in-game chins fixed, portraits still old. Fix at the source: one tool renders every portrait from the live model so fixes carry over automatically. Review 380; art chat, about 1 h.
