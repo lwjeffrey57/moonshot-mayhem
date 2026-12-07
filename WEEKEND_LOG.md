@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- CAMPAIGN L10 to the Foreman (a970e8a): LIGHTS OUT (no ring), TWO-STRIKE NIGHT both sides, LOW GRAVITY both sides, SPEED GAME (bottom 2nd, down 0-1, '2 INNINGS'), JUNK NIGHT (0 fastballs in 400 pitches); GREEN LIGHTS held (baserunning). Campaign (3) archived at half memory; CAMPAIGN lane (4) takes L11 twists and L12 launch gate from Handover/campaign_L11_L12_next.md.
 - SCREENS: 377 timing bar patch to the Foreman (PERFECT hash gone on way-off reads; the marker grows with one pulse); 390 pitcher card revised d7afcf8 (fades out during events). Shared staging swept 377 into shows' 1b39576: new rule, commit only your own named paths.
 - YOURS (told shows directly): occasional Derby blimp views OK if fast to skip. Shows 1b39576: 1 aerial homer in 3 (1st, 4th, 7th) gets the full blimp show, the rest ride the ball; tap skips any flight after 0.3 s, next pitch 0.5 s after a skip. UNITY_FIRST row added.
 - YOURS: "don't stop the work until i say so". Slow-down reversed: all lanes resume; art on the cap logo repaints (Firefly, Locust) and Bugz jerseys; hitting adds a bat-in-hands survey for Fable.
