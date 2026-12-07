@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- FOREMAN 2 landed 400 bat fire; its stills read as beads, so shows sent 400b (e4118bd) to smooth it. 399 v2 (20af166) keeps the bare ground behind home out of the blimp shot, landing now. Bat-fire look pass still needs a loaned turn.
 - ART LP8 (quality tiers, c10bdc0, HOLD): High everything; Medium drops field shadows and the sun's shadow pass; Low also drops post-processing; tier from phone memory, steps down once below 50 fps. LIGHTING PASS WRITTEN: 8 held patches, ~10.5 editor h (LP7 color grade waits for his eye, LP5b wide shadows later). Art next: a Tripo shopping list with prompts for him.
 - ART LP3b (Razor's suit glow, 582b778), LP4 (web's hemisphere ambient + warm field light; Lights Out dims, 0f08779), LP5 (field shadows Unity never had, sun caster toward the outfield; none cross the pitch path, 7a27bc1), LP6 (grandstand steel sheen; Moon ground already done, 27365a3): all HOLD. LP8 tier hooks next; LP7 color grade waits for the owner's eye.
 - ART LP3 written, HOLD (56500b8): an import step bakes a gloss mask from each of the 84 body pictures' own colors (skin .20, cloth .28-.42, plates and metal up to .70), no new files, memory flat. LP1-3 together ~4.5 editor h. Razor's glow map split out as LP3b. Art next: LP3b, LP4 light rig, both HOLD.
