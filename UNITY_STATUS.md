@@ -7,6 +7,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 7 Dec, 09:47: lighting pass LP8, quality tiers and the frame watch, HOLD for D95 (Unity c10bdc0, patch only; NOT in the game)
+- High / Medium (no field or sun shadows) / Low (no post, 64 px reflection), guessed by phone memory until item 35's picker; the web's qualityWatch copied (below 50 fps over 90 frames: one step down, shadows first). The lighting pass is now LP1-LP6 + LP8 queued on HOLD; LP7 (grade) waits for the owner to see them on his phone.
 ## 7 Dec, 09:41: lighting pass LP6, the grandstand's steel catches the lights, HOLD for D95 (Unity 27365a3, patch only; NOT in the game)
 - The ground already had everything LP6 planned for it (the prototype's groundMat plus the overhaul): left alone. Moonshot/Solid gets a _Sheen (0 = unchanged) set on the grandstand's navy steel and fascia. Also: Design's LP5 ruling noted; pitcher and fielder shadows fall away from the pitch path (worked from the sun's angle).
 ## 7 Dec, 09:31: lighting pass LP5, field shadows, HOLD for D95 (Unity 7a27bc1, patch only; NOT in the game)
