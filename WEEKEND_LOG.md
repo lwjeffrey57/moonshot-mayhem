@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- FIELDING 404 to the Foreman (5928a8d): the high shot was the grounder-to-pitcher MAKE THE PLAY falling back to a 17 m shot; now the pitcher's own throw shot, the liner a low over-the-glove-shoulder shot, the ask said before the input, taught once, a miss says why; every comebacker grounder gets the slow-mo. UNITY_FIRST row. Waiting on a loaned turn for clips.
 - YOURS (via the foreman): space the brackets out, outer about 2.5x the inner, and make the CONTACT area match: a contact-math change (contact factor 1.25 to ~1.575: +26% radius, +59% area). HITTING lane (5) builds it as one tunable number, Juice/Overdrive multipliers on top, with a seeded before/after sim (contact, whiffs, exit speed, homers, runs) first.
 - HITTING 403 at the Foreman (bc668c2): snap-green = PERFECT window (20 ms delay setting, thick green + pop) and the TIMING CHECK in the pause menu (playtest only). 402d3: timing ring WHITE in ZONE/BAT PATH (owner), target dims to blue-grey. FINDING: the old green did NOT match perfect: at PRO green lit 29 ms vs a 62 ms perfect window; from ALL-STAR up green was WIDER than perfect (MOONSHOT 23 ms green vs 9-13 ms perfect); ~2.5 ms early. That explains the feel. Hitting (4) near its limit.
 - YOUR CALL: the PERFECT green lights exactly during perfect (adjusted for screen delay, default ~20 ms until his check measures it) and snaps sharply from yellow to a brighter, thicker green with a pop. Built into 403.
