@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- LEAGUE CAUSE: the dev gate was fine; Home's mode carousel only builds slides for modes it knows by name and dropped LUNAR LEAGUE (the chat's checks used the rig switch, never Home). One-line fix ready (Docs/campaign_draft/patches/home_lunar_slide.diff), campaign 2nd in the queue, then a phone build. New LANES rule: prove it from Home.
 - BUG: owner on U1206.2244 does NOT see LUNAR LEAGUE under MODES (the dev-only gate hides it on his phone build). Campaign chat checking read-only; fix on its next editor turn.
 - FIX IT (owner, 5:25 am): stall alarm on (trig_01Ep7jq1VHGoUq1DRFzwxkPK, hourly at :07 ET, fresh session, pushes only when a lane waits 30+ min); Setup (2) session_0188FLJzhbk53e79CNgddsWN builds the editor lock hook and safe back-out; hitting (2) told to set the 369 edits aside with his OK and land 389.
 - PREVENTION (owner: "how does this never happen again"): hard rule added to LANES.md; three guards need his OK because the safety check blocked me from making them alone: (1) editor lock on Assets/ on the Mac, (2) allow backing out a saved patch without a prompt, (3) an hourly stall alarm pushed to his phone.
