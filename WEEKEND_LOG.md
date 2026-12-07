@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- DAILY D6 to the Foreman: local reminder (our ask after DAY 1, Apple's box only on YES, one a day, 30 min before his usual hour, 6 pm default, 9 am-9 pm only, cancelled when the day's done, settings toggle + time, Mobile Notifications 2.4.2 pinned, no network). ALL DAILY PATCHES WRITTEN. Resume saves plan next.
 - ART Bugz jerseys to the Foreman (8e93f4e, supersedes art_caps): made-up chest lettering off, Bugz bug-head mark on, includes the Firefly/Locust caps; stills Unity Proof/art/bugz. Left: faint outlines on 6 and 13 at tight zoom, sleeve patch on 12, sleeve marks on 14. Memory steps 2-3 next.
 - DAILY D4 to the Foreman: Daily Victories + reward feel (placeholder jingle). Gifts set to the owner's rulings: boxes on days 4 and 7 (297), cosmetics (D53): day 4 a fire/swoosh color, day 7 a trail + a freeze, from the money catalog. D6 reminders next.
 - DAILY D3 to the Foreman: won -> PLAY BALL in one tap, lost -> TRY AGAIN; won with under 3 stars also PLAY BALL (replay for stars from Home). D4 next.
