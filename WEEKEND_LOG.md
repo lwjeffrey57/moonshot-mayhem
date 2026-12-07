@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- DOUBLE PLAY CAMERA (yours): hold the pivot shot a beat longer so you see the second baseman's throw and his jump over the runner, then cut to first; the play's timing doesn't change. Review 387; fielding chat line.
 - HIT BY PITCH (yours): use the web's camera shots (hit, getting up, charging the mound), with a few rotating cut orders, keep the front view of him getting up, but shorter and skippable. Review 386; shows chat line.
 - CROWD ON YOUR STEALS (yours): a swell when your runner breaks, a roar on SAFE!, a groan on OUT!, bigger for third or home; the reverse when the CPU steals on you. Review 385; shows chat line.
 - OUTFIELD THROW CAMERA (yours, small): cut away a beat sooner after the throw back in, never holding on him frozen at the end of the clip. Review 384; shows chat line.
