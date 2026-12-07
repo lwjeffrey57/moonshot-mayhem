@@ -2,6 +2,9 @@
 
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
+## Mon 7 Dec
+
+- TIMING BAR (yours): on way-late or way-early swings, the PERFECT center hash fades so the eye finds your red marker at the end, which pops a little. Review 377; screens chat, about 20 min.
 ## Sun 6 Dec
 
 - BUG (yours): no umpire voice and no SAFE!/OUT! after the THROW HIM OUT QTE on defense. Review 375; baserunning chat, with the plate umpire. NEW ASK: a throwing meter with the arrows on throwing QTEs (green strong and on target, yellow slower, red short hop or wide; one tap). Review 376; fielding; launch or first update is your call (D95).
