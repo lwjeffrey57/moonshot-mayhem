@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- YOURS: 95% usage; pause all non-editor lanes, keep the foreman. Paused: screens (3), pitching (2), campaign (7), shows (7), fielding (7) (money, baserunning (2), art already inactive). Hitting (5) only finishes the perfect-shift patch. Stall alarm (trig_01Ep7jq1VHGoUq1DRFzwxkPK) and perf check (trig_0187r779eQFcHcmuvmPddJqt) switched OFF to save usage; turn back on after the Wed reset. Foreman lean: crosshair build, shift build, then only clean patches already waiting.
 - YOUR CALL: "shift it": PERFECT 15 ms earlier (one setting, whole window moves), green cue delay 0. 403d, front of the line, own phone build.
 - YOUR TIMING CHECK (phone_203): 19 swings, average 16 ms EARLY, spread 27 ms; PERFECT at PRO 10/19; phone screen delay about 0 ms. Matches your feel. D103: shift perfect ~15 ms earlier as one setting, cue delay to 0.
 - FOREMAN 2: 402f crosshair fix applied (crosshair over the 60% target ball, RING and ZONE), its own phone build ~3:15 pm. FOUND: the real pitched ball goes see-through in its last tenth of flight inside the zone (zone lines and ring show through), likely a near-camera fade; may read as the ball disappearing at contact. 402g to hitting (5), high priority.

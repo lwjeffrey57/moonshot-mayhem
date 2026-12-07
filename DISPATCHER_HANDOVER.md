@@ -61,3 +61,6 @@ Scheduled task trig_01Ep7jq1VHGoUq1DRFzwxkPK, hourly at :07 ET, fresh session, p
 
 ## Unity Foreman (7 Dec)
 The editor is owned by one Mac chat, "Unity Foreman (editor owner)" (first: session_0188FLK3UkRE8JHSCrTDZrip; second started 7 Dec morning). Lanes write patches to Handover/patches/. When it hands over (Handover/foreman.md), start a new Foreman with the same brief.
+
+## Paused 7 Dec ~3 pm (owner at 95%)
+All lanes paused except the Foreman. Stall alarm and perf check scheduled tasks are OFF; re-enable both after the Wed 9 Dec reset, then wake the lanes from their Handover/ notes.
