@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- ART cosmetics3 queued (4d0a980): 4 bat fire colors (Juice flame only; Overdrive stays blue; Ice Blue a frosty teal, Nebula Purple leans magenta to stay off Overdrive blue and the Juice-pitch violet) and 4 homer trails (homers only, never on Overdrive or the blimp); ids match the money Catalog; compiles clean off-editor. Art next: the stadium light towers' look.
 - RESUME R3R4 to the Foreman (3506bc3): 540 saves compared, 0 faults. Finding: the game plays the bottom of the 3rd even when the Comets lead; new owner call D99 (recommended: end it, real-baseball rule).
 - YOUR ORDER: bat flames + swoosh (400) right after the moving blimp shots (399). Foreman told.
 - YOURS: uniforms are not a cosmetic for now (not sure we can draw uniforms onto players properly). Moon Night stopped; the Krakens patch parked; money Catalog drops uniforms; art moves to trail and fire-color presets.
