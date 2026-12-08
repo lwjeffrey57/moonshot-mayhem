@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- D95 data: no estimate-vs-actual record exists (QUEUE.md has almost no estimates; Unity logs only actual times). From now every job note carries est/actual. Rough read from the build log: 7-8 Dec ~20 phone builds, small jobs landing in ~20-45 min each, so small-job guesses of 1-2 h ran about 2x high. D75 stills (A flames lean up, B even ring) shot Wed first thing.
 - OWNER RULINGS 8 Dec: D32 moving shots, lasers may bleed past a skip (like jets); D27/29/34 Unity only; D1 locked; D25 fine; D83 moonshot = 550+ ft AND in Overdrive, keep difficulty name; D9 -> D110 Juice economy pass; D93 remake minimal; D100 OK; D95 wants projected-vs-actual analysis; D38 stuck on personal vs LLC; D75 wants the two stills.
 - OWNER RULED D109: no Overdrive homer shows for CPU batters (shows are for the player; maybe later for boss battles or home/away crowds). 401p3 show shelved; its bar-under-call fix stays.
 - PHONE BUILD U1208.1143 INSTALLED (Foreman 3): aim held-back-roll fix (514010d; his touches' biggest step 108-262 -> 5-54 mm, slide-back gone, flicks unchanged) + mound Juice bars PITCHER/BATTER (e25f458). 345 pass, 1 timeout under load (CpuSteals). Foreman stopped until Wed.
