@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER WORKSHEET (8 Dec, for the pause): port/OWNER_WORKSHEET.html, published https://claude.ai/artifact/RH3ziwRaPMcW4FZW18hXUc. 49 items in 6 innings (launch blockers, hitting/rules, launch content, looks, phone homework, errands), recommended answer first, saved in his browser, Copy my answers for Wed.
 - OWNER: aim felt better after restarting the game. So it builds up over a long session (leak, pile-up of effects, or heat), not the aim code. Queued for after Wed: a long-session soak test on the phone (30+ min of play, frame time and memory every 5 min) to find anything that grows; the flame frame cost is checked in the same run.
 - OWNER: aim feels jumpy again on U1207.1843. Foreman read-only check: NOT in code; ThumbAim.cs unchanged, 405 still in. Only suspect: frame cost of 400c bat-fire licks while Juice/OD armed (BattingPractice.cs `_batFire += rdt * (odB ? 340f : 260f)`, wider spread, 40-dot flare). Fix if so: OD rate back to 260. Asked owner: only with Juice/OD armed, or plain swings too?
 - PHONE BUILD U1207.1843 INSTALLED (Foreman 2, 6a1a0ff): K-zone ball pure white, full opacity (all aim modes). 339 pass. Not seen: ZONE/BAT PATH, sideways. Foreman stopped again (next 401p3).

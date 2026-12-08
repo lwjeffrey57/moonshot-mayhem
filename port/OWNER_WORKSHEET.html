@@ -1,0 +1,157 @@
+<title>Owner Worksheet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a ballplayer's homework card
+   IDEA a scorecard: each section is an inning, each call a box you fill in
+   PICTURE the scoreboard strip at the top: innings, calls made per inning, total
+   COLOUR navy field #0d2a6b, white paper, HUD yellow #ffd21f, green #1f9d55 for answered
+   TYPE Archivo Black display + Inter text
+   LAYOUT scoreboard band, then one column of call cards; phone same order */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#0f1730,#e8ecf8);--soft:light-dark(#5a6482,#9aa5c4);--line:light-dark(#d9deeb,#25304f);--card:light-dark(#f6f8fd,#121a33);--navy:#0d2a6b;--yel:#ffd21f;--grn:#1f9d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--navy);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px)}
+.wrap{max-width:900px;margin:0 auto}
+h1{font:400 clamp(32px,6vw,48px)/1.05 "Archivo Black",Impact,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+.top p{margin:0 0 18px;color:#c9d4f2;max-width:62ch}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:6px;margin-top:8px}
+.inn{background:#0a1f50;border:1px solid #2a4a9a;border-radius:8px;padding:8px 10px;text-decoration:none;color:#fff}
+.inn b{display:block;font:400 22px/1 "Archivo Black",sans-serif;color:var(--yel)}
+.inn span{font-size:13px;color:#c9d4f2}
+.tot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.meter{flex:1 1 220px;height:12px;background:#0a1f50;border-radius:99px;overflow:hidden;border:1px solid #2a4a9a}
+.meter i{display:block;height:100%;background:var(--yel);width:0}
+.tot strong{font:400 20px "Archivo Black",sans-serif;white-space:nowrap}
+.how{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:22px}
+.how ol{margin:6px 0 0;padding-left:20px}
+h2{font:400 clamp(22px,3.5vw,28px)/1.1 "Archivo Black",sans-serif;margin:34px 0 4px;scroll-margin-top:12px}
+.sub{color:var(--soft);margin:0 0 12px}
+.q{border:1px solid var(--line);border-left:5px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0;background:var(--bg)}
+.q.done{border-left-color:var(--grn)}
+.q h3{margin:0 0 4px;font-size:17px}
+.q h3 em{font-style:normal;color:var(--soft);font-weight:600;margin-right:6px}
+.q p{margin:0 0 10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.ops button{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 14px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-align:left}
+.ops button.rec::after{content:" (recommended)";font-weight:400;color:var(--soft);font-size:13px}
+.ops button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.ops button[aria-pressed=true]::after{color:#c9d4f2}
+textarea{width:100%;font:16px/1.4 Inter,sans-serif;padding:10px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-height:48px;resize:vertical}
+.out{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding-block:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+.out .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.big{font:700 16px Inter,sans-serif;min-height:48px;padding:10px 20px;border-radius:24px;border:0;background:var(--yel);color:#0f1730;cursor:pointer}
+.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+#msg{color:var(--soft);font-size:14px}
+#dump{width:100%;min-height:180px;margin-top:10px;font:14px/1.4 ui-monospace,Menlo,monospace}
+</style>
+
+<div class="band top"><div class="wrap">
+<h1>Owner Worksheet</h1>
+<p>Calls only you can make, from the open list as of Tue 8 Dec. Work it on your own time, no Claude usage. Wednesday morning, tap Copy my answers and paste them into the master chat.</p>
+<div class="board" id="board"></div>
+<div class="tot"><div class="meter"><i id="bar"></i></div><strong id="count">0 of 0</strong></div>
+</div></div>
+
+<div class="band"><div class="wrap">
+<div class="how"><b>How it works</b>
+<ol><li>Tap an answer. The first one is my recommendation; tap it if you agree.</li>
+<li>Type anything extra in the box. "Other" means your own answer goes in the box.</li>
+<li>Skip anything you're not ready for. Your answers stay saved in this browser on this device.</li>
+<li>Do the 1st inning first: it holds up the most.</li></ol></div>
+<div id="list"></div>
+</div></div>
+
+<div class="out"><div class="wrap" style="max-width:900px">
+<button class="big" id="copy">Copy my answers</button>
+<button class="big ghost" id="show">Show as text</button>
+<span id="msg"></span>
+<textarea id="dump" hidden readonly></textarea>
+</div></div>
+
+<script>
+{
+const S=[
+{t:"1st: Launch blockers",d:"These hold up the friends' build and the 15 Jan launch.",q:[
+["D38","Apple developer account","Do you have the paid Apple Developer account ($99/yr)? Personal or company name? Is there an LLC yet?",["Enrolling as an individual now","Already have it (say which name below)","Waiting on an LLC first","Other"]],
+["D95","The cut: how we fit launch","Must-have work is about 740 editor hours; one editor gives about 315 by the 29 Dec freeze. A = cut to a ~205 h launch list. B = move the freeze and launch date. C = add a second Unity editor on your PC.",["A plus C, keep 15 Jan","A only","B: move the date","C only","Other"]],
+["D100","Purchases on the phone","Purchases talk to Apple's servers only, and the phone checks each purchase with Apple's signature (no server of ours at launch). Worst case a cheater unlocks a cosmetic.",["OK: Apple-only, check on the phone","Want a server check at launch","Other"]],
+["D92","Rights: Tripo and your sounds","(1) Which Tripo plan made the bodies and props (paid or free)? A dated screenshot of your plan page clears all 70. (2) Did you record throw1, throw2 and jp_whoosh1-4 yourself? (3) Where did jp_sfx3-18, throw3, jp_whoosh5 and jet come from?",["I'll send the Tripo screenshot; answers below","Don't remember: remake them all","Other"]],
+["D93","Remaking the 60 sounds","(a) made in code for organ, horns, whooshes; (b) a paid AI sound tool for crowd; (c) you record umpire calls and bat contact on your phone.",["All three: a + b + c","Code only (a)","a + c, no paid tool","Other"]],
+["D97","MVP Pass and store contents","Proposal on file: $4.99/mo or $29.99/yr, 7-day trial on yearly, about 24 cosmetics (bat skins, trails, celebrations, card frames; no uniforms yet).",["Good starting point, mock it in Canva","Change it (notes below)","Other"]],
+["D98","The streak reminder","Text: \"Your N-day streak is on the line. One game keeps it.\" One a day at most, opt-in after DAY 1.",["Keep it","Change the words (below)","No reminders"]]]},
+{t:"2nd: Hitting and rules",d:"Feel and rules on the field.",q:[
+["D101","BAT PATH as the real contact shape","Today BAT PATH only shows the swing; contact is still judged on the circle. Make the bat shape the real contact area?",["Try it behind a switch, I compare by feel","Keep the circle, BAT PATH is just the look","Other"]],
+["AIM","Which aim look ships as the default","RING, ZONE or BAT PATH for new players (the others stay in settings).",["BAT PATH","RING","ZONE","Not sure yet"]],
+["D99","End the game when the home team leads","Your team bats last; if you lead after the top of the 3rd, the game still plays the bottom. Real baseball ends it.",["End it (and the same in extras)","Keep playing it out","Other"]],
+["D69","Timing by pitch location","Perfect a touch earlier on inside pitches, later on outside ones, so a perfect swing pulls in and goes oppo away. The ring shows the shift.",["Try it behind a switch, rule by 18 Dec","No, same timing everywhere","Other"]],
+["D9","Juice snowballing","Check whether Locked In and Juice snowball, and give the team that's behind a small Juice bump?",["Check it, add a small catch-up bump if needed","Leave it","Other"]],
+["D74","Yellow circle snaps back on wall balls","It rolls on, then snaps back to the pickup spot. Fix now?",["Yes, it's small","After launch"]],
+["D76","Foul-ball crowd sounds","You said \"kinda mid\".",["Cut for launch","Keep"]],
+["D83","What counts as a MOONSHOT","Any homer with a special show, or 550 ft and up. Rename the MOONSHOT difficulty level (e.g. ECLIPSE) so the word only means the big homer.",["Yes, and rename the level","Keep the level name","Other"]]]},
+{t:"3rd: What's in the launch build",d:"In for 15 Jan, or the after-launch list.",q:[
+["D62","Other leagues on the menu","Show Galactic, Intergalactic and Universal as locked or coming soon? Apple can reject placeholder features.",["Only the Lunar League; tease on social","Show them locked (we check Apple's rules)","Other"]],
+["D65","Pitcher stamina bar","A thin bar under the pitcher's name plate (green to yellow to red, pulsing at GASSED), or a ring around his head shot.",["Mock both, I pick from stills","Bar under the name plate","Ring around the head shot"]],
+["D66","How many bodies, stances, walk-ups, celebrations","Shared pools per action, varied per player, not one of each per man.",["Shared pools","Other"]],
+["D71","Card packs","Rip-open packs need odds shown by Apple and an economy.",["After launch","At launch"]],
+["D72","The endless mode","Derby arcade is the endless one at launch (each round adds a twist); THE TOWER is the first big update.",["Yes","Build THE TOWER for launch","Other"]],
+["D73","A mascot to guide new players","",["After launch","At launch"]],
+["D84","Friend invite rewards","Needs a small outside service (privacy label, your security OK).",["Yes at launch if solid by 29 Dec, else first update","After launch","Other"]],
+["D85","Email sign-ups","A website sign-up page before launch (early-access news, a launch cosmetic); in the app ask after a few wins, 13+ only.",["Yes","Website only","Not now"]],
+["D86","Languages","Spanish at launch (you check it); Japanese only if a native-speaking baseball fan checks it by 14 Dec.",["Spanish now; Japanese if I find a checker","English only at launch","Other"]],
+["D87","The announcer","Line IDs now; a 20-line AI voice test before Christmas; full announcer in the February update. Original voice only.",["Yes, that plan","Bring him in for launch","Later","Other"]],
+["D102","Walk-off opener mob clip","Seven short mob clips at the plate. With your Rokoko Vision, about 30 minutes of your time this week.",["Yes for launch, I'll record","Yes, no mocap (slower)","Use what's there"]],
+["D104","Login calendar","Fold a 7-day login reward into Daily Victories (one screen, one streak).",["After launch","Fold it in for launch","Drop it"]],
+["D63","Opener's Overdrive homer show","Which special show plays in the walk-off opener? You said wait until the shows are ported.",["Still wait","Pick now (name it below)"]]]},
+{t:"4th: Looks and calls",d:"Smaller calls; quick taps.",q:[
+["D1","The one-line vision","Your working line: \"Hit moonshots. Become a legend.\"",["Lock it","Keep looking (ideas below)"]],
+["D25","Callout families","Celly words at the plate (PIMPED IT!, BEAST MODE!, YESSIR!); ball words as the homer call (BIG FLY!, TATER!, NUKED!). Any word in the wrong family?",["They're right","Move some (list below)"]],
+["D52","Homer off the lights","13 small choices; the big three: off the lights is both the Overdrive show and a plain clang; no OUTTA HERE! on the show (horn moves to GONE!); a clang off the lamp head puts that bank out.",["Take all the recommended","Ask me later"]],
+["D32","Laser show cameras","Unity's lasers now use moving shots. Keep them, and cut the lasers at the next walk-up?",["Keep moving shots, cut at the walk-up","No special shots","Other"]],
+["D42","BEAT IT OUT camera","The trial camera from behind first base looking back up the line (stills phone_173, 174), in Unity only.",["Yes","Other"]],
+["D49","Which bodies to replace with Tripo","Recommended start: the Krakens' defense and the bullpen, where a few bodies play several men.",["Start there","Show me a lineup sheet first","Other"]],
+["JETS","Jet flyover shots","The three low shots from below were left full of jets, not park-wide. Keep?",["Keep","Make them wider"]],
+["D6","Showdown banner","Keep Unity's VS stamp and the faces on the panels?",["Keep","Other"]],
+["WEB","Old web-build flaws (D27, D29, D34)","Shout over the hitter, badge plate in the middle sideways, LIGHTS OUT ball off-screen. The web build is the reference now.",["Leave the web build; make sure Unity is right","Fix them in the web build too"]]]},
+{t:"5th: Phone homework",d:"Play, then tell me what you saw. No Claude needed.",q:[
+["P1","PERFECT green band","Can you see perfect coming now? Brighter, thicker, or another color?",["Clear enough","Needs to pop more","Other"]],
+["P2","Pure white ball","Does the ball stand out in BAT PATH and ZONE?",["Good","Too bright","Other"]],
+["P3","Overdrive bat flames","Do the bigger flames hide the ball or the ring when you aim?",["Fine","Tone them down","Other"]],
+["P4","Fine aim","Small thumb rolls: smooth on a fresh start? When does it get jumpy (minutes played)?",["Smooth","Jumpy after a while (minutes below)","Jumpy from the start"]],
+["P5","CPU Juice and Overdrive when you pitch","Can you tell when the CPU hitter is powered up? Does anything cover his card or your pitcher?",["Clear","Hard to tell","Something covers (below)"]],
+["P6","Comebacker cameras","When you pitch, can you follow the ball back to your pitcher now?",["Yes","Still confusing (below)"]],
+["P7","Timing check again","After a few days with the band, run the 20-swing check and type the average and spread.",["Done (numbers below)","Not yet"]],
+["P8","A new player (your wife) on Derby","Did she enjoy it? Where did she get stuck?",["Played (notes below)","Not yet"]]]},
+{t:"6th: Errands",d:"Things only you can do outside the game.",q:[
+["E1","Enroll at developer.apple.com/programs","Individual is fastest (1 to 2 days).",["Done","Started","Not yet"]],
+["E2","Tripo plan screenshot","Your plan page and terms, dated.",["Done","Not yet"]],
+["E3","Record umpire calls and bat sounds","Two takes each on your phone, quiet room.",["Done","This week","Not doing it"]],
+["E4","Japanese checker","A native-speaking baseball fan or a paid reviewer.",["Found one (name below)","No one yet","Skip Japanese"]],
+["E5","Bat-fire phone benchmark","A short run on your phone to measure flame cost (uses some usage).",["Go on Wednesday","Not needed"]]]}
+];
+const K="mm_worksheet_v1";let A={};try{A=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(A))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const list=document.getElementById("list");
+list.innerHTML=S.map((s,i)=>`<h2 id="inn${i+1}">${esc(s.t)}</h2><p class="sub">${esc(s.d)}</p>`+s.q.map(([id,ti,tx,ops])=>`<div class="q" data-id="${id}"><h3><em>${id}</em>${esc(ti)}</h3>${tx?`<p>${esc(tx)}</p>`:""}<div class="ops">${ops.map((o,j)=>`<button type="button" class="${j==0&&ops.length>1&&!/^(Done|Clear|Good|Fine|Smooth|Yes)$/.test(o)?"rec":""}" data-o="${esc(o)}" aria-pressed="false">${esc(o)}</button>`).join("")}</div><textarea id="n_${id}" rows="2" placeholder="Notes (optional)"></textarea></div>`).join("")).join("");
+const total=S.reduce((n,s)=>n+s.q.length,0);
+function paint(){
+ document.querySelectorAll(".q").forEach(el=>{const id=el.dataset.id,a=A[id]||{};el.querySelectorAll(".ops button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.o===a.c?"true":"false"));const t=el.querySelector("textarea");if(document.activeElement!==t)t.value=a.n||"";el.classList.toggle("done",!!(a.c||a.n))});
+ const done=id=>!!(A[id]&&(A[id].c||A[id].n));
+ const n=S.reduce((x,s)=>x+s.q.filter(q=>done(q[0])).length,0);
+ document.getElementById("count").textContent=`${n} of ${total} answered`;
+ document.getElementById("bar").style.width=(100*n/total)+"%";
+ document.getElementById("board").innerHTML=S.map((s,i)=>`<a class="inn" href="#inn${i+1}"><span>${esc(s.t.split(":")[0])}</span><b>${s.q.filter(q=>done(q[0])).length}/${s.q.length}</b><span>${esc(s.t.split(": ")[1])}</span></a>`).join("");
+}
+list.addEventListener("click",e=>{const b=e.target.closest(".ops button");if(!b)return;const id=b.closest(".q").dataset.id;A[id]=A[id]||{};A[id].c=A[id].c===b.dataset.o?"":b.dataset.o;save();paint()});
+list.addEventListener("input",e=>{if(e.target.tagName!=="TEXTAREA")return;const id=e.target.closest(".q").dataset.id;A[id]=A[id]||{};A[id].n=e.target.value;save();paint()});
+function text(){let o=["OWNER WORKSHEET ANSWERS"];S.forEach(s=>{const rows=s.q.filter(q=>A[q[0]]&&(A[q[0]].c||A[q[0]].n));if(!rows.length)return;o.push("",s.t.toUpperCase());rows.forEach(([id,ti])=>{const a=A[id];o.push(`${id} ${ti}: ${a.c||"(no pick)"}${a.n?" | "+a.n.trim().replace(/\s+/g," "):""}`)})});return o.join("\n")}
+const msg=document.getElementById("msg"),dump=document.getElementById("dump");
+document.getElementById("copy").onclick=async()=>{const t=text();try{await navigator.clipboard.writeText(t);msg.textContent="Copied. Paste it into the master chat."}catch(e){dump.hidden=false;dump.value=t;dump.select();msg.textContent="Couldn't copy here: select the text below and copy it."}};
+document.getElementById("show").onclick=()=>{dump.hidden=!dump.hidden;dump.value=text()};
+paint();
+}
+</script>
