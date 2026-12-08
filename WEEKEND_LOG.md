@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec: queued JUICE_WEB (Juice bars mirror the web build) as its own build right after the HBP-arrows build.
 - OWNER 8 Dec: queued PRELAUNCH 85 part 1 (HBP/brawl rating arrows stacked vertically) as the build after 84 + D99.
 - OWNER 8 Dec: one build: PRELAUNCH 84 (OF throw with no animation) + D99 yes (home team leads after top of last inning ends it, keyed to home/away). D74 monitor; D76 keep fouls sounds. Backlog: Play Ball team select (home/road), foul-ball camera polish.
 - OWNER at 97% usage: full stop until the Wed reset. Foreman told to stop (next on resume: Lunar League stuck + human-vs-CPU, then 401p3, 329a, 329b, fte1, 329c, card_clear). Aim jump: if caught, aim_log.tsv waits on the phone. Owner works offline: worksheet, Apple enroll, bat rules, Rokoko stances, screenshots.
