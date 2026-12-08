@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER RULED D107: widen PERFECT at All-Star and up to the target rates (45/35/25/18/12/8%), Rookie/Pro unchanged, pitches carry the top tiers. Queued to Foreman 2 third, after the aim fix and the greener band; sized from his timing-check swings.
 - OWNER 8 Dec, the hitting rhythm to teach: pick up the location, get the PCI to it, time the swing. Added to D105 / fte notes: teach as three beats, one at a time, then together.
 - OWNER 8 Dec: hitting is zone-tracking, not pitcher-tracking; new players must learn to watch the zone. Not a system change: folded into D105 (Easy Swing) and the first-time experience (fte1): say it plainly, a fading crossing-spot marker on Rookie/Easy Swing, slow first pitches.
 - OWNER: keep 120 fps ("really like how the game plays and feels at 120"). Foreman told: 120 in at-bats and fielding, 60 only in menus/walk-ups/shows/between pitches; when the phone runs hot cut effects first, 60 only as last resort.
