@@ -8,6 +8,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 8 Dec, 14:33: five small fixes on the phone, U1208.1430 (Unity 73d6da9)
+- 91 homer feet a little ABOVE the landing spot (overhead: LF up-left, RF up-right, CF straight up), on every landing shot from just before touchdown until the cut; the HUD had ignored the notch (59 units low upright). 92 MAKE THE CATCH! from contact, before the inputs. 93 JUICE PITCH! + name: two lines on the count pill's dark plate, never jumps. 94 pitcher card under the batter card for a righty (upright). 95 third-out K straight to the next half. The CPU batter's card hides while any ball is in play.
+- Not done: the salsa walk-up 180 (needs the stance blend handled; queued next). Not seen: motion, sound, phone cost.
 ## 7 Dec, 09:47: lighting pass LP8, quality tiers and the frame watch, HOLD for D95 (Unity c10bdc0, patch only; NOT in the game)
 - High / Medium (no field or sun shadows) / Low (no post, 64 px reflection), guessed by phone memory until item 35's picker; the web's qualityWatch copied (below 50 fps over 90 frames: one step down, shadows first). The lighting pass is now LP1-LP6 + LP8 queued on HOLD; LP7 (grade) waits for the owner to see them on his phone.
 ## 7 Dec, 09:41: lighting pass LP6, the grandstand's steel catches the lights, HOLD for D95 (Unity 27365a3, patch only; NOT in the game)
