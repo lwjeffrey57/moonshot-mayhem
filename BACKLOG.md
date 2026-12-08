@@ -58,7 +58,7 @@ different one each time, and a reason to want the next one. Reserved for no-doub
 ## Modes
 - Single-player mode ideas (1 Dec): challenge path, 100-floor tower with lives, galactic conquest. Write-up and recommendation: `port/SINGLE_PLAYER_MODES.md`.
 - Home Run Derby (reuses everything; best value).
-- Easy mode and exhibition (today's game plus a difficulty dial).
+- Easy mode and exhibition (today's game plus a difficulty dial). Easy Swing (timing only, auto-aim) moved up as D105, 8 Dec.
 - Skill challenges.
 - Mini season with roguelike upgrades.
 - Challenges.
