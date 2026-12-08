@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER at 97% usage: full stop until the Wed reset. Foreman told to stop (next on resume: Lunar League stuck + human-vs-CPU, then 401p3, 329a, 329b, fte1, 329c, card_clear). Aim jump: if caught, aim_log.tsv waits on the phone. Owner works offline: worksheet, Apple enroll, bat rules, Rokoko stances, screenshots.
 - PHONE BUILD U1208.0904 INSTALLED (Foreman 2, 31870e9): aim recorder (test builds only). Owner's readout at a jump: 120 FPS / SLOW 9 / HEAT 0, so not phone speed or heat; only a restart fixes it. PAUSE now saves the last ~25 s of aim samples to aim_log.tsv; TOUCH readout = samples/s, gap, delay. Waiting on the owner to catch one and pause.
 - OWNER 8 Dec: shared Anthropic's model/effort guidance, "implement this". LANES.md now has a Model and effort per job table (Fable for feel/body math, Opus for building and bug hunts, Sonnet for precise patches and chores, effort by kind of job; know-vs-try rule). Applies from the next chat started or handed over (Wed restart).
 - OWNER 8 Dec: after HBP/brawl, rating arrows stack vertically on the card; presentation should mirror the web build; green/red outline doesn't reach the bottom upright. PRELAUNCH 85 (screens lane after Wed).
