@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER: aim still jumpy after the fix (should be U1208.1034); he paused right away. Foreman 3 told: pull aim_log.tsv first, find the cause, report, fix; Juice mound half after.
 - Owner restarted the Mac; Foreman (2) session_0188FLK1Mss94d1f5GAcFuzL ended (archived; its memory was 88% full anyway). Started Unity Foreman (3) session_0188FLK2D8nXgbd9y5efLYhX (Opus, medium): health check after restart, then JUICE_WEB mound half, build, install, stop.
 - OWNER: go on JUICE_WEB mound half (true PITCHER/BATTER labels, replaces the bar under the batter placard). Sent to Foreman 2; owner on his last credits, lean.
 - PHONE BUILD U1208.1012 INSTALLED (Foreman 2): JUMPY AIM FIX (8f9bc68): a bug since 405 (a mound-only else attached to the first-move log line made every other sample re-plant the thumb; rig path off the prototype 186.5 -> 33.1 mm) + JUICE_WEB batting half (ebed2d7; fixed a mid-line // comment that threw every frame in Overdrive).
