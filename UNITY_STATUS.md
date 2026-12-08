@@ -616,3 +616,8 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 
 ## 7 Dec 09:33 (ART lane, unity aabd76d)
 - Docs/TRIPO_SHOPPING.md in the Unity repo: a Tripo shopping list of 13 bodies (WEEVIL first, the seven store-bought rigs, the four repeated defense bodies, CARLOS) with paste-in prompts for original characters, the target (about 10k vertices, one 1024 picture, T-pose) and how to export. Waits on the owner's D49 marks. No game change.
+
+## 8 Dec, U1208.1143 (Foreman 3)
+- Aim held-back-roll fix (514010d): see UNITY_FIRST 8 Dec. Proof/A/dec8/held_back_roll.
+- Mound-half Juice tubes with true PITCHER/BATTER labels (e25f458). Proof/screens/dec8_juice_mound.
+- Tests 345 pass / 1 skip / 1 fail (CpuSteals 180 s timeout under Mac load; passed at 11:08; no aim code involved).
