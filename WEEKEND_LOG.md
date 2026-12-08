@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec: the count pill under STRIKE!/WHIFF!/BALL! callouts goes HUD yellow with dark text (was black on black over the halo board). Sent to Foreman 3, ship asap.
 - FIRST OUTSIDE PLAYTEST (owner's wife, HR Derby, little explanation): said it was "better"; asked what buttons do ("what does this button do") -> first-time tips per button needed; reacted to distance ("wow, 700 ft") -> the distance number is a hook, make it big; said "for you a lot of the appeal is the nostalgia" -> the game must also sell to non-baseball people (spectacle, clear goals, shareable moments). Added to the FTE notes.
 - D95 data: no estimate-vs-actual record exists (QUEUE.md has almost no estimates; Unity logs only actual times). From now every job note carries est/actual. Rough read from the build log: 7-8 Dec ~20 phone builds, small jobs landing in ~20-45 min each, so small-job guesses of 1-2 h ran about 2x high. D75 stills (A flames lean up, B even ring) shot Wed first thing.
 - OWNER RULINGS 8 Dec: D32 moving shots, lasers may bleed past a skip (like jets); D27/29/34 Unity only; D1 locked; D25 fine; D83 moonshot = 550+ ft AND in Overdrive, keep difficulty name; D9 -> D110 Juice economy pass; D93 remake minimal; D100 OK; D95 wants projected-vs-actual analysis; D38 stuck on personal vs LLC; D75 wants the two stills.
