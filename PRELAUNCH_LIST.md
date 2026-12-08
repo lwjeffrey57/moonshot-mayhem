@@ -100,6 +100,7 @@ Everything he named that he wants hammered before launch, by lane, with the disp
 | 92 | MAKE THE CATCH! shows too late on defense comebacker QTEs (owner, 8 Dec): on screen when the slow motion starts, at least ~0.3 s before the input window. Queued to Foreman 3 with item 91 | FIELDING | Opus | A |
 | 93 | CALLOUT CONSISTENCY (owner, 8 Dec): JUICE PITCH! + pitch name (e.g. CORKSCREW) is hard to read and sometimes jumps up mid-show. All two-line callout combos follow one rule: a fixed anchor per family, second line locked under the first, no moving while shown, readable backing over the halo board, never over the batter, zone or controls. Queued with 91/92 | SHOWS + SCREENS | Opus | A |
 | 94 | GASSED + PITCHER PLACARD PLACEMENT (owner, 8 Dec, phone_207): with a righty in the box, move the pitcher placard + GASSED chip to sit under the batter placard (left side); top-center is hard to see and GASSED must feel obvious to tap. Lefties keep today's spot for now. Queued to Foreman 3 for Wed | SCREENS | Opus | A |
+| 95 | K CELLY ON THE THIRD OUT (owner, 8 Dec): after the pitcher's strikeout celebration on the third out, go straight to the between-innings transition when the celly ends; never show him resetting on the rubber. Queued to Foreman 3 for Wed | SHOWS | Opus | A |
 
 Already on the list from earlier: haptics across the game, the QTE screen polish, the stadium polish (seating, lower bowl), timing by pitch location (D69).
 
