@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER: keep 120 fps ("really like how the game plays and feels at 120"). Foreman told: 120 in at-bats and fielding, 60 only in menus/walk-ups/shows/between pitches; when the phone runs hot cut effects first, 60 only as last resort.
 - OWNER 8 Dec (not a priority yet): the game seems coded as "Comets vs Krakens" not "human vs CPU". Folded into PRELAUNCH 82 (Lunar League stuck) as the first thing to check on Wed.
 - OWNER: band look (1) and flash (3) go ahead as queued; D106 bigger Juice/OD window parked ("back pocket").
 - OWNER 8 Dec, three timing-cue ideas: (1) greener, more obvious band and (3) a flash the instant it's perfect -> queued to Foreman 2 as the job after the soak fix; (2) Juice/OD bigger perfect window, scaled by tier -> D106, waiting on his yes.
