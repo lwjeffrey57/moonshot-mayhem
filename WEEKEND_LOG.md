@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1208.1430 INSTALLED (Foreman 3, 73d6da9): 91 homer distance above the spot (LF up-left, RF up-right, CF up; on every landing shot; cause: HUD ignored the notch); 92 MAKE THE CATCH! from contact, ~0.5 s before inputs; 93 Juice pitch callout two lines on the dark plate, never moves; 94 righty: pitcher card under batter card (upright; sideways unchanged, hit AIM); 95 third-out K straight to next half; 97 CPU batter card hides on any ball in play incl. fouls, back at next pitch. 347 pass. est 120 / actual 73 min. Salsa 180 not done (needs blend work), queued. Owner told the foreman directly: restart-game picks the wrong mode (next).
 - OWNER 8 Dec: SALSA walk-up faces away from the plate (e.g. GORMAK); turn it 180 to face the plate. Sent to Foreman 3 (fold in if cheap).
 - OWNER: go on one build of items 91, 92, 93, 94, 95 (96 stays for Wed). Sent to Foreman 3.
 - PHONE BUILD U1208.1312 INSTALLED (Foreman 3, dc1d938): count pill HUD yellow with navy text on plain calls (STRIKE/WHIFF/BALL/FOUL/WALK); homers, plunks, Overdrive keep the dark plate. 346 pass. est 30 / actual 16 min. Wed queue: D75 stills, homer distance (91), MAKE THE CATCH timing (92), Juice pitch callout (93).
