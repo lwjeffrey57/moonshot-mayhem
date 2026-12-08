@@ -64,3 +64,5 @@ The editor is owned by one Mac chat, "Unity Foreman (editor owner)" (first: sess
 
 ## Paused 7 Dec ~3 pm (owner at 95%)
 All lanes paused except the Foreman. Stall alarm and perf check scheduled tasks are OFF; re-enable both after the Wed 9 Dec reset, then wake the lanes from their Handover/ notes.
+
+- 8 Dec: MODEL AND EFFORT PER JOB table added to LANES.md (owner asked to implement Anthropic's model/effort guidance). Apply it every time a chat is started or handed over; Foreman 2 keeps Opus medium for landing, high for bug hunts.

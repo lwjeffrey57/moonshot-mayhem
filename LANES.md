@@ -34,6 +34,25 @@ Small jobs (stills, surveys, text changes, test runs) go out at a lower effort o
 ## When to use Fable instead of Opus (dispatcher's rule of thumb)
 Fable when any of these hold: the job is fine-grained body or animation math (hands on the bat, IK, throwing lines); it decides how the game feels (hitting timing, contact); it's a bug Opus has tried twice and not fixed; it touches many systems at once (a new show tying cameras, sound and effects). Everything else: Opus. Small chores: lower effort or a smaller model. The owner can overrule any pick.
 
+## Model and effort per job (owner, 8 Dec: "let's implement this in how we go about building moonshot")
+Source: Anthropic's guidance (Claude Code team, Jul 2026) the owner shared. Two dials: the MODEL is how much the chat knows (Fable the specialist, Opus the expert, Sonnet the strong generalist, Haiku the fast hand); EFFORT is how hard it works per turn (files read, tests run, double-checks before it reports). Start from the model's default effort; set effort as a standing choice per kind of job, not per task.
+
+| Job | Model | Effort |
+|---|---|---|
+| Dispatcher (master chat): routing, logging, briefs, owner reports | Opus | medium |
+| Foreman: landing patches, compile, tests, build, install | Opus | medium |
+| Foreman or lane: a bug hunt, a "why does it feel wrong" (e.g. the jumpy aim) | Opus | high |
+| Feel and body math: bat in hands, IK, throwing lines, timing, contact, tunneling, a hard new show | Fable | default |
+| A bug Opus has tried twice and not fixed | Fable | default |
+| Lane patches with a precise brief: menus, screens, HUD, campaign batches, copy and number changes | Sonnet | high |
+| Lane patches that need judgment or touch many systems (Lunar League flow, human-vs-CPU refactor) | Opus | high |
+| Design reviews, rights and security audits, the cut (D95) | Opus | high |
+| Stills and contact sheets, test runs, soaks, surveys, log and index updates | Sonnet | low |
+| Scheduled checks (perf reports, stall alarm) | Sonnet | low |
+| Helper agents that only read and summarize | Sonnet or Haiku | low |
+
+When a chat gets it wrong, check the brief first (vague ask, missing file, wrong tools). Then ask: did it not KNOW enough (it had the context, tried, still wrong) -> a bigger model; or did it not TRY enough (skipped a file, didn't run the tests, quit a refactor halfway) -> higher effort. Never max effort as a habit: it burns the owner's usage fast. A model is set when a chat starts, so changes happen at the next hand-over or new chat.
+
 ## Two habits for every lane chat (dispatcher, 6 Dec, owner said yes)
 - Before waiting on a long run (tests, a phone build), post one plain line: what's running and when you'll be back ("Testing, back in about 20 minutes"), so an idle-looking chat isn't mistaken for a stuck one.
 - One job at a time; hand over at about half memory, not later.

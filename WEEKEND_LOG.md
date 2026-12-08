@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec: shared Anthropic's model/effort guidance, "implement this". LANES.md now has a Model and effort per job table (Fable for feel/body math, Opus for building and bug hunts, Sonnet for precise patches and chores, effort by kind of job; know-vs-try rule). Applies from the next chat started or handed over (Wed restart).
 - OWNER 8 Dec: after HBP/brawl, rating arrows stack vertically on the card; presentation should mirror the web build; green/red outline doesn't reach the bottom upright. PRELAUNCH 85 (screens lane after Wed).
 - PHONE BUILDS U1208.0820 (corner readout FPS/SLOW/HEAT/TOUCH beside the tag, test builds only; bench: aim low-1% 61 fps, 33 ms hitch from the 60->120 switch) and U1208.0842 INSTALLED (Foreman 2, fb99e52/6bccb66): 120 through results and walk-ups; 60 only trot/brawl/HBP/sides/menus/pause/shows. Re-bench: plate aim 120 fps low-1% 113, mound aim 120/119, in play 120/115, no frame over 17 ms, heat 0, memory flat 250->253 MB. 342 pass. Owner: jumpiness also on plain at-bats and predates the governor; he catches it live with the readout.
 - OWNER 8 Dec: CPU outfielder's throw/fire trail fires with no throwing motion, mostly after NO on tag-up. PRELAUNCH 84 (fielding lane after Wed).
