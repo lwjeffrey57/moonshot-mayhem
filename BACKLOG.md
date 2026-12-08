@@ -249,3 +249,4 @@ One excellent reusable ballpark before any others. If a stadium model is made el
 - Rewards for linking an email; redeem codes.
 - Controller support on PC.
 - Android.
+- Weekly Cup (D108, 8 Dec): weekly featured mode, points per win, Game Center recurring leaderboard, bracket cosmetics. Recommended for the first update.
