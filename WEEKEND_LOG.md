@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec: queued PRELAUNCH 85 part 1 (HBP/brawl rating arrows stacked vertically) as the build after 84 + D99.
 - OWNER 8 Dec: one build: PRELAUNCH 84 (OF throw with no animation) + D99 yes (home team leads after top of last inning ends it, keyed to home/away). D74 monitor; D76 keep fouls sounds. Backlog: Play Ball team select (home/road), foul-ball camera polish.
 - OWNER at 97% usage: full stop until the Wed reset. Foreman told to stop (next on resume: Lunar League stuck + human-vs-CPU, then 401p3, 329a, 329b, fte1, 329c, card_clear). Aim jump: if caught, aim_log.tsv waits on the phone. Owner works offline: worksheet, Apple enroll, bat rules, Rokoko stances, screenshots.
 - PHONE BUILD U1208.0904 INSTALLED (Foreman 2, 31870e9): aim recorder (test builds only). Owner's readout at a jump: 120 FPS / SLOW 9 / HEAT 0, so not phone speed or heat; only a restart fixes it. PAUSE now saves the last ~25 s of aim samples to aim_log.tsv; TOUCH readout = samples/s, gap, delay. Waiting on the owner to catch one and pause.
