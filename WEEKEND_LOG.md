@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER'S AIM SPEC (8 Dec): (1) fine tune while held, tiny rolls move a hair, esp. near the middle (Derby); (2) accurate flicks to far pitches; (3) smooth transitions flick<->fine. Repro of the remaining jump: rest thumb, then barely nudge any direction. Sent to Foreman 3 as acceptance criteria with simulated-path tests.
 - OWNER: aim still jumpy after the fix (should be U1208.1034); he paused right away. Foreman 3 told: pull aim_log.tsv first, find the cause, report, fix; Juice mound half after.
 - Owner restarted the Mac; Foreman (2) session_0188FLK1Mss94d1f5GAcFuzL ended (archived; its memory was 88% full anyway). Started Unity Foreman (3) session_0188FLK2D8nXgbd9y5efLYhX (Opus, medium): health check after restart, then JUICE_WEB mound half, build, install, stop.
 - OWNER: go on JUICE_WEB mound half (true PITCHER/BATTER labels, replaces the bar under the batter placard). Sent to Foreman 2; owner on his last credits, lean.
