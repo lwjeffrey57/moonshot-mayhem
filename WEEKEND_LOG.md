@@ -4,6 +4,8 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1208.0936 INSTALLED (Foreman 2, af7f6d2): PRELAUNCH 84 OF throw always plays the thrower's clip; D99 home team leading after the top of the last inning ends it. 85 part 1 (arrows stacked, d8bdc45) building; JUICE_WEB next.
+- UNITY CLIP SCAN: ely not imported (19): strafe throw x_dive b_breath x_crawl f_turn180 x_duck sw_golf throw_shuf r_turn c_frontflip x_blown b_stagger x_linedrive throw_lob throw_stand run_ball a_admire p_upyours; imported never named: c_fist; park not imported: k_p_stretch; park imported never named: k_c_throw3b k_of_camped k_p_cover1b k_p_field2b. Used: 135 ely + 13 park.
 - OWNER 8 Dec: which mocap clips are unused? WEB: ely_clips 155 (27 unused: w_ondeck p_sadwalk c_hbpfall c_hbpup b_jabstep b_kickl b_kickr b_butt b_breath b_knee b_round c_kipup x_duck sw_golf throw_shuf r_turn d_slam c_frontflip x_blown b_stagger x_linedrive w_crouch throw_lob b_facefall u_safe throw_stand run_ball); park_clips 18 (6 unused in web: k_c_throw3b k_of_camped k_p_cover1b k_p_field2b k_ump_out k_ump_out_hot, Unity-only by design for some). Unity side asked of Foreman 2 (read-only lists).
 - OWNER 8 Dec: queued JUICE_WEB (Juice bars mirror the web build) as its own build right after the HBP-arrows build.
 - OWNER 8 Dec: queued PRELAUNCH 85 part 1 (HBP/brawl rating arrows stacked vertically) as the build after 84 + D99.
