@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- AIM JUMP CAUSE FOUND (Foreman 2, from aim_log): iOS holds a resting touch still until it rolls ~8-10 pt, then reports the roll as one sample 8 ms later; ThumbAim reads it as a flick (x1.25 reach + 9 cm lead), so the ring leaps 16-25 cm, usually to the top edge. Not heat, frames, edge clamp or OD. Dispatcher OK'd the fix: first move after a press (and any move after the thumb sat still) timed from when it settled, no flick gain or lead; 405 feel and parity test kept; ships first if JUICE_WEB is >20 min out.
 - OWNER CAUGHT AN AIM JUMP on U1208.0949 (phone_206): 120 FPS, SLOW 9, HEAT 0, TOUCH 115/s, GAP 2, 17 ms; BAT PATH, OVERDRIVE READY not armed, dot pinned at the zone's top edge. Frames/touch normal; suspect edge clamp vs speed gain or OD-ready state. Sent to Foreman 2 to pull aim_log.tsv.
 - OWNER 8 Dec, added to JUICE_WEB: web Juice bars on the mound half too with true labels (his = PITCHER JUICE, CPU hitter = BATTER JUICE), replacing the bar under the batter placard; web GASSED chip replaces the pitcher placard's stamina bar (D65 decided).
 - OWNER 8 Dec: wants as many quality animations used as possible, with a quick way to approve them and room for 2-4 revisions. PRELAUNCH 87: in-game animation review gallery (in context, slow-mo, GOOD/FIX/CUT, REV badges, changed-only filter). First job before porting the unused clips (from Wed).
