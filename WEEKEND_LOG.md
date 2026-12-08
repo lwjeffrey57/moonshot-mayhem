@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec: SALSA walk-up faces away from the plate (e.g. GORMAK); turn it 180 to face the plate. Sent to Foreman 3 (fold in if cheap).
 - OWNER: go on one build of items 91, 92, 93, 94, 95 (96 stays for Wed). Sent to Foreman 3.
 - PHONE BUILD U1208.1312 INSTALLED (Foreman 3, dc1d938): count pill HUD yellow with navy text on plain calls (STRIKE/WHIFF/BALL/FOUL/WALK); homers, plunks, Overdrive keep the dark plate. 346 pass. est 30 / actual 16 min. Wed queue: D75 stills, homer distance (91), MAKE THE CATCH timing (92), Juice pitch callout (93).
 - OWNER 8 Dec: the count pill under STRIKE!/WHIFF!/BALL! callouts goes HUD yellow with dark text (was black on black over the halo board). Sent to Foreman 3, ship asap.
