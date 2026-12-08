@@ -4,6 +4,8 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- PHONE BUILD U1208.0751 INSTALLED (Foreman 2, f381d68): PERFECT band saturated green, thicker (min 14% of target), dark outline, one pulse while the window is open. Timing unchanged. Not seen: pulse in motion, ZONE/BAT PATH, sideways.
+- OWNER (live to foreman): aim "perfect for a few batters then it gets jumpy". Too fast for heat; soak used autoplay so never exercised ThumbAim. Foreman told: after D107, hunt per-batter aim-state drift (gain, filter, 405 nudge state, origin, timestamp base, Juice/OD scaling, 120/60 switch) with a simulated thumb across 10+ batters; add a test-build corner readout (fps, heat, aim-state dot); then the benchmark.
 - OWNER OK: phone benchmark after the D107 install (owner moved it), long run with thermal state; foreman to give a heads-up before it starts.
 - PHONE BUILD U1208.0732 INSTALLED (Foreman 2, 88a231a): long-session jumpiness = heat, NO leak (18-min 5x soak flat: memory 147->149 MB, frame 8.4->8.9 ms). Fix: 120 fps while the ball is live, 60 in menus/pause/walk-ups/shows/change of sides/after each pitch; serious heat -> flames thinned, flare and shadows off; critical -> 60 in play too (read-only iOS thermal-state plugin, nothing sent or saved). ThumbAim unchanged (already uses hardware touch timestamps). 341 pass. Not seen: real heat on the phone (benchmark needs owner OK). Next: greener PERFECT band, then D107.
 - OWNER RULED D107: widen PERFECT at All-Star and up to the target rates (45/35/25/18/12/8%), Rookie/Pro unchanged, pitches carry the top tiers. Queued to Foreman 2 third, after the aim fix and the greener band; sized from his timing-check swings.
