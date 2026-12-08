@@ -1,0 +1,54 @@
+# Wednesday 9 Dec plan (fires 6:01 am Eastern, when usage resets)
+
+Owner asked 8 Dec: "start drafting the plan to fire as soon as fable resets tomorrow at 6:01 am". Models and effort per LANES.md "Model and effort per job". Every job note carries est/actual minutes. One editor (Foreman 3); lanes write patches or take loaned turns.
+
+## 0. Dispatcher, first 10 minutes
+- Re-enable the stall alarm (trig_01Ep7jq1VHGoUq1DRFzwxkPK) and the perf check (trig_0187r779eQFcHcmuvmPddJqt).
+- Push the owner one line: what's starting, first phone build guess.
+- Read LAUNCH_TIMELINE.md, update rows, log slips.
+
+## 1. Foreman 3 (session_0188FLK2D8nXgbd9y5efLYhX, Opus medium), the editor queue in order
+1. Queued build: pitcher placard hides in play (97), salsa walk-up faces the plate (blend-safe), restart-game picks the right mode.
+2. D75 stills: Juice pitch key fire, look A (flames lean up) vs B (even ring). 5 min.
+3. LUNAR LEAGUE STUCK (82) + HUMAN-vs-CPU refactor (Opus high): find why the league match never starts/hands back; every game has a human side and a CPU side; no hard-coded Comets/Krakens anywhere; hide debug state words. Prove it from Home.
+4. 96 lost in the lights on defense (same close-up as the CPU, clean sequence).
+5. ANIMATION REVIEW GALLERY (87): every clip in context, slow-mo/scrub, GOOD/FIX/CUT, REV badges, changed-only filter.
+6. Lend the editor to Fable (section 2) in ~90-minute turns between these.
+Phone build every 2-3 jobs; push note each time.
+
+## 2. Fable: HITTING lane (new chat, Fable, default effort)
+- PRELAUNCH 1: bat in the hands (walk-ups, stances, swing; Tripo and Mixamo bodies). Spec from the owner's worksheet section 7 (grip, 45-degree angle, walk-up carry) and his reference photo/clip if sent.
+- Then the owner's Rokoko stances (Handover/mocap): quiet ones first, feet planted, hands on the bat, blend into the swing, mirror for lefties.
+- Then 86: bat waggle built in code, per-hitter size/speed.
+- Loaned editor turns from the Foreman; patches otherwise.
+
+## 3. Fielding lane (new chat, Opus high for bugs; Fable for glove/hand/IK feel)
+- 89 fielding smoothness: (a) ball in the glove/hand through the transfer (Fable); (b) base QTE shot: ball only when thrown, fielder sets up as a target; (c) courtesy jog always; (d) no double spin off the wall; (e) crow hop gains ground; (f) MAKE THE PLAY camera pulled back/left, seeds to first; (g) DP throws straight, no rise; (h) surprised snag variations (owner checks Drive for the 2 missing files).
+- 80: CPU infielders never collide on a liner (forced test).
+- Hook up unused clips through the gallery once it exists.
+
+## 4. Screens lane (Sonnet high; Opus where judgment is needed)
+- First-time experience: the three beats (location, aim, timing), "watch the zone", a one-line tip the first time each control shows (AIM, CONTACT, POWER, JUICE, OVERDRIVE).
+- 85 parts 2-3 (HBP/brawl after-effects like the web, outline to every edge).
+- Copy review sheet 2: every Unity-only string (menus, Lunar League, cards, badges) as CSV for the dispatcher.
+- Canva mocks (dispatcher): bullpen screen (88), Lunar League hub/matchup/standings (83).
+
+## 5. Shows lane (Opus)
+- 99 ball size on homers (objects, radar, lava pit): one true size, glow/trail if needed.
+- 90 bag cellies survive a skip.
+
+## 6. Campaign lane (Opus high), after 82 lands
+- 83 Lunar League presentation (hub, matchup card, standings, matchup intro, results).
+- Resume saves R5-R8 patch (already written).
+
+## 7. Dispatcher work (this chat)
+- Launch-readiness research check (what top mobile games do vs our plan).
+- 98 analytics plan (events, funnels, day 1/7/30, tool, privacy).
+- D110 Juice economy one-pager (start-at-zero by mode/difficulty, catch-up).
+- D93 short must-replace sounds list (org_neenaa first).
+- Social clipping plan (on SHARING.md).
+- D95 re-estimate once a few days of est/actual exist.
+- Bring the owner rulings still open: D38 (individual now, recommended), D105 Easy Swing, D66, D62, D84-D87, D97.
+
+## Waiting on the owner (not blocking the morning)
+D38 Apple sign-up; Easy Swing yes (D105); worksheet answers; copy review; Rokoko stances in Handover/mocap; the 2 missing snag files; Tripo plan screenshot.
