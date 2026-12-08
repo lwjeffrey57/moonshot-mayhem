@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec, "build and ship": in THE GAUNTLET the green PERFECT flash and band mark the perfect moment for the hit/field that pitch asks for (shifted by the target's timing offset). Sent to Foreman 2 as a one-job break in the pause.
 - OWNER 8 Dec: Lunar League STUCK (phone_205: RALLY CAPS 2 · MOON ROCKS 17, raw "(InGame)", only HOME; park shows Comets vs Krakens) and the mode is jarring with no presentation. PRELAUNCH 82 (fix, first job Wed) and 83 (league hub, matchup card, standings; Canva mocks first). Not sent: all lanes paused for usage.
 - OWNER WORKSHEET (8 Dec, for the pause): port/OWNER_WORKSHEET.html, published https://claude.ai/artifact/RH3ziwRaPMcW4FZW18hXUc. 46 items in 6 innings (launch blockers, hitting/rules, launch content, looks, phone homework, errands), recommended answer first, saved in his browser, Copy my answers for Wed.
 - OWNER: aim felt better after restarting the game. So it builds up over a long session (leak, pile-up of effects, or heat), not the aim code. Queued for after Wed: a long-session soak test on the phone (30+ min of play, frame time and memory every 5 min) to find anything that grows; the flame frame cost is checked in the same run.
