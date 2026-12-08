@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec: CPU outfielder's throw/fire trail fires with no throwing motion, mostly after NO on tag-up. PRELAUNCH 84 (fielding lane after Wed).
 - PHONE BUILD U1208.0804 INSTALLED (Foreman 2, 0facef9): D107 PERFECT windows above Pro (All-Star 11.5->18, Legend 7.3->14, Moonshot 4.5->10, Galactic 3->7, Intergalactic 2->5, Universal 1.3->3 ms each side). Aim hunt: whole touch path read, nothing carries between batters. Lead suspect: 400c bat flames while aiming with Juice/OD armed (1704 perfect, jumpy from 1843; 400c in 1824). Benchmark waits on the owner launching the app himself. Corner readout not built.
 - PHONE BUILD U1208.0751 INSTALLED (Foreman 2, f381d68): PERFECT band saturated green, thicker (min 14% of target), dark outline, one pulse while the window is open. Timing unchanged. Not seen: pulse in motion, ZONE/BAT PATH, sideways.
 - OWNER (live to foreman): aim "perfect for a few batters then it gets jumpy". Too fast for heat; soak used autoplay so never exercised ThumbAim. Foreman told: after D107, hunt per-batter aim-state drift (gain, filter, 405 nudge state, origin, timestamp base, Juice/OD scaling, 120/60 switch) with a simulated thumb across 10+ batters; add a test-build corner readout (fps, heat, aim-state dot); then the benchmark.
