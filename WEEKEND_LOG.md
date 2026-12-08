@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec: hitting is zone-tracking, not pitcher-tracking; new players must learn to watch the zone. Not a system change: folded into D105 (Easy Swing) and the first-time experience (fte1): say it plainly, a fading crossing-spot marker on Rookie/Easy Swing, slow first pitches.
 - OWNER: keep 120 fps ("really like how the game plays and feels at 120"). Foreman told: 120 in at-bats and fielding, 60 only in menus/walk-ups/shows/between pitches; when the phone runs hot cut effects first, 60 only as last resort.
 - OWNER 8 Dec (not a priority yet): the game seems coded as "Comets vs Krakens" not "human vs CPU". Folded into PRELAUNCH 82 (Lunar League stuck) as the first thing to check on Wed.
 - OWNER: band look (1) and flash (3) go ahead as queued; D106 bigger Juice/OD window parked ("back pocket").
