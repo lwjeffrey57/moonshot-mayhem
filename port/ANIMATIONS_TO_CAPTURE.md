@@ -2,6 +2,32 @@
 
 A running list of the motion-capture clips the game still needs. The owner captures these himself and drops them in the Drive; the web session converts them into the clip file. Both builds use the same clips. Latest additions on top.
 
+## SHOOT LIST, 8 Dec (what's still owed, by session; A = launch)
+
+Already captured (park, 1 Dec): routine grounder, OF charge/casual/carom/dead ball/camped, SS flip to 2nd, 3B sidearm to 2nd, 2B turn, pitcher fields to 2nd / snag / covers 1st / stretch, catcher throw to 3rd, big miss, take, ump out calls.
+
+Session 1, batter's box (quiet first, test one take before the rest):
+- A: 5-8 stances + load, ending frozen 2 s in the launch position; small body rhythm only, no big bat waggle (the bat waggle is made in code, item 86).
+- A: 3 more takes with attitude; "can't believe it" on a called strike three.
+- B: admire in the box (3), slow pimp walks (3), bat flips (3-5), held follow-throughs (3).
+- Reference only: 2-3 full swings.
+Session 2, infield (a partner feeding grounders helps):
+- A: 2B fields, spins ~45 deg right, sidearm flip to the SS covering 2nd (DP).
+- A: SS's turn at 2nd taking the 2B's feed, touch, throw to 1st.
+- B: 1B fields and throws to 2nd (DP); 1B fields by the bag and steps on first; 1B scoop in the dirt; a tag at the bag.
+Session 3, catcher (someone throwing real pitches):
+- B: receiving set, 9 zones first, then way up / in / away / dirt block / passed ball.
+- B: transfer and throw to 2nd on a steal.
+Session 4, outfield and wall:
+- B: robbing a homer at the wall (2-3 versions), laid-out dive both sides, leaping catch.
+Session 5, mound:
+- B: 3-5 windups and deliveries with different arm slots.
+Session 6, running:
+- B: lead off the base, a real jog, feet-first slide, safe and out reactions.
+Session 7, the mob (needs 2-4 friends):
+- A if D102 yes: run-in, ring bounces, helmet pat, shove, hero jump, hero swarmed.
+Rules for every take: 2 s still to start, start and end in a neutral stand, right-handed (lefties mirrored), throws at a real target with feet and shoulders lined up, one action per clip, name the file for what it is.
+
 ## How to capture so they drop in cleanly
 
 - Start and end each clip in the same fielder's ready stance, so clips chain without a jump.
