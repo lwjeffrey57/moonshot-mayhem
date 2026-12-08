@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER RULED D109: no Overdrive homer shows for CPU batters (shows are for the player; maybe later for boss battles or home/away crowds). 401p3 show shelved; its bar-under-call fix stays.
 - PHONE BUILD U1208.1143 INSTALLED (Foreman 3): aim held-back-roll fix (514010d; his touches' biggest step 108-262 -> 5-54 mm, slide-back gone, flicks unchanged) + mound Juice bars PITCHER/BATTER (e25f458). 345 pass, 1 timeout under load (CpuSteals). Foreman stopped until Wed.
 - AIM JUMP ROOT CAUSE (Foreman 3, his aim_log on U1208.1034, 8 touches in 7 s): iOS holds the first roll, reports it as one 18-35 px sample 8 ms after touch-down; ThumbAim calls it a flick (x1.25 reach, 9 cm lead, skips 405 slop) -> ring leaps 190-325 mm, then slides back 15-60 mm as the lead is removed. 8f9bc68 had fixed a different bug. Fix plan: a roll after touch-down or a >70 ms rest is 'unproven' for its first ~12 pt (fine gain, no flick gain, no lead); fast follow-up samples within 60 ms prove a flick and pay the held part in full. Proof: log replay + simulated nudges/flicks/transitions + parity test. Mound Juice bars done, ride in the same build.
 - OWNER'S AIM SPEC (8 Dec): (1) fine tune while held, tiny rolls move a hair, esp. near the middle (Derby); (2) accurate flicks to far pitches; (3) smooth transitions flick<->fine. Repro of the remaining jump: rest thumb, then barely nudge any direction. Sent to Foreman 3 as acceptance criteria with simulated-path tests.
