@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec, three timing-cue ideas: (1) greener, more obvious band and (3) a flash the instant it's perfect -> queued to Foreman 2 as the job after the soak fix; (2) Juice/OD bigger perfect window, scaled by tier -> D106, waiting on his yes.
 - OWNER 8 Dec: find and fix the long-session jumpy PCI asap (pre-launch 81). Sent to Foreman 2: editor soak 300+ pitches with counts every 25 (objects, particles, audio, trails, handlers, memory, frame time), code sweep for leaks, fix, 60 fps cap + frame-rate-independent ThumbAim, re-soak flat, ship.
 - PHONE BUILD U1208.0641 INSTALLED (Foreman 2, 3777ed2): ZONE uses the Juice arc look always, orange in every state, glow steady at rest / pulsing in Juice/OD; BAT PATH yellow dot at 65% replaces ZONE crosshair. Brackets DRAWN bigger than the true zone (rest at Juice size, Juice x1.15, OD x1.3); contact/scoring unchanged. 341 pass. Not seen: sideways. Foreman stopped.
 - OWNER: ZONE arcs ORANGE all the time (not white at rest); the Juice effect gets worked out later if the new ZONE works. Sent to Foreman 2 mid-job.
