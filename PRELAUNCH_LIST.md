@@ -102,6 +102,7 @@ Everything he named that he wants hammered before launch, by lane, with the disp
 | 94 | GASSED + PITCHER PLACARD PLACEMENT (owner, 8 Dec, phone_207): with a righty in the box, move the pitcher placard + GASSED chip to sit under the batter placard (left side); top-center is hard to see and GASSED must feel obvious to tap. Lefties keep today's spot for now. Queued to Foreman 3 for Wed | SCREENS | Opus | A |
 | 95 | K CELLY ON THE THIRD OUT (owner, 8 Dec): after the pitcher's strikeout celebration on the third out, go straight to the between-innings transition when the celly ends; never show him resetting on the rubber. Queued to Foreman 3 for Wed | SHOWS | Opus | A |
 | 96 | LOST IN THE LIGHTS ON DEFENSE (owner, 8 Dec): the player's OF error plays an awkward pick-it-up-off-the-ground clip. Use the same close-up camera as the CPU's error, with a clean sequence (look up, shield eyes, ball drops, turn and chase), no fumbling loop. Queued to Foreman 3 for Wed | FIELDING + SHOWS | Opus | A |
+| 97 | CPU BATTER PLACARD HIDES ON BALL IN PLAY (owner, 8 Dec): like the human batter's; back only when play returns to the pitching screen (a foul, or the next batter). Sent to Foreman 3 to fold into the current build | SCREENS | Opus | A |
 
 Already on the list from earlier: haptics across the game, the QTE screen polish, the stadium polish (seating, lower bowl), timing by pitch location (D69).
 
