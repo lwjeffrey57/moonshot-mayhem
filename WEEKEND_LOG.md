@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER 8 Dec (U1207.2235 screenshot): ZONE resting PCI = the Juice arc-bracket look (white at rest, orange Juice, blue OD), rest at today's Juice size, Juice ~1.15x, OD wider; crosshair -> smaller BAT PATH yellow dot; no contact math change. Sent to Foreman 2, build and ship. Owner's goal: THREE solid PCI options at launch (RING, ZONE, BAT PATH), one that feels perfect for 80-90% of players, all three viable; ZONE 'not there yet'.
 - PHONE BUILD U1207.2235 INSTALLED (Foreman 2, 4638dd5): Gauntlet per-pitch PERFECT (green cue + band follow the pitch's location offset). +2 tests pass; two pitching tests timed out under Mac load (one passes alone). Not seen: inside vs outside side by side, a real swing on green scoring the zone, sideways. Flaw: Gauntlet call line under the hitter's card. UNITY_FIRST row added. Foreman stopped.
 - OWNER 8 Dec, "build and ship": in THE GAUNTLET the green PERFECT flash and band mark the perfect moment for the hit/field that pitch asks for (shifted by the target's timing offset). Sent to Foreman 2 as a one-job break in the pause.
 - OWNER 8 Dec: Lunar League STUCK (phone_205: RALLY CAPS 2 · MOON ROCKS 17, raw "(InGame)", only HOME; park shows Comets vs Krakens) and the mode is jarring with no presentation. PRELAUNCH 82 (fix, first job Wed) and 83 (league hub, matchup card, standings; Canva mocks first). Not sent: all lanes paused for usage.
