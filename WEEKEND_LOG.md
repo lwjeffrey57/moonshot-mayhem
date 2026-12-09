@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- Owner: not today: the new-player coach (fte2a-d), the HBP/brawl outline (85b), the Gauntlet line. Parked at the bottom of the Foreman queue (not deleted); asked the Foreman to check that 88, careerline, the Derby lefty box and the Derby UI still apply without them.
 - SCREENS: plans for 76 Derby spray chart (patch est 90 prep / 40 editor; started) and 31 QTE polish (from code only; patch est 120 / 60 editor; held behind FIELDING's 100 needle mix, SCREENS owns the look and response). Owner Qs: which QTE kind feels worst, look or response; OK a .6 s skippable hold on a miss?
 - Owner: mix the needle timing QTE into defensive throw plays (IF, OF, catchers). PRELAUNCH 100; sent to FIELDING (find today's mix, plan, patch; ahead of the catcher picture patch).
 - SHOWS 10 Derby findings (9a5d068): hidden fielders still play in Derby: an invisible outfielder robs 30% of the homers that just clear the wall (the web build does this too), fielder out calls, a throw from nobody, the ball floating at a hidden glove, OFF HIS HEAD off a hidden fielder. Ruled (from the owner's 'no fielders'): no rob roll in Derby, a plain OUT!, no throw, the ball finishes its flight, no OFF HIS HEAD. Blocked until derby 1-3 land (asked the Foreman for an early landing or a loan). SHOWS meanwhile: 48 halo board starter set.
