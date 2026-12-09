@@ -20,7 +20,7 @@ For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md firs
 - **Dispatcher owes:** Canva mocks (bullpen 6, Derby panel 4, League hub/intro/result/3 HOW IT WORKS panels/cap icon/ace head shots); D110 one-pager; analytics plan (98); must-replace sounds (D93); D95 re-estimate once Foreman actuals come in (lanes now give editor-minute estimates vs their own prep actuals; prep has run 5-15x under its estimates, editor actuals are the real test).
 - **Model check:** do it at every new start and once a day (get_session: model, effort_level, context_usage); log it. Any chat past half memory hands over.
 - **Scheduled tasks:** stall alarm trig_01Ep7jq1VHGoUq1DRFzwxkPK (fresh session, push) and perf check trig_0187r779eQFcHcmuvmPddJqt are on. Re-sign reminder trig_01VcQz2zGhvy7GnTKttc6d47 fires Sat 12 Dec (phone signing runs out Sun 13 Dec 9:47 am). The tasks bound to the old master (lanes check-in, Wednesday plan, Canva poll) were switched off at this hand-over: bound tasks fail "access denied" on a trusted-devices chat.
-- **Next decision number:** D117. Next still: phone_229.
+- **Next decision number:** D118. Next still: phone_229.
 - **Private content:** never copy Unity repo content (copy sheets, stills from Proof/) into this public design repo; send stills to him with SendUserFile from the scratchpad.
 
 
