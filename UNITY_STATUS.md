@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 12:38: UPDATES plan (Unity 2b723993; a plan, nothing built)
+- ONLINE 2: `Handover/updates_plan.md`. Launch as 1.0.0; phased release, manual release; no App Store rollback, so kill switches plus a fast fix. Before the freeze: a save version number with migrations and old-save tests (saves have none today). Live content later by one signed static file, only with the owner's OK. One WHAT'S NEW card per version. Send 1.0 for review by about 5 Jan.
+
 ## 9 Dec, 12:31: the streak is any finished game (patch), and the League grind plan (Unity 20ef066c, 0bb3df7c; NOT in the game yet)
 - Owner's ruling: a day of the streak counts when any game is FINISHED (Play Ball, a League game, a Derby round, the Gauntlet, the Daily); a quit, practice or only opening the app never counts; a Daily quit before its result no longer counts (was: played, no stars). The game that kept the day says STREAK DAY N on its result; the streak trophies come from any mode; Home reads PLAY ANY GAME TODAY TO KEEP YOUR STREAK. A patch for the Foreman after the queue: 6 new tests pass outside the editor; nothing seen on screen. UNITY_FIRST row added.
 - D117 plan (plan only): the League against the guardrails. Gaps: a lost run pays no career XP (League games pay none of Play Ball's XP; only a title does), the first-run intro is bypassed (every run is a full run 3), and a run is about 45 to 60 min with full games. Proposed: every League game pays Play Ball's XP and each level cleared pays when cleared; a loss says what ended it; MOON PHASES 1-10 then endless (one named rule added per phase, cosmetics, XP up to x2); one ad continue per run behind a fake ad layer (no SDK), MVP Pass free, CLEAN RUN and FLAWLESS badges. Owner calls listed in the plan.
