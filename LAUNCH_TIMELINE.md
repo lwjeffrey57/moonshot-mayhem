@@ -23,6 +23,7 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 | Fri 11 Dec | A full three-inning game, both halves, on his phone (checkpoint 3). | Unity chat; owner plays it that weekend | OPEN |
 | Fri 18 Dec | First-time experience in. Home Run Derby playable on his phone. | Unity chat | OPEN |
 | Wed 23 Dec | Daily Challenge with the streak playable on his phone. Every placeholder sound replaced or cleared. | Unity chat | OPEN |
+| Sun 27 Dec | **Level 0 check (owner, 9 Dec).** A fresh profile in a RELEASE-style build (test unlocks off): list exactly what a brand-new player can play, see and equip at level 0 (modes, clubs, hitters, celebrations, bats, trails, music, Juice pitches, shows), and what unlocks when; the owner signs it off. | Dispatcher + Foreman, owner signs | OPEN |
 | Tue 29 Dec | **Feature freeze.** Nothing new after this, fixes only. Rig switches and debug menus stripped. | Unity chat | OPEN |
 | Mon 28 Dec | **Upright and sideways review (owner, 4 Dec).** Every screen and every play looked at both ways on a phone, and on PC: how it looks, the inputs, the UI. Checklist below. Anything that fails is fixed before the freeze or the app is locked to upright for launch. | Unity chat shoots the stills both ways; web chat checks them against the list; owner plays both ways | OPEN |
 | Tue 29 Dec | Store page drafted: name, description, screenshots, age rating, privacy policy. First clips cut for social. | Web chat drafts, owner approves | OPEN |
