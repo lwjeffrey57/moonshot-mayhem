@@ -46,3 +46,5 @@ Fable isn't available to him until Wed 9 Dec. Until then (once the Mac is back),
 5. **Walk-ups:** depends on the clip. When a hitter walks up with his hands together (RAZOR has one), the bat must lie along the plane of his hands. Today Razor's hands are together but the bat is angled wrong.
 6. **Reference:** the owner will send a photo or clip of his own grip, stance and walk-up.
 7. **Proof:** stills of every body type (Tripo and Mixamo) at stance, load, contact, follow-through and one walk-up each, plus Razor's hands-together walk-up, reviewed on the animation review screen (item 87) when it exists.
+
+8. **Razor example (owner, 9 Dec, port/look/phone_208 and phone_209, U1208.1430 NOW BATTING walk-up):** his hands are together in front of his chest, so the bat should stand MORE VERTICAL with only a slight lean to his left. Today it lies far over to the left, nearly flat, off the plane of his hands. First test case.
