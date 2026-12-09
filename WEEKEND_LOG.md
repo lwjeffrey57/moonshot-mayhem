@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- OWNER: start leaderboards off-editor. New ONLINE lane (session_0188FLK1D7mWE5ZYPQGxCjfh, Opus high): plan + ILeaderboards with a fake + score caps + Daily/Derby submit wiring + a panel; Game Center plugin (new package) needs his OK; live boards need D38 + App Store Connect. Owner trying ElevenLabs for UI sounds (port/SOUND_CUES_UI.md).
 - FOR HITTING (Fable) TURN 2: (f) LEFTIES: the bottom wrist angle is a theme across lefties; not terrible, should look more natural (port/look/phone_228, red-suited lefty, blue bat). Fix in the lefty mirror pass for every body.
 - FOR HITTING (Fable) TURN 2 (add to the list): (e) RAZOR much better, but his bottom hand needs to close on the handle better, less awkward, and that wrist rotated a little more outward so it looks athletic; apply to EVERY body using this stance in the box (port/look/phone_227).
 - MOTION: reset_profile ready (Unity 763d569c; ~10 min prep; lands with the motion chain). RESET PROFILE (TEST) in Settings, confirm YES, START OVER; wipes all progress + first-time flags (incl. 15 keys from unlanded patches), keeps sound/haptics/aim/walk-ups/length/difficulty; compiled out under MOONSHOT_RELEASE (proved off-editor); ProfileResetTests catches any unlisted mm_ key. Rule added to LANES.md.

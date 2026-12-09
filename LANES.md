@@ -96,3 +96,6 @@ Every lane reads `TASTE.md` in the design repo (lwjeffrey57/moonshot-mayhem) bef
 
 ## Saved keys (9 Dec)
 Every new saved key (mm_*) goes into ProfileReset.cs (wipe list or keep list) in the same patch; ProfileResetTests fails otherwise.
+
+## ONLINE lane (new 9 Dec)
+ONLINE 1 session_0188FLK1D7mWE5ZYPQGxCjfh (Opus high, Mac): Game Center leaderboards per the 5 Dec ruling. Off-editor: plan, ILeaderboards + fake + score caps + submit wiring, a panel. Apple's GameKit plugin (new package) and App Store Connect boards wait for the owner's OK and D38.
