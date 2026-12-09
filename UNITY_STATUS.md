@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 13:00: saves across updates, version 1.0.0, feature flags (Unity b17f8cea; patches for the Foreman, NOT in the game yet)
+- Save version number and migration steps with a backup first; nothing earned may go down; a save from a newer build is never touched. Found: the League run and its record book refuse any other format tag, so a test now guards them. Version 1.0.0 at launch, build number from the commit count, release tags and a release checklist. One built-in table of feature switches (leaderboards, daily gift, League, reminders). No network.
+
 ## 9 Dec, 12:43: League, the gentle first run and OUT says why (Unity 60ad89ac; a patch for the Foreman, NOT in the game yet)
 - D117 1c: a new player's League run brings in the League a run at a time again (run 1: OPENING DAY, no deals, no ON THE LINE, no HUNCH, no BACK ROOM; run 2 adds deals and ON THE LINE; run 3 everything). Every run had been a full run since the League became the launch League. A playtest switch keeps everything from run 1.
 - D117 1b: a run that is OUT says what ended it first: "LOST 2-5 TO THE KRAKENS · NO RALLY CAPS LEFT" or "MISSED A STOP: THE CAGE · NO RALLY CAPS LEFT", and one YOU KEEP line with only what lasts (the streak day, trophies, a farthest run or best swing); no line when nothing lasted. 11 new tests pass outside the editor; nothing seen on screen.
