@@ -120,3 +120,15 @@ Design repo port/look/ui_v1/ (50 pages: phone screen + build notes; README has t
 
 ## Scenario lines (9 Dec)
 ONLINE's scenario kit (Unity Handover/patches/scenario_kit.md; `tools/scenario.sh <name>` jumps straight to a named moment from a fixture save, editor only, real save restored). Every patch's .md ships the scenario line(s) that reach what it changes, adding a moment (and any force switch, compiled out of release) when none exists.
+
+## Efficiency plan (owner, 9 Dec evening: "ship fast, efficiently and accurately; learn each day")
+Lessons from 9 Dec afternoon (~3% usage bought builds 5, 6, 7 and ~20 patches): what cost us was REWORK, not work. The mountains were held twice (a test that could have run off-editor wasn't run); the OD line shows shipped without proving the launch frames and came back as "atrocious"; four lanes re-sent reports after the hand-over; the spray chart was held out of 4b and redone.
+1. **Prove before you push.** Run every test you can off-editor before pushing; a patch whose own new test fails costs a Foreman cycle. Prove the thing the owner will LOOK at (e.g. the first .5 s off the bat), not just the thing you changed. Check TASTE.md's hate list against your own patch before sending.
+2. **One queue file, fewer relays.** The Foreman keeps Unity `Handover/queue.md` (build N: patch, lane, commit, stack order, est). A lane that finishes a patch appends its own line there and sends the dispatcher ONE line. The dispatcher only messages the Foreman to change priorities or ordering.
+3. **One morning batch per lane.** The dispatcher sends each working lane its whole day's list in one message at the start; lanes go down it without waiting for the next ping. Idle lanes are told "stand by" once, not re-pinged.
+4. **Scenario lines carry the stills.** Every patch ships its scenario line; the Foreman shoots all stills for a build in one pass with `tools/scenario.sh`; no replaying by hand.
+5. **Builds every ~1.5-2 h, batched.** Each phone build takes everything pushed and proven when it starts; nothing waits for a straggler.
+6. **Short reports both ways.** Lane reports: what, commit, proved / not seen, est vs actual, in under ~10 lines. Parked lanes get notes through files (LANES.md, their Handover .md), not wake-up messages.
+7. **Right model for the job.** Sonnet for copy and simple wiring; Opus for rules, cameras and screens; Fable only for feel/animation passes that Opus has missed.
+8. **Usage checkpoints.** Owner reads usage at about noon and at evening; the dispatcher stops new jobs at the day's line and lets the queued builds land.
+9. **Learn daily.** At the end of each day the dispatcher logs one line in WEEKEND_LOG: builds, patches landed, patches held/reworked (and why), usage spent; and adds any new miss to TASTE.md.
