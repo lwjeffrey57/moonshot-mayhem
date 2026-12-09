@@ -252,3 +252,5 @@ One excellent reusable ballpark before any others. If a stadium model is made el
 - Weekly Cup (D108, 8 Dec): weekly featured mode, points per win, Game Center recurring leaderboard, bracket cosmetics. Recommended for the first update.
 - Play Ball team select revamp (owner, 8 Dec): let the player pick home or road (today only home).
 - Foul-ball camera and presentation polish (owner, 8 Dec).
+
+- Trail cosmetics on the shared TrailStyle system (owner, 9 Dec): rainbow, diamond, water, lightning trails, for batted balls / homers / the bat. The system is built with the Juice fire trails (SHOWS 12); the looks are the cosmetics job.
