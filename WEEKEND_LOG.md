@@ -2,6 +2,10 @@
 
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
+## Wed 9 Dec
+
+- OWNER: "get started" on the bat in the hands. Started HITTING lane (6, Fable) session_0188FLK2Nv9CLEC8N7t2TPKp (Fable 5.2) with port/BAT_IN_HANDS.md (owner's spec + Razor example phone_208/209). Foreman 3 told to lend editor turns; its own queue stays on hold for the owner's order.
+
 ## Mon 7 Dec
 
 - OWNER worksheet inning 7 (bat in hands) answered: bat follows the hands and wrists (no independent wiggle), believable angle over perfect contact, never through the palms, angle per stance, walk-up bat along the hand plane (Razor's hands-together walk-up is wrong today), reference photo coming. Written into port/BAT_IN_HANDS.md as Fable's spec.
