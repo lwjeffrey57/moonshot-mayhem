@@ -1,3 +1,30 @@
+# Dispatcher hand-over (written Wed 9 Dec, about 8:25 am Eastern)
+
+For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
+
+## Right now (9 Dec, 8:25 am ET)
+- **Usage:** the owner said 7% of the week was used by Wed morning. "Be smart, don't slow real progress." Fable usage is fine if it's effective. Rule in LANES.md "Usage pacing": the editor is the bottleneck (~2 days of patches queued); prep lanes finish the job in hand and STAND BY; new prep only when the editor queue drops below about half a day. Keep relays short; don't answer pure acks at length.
+- **Foreman 4** (session_0188FLK52qVBDyLru6gAJhmQ, Opus medium) was started 8:24 from Handover/foreman.md f0e7f31. Order: 1 the MAKE THE PLAY camera (89f, plus 89a smoother ball into the glove) together with foreman3_97_82ab_landed_unproved.patch (97 pitcher card + 82a/b League stuck save); 2 a PHONE BUILD (camera, bat first pass 46deb05, 97, League fix); 3 Fable's second turn; 4 then 0b (88 bullpen, 90, 62 moonshots, careerline, spray) and the rest. Foreman 3 (session_0188FLK2D8nXgbd9y5efLYhX) has signed off; archive it once Foreman 4 is clearly running.
+- **When the phone build lands:** push-notify the owner (tag, what's in it, what to try first: MAKE THE PLAY on a vertical phone, the bat grips on Razor/Servo/Diode, his stuck League save should open; what isn't checked; what's next: Fable's bat turn, then the bullpen screen etc.; a time guess).
+- **Lanes (all on the Mac, env_01Mpa6XMYRJoRsng2eRarQja):**
+  - HITTING 6 (Fable) session_0188FLK2Nv9CLEC8N7t2TPKp, 35% memory. Waiting for the Foreman's "your turn". Turn-2 list: Diode per-body hand offset (item 27), Gormak head touch in w_milling, Korvo walk-up lean, other walk-up clips + clip x body grid, lefties. Prep patch Handover/drafts/hitting_turn2_prep.patch. Spec: port/BAT_IN_HANDS.md (items 1-27). Owner's real grip described in WEEKEND_LOG (barrel tipped forward 15-45 deg over the helmet).
+  - FIELDING 9 session_0188FLK291Ek9ueu48rnwPLK (Opus high): the catcher picture patch + crow-hop brief for Fable, then STAND BY. Later: (h) snags, (b) base shot, 80, the seed-throw look.
+  - SCREENS 5 session_0188FLK2VdDaoBoyT6pvjGSJ (Sonnet high): PRELAUNCH 31 QTE polish, the steps that don't wait on the owner, then STAND BY.
+  - SHOWS 12 session_0188FLK4QK3EEg5MBQzGGZbf (Opus, effort NOT set: my mistake; set effort on every new start): 63a/b/c scoreboard, then STAND BY. The Derby polish waits for derby 1-3 to land (rulings in its note: no rob roll, plain OUT!, no throw, the ball finishes its flight, no OFF HIS HEAD).
+  - CAMPAIGN 9 session_0188FLK1LBRYYn4n2DJQsueE (Opus high): 26 notifications patch, then STAND BY. The moonshot chip waits for 62 to land (ping it then).
+  - Retired today, archive when convenient: FIELDING 8, SCREENS 4, CAMPAIGN 8, SHOWS 8 to 11.
+- **Parked by the owner for today:** the new-player coach (fte2a-d), the HBP/brawl outline (85b), the Gauntlet line. At the bottom of the Foreman's queue, not deleted.
+- **Catcher bundle:** fielding_44_catcher_rules + the catcher picture patch + shows_44_flights land TOGETHER, never alone.
+- **Owner calls waiting (most blocking first):** D38 Apple account (individual vs LLC); D112 League table (rec: real table B; built behind LeagueTable.On); D104 login gift (built, off; rec separate and on at launch); D114 new hits' hit rate (rec ~50%); D115 scoreboard reach (rec reachable on a big OD drive); the coach opener (A short ~10 words, or B hold the first pitch); the bullpen tap (rec tap + SEND HIM IN; SendBar constant); the Derby repeat question (likely the first six identical fastballs); the two QTE questions (which kind feels worst, look vs response; OK a .6 s skippable miss hold?); the moonshot badge names; copy reviews 2 (https://claude.ai/artifact/6CppyfNKmoUiAavLtvuk6b) and 2B (https://claude.ai/artifact/Lu8qjKMn1rSyDitrq4tG6D, 197 rows; built from the private Unity CSV, never commit it to this repo); D105 Easy Swing; D110 Juice economy one-pager (dispatcher owes it).
+- **Dispatcher owes:** Canva mocks (bullpen 6, Derby panel 4, League hub/intro/result/3 HOW IT WORKS panels/cap icon/ace head shots); D110 one-pager; analytics plan (98); must-replace sounds (D93); D95 re-estimate once Foreman actuals come in (lanes now give editor-minute estimates vs their own prep actuals; prep has run 5-15x under its estimates, editor actuals are the real test).
+- **Model check:** do it at every new start and once a day (get_session: model, effort_level, context_usage); log it. Any chat past half memory hands over.
+- **Scheduled tasks:** stall alarm trig_01Ep7jq1VHGoUq1DRFzwxkPK (fresh session, push) and perf check trig_0187r779eQFcHcmuvmPddJqt are on. Re-sign reminder trig_01VcQz2zGhvy7GnTKttc6d47 fires Sat 12 Dec (phone signing runs out Sun 13 Dec 9:47 am). The tasks bound to the old master (lanes check-in, Wednesday plan, Canva poll) were switched off at this hand-over: bound tasks fail "access denied" on a trusted-devices chat.
+- **Next decision number:** D116. Next still: phone_224 (Diode's screenshot never saved; ask him to resend if Fable needs it).
+- **Private content:** never copy Unity repo content (copy sheets, stills from Proof/) into this public design repo; send stills to him with SendUserFile from the scratchpad.
+
+
+---
+
 # Dispatcher hand-over (written Sun 6 Dec, mid-morning Eastern)
 
 For the next master chat ("Moonshot Mayhem Design"). Read CLAUDE.md first, then this, then LANES.md and HOW_WE_WORK.md. Everything else lives in the files those point to.
