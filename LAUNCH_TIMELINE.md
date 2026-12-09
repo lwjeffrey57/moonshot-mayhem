@@ -29,7 +29,7 @@ The owner first set 1 January, then moved it on 3 Dec ("let's go with jan 15") s
 | Fri 1 Jan | **Test build (TestFlight) in the hands of 5 to 10 people**, at least three who have never seen the game. | Owner invites, Unity builds | OPEN |
 | Thu 31 Dec | Trademark filed on "Moonshot Mayhem" (backup: Moonshot Legends), by the owner or a flat-fee lawyer. | Owner | OPEN |
 | Thu 7 Jan | Testers' must-fix list closed. One pass with a lawyer done. | Unity chat, owner | OPEN |
-| Fri 8 Jan | **Sent to Apple for review.** | Owner, with the Unity chat | OPEN |
+| Tue 5 Jan | **Sent to Apple for review (moved up from 8 Jan, 9 Dec: ONLINE's updates plan).** A brand-new app's first review runs long and Apple's holiday break is about 22-27 Dec; set to MANUAL release so it still goes live on 15 Jan. Needs D38 (the paid Apple account) well before. | Owner, with the Unity chat | OPEN |
 | 9 to 14 Jan | Cushion for one send-back and a second review. | | |
 | Fri 15 Jan | **Live in the App Store.** | | |
 
@@ -110,3 +110,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 
 - 6 Dec (night): the rights list and the model and stance count, both due Mon 7 Dec, were done a day early by a Unity audit chat (Docs/audit/RIGHTS.md, COUNTS.md). Owner calls D92 to D94 opened.
 - 6 Dec (night): AT RISK: the honest dates read says the must-have list is about four times what one editor can finish by the 29 Dec freeze. 15 Jan holds only with a cut (D95) or a second editor.
+- 9 Dec: Apple submission moved up to Tue 5 Jan (first-review length + holiday break), manual release on 15 Jan. Save version + migrations added as a launch must (ONLINE). D38 is now blocking review submission, TestFlight, leaderboards and ads.
