@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SCREENS: screens_derby_ui ready (est 60 / actual 55 off-editor; 35 editor), after shows_derby_lefty_box. What the Derby repeats today, by design: the first six pitches (dead-middle fastball, same speed), the same right-handed pitcher, one twist of three, fixed bonus zones, same park; the variety is only the lane lottery after pitch 6. Owner asked which one bugs him. SCREENS next: 76 Derby spray chart, then 31 QTE polish.
 - SCREENS: Derby 6 plan (est 25 / actual 20): the HUD today is one small text line; proposal is a uGUI panel (big points counting up, a heat meter at 3/5/8 HR to x1.5/x2/x3, ten out pips, a payout tally, a lost-streak drain, LAST SWING gold), no rule changes, 4 Canva mocks; patch underway (35 editor min). Confirmed Derby is in the launch cut (5 Dec). Owner Q: what repeats in the Derby (the 'RNG so no two tries feel the same' part)?
 - SCREENS: screens_88 bullpen (est 60 / actual 75 off-editor, 40 editor; SendBar constant = the owner's one-tap vs SEND HIM IN) and screens_careerline (est 15 / actual 20; stacks after shows_62). Queued after fte2a-d. Copy review 2B republished with 197 rows (coach opening, bullpen, career line). SCREENS next: PRELAUNCH 6 Derby UI + multiplier plan.
 - FIELDING: catcher's pop RULES patch ready (23a0bb0, est 15 editor); fair results unchanged (asserted), 62 tests off-editor; UNITY_FIRST row added. Must land with its picture patch (60-90 editor, not written) and the SHOWS 10 pop-up flight.
