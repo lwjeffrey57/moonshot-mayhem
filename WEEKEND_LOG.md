@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SHOWS 10: 48 halo plan (b521d56, est 30 / actual 30): five shader animations (METER, CLAP, WAVE, RISE, CHASE), moments mapped (two strikes/full count, rally, 7th+ tied, homers, walk-off), batting half only, frozen during every pitch; ~70 editor min. Ruled: the idle slide stops during the pitch too. New words GET UP!, LOUDER! to copy review. SHOWS 10 handed over at half memory; SHOWS 11 started (session_0188FLK1REHM7JNxzyfLLo88): 48a/48b, then the Derby polish once derby 1-3 land.
 - Owner: not today: the new-player coach (fte2a-d), the HBP/brawl outline (85b), the Gauntlet line. Parked at the bottom of the Foreman queue (not deleted); asked the Foreman to check that 88, careerline, the Derby lefty box and the Derby UI still apply without them.
 - SCREENS: plans for 76 Derby spray chart (patch est 90 prep / 40 editor; started) and 31 QTE polish (from code only; patch est 120 / 60 editor; held behind FIELDING's 100 needle mix, SCREENS owns the look and response). Owner Qs: which QTE kind feels worst, look or response; OK a .6 s skippable hold on a miss?
 - Owner: mix the needle timing QTE into defensive throw plays (IF, OF, catchers). PRELAUNCH 100; sent to FIELDING (find today's mix, plan, patch; ahead of the catcher picture patch).
