@@ -23,6 +23,7 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 - Weak payoffs: a scoreboard short-out that doesn't hit hard; too few camera angles on a big moment (9 Dec).
 - Skating / running in place: feet not matching the ground gained (SS through a grounder, OF crow hop) (9 Dec).
 - Fielders warping or snapping to the ball (9 Dec).
+- A bat clipping through a player's head or body in any clip (9 Dec: Zephra's crying strikeout reaction; check walk-ups too).
 - Hands not on the bat as one grip; bottom hand open or off the handle (9 Dec, CPU hitters and Tripo bodies).
 - A taunt aimed at nobody: taunts face the pitcher (9 Dec).
 - A thrower facing one way while the ball goes another (1 Dec, standing rule).
