@@ -7,7 +7,7 @@ Original arcade baseball game in one file: `index.html` (three.js r128). This re
 The chat that built this ran too long and was retired. Everything it knew is in this repo. Read in this order:
 
 1. This file.
-1b. `DISPATCHER_HANDOVER.md` (6 Dec): where the dispatcher work stands, what is queued for Unity, schedules to move. Then `LANES.md` and `HOW_WE_WORK.md`.
+1b. `DISPATCHER_HANDOVER.md` (newest block on top, 9 Dec): where the dispatcher work stands, what is queued for Unity, schedules to move. Then `LANES.md` and `HOW_WE_WORK.md`.
 2. `OWNER_DECISIONS.md`: what is waiting on the owner (D1 to D110; D2, D3, D10, D12, D13, D15, D16, D18, D19, D20 to D24, D26, D28, D30, D31, D33, D35, D36, D37, D39, D40, D41, D43, D44, D45, D46, D47, D50, D51, D54, D56, D57, D60, D68, D70, D79 to D82 ruled) and what he has ruled. Offer to walk him through the open ones; he has not answered most.
 3. `UNITY_QUESTIONS.md`: the questions board. Unity chats add rows and send one ping ("Questions Q12 to Q13 added"); answer each as a numbered item at the top of the numbered list in `UNITY_REVIEW.md` (insert above the current highest number), fill in the board's Answer column, run `python3 tools/review_index.py`, commit, push. Any row still OPEN is yours.
 4. `UNITY_FIRST.md`: where Unity is ahead of this build. Check it before saying what "the web build does".
