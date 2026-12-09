@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- FOR HITTING (Fable) TURN 2: (f) LEFTIES: the bottom wrist angle is a theme across lefties; not terrible, should look more natural (port/look/phone_228, red-suited lefty, blue bat). Fix in the lefty mirror pass for every body.
 - FOR HITTING (Fable) TURN 2 (add to the list): (e) RAZOR much better, but his bottom hand needs to close on the handle better, less awkward, and that wrist rotated a little more outward so it looks athletic; apply to EVERY body using this stance in the box (port/look/phone_227).
 - MOTION: reset_profile ready (Unity 763d569c; ~10 min prep; lands with the motion chain). RESET PROFILE (TEST) in Settings, confirm YES, START OVER; wipes all progress + first-time flags (incl. 15 keys from unlanded patches), keeps sound/haptics/aim/walk-ups/length/difficulty; compiled out under MOONSHOT_RELEASE (proved off-editor); ProfileResetTests catches any unlisted mm_ key. Rule added to LANES.md.
 - SHOWS 12: od3 saucer straight line ready (Unity 2f7875d4, on od2; editor 20, prep ~15). Watch: the saucer camera keeping the ball in frame 1.1 s to the catch. FOR NEXT FOREMAN BATCH (with qa_sweep, fielding_warp, taunts).
