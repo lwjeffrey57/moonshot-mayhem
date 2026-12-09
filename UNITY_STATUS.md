@@ -9,6 +9,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 09:22: bat in the hands, turn 2 (Unity 8909d14; Mac only, not on the phone)
+- The bat is kept further off the body (full head thickness, .85 of the body) and the bottom wrist turns to follow when the body pushes the bat off its line. Six bodies (Gormak, Korvo, Razor, Brickhouse, Diode, Servo) in the box, the load, w_milling and w_drive: 0 with the bat in the body, palms cut 0 to 9 degrees. Gormak's head touch and Diode's back-arm touch are gone. 346 tests pass.
+- Open (on hold until after 16 Dec): w_milling leans 21 to 41 degrees on Korvo, Brickhouse, Diode; one-handed walk-ups (the bat brushes the front leg 1 to 2 cm in w_sad); lefties; all 70 bodies; the clip x body grid; mound-view CPU batter; sideways; phone.
+
 ## 9 Dec, 08:14: the bat follows the hands, first pass (Unity 46deb05; Mac only, no phone build)
 - PRELAUNCH 1 (port/BAT_IN_HANDS.md owner's spec). New rule `BatHold`: the bat is seated in the bottom palm, runs through the top palm, lies in both palm planes, and stands per animation (box: tipped forward over the helmet; hands-together walk-up: upright) with the wrists turning up to 35 degrees. Fingers wrap the handle on gloved, bare and Tripo hands. On in the stance, the load and walk-ups; the old line takes over from the whip through contact (swing left alone). A bat-vs-body check runs off the skinned mesh (`debugBatAudit`).
 - Measured, 10 bodies: old line cut the bottom palm 31 to 38 degrees and the top palm 36 to 59; new 0 to 9 on most, bat 5 to 33 degrees off vertical in the box, 4 to 16 on w_milling. Servo's split hands closed in the walk-up and the box. 346 tests pass. Stills: `Proof/hitting/dec9_bat_hands/`.
