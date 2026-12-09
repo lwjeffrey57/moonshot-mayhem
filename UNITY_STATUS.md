@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec 14:22: CAMPAIGN 9: three plans (plans only, nothing built)
+- `Handover/challenge_juice_plan.md` (Unity repo): the HR Challenge's Juice economy. Today a Juice homer refunds its bar, so Juice is free power (2,000 simmed rounds: a skilled spammer scores 4.8x a non-user). Rec option A: earn it (half a bar a homer, a full bar on perfect timing, no refund, one Overdrive swing); the Derby starts empty as in the web build.
+- `Handover/purchases_plan.md`: selling and ads on the App Store (subscription rules, restore, refunds, ATT timing, privacy manifest and label, app-ads.txt, the age question). Rec: 13+, not the Kids category, a neutral age question with kid-safe ads under 13.
+- `Handover/season_calendar_plan.md`: 6-week seasons from launch day, a 30-tier track (free + MVP lane), weekly challenges, holidays, a monthly FULL MOON NIGHT.
+
 ## 9 Dec, 14:19: analytics, cloud save, challenge-a-friend plans (Unity f9f0fb77; plans only, nothing built)
 - Launch measures with Apple's own tools only (no SDK); a light opt-in SDK in 1.1 only with the owner's OK. Cloud save in 1.1 through the player's own iCloud (1.0 relies on the phone's backup and transfer). Challenge a friend in 1.1 by a share link with the same 10 pitches; it needs its own pitch luck stream (a rules change for Design to see first).
 
