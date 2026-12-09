@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 14:19: analytics, cloud save, challenge-a-friend plans (Unity f9f0fb77; plans only, nothing built)
+- Launch measures with Apple's own tools only (no SDK); a light opt-in SDK in 1.1 only with the owner's OK. Cloud save in 1.1 through the player's own iCloud (1.0 relies on the phone's backup and transfer). Challenge a friend in 1.1 by a share link with the same 10 pitches; it needs its own pitch luck stream (a rules change for Design to see first).
+
 ## 9 Dec, 13:00: saves across updates, version 1.0.0, feature flags (Unity b17f8cea; patches for the Foreman, NOT in the game yet)
 - Save version number and migration steps with a backup first; nothing earned may go down; a save from a newer build is never touched. Found: the League run and its record book refuse any other format tag, so a test now guards them. Version 1.0.0 at launch, build number from the commit count, release tags and a release checklist. One built-in table of feature switches (leaderboards, daily gift, League, reminders). No network.
 
