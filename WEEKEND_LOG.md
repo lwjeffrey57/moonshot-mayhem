@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- OWNER FEEDBACK (fielding smoothness): (1) skating / running in place when fielders should gain ground (SS through a grounder and the shuffle; OF crow hop); (2) fielders warp to the ball (OF ground balls most; OF throws from behind, the crow hop). Sent to FIELDING 9's list (no prep until the editor drains); (1) folds into the Fable crow-hop brief. Rec: warping is launch-needed, skating launch if cheap. He'll give more context when we get there.
 - FOREMAN 4 (~8:45): 89f camera + 97 + 82a/b applied, compile clean; after-stills ~15 min, then the phone build. Stuck League save reproduced on old code (Proof/F/dec9/82/before_stuck.png). Queue noted.
 - CAMPAIGN 9: PRELAUNCH 26 notifications prep done (Unity 58fbb27; LAST in the queue after D6, P8, 83 chain; editor est 45 / prep actual 11). At most 1 a day for 7 days (9 am-9 pm): streak at risk, freeze, daily ready, League waiting, come back on days 3 and 7, then silence; the 'last chance' switch is OFF; new iOS badge permission; mm_remkinds key. Owner calls: the words, last chance (rec OFF), days 3 and 7, D104. Standing by; ping it when shows_62 lands (moonshot chip).
 - Owner asked tonight's usage target: rec 15-18% by bedtime Wed, ~15%/day track added to LANES.md.
