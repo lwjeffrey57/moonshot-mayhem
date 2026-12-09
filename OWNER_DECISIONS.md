@@ -72,6 +72,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 9 Dec | UI v1 SUITE APPROVED AS IS ("let's add as is, along with the other Canva stuff we approved"): the 50-page suite (port/look/ui_v1/) is the build target for every screen, plus the 4 motion frames and 12 mocks where v1 doesn't cover. Loading + mode select stay unchanged. | dispatcher |
 | 9 Dec | NAMES + AGE (was D127, D123): YES to the names plan (made-up default name, 3-12 letters/digits, no emoji, offline filter, change any time) and YES to a 13+ rating with one neutral birth-year question asked only when it matters (first typed name or first share); under 13 = word-list names only, non-personalized ads, no tracking prompt. | dispatcher |
 | 9 Dec | MENU MUSIC: ALL FIVE THEMES (owner: 'these are amazing, i want all of them'). For now they SHUFFLE on the menus (never the same twice in a row); the aim later is one per mode (dispatcher's draft map: Home A, HR Challenge B, shop C, League D, Daily/results E). Main theme for the sting: not picked yet. Unity Handover/sound/theme/ (Eleven Music, Starter, licensed while Indie Game). | dispatcher |
 | 9 Dec | SOUNDS: ADDITIONS ONLY, NO REPLACEMENTS until he says so ("i only want additions to the game for now and not replacements until we identify what's staying vs what's going"). The SOUND audit is a list only. His 13 ElevenLabs UI sounds fill new menu cues (additions). The silent ump_out fix also waits. | dispatcher |

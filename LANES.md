@@ -114,3 +114,6 @@ Design every screen flow with the ad moments in mind, for players who get ads (M
 
 ## Fable plan this week (owner OK, loosely, 9 Dec)
 Fable parked through Thursday. If usage is at or under ~30% Thursday night: Fri = HITTING bat pass 2 (CPU grips, Razor bottom hand for every body in that stance, lefty bottom wrist, all Tripo bodies x stances, walk-up leans / one-handed walk-ups, any new stances he records; notes and stills port/look/phone_224-228 + WEEKEND_LOG). Weekend, if usage allows = FIELDING feet (crow hop, SS through the grounder, DP feeds, 1B; brief at Unity Handover/fielding.md). After the 16 Dec reset = PITCHING tunneling review (review 367). Maybe: OD show camera timing if 4b reads flat.
+
+## UI v1 suite = the build target (owner approved, 9 Dec)
+Design repo port/look/ui_v1/ (50 pages: phone screen + build notes; README has the inventory). Also approved as targets: the 4 motion frames (LEVEL UP, day-7 ring, reward burst, rocks to counter) and the 12 placeholder mocks (Drive 'UI mockups'), where v1 doesn't cover the screen. Any lane that touches a screen builds it to its v1 page. Never redesign the Home LOADING screen or MODE SELECT.
