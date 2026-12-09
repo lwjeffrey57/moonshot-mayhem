@@ -117,3 +117,6 @@ Fable parked through Thursday. If usage is at or under ~30% Thursday night: Fri 
 
 ## UI v1 suite = the build target (owner approved, 9 Dec)
 Design repo port/look/ui_v1/ (50 pages: phone screen + build notes; README has the inventory). Also approved as targets: the 4 motion frames (LEVEL UP, day-7 ring, reward burst, rocks to counter) and the 12 placeholder mocks (Drive 'UI mockups'), where v1 doesn't cover the screen. Any lane that touches a screen builds it to its v1 page. Never redesign the Home LOADING screen or MODE SELECT.
+
+## Scenario lines (9 Dec)
+ONLINE's scenario kit (Unity Handover/patches/scenario_kit.md; `tools/scenario.sh <name>` jumps straight to a named moment from a fixture save, editor only, real save restored). Every patch's .md ships the scenario line(s) that reach what it changes, adding a moment (and any force switch, compiled out of release) when none exists.
