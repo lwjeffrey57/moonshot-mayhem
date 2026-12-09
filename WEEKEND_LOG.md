@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- OWNER: yes, fix the silent umpire calls (MOTION, code fallback only, no file swaps). Owner now on a PAID ElevenLabs plan; SOUND checking whether free-plan sounds are covered (Handover/sound/LICENSE.md) or need remaking. org_neenaa (sounds like a pop song) still his call.
 - SOUND lane report (its send to me was refused; read from Unity Handover/sound/, 0b781bd): finalists bar_chunk_a/b, stamp_a/b (sent to owner to pick by ear). AUDIT: 95 files = 0 keep / 60 replace / 35 owner's call; 21 code sounds = 20 keep / 1 call (bat crack). FIX FIRST: ump_out, ump_out2, ump_safe2 are pure silence (every OUT call at a bag silent; Sound.Ump never falls back); org_neenaa sounds like a real pop song (drop from organ pools); the ELEVENLABS ACCOUNT IS ON THE FREE PLAN (no commercial license): owner's 13 + the 4 finalists are test-only until he upgrades (and likely regenerates); 22 files clip. My earlier note to MOTION ('paid plan') was wrong: corrected.
 - OWNER RULED: sounds are additions only; no replacements of existing game sounds until he decides keep vs go from the SOUND audit. SOUND lane told. The silent ump_out fix waits too.
 - OWNER RULED names: EXHIBITION (was Play Ball mode), HOME RUN CHALLENGE (was Home Run Derby). SCREENS 5 does the player-facing rename sweep before the comeback plan.
