@@ -9,6 +9,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 08:14: the bat follows the hands, first pass (Unity 46deb05; Mac only, no phone build)
+- PRELAUNCH 1 (port/BAT_IN_HANDS.md owner's spec). New rule `BatHold`: the bat is seated in the bottom palm, runs through the top palm, lies in both palm planes, and stands per animation (box: tipped forward over the helmet; hands-together walk-up: upright) with the wrists turning up to 35 degrees. Fingers wrap the handle on gloved, bare and Tripo hands. On in the stance, the load and walk-ups; the old line takes over from the whip through contact (swing left alone). A bat-vs-body check runs off the skinned mesh (`debugBatAudit`).
+- Measured, 10 bodies: old line cut the bottom palm 31 to 38 degrees and the top palm 36 to 59; new 0 to 9 on most, bat 5 to 33 degrees off vertical in the box, 4 to 16 on w_milling. Servo's split hands closed in the walk-up and the box. 346 tests pass. Stills: `Proof/hitting/dec9_bat_hands/`.
+- Faults left: Gormak's bat touches the head mid w_milling (3.2 cm); Diode's bat .6 cm into the back upper arm at the load and his bottom palm still cut about 30 degrees (needs a per-body hand offset); Korvo's walk-up leans 29 to 41 degrees.
+- Not checked: all 70 bodies, lefties, the other walk-up clips, the mound-view CPU batter, sideways, motion on the phone, phone cost.
+
 ## 8 Dec, 14:33: five small fixes on the phone, U1208.1430 (Unity 73d6da9)
 - 91 homer feet a little ABOVE the landing spot (overhead: LF up-left, RF up-right, CF straight up), on every landing shot from just before touchdown until the cut; the HUD had ignored the notch (59 units low upright). 92 MAKE THE CATCH! from contact, before the inputs. 93 JUICE PITCH! + name: two lines on the count pill's dark plate, never jumps. 94 pitcher card under the batter card for a righty (upright). 95 third-out K straight to the next half. The CPU batter's card hides while any ball is in play.
 - Not done: the salsa walk-up 180 (needs the stance blend handled; queued next). Not seen: motion, sound, phone cost.
