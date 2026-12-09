@@ -10,6 +10,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 12:43: League, the gentle first run and OUT says why (Unity 60ad89ac; a patch for the Foreman, NOT in the game yet)
+- D117 1c: a new player's League run brings in the League a run at a time again (run 1: OPENING DAY, no deals, no ON THE LINE, no HUNCH, no BACK ROOM; run 2 adds deals and ON THE LINE; run 3 everything). Every run had been a full run since the League became the launch League. A playtest switch keeps everything from run 1.
+- D117 1b: a run that is OUT says what ended it first: "LOST 2-5 TO THE KRAKENS · NO RALLY CAPS LEFT" or "MISSED A STOP: THE CAGE · NO RALLY CAPS LEFT", and one YOU KEEP line with only what lasts (the streak day, trophies, a farthest run or best swing); no line when nothing lasted. 11 new tests pass outside the editor; nothing seen on screen.
+
 ## 9 Dec, 12:38: UPDATES plan (Unity 2b723993; a plan, nothing built)
 - ONLINE 2: `Handover/updates_plan.md`. Launch as 1.0.0; phased release, manual release; no App Store rollback, so kill switches plus a fast fix. Before the freeze: a save version number with migrations and old-save tests (saves have none today). Live content later by one signed static file, only with the owner's OK. One WHAT'S NEW card per version. Send 1.0 for review by about 5 Jan.
 
