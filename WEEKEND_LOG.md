@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- OWNER: is there a faster way than replaying to reach a scenario? Rec: a SCENARIO KIT (named one-command moments from fixture saves + seeds + state, straight to the frame, auto stills; every patch ships its scenario). Queued for tomorrow (handover).
 - OWNER on the spray chart redo: a ROTATING camera orbiting ~45 deg above the mini stadium model for a good aerial view of the arcs. In the handover brief.
 - OWNER: 'I need a better effort on that animation for the 3D homers' (the Derby spray chart). Foreman told to hold screens_derby_spray out of 4b. Tomorrow: a proper redo brief (see handover).
 - FOREMAN in 4b: mountains HELD (MoonGroundTests fail at phi -8, the tall left-center ridges: called distance 430.7 < strike 505.7, must never be short of the strike; volcano case passed) -> SHOWS 12 fix tomorrow. Fixed inside 4b: 63c shader used HLSL keyword 'line' (Metal build), od1 'OD SHOW' string -> 'OVERDRIVE SHOW', shows_62 Derby test updated to D83 (550 ft AND Overdrive). 3D spray chart: lower half is the stadium's outer shell as a flat navy shape (Proof/F/dec9/4b/derby_spray.jpg) -> SCREENS 5 fix tomorrow.
