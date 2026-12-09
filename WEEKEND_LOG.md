@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- Owner copy, new-player coach opener: 'Listen up, rookie. Batting in Moonshot Mayhem works a little bit different than other games, but once you get the hang of it, you'll be hitting moonshots in no time, so listen up.' Trim offered; sent to SCREENS as a draft row (once, first at-bat, tap to skip, max ~3 s).
 - Copy review 2B published (private, built from the private sheet 2b, 181 lines): https://claude.ai/artifact/Lu8qjKMn1rSyDitrq4tG6D. SCREENS next: 88 bullpen UI plan + patch, career lines on the player card. Owner sent Diode (shoulder clip, BAT_IN_HANDS 27) and Servo box (26). Foreman 3: 89f item 0, screens 85b+fte2 item 0b; still waiting on the editor from the bat chat.
 - Owner: Servo walk-up hand separation (BAT_IN_HANDS item 25) sent to Fable: find the clip and every body on it; check the Tripo hand bones.
 - CAMPAIGN 8: item 83 plan done (a381b89, est 30 / actual 25): 11 screens incl. hub, matchup intro (2.5 s, skippable), result, table moves; Canva list. Owner calls D112 (standings: ladder vs real 5-club table, rec B) and D113 (HOT CORNER too rare, rec widen); HOW IT WORKS panel copy to copy review. Step 3 (R5-R8 land-ready) next.
