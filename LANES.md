@@ -102,3 +102,6 @@ ONLINE 1 session_0188FLK1D7mWE5ZYPQGxCjfh (Opus high, Mac): Game Center leaderbo
 
 ## Unity plugin (owner added 9 Dec)
 The owner added Unity's official Claude plugin (unity-technologies/unity-agent-plugin, v0.1.10-beta): a skill library, entry skill `using-unity` (game dev, UI, performance, monetization guides). Chats started after 9 Dec ~11 am have it. Every Unity lane checks `using-unity` for a guide before building something new (performance, UI, IAP, Game Center), and follows our own rules where they differ. It doesn't replace the Foreman's editor CLI.
+
+## SOUND lane (new 9 Dec)
+SOUND 1 session_0188FLK3cVzHGxsue6UXUTw4 (Opus high, CLOUD, ElevenLabs connector): makes sounds and audits them; commits only Handover/sound/ in the Unity repo; never Assets or the editor. MOTION (Mac) puts approved sounds into the game. The owner picks final sounds by ear.
