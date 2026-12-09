@@ -12,6 +12,8 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 - Easy to come back to: open the app and be back in the action in a tap or two; the game remembers where you were (9 Dec).
 - Grind for a year: 5 minutes a day or hours a day, both feel worth it (9 Dec, D117).
 
+- The 5 menu theme candidates (9 Dec): 'fucking hell these are amazing'. High-energy electronic / hip-hop, organ-riff hooks, arena swagger: the music bar.
+
 ## What he hates (never ship these)
 - Anything that looks FORCED or RIGGED: a ball that turns in mid-flight toward a show's target. The ball must look like you hit it that way: one straight line from the bat, at rocket speed the whole way (9 Dec).
 - A ball that looks slow or floaty in the second half of a show (9 Dec).
