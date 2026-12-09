@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- FIELDING 9 warping: est prep 4 h (lanes have run 5-15x under), editor 60 min; bar: no hips step over 8 cm per 1/60 s beyond run speed; logJump rig switch. Started.
 - MOTION 1: motion_2_reveal (20), motion_3_streak (25), motion_4_screens (20) ready (Unity f4ac376). Order: 25a + motion_kit, then motion_1..4. Prep est 120 / actual ~9. Not seen. FOR NEXT FOREMAN BATCH.
 - USAGE 9% (~10 am, day 1; track 15-18% by bedtime). Owner asked what can cook without his judgment: FIELDING 9 GO on the warping fix (per-frame jump check, before/after numbers); CAMPAIGN 9 GO on a QA sweep (every stuck-save path as Core tests + a seeded CPU-vs-CPU sim sweep for wrong results / stuck states). Next candidates: phone memory/draw-call audit (heavy store rigs, item 35), Bugz 11/12 jersey lettering repaint, roster stage 3 tech (after the bodies).
 - SHOWS 12: od1 (base + LIGHTS OUT), 63d (board hit, no clip, hard short-out, 2 cuts; lands with 63c), od2 (EARTH/SATELLITE/ORBIT) ready (Unity 072e5df). Chain order: 48a,48b,47a,47b,63a,63b,63c,368,od1,63d,od2 (stk.py OK on HEAD). Defaults taken: Earth aim at Earth, Orbit thin trail. Prep est 340 / actual ~145; editor ~195 incl 368. Risks: ride-along through park pieces, smoke/panel look. FOR NEXT FOREMAN BATCH: this chain + motion_kit + motion_1_xpbar (after 25a).
