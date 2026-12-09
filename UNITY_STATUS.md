@@ -9,6 +9,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 9 Dec, 10:02: QA sweep, saves and sim, patches only (Unity 46d4e94; NOT in the game yet, after the Foreman queue)
+- Seeded CPU games through Core with a rules audit plus an event audit: 3,382 plate games (Play Ball, situations, a year of batting Dailies, Derby / moonshot), 4,000 mound halves; every game ends, no stuck state, every race at the bags gets the winner's call. One fault: a Daily's line score did not add up to R (fixed).
+- Saves killed at every step on a fake clock: 300 League runs (9,239 moves, a kill before each), all load the same and play on the same; the streak stuck at "done" after a game played with the phone's date set ahead (fixed: a save 2+ days ahead reads "alive"; a UNITY_FIRST row is owed); 1,029 resumed games killed 5,840 times and put back, plus decided put-backs: a decided game came back with PLAY BALL over the FINAL (fixed).
+- Open: the Draft phase has no League page; a cut-short League save can load with its newest fields zeroed (low); a game decided on its 3rd out reads back with 2 outs (cosmetic). Not seen: the editor, any screen, the phone.
 ## 9 Dec, 09:22: bat in the hands, turn 2 (Unity 8909d14; Mac only, not on the phone)
 - The bat is kept further off the body (full head thickness, .85 of the body) and the bottom wrist turns to follow when the body pushes the bat off its line. Six bodies (Gormak, Korvo, Razor, Brickhouse, Diode, Servo) in the box, the load, w_milling and w_drive: 0 with the bat in the body, palms cut 0 to 9 degrees. Gormak's head touch and Diode's back-arm touch are gone. 346 tests pass.
 - Open (on hold until after 16 Dec): w_milling leans 21 to 41 degrees on Korvo, Brickhouse, Diode; one-handed walk-ups (the bat brushes the front leg 1 to 2 cm in w_sad); lefties; all 70 bodies; the clip x body grid; mound-view CPU batter; sideways; phone.
