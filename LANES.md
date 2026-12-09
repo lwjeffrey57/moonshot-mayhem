@@ -99,3 +99,6 @@ Every new saved key (mm_*) goes into ProfileReset.cs (wipe list or keep list) in
 
 ## ONLINE lane (new 9 Dec)
 ONLINE 1 session_0188FLK1D7mWE5ZYPQGxCjfh (Opus high, Mac): Game Center leaderboards per the 5 Dec ruling. Off-editor: plan, ILeaderboards + fake + score caps + submit wiring, a panel. Apple's GameKit plugin (new package) and App Store Connect boards wait for the owner's OK and D38.
+
+## Unity plugin (owner added 9 Dec)
+The owner added Unity's official Claude plugin (unity-technologies/unity-agent-plugin, v0.1.10-beta): a skill library, entry skill `using-unity` (game dev, UI, performance, monetization guides). Chats started after 9 Dec ~11 am have it. Every Unity lane checks `using-unity` for a guide before building something new (performance, UI, IAP, Game Center), and follows our own rules where they differ. It doesn't replace the Foreman's editor CLI.
