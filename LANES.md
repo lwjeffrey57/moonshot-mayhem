@@ -135,3 +135,6 @@ Lessons from 9 Dec afternoon (~3% usage bought builds 5, 6, 7 and ~20 patches): 
 
 ## Everything stays visible in the owner's test builds (owner, 9 Dec)
 "Keep all our stuff in the game so I can keep seeing it and judging it and testing it." Every phone build for him ships with a test-only SEE EVERYTHING setting ON by default: all cosmetics, celebrations, bats, trails, music, clubs, hitters, shows and modes unlocked for viewing and use (the Locker's UNLOCK ALL, plus any gate that would hide content). It never writes over his earned progress (a view/override flag, not a save change), it is compiled out of release (MOONSHOT_RELEASE, with a test), and he can switch it off to see the real new-player path. Nothing built gets hidden behind a lock, a flag or a level in his builds unless he asks. The real level 0 list is checked before launch (LAUNCH_TIMELINE, Sun 27 Dec).
+
+## COSMETICS lane (new 10 Dec, owner approved 9 Dec)
+COSMETICS 1 (Opus, Mac), started by scheduled task trig_01KBFmGJt4Tj3N4gvCQVyjjL at 8:23 am ET Thu 10 Dec. Owns every cosmetic: Unity Handover/cosmetics_catalog.md (catalog + unlock ladder, feeds the Level 0 check), the SEE EVERYTHING test switch, Locker registration + previews, art requests (2D Canva via the dispatcher, 3D Tripo, gem/trail shaders), post-launch drops. Off-editor prep; the Foreman lands its patches.
