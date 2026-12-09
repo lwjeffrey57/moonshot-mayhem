@@ -56,6 +56,7 @@ When a chat gets it wrong, check the brief first (vague ask, missing file, wrong
 ## Usage pacing (owner, 9 Dec)
 The editor is the bottleneck. Prep lanes stay at most about half a day of editor work ahead of the Foreman; past that they finish the job in hand and stand by. Fable runs only on loaned editor turns or a specific feel job. The dispatcher batches routine relays.
 Fable second pass (owner, 9 Dec): if Fable's first pass runs heavy on usage, its next pass waits for the weekly reset (Wed 16 Dec, 6 am ET) or later; it runs this week only if the budget clearly allows. The dispatcher checks the weekly usage before giving Fable turn 2.
+Weekly usage track (dispatcher's recommendation, 9 Dec; week runs Wed 6 am to Wed 6 am ET): about 15% a day. Bedtime targets: Wed 15-18%, Thu 30%, Fri 45%, Sat 58%, Sun 70%, Mon 82%, Tue 92%, keeping about 5% for Wednesday morning. More than about 5 points over the line: lanes finish the job in hand and stand by, and only the Foreman keeps going.
 
 ## Checking models (owner asked, 9 Dec)
 The dispatcher reads each lane's session record (get_session: model, effort_level, context_usage) at every new start and once a day; it logs the result in WEEKEND_LOG. Always pass model AND effort when starting a chat (effort can't be changed later). Any lane past half memory hands over.
