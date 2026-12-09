@@ -16,6 +16,7 @@ Session 2, infield (a partner feeding grounders helps):
 - A: SS's turn at 2nd taking the 2B's feed, touch, throw to 1st.
 - B: 1B fields and throws to 2nd (DP); 1B fields by the bag and steps on first; 1B scoop in the dirt; a tag at the bag.
 Session 3, catcher (someone throwing real pitches):
+- A: catcher's pop-up: mask off and toss, turn his back to the field, drift, glove up, catch near the netting. Two takes: one facing the backstop, one drifting toward a dugout (9 Dec, for item 44).
 - B: receiving set, 9 zones first, then way up / in / away / dirt block / passed ball.
 - B: transfer and throw to 2nd on a steal.
 Session 4, outfield and wall:
