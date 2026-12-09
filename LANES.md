@@ -108,3 +108,6 @@ SOUND 1 session_0188FLK3cVzHGxsue6UXUTw4 (Opus high, CLOUD, ElevenLabs connector
 
 ## Sound files in Drive (9 Dec)
 Every sound or music file made for the game also goes to the owner's Drive: Moonshot Mayhem/Sounds (folder 1D0vh9iG7t67eQUB_JlyBbFk4LcGQ7fw8), with Menu themes (1dH5zzO7UuhbfhWe5bPZY41vVe_jdXLNp) and UI sounds (paid plan) (1hQQlBAzA_bV79zAfrVXs8m3YYQO5Mc96). The dispatcher uploads (Drive connector, from its scratchpad) unless the SOUND lane can.
+
+## Ads in the flow (owner, 9 Dec)
+Design every screen flow with the ad moments in mind, for players who get ads (MONEY_GUIDE.md rules: optional rewarded ads for a reward; ads between games with guardrails: none on day one, never mid-play, never over RESUME, at most one every 8-10 min; MVP Pass = no forced ads). Known slots: (1) rewarded: 'watch to double' on the payout, the League continue, a free shop pick; (2) interstitial: only on the hand-off FINAL -> Home / RUN IT BACK, inside the seams DIP so it feels like part of the transition, never between a tap and its result. Every slot goes through one interface (IAdSlot) with a fake, no SDK until the owner's OK (and D38). When you design or change a flow, mark where its ad slot sits and check it with an ad shown and with no ads (MVP Pass).
