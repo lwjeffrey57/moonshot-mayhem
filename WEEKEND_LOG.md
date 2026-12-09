@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- SCREENS 5: 3D Derby spray chart patch ready (Unity 4cf3b2fa; lands after shows_62 + 63a-d; editor 60+15; prep est 100 / actual ~110). Risks: arcs wash out over the lit park, bare ground past the stands, the camera ease through the park, lasers still running. Batched Foreman queue sent (~11 am): trails + SHOWS chain, Derby chart, MOTION 1-4, then 0b.
 - CATCHER BUNDLE bounced by Foreman 4 (mitt 116 cm from the ball: he was still running) and re-cut by FIELDING 8 (Foreman sent it there; Unity 4cf3b2fa): arrives .3-.7 s early, standing catch at mitt height. Editor est 45. UNITY_FIRST catcher row updated with new numbers. FIELDING 9 stays on warping.
 - FIELDING 9 warping: est prep 4 h (lanes have run 5-15x under), editor 60 min; bar: no hips step over 8 cm per 1/60 s beyond run speed; logJump rig switch. Started.
 - MOTION 1: motion_2_reveal (20), motion_3_streak (25), motion_4_screens (20) ready (Unity f4ac376). Order: 25a + motion_kit, then motion_1..4. Prep est 120 / actual ~9. Not seen. FOR NEXT FOREMAN BATCH.
