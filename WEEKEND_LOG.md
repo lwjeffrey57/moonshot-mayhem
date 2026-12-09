@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- OWNER RULED: sounds are additions only; no replacements of existing game sounds until he decides keep vs go from the SOUND audit. SOUND lane told. The silent ump_out fix waits too.
 - OWNER RULED names: EXHIBITION (was Play Ball mode), HOME RUN CHALLENGE (was Home Run Derby). SCREENS 5 does the player-facing rename sweep before the comeback plan.
 - OWNER: roguelite also because a lost run can continue by watching an ad; unique rewards/achievements for runs with no losses / no ad continues. Logged DECIDED; rec 1 continue per run, MVP Pass free continue, CLEAN RUN + FLAWLESS badges with exclusive cosmetics. Goes to CAMPAIGN with the D117 tiers plan. Names asked: Exhibition, Moonshot Challenge vs Home Run Challenge (MLB owns 'Home Run Derby').
 - OWNER RULED: the streak counts any one finished game in any mode (minimum action), not only the Daily. To CAMPAIGN 9 (Core hook per mode, freeze, notifications wording, Home copy, motion_3 flame). UNITY_FIRST row when it lands.
