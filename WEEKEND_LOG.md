@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- OWNER: move the MOTION chain up (after the noon build; phone build ~2-3 pm guess) and add a test-only RESET PROFILE button so he can replay as a new player (MOTION builds it: wipes progress, keeps settings, out of release builds). Foreman told the new order.
 - SHOWS 12: shows_taunts_face_pitcher ready (Unity 0deeea2c; editor 30, prep est 45 / actual 40). Taunts tagged: p_loser, p_threat, p_clap, p_chicken, w_arrow, w_boxing (+ p_nono, p_outta, p_shrug); not p_twerk or dances. Turn set before the clip, max 60 deg correction; at a bag faces the mound; camera: his front, then a long lens over the pitcher's shoulder. Risk: shout calls over his head may sit on the pitcher. List shown to owner for OK. FOR NEXT FOREMAN BATCH.
 - OWNER: taunt cellies (e.g. 'loser' after scoring on the homer) play facing the pitcher. To SHOWS 12: tag taunt clips, turn to the mound before the clip, camera shows his front + pitcher if it can.
 - CANVA: 4 motion frames made and shown to owner (media MAHdPrbKrmY LEVEL UP, MAHdPjCRRpI day-7 streak, MAHdPhdlZo4 reward reveal, MAHdPglvcL4 moon rocks). Note: a send_later reminder bound to this chat failed ACCESS_DENIED (bound schedules can't wake a trusted-devices chat): don't rely on them. Fable-free; pending owner reaction before handing to MOTION.
