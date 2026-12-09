@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- OWNER (HR Challenge): remove the ghost fielder throw-back animations, remove fielding callouts like ROBBED!, and give the Challenge its own in-play UI (keep controls + both Juice bars; drop the Exhibition game HUD). Queued for tomorrow (SHOWS + SCREENS; check derby_1-3 first).
 - OWNER: is there a faster way than replaying to reach a scenario? Rec: a SCENARIO KIT (named one-command moments from fixture saves + seeds + state, straight to the frame, auto stills; every patch ships its scenario). Queued for tomorrow (handover).
 - OWNER on the spray chart redo: a ROTATING camera orbiting ~45 deg above the mini stadium model for a good aerial view of the arcs. In the handover brief.
 - OWNER: 'I need a better effort on that animation for the 3D homers' (the Derby spray chart). Foreman told to hold screens_derby_spray out of 4b. Tomorrow: a proper redo brief (see handover).
