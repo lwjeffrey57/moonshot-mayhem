@@ -2,7 +2,7 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
-## Right now (9 Dec, evening; written by master session_0188FLK3doNkpZVxgdRUn7Uq before hand-over at ~61%+ memory)
+## Right now (9 Dec, evening; written by master session_0188FLK3doNkpZVxgdRUn7Uq; NEW MASTER = session_0188FLK3aDpVGSz5jGFszHQp, started ~3:04 pm ET)
 - **Read first:** CLAUDE.md, this block, LANES.md (all rules added today are at the bottom: usage track, Fable plan, saved keys, ads in the flow, UI v1 target, sound in Drive, SOUND pushes to a branch, batching Mac messages), TASTE.md (the owner's likes / hates / our misses: READ before any look job), WEEKEND_LOG.md "## Wed 9 Dec" (newest on top; everything today), OWNER_DECISIONS.md (OPEN D38-D126 with recs; today's rulings at the top of DECIDED).
 - **Usage:** ~15% at 2 pm Wed, target ~20% by bed; Thursday aims ~30% (track ~15%/day, LANES.md). Week resets Wed 16 Dec 6 am ET.
 - **Builds today:** U1209.0902 (MAKE THE PLAY cam, bats pass 1, League save), U1209.1123 (catcher pops, QTE polish, salsa), U1209.1259 (menu animations, payout, Reset Profile, silent umps), U1209.1322 (5 themes + jukebox), U1209.1414 = 4a (seams dip/fades, FINAL readable, no Unity splash). **4b in progress** (Foreman 4): shows_62, 48a/b, 47a/b, 63a-d, 368 fire trails, juice callout out, od1-3 (straight-line OD shows incl. alien), 3D Derby spray chart, mountains hitbox + spray end, taunts, ads_in_flow + final_plate. Owner said: shut everything down after 4b. Push-notify him with the build note when it lands.
