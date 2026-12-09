@@ -49,3 +49,5 @@ Fable isn't available to him until Wed 9 Dec. Until then (once the Mac is back),
 
 8. **Razor example (owner, 9 Dec, port/look/phone_208 and phone_209, U1208.1430 NOW BATTING walk-up):** his hands are together in front of his chest, so the bat should stand MORE VERTICAL with only a slight lean to his left. Today it lies far over to the left, nearly flat, off the plane of his hands. First test case.
 9. **Razor in the stance (owner, 9 Dec, port/look/phone_210):** the bat passes through his gloves. Tilt it a little more FORWARD (toward the pitcher) on the same plane so it sits in the grip instead of through the hands.
+10. **VREL in the stance (owner, 9 Dec, port/look/phone_211):** better than Razor, but the bat clips through the TOP hand; the bottom hand is fine. Needs a little more angle so it seats in the top hand.
+11. **HARD RULE (owner, 9 Dec):** any angle change must never put the bat through the batter's head or any other part of his body (helmet, shoulder, arm, torso). Check the whole body, not just the hands, through stance, load and swing.
