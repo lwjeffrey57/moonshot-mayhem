@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 15:22: scenario kit (Unity 4a34eb61; a patch for the Foreman, editor-only, NOT in the game yet)
+- One command per named moment (tools/scenario.sh <name>): loads a made-up save built with the game's own rules code, sets the moment up, takes the stills, then puts the Mac's real save back. 18 moments from this week's hand-made stills. Nothing of it is in any phone build (a test checks).
+
 ## 9 Dec, 14:27: player names plan (Unity 0822b280; plan only)
 - A made-up baseball name from the first open; Game Center's name fills in only until the player picks one; an offline word filter on every name shown; change any time; no uniqueness needed (Apple shows its own nickname on its boards). Kids: an age question only when he first types a name or shares a link; under 13 picks from safe words only.
 
