@@ -74,6 +74,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 9 Dec | PAID SOUNDS IN: wire finalist A of the 13 paid UI remakes + the Tier 1 new sounds into build 8b (Juice pitch whooshes excluded); he swaps to B by ear later. 'yes wire finalist A into 8b' | Unity, MOTION sound_paid_a |
 | 9 Dec | D131 PRONOUNS: NYXA, 'Borgz, Bugz = he; the HIM callouts follow the player (BUCKLED HER); MAN ON THE MOON / IRON MAN / LAST MAN STANDING / RUNNING MAN stay as is. 'yes to all on D131' | Unity, CAMPAIGN 9 pronouns |
 | 9 Dec | D129 LOCKER CONTENTS: walk-ups not a collectible at launch; card frames = four steps by League title tier (art via Canva); trails = the held cosmetic trails, earned by level. 'yes to all on D129 for now' | Unity, SCREENS 5 screens_locker |
 | 9 Dec | D128 FOUL POP-UPS WHEN YOU PITCH: yes, the mound half sometimes draws a foul pop-up and a caught one is an out, like the batting half. 'yes to fielding' | Unity, FIELDING 9 |
