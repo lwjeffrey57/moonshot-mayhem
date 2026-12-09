@@ -9,6 +9,9 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 - Broadcast-TV moments: the Derby spray chart of arcs over the park, the longest in its own color (9 Dec, sent TV stills as reference only).
 - "Sweet, addicting" menu motion: rewards, XP, level up, streak (9 Dec).
 
+- Easy to come back to: open the app and be back in the action in a tap or two; the game remembers where you were (9 Dec).
+- Grind for a year: 5 minutes a day or hours a day, both feel worth it (9 Dec, D117).
+
 ## What he hates (never ship these)
 - Anything that looks FORCED or RIGGED: a ball that turns in mid-flight toward a show's target. The ball must look like you hit it that way: one straight line from the bat, at rocket speed the whole way (9 Dec).
 - A ball that looks slow or floaty in the second half of a show (9 Dec).
