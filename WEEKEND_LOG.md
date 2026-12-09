@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Mon 7 Dec
 
+- OWNER worksheet inning 7 (bat in hands) answered: bat follows the hands and wrists (no independent wiggle), believable angle over perfect contact, never through the palms, angle per stance, walk-up bat along the hand plane (Razor's hands-together walk-up is wrong today), reference photo coming. Written into port/BAT_IN_HANDS.md as Fable's spec.
 - OWNER sent a reference photo of another game's main menu (port/look/ref_menu_hub.jpg; idea only, never its look): hero character center, short vertical menu left, live-event card with an end date, objectives panel right, one big primary button, currencies top. For the Home screen rework.
 - PHONE BUILD U1208.1430 INSTALLED (Foreman 3, 73d6da9): 91 homer distance above the spot (LF up-left, RF up-right, CF up; on every landing shot; cause: HUD ignored the notch); 92 MAKE THE CATCH! from contact, ~0.5 s before inputs; 93 Juice pitch callout two lines on the dark plate, never moves; 94 righty: pitcher card under batter card (upright; sideways unchanged, hit AIM); 95 third-out K straight to next half; 97 CPU batter card hides on any ball in play incl. fouls, back at next pitch. 347 pass. est 120 / actual 73 min. Salsa 180 not done (needs blend work), queued. Owner told the foreman directly: restart-game picks the wrong mode (next).
 - OWNER 8 Dec: SALSA walk-up faces away from the plate (e.g. GORMAK); turn it 180 to face the plate. Sent to Foreman 3 (fold in if cheap).

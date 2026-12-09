@@ -36,3 +36,13 @@ Fable isn't available to him until Wed 9 Dec. Until then (once the Mac is back),
 4. Mixamo walk-ups and stances with a bad bat angle: a correction per clip.
 5. A test that measures hand-to-handle distance every frame of every batting clip and fails on any gap or overlap, so new walk-ups can't bring it back.
 6. Owner signs off on stills: every phase, righty and lefty, several bodies.
+
+## OWNER'S SPEC (worksheet inning 7, 8 Dec) — the rules Fable builds to
+
+1. **The bat follows the hands, never the other way.** The bat's line runs through both hands: anchor it in the bottom hand, aim it through the top hand, and turn it with the wrists. If the wrists tilt, the bat tilts with them. Today's Tripo bodies have a bat "wiggle" that moves on its own, so the bat clips through the hands and the hands and wrists don't match it. The fix: the bat is driven by the hands (no independent wiggle), so any wiggle comes from the hands and wrists moving.
+2. **Believable angle beats perfect contact.** He accepts a little finger clipping if the bat's angle looks right. Hard limit: the bat must NEVER pass through the palms.
+3. **Grip in the stance:** ideally hands stacked, knob just below the bottom hand, knuckles lined up ("door-knocking"). The big thing is the angle: hands and bat on one believable line, not hands stacked one way with the bat off at another angle.
+4. **Bat angle in the stance varies by hitter:** it comes from each stance's hand placement, not one fixed angle.
+5. **Walk-ups:** depends on the clip. When a hitter walks up with his hands together (RAZOR has one), the bat must lie along the plane of his hands. Today Razor's hands are together but the bat is angled wrong.
+6. **Reference:** the owner will send a photo or clip of his own grip, stance and walk-up.
+7. **Proof:** stills of every body type (Tripo and Mixamo) at stance, load, contact, follow-through and one walk-up each, plus Razor's hands-together walk-up, reviewed on the animation review screen (item 87) when it exists.
