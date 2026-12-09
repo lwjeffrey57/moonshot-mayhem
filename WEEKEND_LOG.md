@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- CAMPAIGN 8 step 3 (c9baec3, est 40 / actual 55): the 27-patch chain under R5-R8 no longer applied (9 conflicts with D99, review 401, review 404); all 27 rebased into Handover/patches/campaign_chain_dec9/ (82a, 82b, 01-29), clean on fresh main, 325 tests pass; 2 test-only fixes (396t cap is 3 not 2; L11t waits for the rare HOT CORNER). Also T1: real Lunar table in Core behind LeagueTable.On (off), own luck stream, +5 tests. Next: item-83 screens off-editor, hub standings slot shows the ladder now and swaps on the flag.
 - Owner copy, new-player coach opener: 'Listen up, rookie. Batting in Moonshot Mayhem works a little bit different than other games, but once you get the hang of it, you'll be hitting moonshots in no time, so listen up.' Trim offered; sent to SCREENS as a draft row (once, first at-bat, tap to skip, max ~3 s).
 - Copy review 2B published (private, built from the private sheet 2b, 181 lines): https://claude.ai/artifact/Lu8qjKMn1rSyDitrq4tG6D. SCREENS next: 88 bullpen UI plan + patch, career lines on the player card. Owner sent Diode (shoulder clip, BAT_IN_HANDS 27) and Servo box (26). Foreman 3: 89f item 0, screens 85b+fte2 item 0b; still waiting on the editor from the bat chat.
 - Owner: Servo walk-up hand separation (BAT_IN_HANDS item 25) sent to Fable: find the clip and every body on it; check the Tripo hand bones.
