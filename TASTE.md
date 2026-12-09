@@ -35,6 +35,8 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 - The 12 Canva UI mocks (9 Dec): "a little vibe coded, AI slop, but a start": placeholders, not targets. The real build must look hand-made and consistent.
 - STANDING: don't change the Home loading screen or the mode select screen (he likes them as they are, 9 Dec).
 
+- Extra callout text that repeats what the HUD already says (e.g. 'JUICE PITCH: METEOR'); let the pitch line and the trail do it (9 Dec).
+
 ## How he judges
 - On his phone, in motion. Stills and mocks are a first look only.
 - Against the web build: "the web game did this better" is a fail. Check the web version first and match or beat it.
