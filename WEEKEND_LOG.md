@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SHOWS 11: the mound freeze folded into 48a (re-cut a730e26). 47 light show plan (prep actual ~5): a ~6.5 s show (CUT, BLACK, SWEEPS on a 128 beat, UP), never during a pitch, skippable, never with lasers on the same homer; walk-off and slam always, OD no-doubters split with lasers; no Derby/modes/Daily, never for the visitors; budget +0.4 ms GPU, no real-time lights. Approved with its recs (UP replaces LIGHTS OUT's double blink). Editor est ~105.
 - FIELDING: needle_throws patch ready (80c751d; prep est 60 / actual 35; editor est 20), 104 tests pass off-editor. Queued ahead of the catcher bundle.
 - CAMPAIGN: PRELAUNCH 8 daily gift plan + patch (4becbec; prep ~30 actual, editor est 40), OFF behind LoginCalendar.On until D104. 7-box XP calendar (50..250, day 4 a streak freeze), laps x1.25 / x1.5, never resets, missed days lose nothing, a 4th Home icon after the first game, no popups, no Juice (D110). Queued after 83-8. CAMPAIGN next: 25 reward loop plan.
 - SHOWS 11: 48a/48b halo patches (eb76c82; prep est 90+45 vs actual ~7+5; editor est 70); the shader is uncompiled until the Foreman's bench. UNITY_FIRST row added. Mound-half freeze follow-up OK'd. SHOWS next: 47 light show plan while derby 1-3 are pending.
