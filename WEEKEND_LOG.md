@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- CAMPAIGN 9: league_grind_plan (Unity 3dd15ad9; prep ~5 min). Gaps: a lost run pays NOTHING you keep (big one); a loss doesn't say why; the gentle first run is bypassed (every run starts as a full 'run 3'); run length untimed (~30 min hitting-only, ~60 with full games). Moon Phases 1-10 then endless; ad continue + CLEAN RUN / FLAWLESS designed behind a fake. Total ~4h20 prep / ~3h50 Foreman. GO given on 1c + 1b (no ruling needed). streak_any_game is on main (20ef066c). Owner calls brought to him.
 - 12:25 PM: RESUME (owner, Zoom still on: Foreman told keep the Mac light). Foreman: build 3 = MOTION chain + reset + silent umps + music/jukebox; then build 4 (62, SHOWS chain, 3D Derby chart, taunts). MOTION: music shuffle + jukebox patch. SCREENS: Leaderboards DERBY chip in the sweep. CAMPAIGN: league_grind_plan (guardrails, tiers, ad continue + CLEAN RUN/FLAWLESS), prep only. ONLINE: stand by.
 - Drive: made Moonshot Mayhem/Sounds with Menu themes (5 MP3s) and UI sounds (paid plan) (bar_chunk a/b, stamp a/b, v2 trims). Rule in LANES.md: every new sound also lands there.
 - SOUND (cloud) started on remaking the owner's 13 UI sounds on the paid plan: 2 finalists each, matched to his free-plan picks, new trim rule; Handover/sound/ui_paid/. Mac lanes all paused for the call.
