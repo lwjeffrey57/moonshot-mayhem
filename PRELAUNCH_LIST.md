@@ -110,3 +110,4 @@ Already on the list from earlier: haptics across the game, the QTE screen polish
 
 ## The honest read
 Tier A alone is a lot for six Unity weeks on top of what's queued. Monday's date read from Unity will say what fits. If something has to slide, slide B items first and keep the show (flames, trail, cameras), the Derby and the bat fix.
+| 100 | NEEDLE ON THROWS (owner, 9 Dec): mix the needle timing QTE into defensive plays that need a throw (infielders, outfielders, catchers on steals), so the inputs vary; same outcomes per result | FIELDING | Opus | A |
