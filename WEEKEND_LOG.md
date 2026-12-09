@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- 12:25 PM: RESUME (owner, Zoom still on: Foreman told keep the Mac light). Foreman: build 3 = MOTION chain + reset + silent umps + music/jukebox; then build 4 (62, SHOWS chain, 3D Derby chart, taunts). MOTION: music shuffle + jukebox patch. SCREENS: Leaderboards DERBY chip in the sweep. CAMPAIGN: league_grind_plan (guardrails, tiers, ad continue + CLEAN RUN/FLAWLESS), prep only. ONLINE: stand by.
 - Drive: made Moonshot Mayhem/Sounds with Menu themes (5 MP3s) and UI sounds (paid plan) (bar_chunk a/b, stamp a/b, v2 trims). Rule in LANES.md: every new sound also lands there.
 - SOUND (cloud) started on remaking the owner's 13 UI sounds on the paid plan: 2 finalists each, matched to his free-plan picks, new trim rule; Handover/sound/ui_paid/. Mac lanes all paused for the call.
 - OWNER: wants a JUKEBOX on the menu to scroll the 5 themes (A a contender for main theme, needs more time). For the resume batch to MOTION: a JUKEBOX in Settings (or Home's menu): list of tracks with names, tap to play now, next/prev, SHUFFLE vs LOCK ONE, the choice saved (new key in ProfileReset keep-list). Later: tracks as unlockable cosmetics.
