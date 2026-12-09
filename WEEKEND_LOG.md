@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SCREENS: screens_88 bullpen (est 60 / actual 75 off-editor, 40 editor; SendBar constant = the owner's one-tap vs SEND HIM IN) and screens_careerline (est 15 / actual 20; stacks after shows_62). Queued after fte2a-d. Copy review 2B republished with 197 rows (coach opening, bullpen, career line). SCREENS next: PRELAUNCH 6 Derby UI + multiplier plan.
 - FIELDING: catcher's pop RULES patch ready (23a0bb0, est 15 editor); fair results unchanged (asserted), 62 tests off-editor; UNITY_FIRST row added. Must land with its picture patch (60-90 editor, not written) and the SHOWS 10 pop-up flight.
 - CAMPAIGN 83 pair at the Foreman (dd974ed; lands after 82a/b, the chain and T1): 83-1 Home slide line (est 20 / actual 3) and 83-2 HOW IT WORKS (est 60 / actual 7; once, new key mm_lunar_intro, reopens from a button; copy DRAFT). Not seen yet. Foreman to commit the .meta files for NewSeasonCard/RunEndCard. Canva owed: cap and stop marks. Next: THE HUB, then MATCHUP INTRO.
 - Foreman: the 7 Dec derby_1/2/3 patches never landed (they still apply cleanly); now queued after the Play Ball items. SHOWS 10 builds the Derby polish on top of them.
