@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- OWNER: go on the Foreman's queue too. Editor order: Fable's loaned turn first, then Foreman: queued build (97, salsa, restart mode), D75 stills, 82 Lunar League stuck + human-vs-CPU, 96, 87; Fable's second turn in between. Zenon bat example added (item 12, phone_212).
 - FABLE (hitting 6) started 06:50: plan = one rule for every body/clip from hand-bone positions: knob at the bottom hand's palm-side finger base, aimed through the same point on the top hand, laid into both palm planes (bat may not cross a palm; only finger clipping allowed); hands together = bat in the hands' plane; top hand carried onto the line by the arm. Auto bat-vs-body capsule check over every body in stance, load, swing. Est 90 min core + 90 min rollout. Asked the Foreman for a loaned turn 06:52.
 - OWNER: "get started" on the bat in the hands. Started HITTING lane (6, Fable) session_0188FLK2Nv9CLEC8N7t2TPKp (Fable 5.2) with port/BAT_IN_HANDS.md (owner's spec + Razor example phone_208/209). Foreman 3 told to lend editor turns; its own queue stays on hold for the owner's order.
 

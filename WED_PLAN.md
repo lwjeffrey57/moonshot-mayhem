@@ -1,6 +1,6 @@
 # Wednesday 9 Dec plan
 
-HOLD (owner, 8 Dec night): "Don't start the queues until I say so." He is choosing the order from the numbered list of 38 jobs. Nothing starts until his order arrives.
+HOLD LIFTED 9 Dec morning: owner said go on Fable (bat in hands) and the Foreman's queue. Earlier: HOLD (owner, 8 Dec night): "Don't start the queues until I say so." He is choosing the order from the numbered list of 38 jobs. Nothing starts until his order arrives.
 
 Owner asked 8 Dec: "start drafting the plan to fire as soon as fable resets tomorrow at 6:01 am". Models and effort per LANES.md "Model and effort per job". Every job note carries est/actual minutes. One editor (Foreman 3); lanes write patches or take loaned turns.
 
