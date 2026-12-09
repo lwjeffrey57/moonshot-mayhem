@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 15:40: CAMPAIGN 9: pronouns patch (Unity 1375ccd7; a patch for the Foreman, NOT in the game yet)
+- One helper (`Pronouns`) for every line about a player: he / she / they per name (SHE = ZEPHRA and the 14 Vixens; a name it does not know = THEY); lines stay written the web build's way (HE'S GOING FOR TWO!) and come out in the player's word with the verb agreeing (THEY'RE GOING FOR TWO!, THEY TAKE SECOND). Generic copy made neutral (a runner on second). Fixed titles (MAN ON THE MOON, IRON MAN, DRILL HIM...) NOT renamed: listed for the owner. Tests 6/6 off-editor; not yet in the editor or on the phone.
+
 ## 9 Dec, 15:22: scenario kit (Unity 4a34eb61; a patch for the Foreman, editor-only, NOT in the game yet)
 - One command per named moment (tools/scenario.sh <name>): loads a made-up save built with the game's own rules code, sets the moment up, takes the stills, then puts the Mac's real save back. 18 moments from this week's hand-made stills. Nothing of it is in any phone build (a test checks).
 
