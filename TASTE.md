@@ -28,6 +28,8 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 - A thrower facing one way while the ball goes another (1 Dec, standing rule).
 - Dead waits; anything not skippable (standing rule).
 
+- A flat rewards screen: a static list of three numbers with icons, lots of dead space, a generic glowing podium, one CLAIM button. He called a big baseball game's mobile rewards screen "very mid" (9 Dec). Ours must move, count up, burst and feel earned. (The one idea worth keeping: showing WHERE the points came from, e.g. +204 gameplay, +400 moment, as lines that count in one by one.)
+
 ## How he judges
 - On his phone, in motion. Stills and mocks are a first look only.
 - Against the web build: "the web game did this better" is a fail. Check the web version first and match or beat it.
