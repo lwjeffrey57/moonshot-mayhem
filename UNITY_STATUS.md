@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 14:27: player names plan (Unity 0822b280; plan only)
+- A made-up baseball name from the first open; Game Center's name fills in only until the player picks one; an offline word filter on every name shown; change any time; no uniqueness needed (Apple shows its own nickname on its boards). Kids: an age question only when he first types a name or shares a link; under 13 picks from safe words only.
+
 ## 9 Dec 14:22: CAMPAIGN 9: three plans (plans only, nothing built)
 - `Handover/challenge_juice_plan.md` (Unity repo): the HR Challenge's Juice economy. Today a Juice homer refunds its bar, so Juice is free power (2,000 simmed rounds: a skilled spammer scores 4.8x a non-user). Rec option A: earn it (half a bar a homer, a full bar on perfect timing, no refund, one Overdrive swing); the Derby starts empty as in the web build.
 - `Handover/purchases_plan.md`: selling and ads on the App Store (subscription rules, restore, refunds, ATT timing, privacy manifest and label, app-ads.txt, the age question). Rec: 13+, not the Kids category, a neutral age question with kid-safe ads under 13.
