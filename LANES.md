@@ -93,3 +93,6 @@ MOTION 1 session_0188FLK4MkGLBUu3gTaRZK6j (Opus high, Mac). UI animation feel: s
 
 ## Taste file (9 Dec)
 Every lane reads `TASTE.md` in the design repo (lwjeffrey57/moonshot-mayhem) before any look or feel job, and checks its work against it. The dispatcher adds a line every time the owner says he loves or hates something, and writes every miss into its 'How we've been wrong' list.
+
+## Saved keys (9 Dec)
+Every new saved key (mm_*) goes into ProfileReset.cs (wipe list or keep list) in the same patch; ProfileResetTests fails otherwise.
