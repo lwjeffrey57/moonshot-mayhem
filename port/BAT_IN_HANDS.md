@@ -51,3 +51,4 @@ Fable isn't available to him until Wed 9 Dec. Until then (once the Mac is back),
 9. **Razor in the stance (owner, 9 Dec, port/look/phone_210):** the bat passes through his gloves. Tilt it a little more FORWARD (toward the pitcher) on the same plane so it sits in the grip instead of through the hands.
 10. **VREL in the stance (owner, 9 Dec, port/look/phone_211):** better than Razor, but the bat clips through the TOP hand; the bottom hand is fine. Needs a little more angle so it seats in the top hand.
 11. **HARD RULE (owner, 9 Dec):** any angle change must never put the bat through the batter's head or any other part of his body (helmet, shoulder, arm, torso). Check the whole body, not just the hands, through stance, load and swing.
+12. **ZENON in the stance (owner, 9 Dec, port/look/phone_212):** the angle isn't bad; tilt a little more FORWARD so it doesn't clip through his BOTTOM hand as badly.
