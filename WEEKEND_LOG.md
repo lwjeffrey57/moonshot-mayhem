@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SCREENS: plans for 76 Derby spray chart (patch est 90 prep / 40 editor; started) and 31 QTE polish (from code only; patch est 120 / 60 editor; held behind FIELDING's 100 needle mix, SCREENS owns the look and response). Owner Qs: which QTE kind feels worst, look or response; OK a .6 s skippable hold on a miss?
 - Owner: mix the needle timing QTE into defensive throw plays (IF, OF, catchers). PRELAUNCH 100; sent to FIELDING (find today's mix, plan, patch; ahead of the catcher picture patch).
 - SHOWS 10 Derby findings (9a5d068): hidden fielders still play in Derby: an invisible outfielder robs 30% of the homers that just clear the wall (the web build does this too), fielder out calls, a throw from nobody, the ball floating at a hidden glove, OFF HIS HEAD off a hidden fielder. Ruled (from the owner's 'no fielders'): no rob roll in Derby, a plain OUT!, no throw, the ball finishes its flight, no OFF HIS HEAD. Blocked until derby 1-3 land (asked the Foreman for an early landing or a loan). SHOWS meanwhile: 48 halo board starter set.
 - CAMPAIGN 83-3..6 ready (cf63ce4): HUB (ladder now, table on flag), MATCHUP INTRO (2.5 s, skippable), RESULT (no per-inning boxes; XP not shown), RESTYLE of every campaign card. Ests 2-4 h vs actuals 3-8 min (prep, not editor: asked lanes to give editor-minute estimates too, for D95). Next: screens 4 and 8 behind the table flag, then the cup cards. Canva owed: hub, intro, result card, 3 HOW IT WORKS panels, cap icon, ace head shots.
