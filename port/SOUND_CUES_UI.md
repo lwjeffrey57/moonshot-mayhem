@@ -36,6 +36,71 @@ Not used yet: `ui_out` (screen leaving; exits have no motion on purpose, so inpu
 
 The stars on the post-game screen each ring a rising note today; that reuses the tick family. If you want a special sound for them, make one called `star` (0.2 s, a bright bell).
 
+
+## Copy-paste prompts (ElevenLabs > Sound Effects)
+Copy each box whole and save the download with the name above it. If `stamp`, `streak_grow` or `ui_in` sound odd with "synth bells", delete those words for those three.
+
+**1. level_up**
+```
+Triumphant arcade level-up fanfare, five quick rising notes ending on a bright chord with a deep punchy low hit under the last note, 1.4 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**2. streak_day7**
+```
+Celebratory reward fanfare with a fiery whoosh and a big bright chord, sparkling tail, 1.8 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**3. reveal_pop**
+```
+Bright two-note rising pop for a reward reveal, sparkly, 0.5 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**4. reveal_wind**
+```
+Short rising anticipation swell, quick reverse shimmer building up, 0.4 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**5. count_tick**
+```
+Single tiny glassy tick, very short and clean, 0.06 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**6. count_done**
+```
+Short satisfying landing chime, two bright notes resolving, 0.3 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**7. bar_chunk**
+```
+Short rising synth blip, quick and bright, 0.12 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**8. stamp**
+```
+Heavy stamp impact, low thud with a sharp slap on top, no ring-out, 0.35 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**9. coin_land**
+```
+Single small crystal clink, like a pebble of glass landing, 0.1 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**10. streak_grow**
+```
+Soft fire whoosh swelling up with a warm crackle, 0.6 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**11. streak_pip**
+```
+Tiny bright bell ping, single note, 0.09 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**12. badge**
+```
+Medal earned sound, a solid thud followed by a clear ringing bell, 0.8 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**13. new_best**
+```
+Short hype sting for a new record, quick rising arpeggio ending on a bright accent, 0.8 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**14. ui_press**
+```
+Very soft short UI click, rounded and quiet, 0.05 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+**15. ui_in**
+```
+Soft quick air swish, subtle, 0.2 seconds, glassy synth bells, space shimmer, arcade, clean, C major, no voice, no music bed
+```
+
 ## How to make them
 1. Make #1 (`level_up`) first, about 5 tries, and pick the one you love. It sets the sound family for the rest.
 2. Then #5, #9 and #11. These three play many times in a row, so they must be tiny and never annoying.
