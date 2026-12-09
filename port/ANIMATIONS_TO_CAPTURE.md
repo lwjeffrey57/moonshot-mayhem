@@ -19,6 +19,7 @@ Session 3, catcher (someone throwing real pitches):
 - B: receiving set, 9 zones first, then way up / in / away / dirt block / passed ball.
 - B: transfer and throw to 2nd on a steal.
 Session 4, outfield and wall:
+- A: losing a fly in the lights: look up, shield the eyes with the glove hand, ball drops near him, turn and chase (9 Dec, for item 96).
 - B: robbing a homer at the wall (2-3 versions), laid-out dive both sides, leaping catch.
 Session 5, mound:
 - B: 3-5 windups and deliveries with different arm slots.
