@@ -32,6 +32,9 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 
 - Anything JARRING or 'clearly vibe coded' (9 Dec): hard cuts, flashes, two screens at once, text before its panel, layout jumps, mismatched speeds, sound cutting off. Every hand-off (game to menu to animation) must be smooth and feel like one designed product.
 
+- The 12 Canva UI mocks (9 Dec): "a little vibe coded, AI slop, but a start": placeholders, not targets. The real build must look hand-made and consistent.
+- STANDING: don't change the Home loading screen or the mode select screen (he likes them as they are, 9 Dec).
+
 ## How he judges
 - On his phone, in motion. Stills and mocks are a first look only.
 - Against the web build: "the web game did this better" is a fail. Check the web version first and match or beat it.
