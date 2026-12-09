@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- SHOWS 12: shows_juice_callout_out (6f5aad89; Foreman 10; applies alone): the 'JUICE PITCH! · name' plate after a taken Juice pitch is gone, no empty slot; the pitch line still names it (after a swing it reads 'JUICE PITCH · name · MPH'). Mountains patch now on remote (d8165635). FOR 4b BATCH. SHOWS 12 standing by.
 - USAGE 15% at ~2 pm (target 15-18% by bed). Plan (owner wants the UI v1 suite before bed): Foreman finishes 4a + 4b tonight; the UI suite helper finishes and is delivered tonight; prep lanes finish the job in hand (SCREENS challenge setup plan, SHOWS callout removal) and start nothing new; shut down after 4b. Expect ~20% by bed; Thursday aims ~30%.
 - MOTION final_plate (d7722373; ~3 min): achievement plates no longer land on FINAL's title (none in the 1.6 s before FINAL; with a payout the badges are the payout chips; with none, a free slot outside the column after .8 s; League run screen counts as a menu). ads_in_flow re-made on 4a with the floor fix. Order: ads_in_flow, final_plate. FOR NEXT FOREMAN BATCH.
 - OWNER: drop the 'JUICE PITCH: <name>' callout (added 8 Dec); the pitch location/type/mph line + the fire trail carry it. To SHOWS 12, small patch, no rush.
