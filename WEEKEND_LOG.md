@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- USAGE (owner: 7% of the week used by Wed morning; be smart, don't slow real progress): the editor is the bottleneck (~2 days of patches queued). Prep lanes finish their current job and stand by: SHOWS 12 after 63, SCREENS 5 after the 31 independent steps, FIELDING 9 after the catcher picture patch, CAMPAIGN 9 after notifications. Fable runs only on its editor turns. The Foreman keeps going. New lanes start only when the editor queue drops below ~half a day.
 - CAMPAIGN 8 handed over (617681d); 26 notifications plan (44d47ce): a 7-day planner, one notification a day max (streak at risk > freeze > daily ready > League waiting > come back on days 3 and 7, then quiet), quiet 9 pm to 9 am, 4 switches in Settings. CAMPAIGN 9 started (session_0188FLK1LBRYYn4n2DJQsueE, Opus high): write the patch (last-chance off), then the moonshot chip.
 - FIELDING 8 handed over (617681d); FIELDING 9 started (session_0188FLK291Ek9ueu48rnwPLK, Opus high): catcher picture patch, (h) snags, (b) base shot, 80, seed-throw look; (e) crow hop briefed for Fable.
 - SCREENS 4 handed over (e8b4083); SCREENS 5 started (session_0188FLK2VdDaoBoyT6pvjGSJ, Sonnet, effort high): 31 QTE polish, the parts that don't wait on the owner's answers first.
