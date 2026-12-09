@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- Copy review 2B published (private, built from the private sheet 2b, 181 lines): https://claude.ai/artifact/Lu8qjKMn1rSyDitrq4tG6D. SCREENS next: 88 bullpen UI plan + patch, career lines on the player card. Owner sent Diode (shoulder clip, BAT_IN_HANDS 27) and Servo box (26). Foreman 3: 89f item 0, screens 85b+fte2 item 0b; still waiting on the editor from the bat chat.
 - Owner: Servo walk-up hand separation (BAT_IN_HANDS item 25) sent to Fable: find the clip and every body on it; check the Tripo hand bones.
 - CAMPAIGN 8: item 83 plan done (a381b89, est 30 / actual 25): 11 screens incl. hub, matchup intro (2.5 s, skippable), result, table moves; Canva list. Owner calls D112 (standings: ladder vs real 5-club table, rec B) and D113 (HOT CORNER too rare, rec widen); HOW IT WORKS panel copy to copy review. Step 3 (R5-R8 land-ready) next.
 - FIELDING 8: 89f MAKE THE PLAY camera patch ready (3dc8a79, est 45). Measured at 440x956 upright: before, the ball 7 m out was off the right edge (x 1.13) and entered only ~3 m from the glove; after (12 m back, 3 m to glove side), fielder x .37, ball x .71, left/right/straight alike within .03; eases to the throw framing .25 s after the pick. 89a folded in: the ball used to stop 3 m short and vanish at .42 s while the glove picked at .7 s; it now rolls into the pocket on the pick frame and stays in glove/hand. 5 fielding patches stack, 40/40. Stills need the editor. Sideways unchanged.
