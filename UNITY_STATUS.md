@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 9 Dec, 11:23: LEADERBOARDS, plan and patch (Unity 1c5b4e55; a patch for the Foreman, NOT in the game yet)
+- ONLINE 1 (owner's ask 9 Dec; Game Center at launch). Plan `Handover/leaderboards_plan.md`: four boards (DAILY score, DERBY points, LONGEST homer, GAUNTLET), everyone and friends, a result line ("YOU BEAT 62% OF PLAYERS TODAY · #3 OF 7 FRIENDS"), the Game Center name fills the profile name only while it is still the default. Core interface with a seeded fake for the rig and tests; score caps in Core; the Apple adapter written but not built (the package waits for the owner's OK and the paid account).
+- Off by default: no icon, no line, nothing sent. No new saved key, no network, no package. Compiles 0 errors, 6 new tests pass outside the editor. Not seen in the editor or on the phone.
+- Question for Design in the plan: the Daily board's day (recommend one world day turning at 08:00 UTC).
+
 ## 9 Dec, 10:02: QA sweep, saves and sim, patches only (Unity 46d4e94; NOT in the game yet, after the Foreman queue)
 - Seeded CPU games through Core with a rules audit plus an event audit: 3,382 plate games (Play Ball, situations, a year of batting Dailies, Derby / moonshot), 4,000 mound halves; every game ends, no stuck state, every race at the bags gets the winner's call. One fault: a Daily's line score did not add up to R (fixed).
 - Saves killed at every step on a fake clock: 300 League runs (9,239 moves, a kill before each), all load the same and play on the same; the streak stuck at "done" after a game played with the phone's date set ahead (fixed: a save 2+ days ahead reads "alive"; a UNITY_FIRST row is owed); 1,029 resumed games killed 5,840 times and put back, plus decided put-backs: a decided game came back with PLAY BALL over the FINAL (fixed).
