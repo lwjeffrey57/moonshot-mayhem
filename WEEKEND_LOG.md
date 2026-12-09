@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SHOWS 11: 48a/48b halo patches (eb76c82; prep est 90+45 vs actual ~7+5; editor est 70); the shader is uncompiled until the Foreman's bench. UNITY_FIRST row added. Mound-half freeze follow-up OK'd. SHOWS next: 47 light show plan while derby 1-3 are pending.
 - SCREENS: screens_derby_spray ready (76; est 90 / actual ~100 prep, 40 editor): each homer's arc drawn one at a time (~5.5 s), true feet + tag, longest gold, far shots bent back to stay in frame, tap shows all, next tap FINAL, sideways top five, Reduce Motion. Lands after shows_62. SCREENS next: 31 QTE polish (look and response only).
 - CAMPAIGN 83-7 (full standings + THE TABLE MOVES, behind the flag) and 83-8 (cup cards) ready (63f68f4). The whole 83 set is ~195 editor min estimated vs ~47 min prep actual (first real editor-vs-prep split, for D95). Routed to the Foreman (the lane's tool held its send on a name check). CAMPAIGN next: PRELAUNCH 8 daily login reward plan.
 - FIELDING: needle-on-throws plan (est 1 h prep, 20 editor): throws go from arrows 54 / mash 19 / needle 27 (19% repeats; MAKE THE PLAY was always arrows) to 42 / 15 / 43 with no repeats; same outcomes; modeled ~2-3 fewer outs per 100 on MAKE THE PLAY. UNITY_FIRST row added. Patch underway, ahead of the catcher picture patch.
