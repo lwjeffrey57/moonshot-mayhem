@@ -87,3 +87,6 @@ Whoever installs a phone build sends the dispatcher one line: the build tag, the
 
 ## Overnight (7 Dec)
 Whoever is last on the editor before about 4:30 am ET does one phone build with everything committed since the last build and tells the dispatcher the tag and contents. Long soaks run only when the queue is otherwise empty.
+
+## MOTION lane (new 9 Dec)
+MOTION 1 session_0188FLK4MkGLBUu3gTaRZK6j (Opus high, Mac). UI animation feel: screen transitions, buttons, reward reveals, count-ups, XP bar + LEVEL UP, daily streak, coins flying, badges. Off-editor: motion spec (Handover/motion_spec.md) + a reusable Motion kit + 2-3 wired moments as patches for the Foreman. The dispatcher mocks the key frames in Canva. Fable polish pass possible after the reset.
