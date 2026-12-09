@@ -90,3 +90,6 @@ Whoever is last on the editor before about 4:30 am ET does one phone build with 
 
 ## MOTION lane (new 9 Dec)
 MOTION 1 session_0188FLK4MkGLBUu3gTaRZK6j (Opus high, Mac). UI animation feel: screen transitions, buttons, reward reveals, count-ups, XP bar + LEVEL UP, daily streak, coins flying, badges. Off-editor: motion spec (Handover/motion_spec.md) + a reusable Motion kit + 2-3 wired moments as patches for the Foreman. The dispatcher mocks the key frames in Canva. Fable polish pass possible after the reset.
+
+## Taste file (9 Dec)
+Every lane reads `TASTE.md` in the design repo (lwjeffrey57/moonshot-mayhem) before any look or feel job, and checks its work against it. The dispatcher adds a line every time the owner says he loves or hates something, and writes every miss into its 'How we've been wrong' list.

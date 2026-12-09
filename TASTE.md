@@ -1,0 +1,36 @@
+# The owner's taste (read before any design, look or feel job)
+
+Every lane reads this before designing anything the player sees or feels. Add a line whenever the owner says he likes or hates something, with the date and his words. Newest at the top of each section. Dispatcher keeps it current.
+
+## What he loves (the bar to hit)
+- The ALIEN Overdrive homer show: the only special show he calls decent (9 Dec). It is the bar for the others.
+- The web build's Juice pitch trails: their unique design and color per pitch (9 Dec). Keep them, just make them more visible (fire).
+- The bats in the hands after the first pass: "much much better... not perfect but way way better" (9 Dec).
+- Broadcast-TV moments: the Derby spray chart of arcs over the park, the longest in its own color (9 Dec, sent TV stills as reference only).
+- "Sweet, addicting" menu motion: rewards, XP, level up, streak (9 Dec).
+
+## What he hates (never ship these)
+- Anything that looks FORCED or RIGGED: a ball that turns in mid-flight toward a show's target. The ball must look like you hit it that way: one straight line from the bat, at rocket speed the whole way (9 Dec).
+- A ball that looks slow or floaty in the second half of a show (9 Dec).
+- The ball changing size between shots, or a giant ball (9 Dec, scoreboard hit; standing rule: ball size consistent).
+- A ball clipping through scenery (the scoreboard) (9 Dec).
+- Fat blue trails in the special homer shows (9 Dec).
+- Weak payoffs: a scoreboard short-out that doesn't hit hard; too few camera angles on a big moment (9 Dec).
+- Skating / running in place: feet not matching the ground gained (SS through a grounder, OF crow hop) (9 Dec).
+- Fielders warping or snapping to the ball (9 Dec).
+- Hands not on the bat as one grip; bottom hand open or off the handle (9 Dec, CPU hitters and Tripo bodies).
+- A taunt aimed at nobody: taunts face the pitcher (9 Dec).
+- A thrower facing one way while the ball goes another (1 Dec, standing rule).
+- Dead waits; anything not skippable (standing rule).
+
+## How he judges
+- On his phone, in motion. Stills and mocks are a first look only.
+- Against the web build: "the web game did this better" is a fail. Check the web version first and match or beat it.
+- Variety: he notices repeats ("I've seen everything").
+- Plain words. He'll say "do your best, let's see how it looks": take the call, build it, ship it to the phone.
+
+## How we've been wrong before (so we aren't again)
+- 6 Dec: read "a fire trail" as one violet trail for every pitch; he meant a fire trail per pitch type. When a message seems cut off or vague, ask once in one line.
+- 9 Dec: lane time estimates ran 5-15x high on prep; editor time is the real constraint.
+- 9 Dec: the catcher was paced to arrive WITH the ball and was still running at the catch. A fielder who makes a catch is set before the ball arrives.
+- 3 Dec / 9 Dec: "ball goes through the board" was a dispatcher default; he doesn't want clipping. Don't lock in a default that touches the look without showing him.
