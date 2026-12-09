@@ -3,7 +3,7 @@
 Every lane reads this before designing anything the player sees or feels. Add a line whenever the owner says he likes or hates something, with the date and his words. Newest at the top of each section. Dispatcher keeps it current.
 
 ## What he loves (the bar to hit)
-- The ALIEN Overdrive homer show: the only special show he calls decent (9 Dec). It is the bar for the others.
+- The ALIEN Overdrive homer show: the only special show he calls decent (9 Dec). Its cameras and pacing are the bar; but its ball also turns off the bat, which he flagged (9 Dec): fix that too.
 - The web build's Juice pitch trails: their unique design and color per pitch (9 Dec). Keep them, just make them more visible (fire).
 - The bats in the hands after the first pass: "much much better... not perfect but way way better" (9 Dec).
 - Broadcast-TV moments: the Derby spray chart of arcs over the park, the longest in its own color (9 Dec, sent TV stills as reference only).
