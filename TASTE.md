@@ -49,3 +49,4 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 - 9 Dec: lane time estimates ran 5-15x high on prep; editor time is the real constraint.
 - 9 Dec: the catcher was paced to arrive WITH the ball and was still running at the catch. A fielder who makes a catch is set before the ball arrives.
 - 3 Dec / 9 Dec: "ball goes through the board" was a dispatcher default; he doesn't want clipping. Don't lock in a default that touches the look without showing him.
+- 9 Dec (build 5): the straight-line OD show fix (od1-3) was shipped without checking the first half second off the bat; he called the HIT IT INTO ORBIT and alien launches 'atrocious'. Prove the launch frames (0 to .5 s) on every show, not just the flight.
