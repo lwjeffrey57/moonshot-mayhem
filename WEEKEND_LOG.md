@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- FIELDING: needle_throws patch ready (80c751d; prep est 60 / actual 35; editor est 20), 104 tests pass off-editor. Queued ahead of the catcher bundle.
 - CAMPAIGN: PRELAUNCH 8 daily gift plan + patch (4becbec; prep ~30 actual, editor est 40), OFF behind LoginCalendar.On until D104. 7-box XP calendar (50..250, day 4 a streak freeze), laps x1.25 / x1.5, never resets, missed days lose nothing, a 4th Home icon after the first game, no popups, no Juice (D110). Queued after 83-8. CAMPAIGN next: 25 reward loop plan.
 - SHOWS 11: 48a/48b halo patches (eb76c82; prep est 90+45 vs actual ~7+5; editor est 70); the shader is uncompiled until the Foreman's bench. UNITY_FIRST row added. Mound-half freeze follow-up OK'd. SHOWS next: 47 light show plan while derby 1-3 are pending.
 - SCREENS: screens_derby_spray ready (76; est 90 / actual ~100 prep, 40 editor): each homer's arc drawn one at a time (~5.5 s), true feet + tag, longest gold, far shots bent back to stay in frame, tap shows all, next tap FINAL, sideways top five, Reduce Motion. Lands after shows_62. SCREENS next: 31 QTE polish (look and response only).
