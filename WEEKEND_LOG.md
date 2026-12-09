@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- SHOWS 12: 63a/b/c scoreboard prep done (Unity 10a9e26; order 48a,48b,47a,47b,63a,63b,63c; shader not compiled, nothing seen; editor est 130 / prep est 255, actual ~15). Routed to Foreman 4 after phone build, Fable, 0b. SHOWS 12 standing by; Derby polish waits for derby 1-3. D115 reach is now one number (Ballpark.ScoreboardY0 = 30f). Editor queue now well past half a day: no new prep until it drains.
 - OWNER RULE: if Fable runs heavy after the first pass, the next pass waits for the weekly reset (Wed 16 Dec 6 am ET) unless the budget clearly allows it this week. Added to LANES.md Usage pacing.
 - SCREENS 5: PRELAUNCH 31 QTE polish prep done (Unity 27457c1, Handover/patches/screens_qte.md; 7 patches, EventPanel.cs; editor est 45 / prep est 120, actual 12). Routed to Foreman 4 queue after the phone build and Fable's turn. SCREENS 5 standing by. Owner still owes Q1 (look vs response feels worst) and Q2 (.6 s miss hold, built off).
 - 8:30 am HAND-OVER DONE: new master session_0188FLK3doNkpZVxgdRUn7Uq titled 'Moonshot Mayhem Design (master)'; trust card allowed; all 6 lanes told where to report; Unity repo attached read-only (f0e7f31). Foreman 4 at 8:26: MAKE THE PLAY before-stills running, then camera + 97 + 82 patch, after-stills, stuck-save proof, then the phone build (guess 10-11 am ET). Owner asked ETA.
