@@ -53,3 +53,4 @@ Fable isn't available to him until Wed 9 Dec. Until then (once the Mac is back),
 11. **HARD RULE (owner, 9 Dec):** any angle change must never put the bat through the batter's head or any other part of his body (helmet, shoulder, arm, torso). Check the whole body, not just the hands, through stance, load and swing.
 12. **ZENON in the stance (owner, 9 Dec; his screenshot could not be saved to the repo, words only):** the angle isn't bad; tilt a little more FORWARD so it doesn't clip through his BOTTOM hand as badly.
 13. **BRICKHOUSE (and maybe GORMAK) in the stance (owner, 9 Dec, port/look/phone_212):** the bat needs to be NEARLY VERTICAL in the hands. Worse on bodies without gloves: GORMAK's bare hands show really bad clipping. Check every gloveless body first.
+14. **VANTA in the stance (owner, 9 Dec, port/look/phone_213):** not too bad; a little more FORWARD tilt so the bat doesn't clip through the BOTTOM hand as much (same note as Zenon).
