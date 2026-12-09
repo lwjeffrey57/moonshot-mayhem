@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- FIELDING 8 handed over (617681d); FIELDING 9 started (session_0188FLK291Ek9ueu48rnwPLK, Opus high): catcher picture patch, (h) snags, (b) base shot, 80, seed-throw look; (e) crow hop briefed for Fable.
 - SCREENS 4 handed over (e8b4083); SCREENS 5 started (session_0188FLK2VdDaoBoyT6pvjGSJ, Sonnet, effort high): 31 QTE polish, the parts that don't wait on the owner's answers first.
 - MODEL CHECK (owner asked, read from each session's record): Foreman 3 Opus/medium OK; HITTING Fable OK; FIELDING Opus/high OK; SCREENS Sonnet/high OK; CAMPAIGN Opus/high OK; SHOWS 12 Opus with effort not set (the table says high for judgment patches; effort can only be set at creation, so new SHOWS chats get effort high). Dispatcher Opus. MEMORY: Foreman 91%, Campaign 85%, Screens 63%, Fielding 50%, all past the half rule; all four told to write handovers; Foreman 4, CAMPAIGN 9, SCREENS 5 and FIELDING 9 to start from them.
 - CAMPAIGN: 25 payout panel ready (0e7e48e; prep ~15, editor est 55): 25a on the Play Ball, Daily, Derby and Gauntlet final screens (+ NEW CELEBRATION words), 25b on League screens after 83-8. Reasons always add up to what Career pays (tested); no new pay, no Juice. Risk: the sideways final screen shrinks to ~57%. Moonshot chip after 62. CAMPAIGN next: 26 notifications plan.
