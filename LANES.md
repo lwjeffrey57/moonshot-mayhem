@@ -53,6 +53,9 @@ Source: Anthropic's guidance (Claude Code team, Jul 2026) the owner shared. Two 
 
 When a chat gets it wrong, check the brief first (vague ask, missing file, wrong tools). Then ask: did it not KNOW enough (it had the context, tried, still wrong) -> a bigger model; or did it not TRY enough (skipped a file, didn't run the tests, quit a refactor halfway) -> higher effort. Never max effort as a habit: it burns the owner's usage fast. A model is set when a chat starts, so changes happen at the next hand-over or new chat.
 
+## Checking models (owner asked, 9 Dec)
+The dispatcher reads each lane's session record (get_session: model, effort_level, context_usage) at every new start and once a day; it logs the result in WEEKEND_LOG. Always pass model AND effort when starting a chat (effort can't be changed later). Any lane past half memory hands over.
+
 ## Two habits for every lane chat (dispatcher, 6 Dec, owner said yes)
 - Before waiting on a long run (tests, a phone build), post one plain line: what's running and when you'll be back ("Testing, back in about 20 minutes"), so an idle-looking chat isn't mistaken for a stuck one.
 - One job at a time; hand over at about half memory, not later.
