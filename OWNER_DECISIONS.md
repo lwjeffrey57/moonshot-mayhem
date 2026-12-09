@@ -64,6 +64,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 9 Dec | STREAK = ONE MINIMUM ACTION, ANY MODE: "daily streak should be based on completing one minimum viable action for everyone regardless of what they play." A day counts on finishing any one Play Ball game, League game, Derby round or the Daily (opening the app or quitting early doesn't). Daily Victories rewards stay on top. Sent to CAMPAIGN 9. | dispatcher |
 | 9 Dec | CURRENCY IS MOON ROCKS (for now): "we can go moonrocks for currency for now, fits the theme". The in-game currency is MOON ROCKS everywhere (counter, payouts, shop, fly-to-counter motion, store copy). | dispatcher |
 | 7 Dec | PLAY BALL FIRST, THEN THE CAMPAIGN: "i still want to kinda perfect the play ball game mode before i say let's start adding content from the game into the campaign so i can reliably chop up parts of the game into segments and know it won't break or bug out". Campaign stops that reuse game slices wait until Play Ball passes a stability bar (see WEEKEND_LOG 7 Dec); campaign screens and rules work (D88, D89) can still be designed. | WEEKEND_LOG.md |
 | 6 Dec | CELEBRATIONS AND THE 12+ RATING (was D94): "no up yours". p_upyours comes out of the game (moved to an archive folder, never deleted); p_twerk stays. | Unity Docs/audit/COUNTS.md |
