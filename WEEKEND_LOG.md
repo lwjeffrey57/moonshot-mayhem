@@ -3,6 +3,7 @@
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
 ## Wed 9 Dec
+- 8:30 am HAND-OVER DONE: new master session_0188FLK3doNkpZVxgdRUn7Uq titled 'Moonshot Mayhem Design (master)'; trust card allowed; all 6 lanes told where to report; Unity repo attached read-only (f0e7f31). Foreman 4 at 8:26: MAKE THE PLAY before-stills running, then camera + 97 + 82 patch, after-stills, stuck-save proof, then the phone build (guess 10-11 am ET). Owner asked ETA.
 
 - MASTER HAND-OVER (owner: yes, do it automatically): Foreman 4 started (session_0188FLK52qVBDyLru6gAJhmQ, Opus medium) from Foreman 3's f0e7f31 (97 + 82a/b saved as a patch to land with the camera). DISPATCHER_HANDOVER.md written. New master session_0188FLK3doNkpZVxgdRUn7Uq (Opus medium); old master retitled 'retired 9 Dec, use master'. Tasks bound to the old master switched off (lanes check-in, Wednesday plan, Canva poll; they were failing 'access denied' anyway). Owner to pin the new master.
 - Owner: Fable usage is fine as long as it's effective and efficient. Fable keeps its editor turns and feel jobs; each turn gets a tight list and must end with before/after stills.
