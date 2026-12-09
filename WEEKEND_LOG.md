@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SHOWS 8 handed over at half memory; SHOWS 9 started (session_0188FLK1awvJwapJS8Ga2AD4, Opus): PRELAUNCH 4 two homer cameras, then Derby lefty card. Foreman 3 ack: MAKE THE PLAY camera is item 0 of the next-foreman queue (4e76618); 96 and 62 queued. Foreman is waiting for the bat chat to hand back the editor. Owner's own batting photos described in words to Fable (barrel tipped forward over the helmet 15-45 deg, hands together at back-shoulder/ear height, back elbow up); photos kept out of the repos (personal).
 - SHOWS 8: patch 62 MOONSHOTS (D83) at the Foreman (est 35 editor min; prep actual ~40). Badge names FIRST MOONSHOT / MOONSHOT MACHINE / MAN ON THE MOON go to copy review. 'Hit 2 moonshots' can't be a Daily goal (Daily is one at-bat; adding to the table shifts every day's pick): D111. UNITY_FIRST row added. Shows next: PRELAUNCH 4, two new homer cameras.
 - Owner moved 89f (MAKE THE PLAY camera: back and left so vertical shows the infielder fielding, esp. balls to his left) plus 89a (smoother ball into glove) UP: Fielding 8 told to do it next; Foreman told to slot it first after the current build, ahead of R5-R8.
 - FIELDING 8: patch 96 ready (d553eef, est 40 min): the mound half had NO error close-up (CPU's lights close-up was batting-half only); now shared. Bare-hand bend-over blend off on lights plays (likely the fumbling). A 'shield the eyes' clip doesn't exist (new art; add to the shoot list). 4 fielding patches stack, 40/40 tests off-editor.
