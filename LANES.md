@@ -105,3 +105,6 @@ The owner added Unity's official Claude plugin (unity-technologies/unity-agent-p
 
 ## SOUND lane (new 9 Dec)
 SOUND 1 session_0188FLK3cVzHGxsue6UXUTw4 (Opus high, CLOUD, ElevenLabs connector): makes sounds and audits them; commits only Handover/sound/ in the Unity repo; never Assets or the editor. MOTION (Mac) puts approved sounds into the game. The owner picks final sounds by ear.
+
+## Sound files in Drive (9 Dec)
+Every sound or music file made for the game also goes to the owner's Drive: Moonshot Mayhem/Sounds (folder 1D0vh9iG7t67eQUB_JlyBbFk4LcGQ7fw8), with Menu themes (1dH5zzO7UuhbfhWe5bPZY41vVe_jdXLNp) and UI sounds (paid plan) (1hQQlBAzA_bV79zAfrVXs8m3YYQO5Mc96). The dispatcher uploads (Drive connector, from its scratchpad) unless the SOUND lane can.
