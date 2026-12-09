@@ -4,6 +4,7 @@ Newest at the top. Every Unity change and every call made for you goes here, in 
 
 ## Wed 9 Dec
 
+- SHOWS 11: 47a/47b light show patches (3677b96; prep est 120+60 vs actual ~15+8; editor est 105); two shaders uncompiled until the Foreman. Walk-off and slam always, OD no-doubters alternate with lasers (light-moment odds unchanged). Placeholder sound only. Overlap with the unapplied art_towers noted. SHOWS next: 63 scoreboard plan.
 - CAMPAIGN: 25 reward loop plan (bdf0282, actual ~5): today every payout is one line of text. Plan: one shared payout panel drawn IN PLACE in each result screen (~2.4 s: reason lines count up, level bar fills, level-up beat with the new celebration, chips for badges/moonshots/Daily, what's next); one tap to the end, no extra screen. OK'd in place; League stops pay no career XP; NEW CELEBRATION words restored. Patch: prep est 60, editor est 50.
 - SHOWS 11: the mound freeze folded into 48a (re-cut a730e26). 47 light show plan (prep actual ~5): a ~6.5 s show (CUT, BLACK, SWEEPS on a 128 beat, UP), never during a pitch, skippable, never with lasers on the same homer; walk-off and slam always, OD no-doubters split with lasers; no Derby/modes/Daily, never for the visitors; budget +0.4 ms GPU, no real-time lights. Approved with its recs (UP replaces LIGHTS OUT's double blink). Editor est ~105.
 - FIELDING: needle_throws patch ready (80c751d; prep est 60 / actual 35; editor est 20), 104 tests pass off-editor. Queued ahead of the catcher bundle.
