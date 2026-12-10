@@ -155,3 +155,6 @@ ADDED 9 Dec night (owner): (a) a REWARD REVEAL for cosmetics after LEVEL UP (and
 
 ## The earned rule (owner, 10 Dec)
 Every lane touching flight, shows, cameras, targets, props or combos follows TASTE.md 'THE EARNED RULE': the outcome comes only from the player's inputs and real physics; presentation follows reality; guard test that the drawn path equals the physics path at contact.
+
+## Challenge rules are data (owner, 10 Dec)
+"Make sure HR Challenge rules etc are easily editable for if/when we include it in the League mode, chopping it up into smaller segments or challenges." All HR Challenge rules live in one Core data object (ChallengeRules presets: outs/limits, scoring, targets/combos, Juice rules, escalation steps, pitcher pool, callouts, end conditions); no Challenge numbers hard-coded in Sandbox. League stops can reuse a preset later.
