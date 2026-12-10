@@ -173,3 +173,10 @@ The master runs get_session on the Foreman and every running lane each time a ph
 - The Foreman runs df -h ~ before every iOS build and stops under 12 GB free; it may clear Builds/iOS-derived and ~/Library/Developer/Xcode/DerivedData (they rebuild).
 - The master asks for the free-space number with every build note. Under 15 GB: start a one-off cleanup chat on the Mac (list, skip anything written in the last 2 h, one owner yes, delete, report).
 - 10 Dec cleanup: Builds/iOS-derived + DerivedData (owner, Terminal) + two old scratch folders (7.9 GB) -> 31 GB free. Still there, live at the time: 304306918902 (8.6 GB), 860866378197 (6 GB), 933785818260 (2.6 GB).
+
+## NO HUNTING IN THE EDITOR (owner, 10 Dec: "learn from this moving forward")
+Foreman 5 spent 7+ min per try swinging homers at the Moon Mart just to photograph a roof. Rules for every lane and every Foreman:
+- A still of an OBJECT (a prop, a roof, a sign, a texture) uses a fixed camera pose or Scene-view framing, never a gameplay attempt.
+- A still of a MOMENT uses a scenario line. If it fails twice, stop: note "not seen", ship, and send the lane a "scenario missing" fault.
+- Every patch that adds something visible ships a scenario line or a camera pose that reaches it in one go (extends the scenario-kit rule).
+- The master watches the Foreman during still passes; any loop over 10 min on one still gets cut.
