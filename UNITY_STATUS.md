@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 06:22: ONLINE 10: LEADERBOARDS pages 43/44 + MVP PASS page 42 (Unity f1ba1e49; 2 patches for the Foreman, NOT in the game yet)
+- online_leaderboards_v1 (queue 9y, after 9h + 9k): the boards to UI v1 pages 43 (signed in) / 44 (signed out) on the fake boards: chips, FRIENDS/EVERYONE, the rows that fit with him +-1 after a gap, the other tab's line in the box, BEAT X / PLAY ..., offline -> page 50, a slide between boards. Daily: once his one shot is in, BEAT gives way to "YOUR SHOT TODAY IS IN · BEAT THEM TOMORROW".
+- online_mvp_pass (queue 9z, after 9y): page 42 with a TEST STORE in test builds only (BUY grants a test pass kept on the phone; NO FORCED ADS honours it); release untouched; no StoreKit, nothing sent.
+- For Design: the yearly 7-day trial is not on page 42 (Apple needs it shown); FREE DOUBLES / FREE CONTINUE vs today's ad offers (hidden, not free; D97 open); SAVE 50% is 49.9% rounded; BEAT on the Daily; the box on EVERYONE; plain avatars.
+- Proof: layout drawings of the real numbers (Proof/ui_v1/online_pages), not game stills; compiled playtest + release, 20/20 tests.
+
 ## 10 Dec, 05:06: CAMPAIGN 9: moonshot chip on the payout (Unity 1472e4aa; a patch for the Foreman, NOT in the game yet)
 - FINAL's payout gets a "1 MOONSHOT" / "n MOONSHOTS" chip when the game had one (550 ft+ in Overdrive), ahead of the badge chips. One line; applies on main.
 
