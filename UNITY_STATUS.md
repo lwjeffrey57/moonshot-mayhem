@@ -10,6 +10,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 08:15: HITTING analysis, difficulty curve (32a9d114, no game code)
+
+- `Proof/hitting/difficulty_dec10/ANALYSIS.md` in moonshot-unity: since 7 Dec only D103 and D107 changed outcomes. A sim of the real loop and CPU pitcher, with a hitter at the owner's timing check, finds before vs now the same or better at every tier. The walls are old: PERFECT under one 60 Hz frame from LEGEND up, and a squared-up aim of 2 to 7 mm at the top. A proposal (floors and new levers) went to the dispatcher.
+
 ## 10 Dec 07:58: SCREENS (owner TOP PRIORITY, via the ONLINE lane): screens_home_card_headline (main 9b4f5c4a, queue 13a, build 13)
 - Home's progress card is now the headline: two looks (1 ELECTRIC blue-violet, 2 GOLD gold-orange) with glow and rim light; the owner flips them in test builds from the pause row HOME CARD (A/B TEST). One-line big headline, a pulsing CONTINUE / PLAY chip, a thicker ring whose XP fills as Home opens, the RewardTease coin on the ring, a bigger flame, a LEVEL UP page ("1 GAME TO LEVEL 6"). The carousel is untouched.
 - Proof so far: drawings over his phone_236.jpg (Proof/ui_v1/home_card), not game stills; the Foreman's 3 scenario lines owe the real ones.
