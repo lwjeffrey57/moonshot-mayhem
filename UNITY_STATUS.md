@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 08:39: ONLINE online_hrc_boards (9caf27a1, queue on11, after cp6)
+
+- A second HR Challenge leaderboard. HR CHALLENGE (the escalating style; new Game Center id mm.hrc.points) sits beside CLASSIC (the old board keeps mm.derby.points), each reading its own best. League minis are on neither.
+- Five chips fit one row: 0.90 upright, full size sideways.
+- 24 tests pass in the .NET runner. Stills are owed.
+
 ## 10 Dec 08:29: PITCHING pitching_steal_test_speed (baeee8d0, queue pi3, test only)
 
 - The CpuSteals test went 103 -> 272 s. Two causes:
