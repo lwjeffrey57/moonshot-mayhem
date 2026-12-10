@@ -86,3 +86,6 @@ Big homers need swagger in the box: a smooth follow-through held a beat, then a 
 Like the bats: no two trails too similar. Trails that share (or nearly share) a primary color must have clearly different effects (shape, motion, texture), not just a shade shift. Applies to every future cosmetic kind.
 Trails are never so thin or faint that you cannot tell what they are: at least about ball-wide through most of their length, readable over sky, lit field and Moon ground, identifiable in the first 0.3 s (owner, 10 Dec). A test enforces it.
 "Full" not "fat" (owner, 10 Dec): when he asks for a thicker or fuller trail he means dense, rich, gap-free and readable, not wider. Trail width stays modest (about ball-wide, ribbons up to ~1.35x).
+
+## Rating gem beside the name (owner, 10 Dec)
+Wherever a player name shows (placards, walk-up card, squad, player card, lineups, results), the rating gem sits right next to it, big enough to read at a glance. One gem look for a rating everywhere (the cut stone), and it has to read on navy and over the field.
