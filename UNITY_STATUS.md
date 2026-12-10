@@ -10,7 +10,7 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
-## 10 Dec 07:20: PITCHING (via the ONLINE lane): two patches for the Foreman (main 2f35eaf7, b9a915dd)
+## 10 Dec 07:18: PITCHING (via the ONLINE lane): two patches for the Foreman (main 2f35eaf7, b9a915dd)
 - pitching_skip_third_out (queue pi1, bug, owner): FULL GAME + SKIP TO PITCHING kept pitching with fresh outs in the same inning. New HittingLoop.SkipToMound ends his half at the plate and starts the Krakens' half, so their third out ends it like any pitched half (MIDDLE n, next Comet). +5 tests. SKIP TO PITCHING stays (made correct, not removed).
 - pitching_middle_default (queue pi2, owner rules change): every pitch's default aim is MIDDLE-MIDDLE; the break still shapes the path. Sweep (2,000 per type per aim): middle 12.0 HR per 100 pitches vs 2.0 on a corner, 1.0 corners mixed; mixing pitches without aiming 10.2. UNITY_FIRST row added. No retune.
 - Not seen in play mode (no editor turn): the Foreman's stills owed.
