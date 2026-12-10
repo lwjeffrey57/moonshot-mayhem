@@ -161,3 +161,6 @@ Every lane touching flight, shows, cameras, targets, props or combos follows TAS
 
 ## Sounds: never remove or replace without the owner (10 Dec)
 "Don't get rid of certain sounds unless I give the approval, even the ones that are questionable from legal etc." No lane removes, mutes, replaces or re-synthesizes any existing sound (contact, crowd, calls, music, UI, anything) without his explicit OK. New sounds are ADDITIONS or A/B options he picks. Sounds with a rights question are FLAGGED (licenses log / the dispatcher), never pulled; he decides. Same for re-mixing a sound so it reads as a different sound.
+
+## LANE MEMORY CHECK (owner, 10 Dec: "i thought we already had that automated")
+The master runs get_session on the Foreman and every running lane each time a phone build lands and at each hand-over. Past 50% memory: the lane finishes its job in hand, writes its Handover/<lane>.md top block, pushes, and the master starts the next numbered chat from it the same hour. The Foreman hands over only between builds. Missed 10 Dec: Foreman 4 at 84% before anyone checked.
