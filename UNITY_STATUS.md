@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 06:31: CAMPAIGN 9: the bullpen to UI v1 page 10 (Unity fe570ca4; a patch for the Foreman, NOT in the game yet)
+
+- `bullpen_v1` (queue cp1) REPLACES SCREENS' screens_88 (never queued): BULLPEN header with the inning chip, ON THE MOUND card (pitch count, red GASSED stamp), WHO'S WARM cards with the state in a word (READY · NEXT UP / READY / TIRED / DONE FOR THE GAME), NEXT UP preselected, tap picks, SEND IN <NAME> / LEAVE <NAME> IN; sideways two columns. Changes still between pitches only (the duel's rule). New: a per-arm pitch count for the mound line (a count, not a rule).
+- The in-game pitcher card's GASSED pill is unchanged (the owner's 8 Dec design).
+- Proved off-editor: BullpenViewTests 10/10 (incl. a fit test at six screen shapes), pitching suites pass, the whole Sandbox compiles; layout stills drawn from the page's own Core layout with the game's fonts and portraits (not a game capture). NOT seen: the game, motion, taps, sound, the phone.
+
 ## 10 Dec, 06:22: ONLINE 10: LEADERBOARDS pages 43/44 + MVP PASS page 42 (Unity f1ba1e49; 2 patches for the Foreman, NOT in the game yet)
 - online_leaderboards_v1 (queue 9y, after 9h + 9k): the boards to UI v1 pages 43 (signed in) / 44 (signed out) on the fake boards: chips, FRIENDS/EVERYONE, the rows that fit with him +-1 after a gap, the other tab's line in the box, BEAT X / PLAY ..., offline -> page 50, a slide between boards. Daily: once his one shot is in, BEAT gives way to "YOUR SHOT TODAY IS IN · BEAT THEM TOMORROW".
 - online_mvp_pass (queue 9z, after 9y): page 42 with a TEST STORE in test builds only (BUY grants a test pass kept on the phone; NO FORCED ADS honours it); release untouched; no StoreKit, nothing sent.
