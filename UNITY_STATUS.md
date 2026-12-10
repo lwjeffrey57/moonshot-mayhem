@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 13:54: CAMPAIGN 9 pushed 491ec636 (d136_lockedin_once, queue cp8, build 14)
+- Owner D136: LOCKED IN lends Overdrive once a half, then the Juice meter only (a patch for the Foreman on top of cp7). Words now say ONCE AN INNING.
+- Sim as built (60 Exhibition games, PRO): skilled half 228 s mean / p90 367 / 11.8 runs (today 493 s / 23 runs); average 154 s / 6.7 runs.
+- Tests off the editor: LockedInOnceTests 2, PaceTests 3, neighbors green. Not seen in the rig or on the phone yet; 2 scenario lines for the Foreman's stills.
+
 ## 10 Dec 08:39: ONLINE online_hrc_boards (9caf27a1, queue on11, after cp6)
 
 - A second HR Challenge leaderboard. HR CHALLENGE (the escalating style; new Game Center id mm.hrc.points) sits beside CLASSIC (the old board keeps mm.derby.points), each reading its own best. League minis are on neither.
