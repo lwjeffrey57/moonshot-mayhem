@@ -78,3 +78,6 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 
 ## Homer swagger (owner, 10 Dec)
 Big homers need swagger in the box: a smooth follow-through held a beat, then a bat drop / flip / admire / slow first step. He believes this lifts the homer presentation more than cameras do. (PRELAUNCH 106)
+
+## THE FLIGHT IS THE FLIGHT (owner, 10 Dec, part of the Earned Rule)
+"Make sure the ball off the bat actually goes on the trajectory it shows in the camera in the box on a no-doubter." He hit a very high launch that the show drew as a line drive to the RF concourse. Every camera draws the physics flight from the contact (launch angle, direction, apex, landing). Shows add effects and cameras, never re-aim or flatten the ball. A guard test enforces it.
