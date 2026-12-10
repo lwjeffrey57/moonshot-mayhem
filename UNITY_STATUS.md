@@ -15,6 +15,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 - pitching_middle_default (queue pi2, owner rules change): every pitch's default aim is MIDDLE-MIDDLE; the break still shapes the path. Sweep (2,000 per type per aim): middle 12.0 HR per 100 pitches vs 2.0 on a corner, 1.0 corners mixed; mixing pitches without aiming 10.2. UNITY_FIRST row added. No retune.
 - Not seen in play mode (no editor turn): the Foreman's stills owed.
 
+## 10 Dec, 07:35: CAMPAIGN 9: XENON gets a new body (Unity 6b68cd35; a patch for the Foreman, build 12/13; NOT in the game yet)
+
+- `xenon_body_borg13` (queue cp5): XENON wears BORG 13 (the Borgz arm STATIC's body: white and royal-blue armor, the most athletic build in the imports, blue to go with his SAPPHIRE bat); his portrait is that body's render. Every imported body is already worn, so he shares it with STATIC (they meet only when the Comets face the Borgz and STATIC pitches).
+- Proved: the Sandbox compiles; a pick still (Proof/xenon_body). NOT seen: XENON in the rig (grip, walk-up, celebrations, field and bases): the Foreman's checks are in the note.
+
 ## 10 Dec, 07:01: CAMPAIGN 9: RAIN DELAY and HR Challenge Juice EARN IT behind flags (Unity b22ff4ff; a patch for the Foreman; NOT in the game yet)
 
 - `campaign_rain_juice` (queue cp4): two new feature flags, ON in his test builds and OFF in release until he rules. D133 RAIN DELAY: start 1, hold 2, one each 7-day milestone, spent by itself on a missed day; every streak word follows. D120 EARN IT: Challenge starts on 1 bar, a homer half a bar, a PERFECT homer a bar, one Overdrive swing, base hits and Overdrive homers earn nothing. Two UNITY_FIRST rows.
