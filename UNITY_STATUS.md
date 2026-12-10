@@ -695,3 +695,11 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 
 ## 10 Dec 04:53 (ONLINE 7): main f1a3fb07, patch only (Foreman lands it)
 - `Handover/patches/ui_v1_home_sheets.patch` (+ .md): UI v1 07 DAILY GIFT, 47 WHAT'S NEW, 48 UPDATE NEEDED, 50 OFFLINE, and the Home card's League page. One card per open. The gift is OFF in release (D104) and ON in test builds. What's New shows once per version, and 1.0 has no words. It carries prelaunch_8 (apply instead of it). Compiled off-editor, 14/14 tests. Layout drawings are in Proof/ui_v1/home_sheets/; there are no game stills yet. Unity-first: the web build has none of these four screens.
+
+## 10 Dec 05:15 (ONLINE 8): main 4cd8dc0a, patches + notes only (the Foreman lands them)
+- Patch `online_leaderboards_v2` (queue 9k) REPLACES `online_leaderboards`. ONLINE 1's patch broke on main: main's new `enum BoardPage` clashes with it, so the read is renamed `BoardRead`.
+  - The fake boards are now live-game size with real-looking ranks; Core `BoardView` has the words pages 43/44 need.
+  - Proof: +10 tests, compiled off-editor.
+- New `Handover/screen_map.md`: every screen, with its trigger, how to reach it, a scenario line and its status.
+- Found: the kit's `final_menu` line captures Home instead of FINAL. The corrected line is in the map.
+
