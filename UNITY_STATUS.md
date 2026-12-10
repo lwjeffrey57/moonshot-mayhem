@@ -10,6 +10,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 04:50: CAMPAIGN 9: the Daily screens to UI v1 (Unity e1c1ddd7; 3 patches for the Foreman, NOT in the game yet)
+- daily_card (page 23): Home's DAILY opens a card (the day, the situation, the three star goals, what it pays, the streak, PLAY TODAY'S / REPLAY +20 XP). daily_streak (page 25): flame, week row with the days a freeze saved, freezes held, milestones. daily_result (page 24): the Daily's FINAL with the stars earned named, a streak panel, an achievement panel (they were dropped when a payout showed), DONE opens the streak page on a milestone day.
+- Same rules (DailyRun now also records WHICH stars). No SHARE, no friends row (plugin / Game Center), no RAIN DELAY (a rules change: Design's call). Off-editor stills in Unity Proof/daily_ui; not seen in the game yet.
+
 ## 9 Dec, 15:40: CAMPAIGN 9: pronouns patch (Unity 1375ccd7; a patch for the Foreman, NOT in the game yet)
 - One helper (`Pronouns`) for every line about a player: he / she / they per name (SHE = ZEPHRA and the 14 Vixens; a name it does not know = THEY); lines stay written the web build's way (HE'S GOING FOR TWO!) and come out in the player's word with the verb agreeing (THEY'RE GOING FOR TWO!, THEY TAKE SECOND). Generic copy made neutral (a runner on second). Fixed titles (MAN ON THE MOON, IRON MAN, DRILL HIM...) NOT renamed: listed for the owner. Tests 6/6 off-editor; not yet in the editor or on the phone.
 
