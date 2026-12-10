@@ -76,6 +76,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 10 Dec | FIELD SURFACE: ASTROTURF is the default (well lit, consistent, obviously turf; regolith infield/paths; moon ground outside), with a switch to LIGHTER CRATERS or today's CRATERS; PLAYING SURFACE becomes a cosmetic kind in the Locker. | Unity, SHOWS (surfaces) + COSMETICS (Locker kind) |
 | 10 Dec | HR CHALLENGE: escalation steps can also trigger on homer STREAKS; and keep a FREE-SWING version (today's Challenge, no escalation, no extra challenges) as its own mode option. 'it's still fair to have a version where you can just hit homers freely' | Unity, CAMPAIGN (ChallengeRules presets) + SCREENS (setup chip) + ONLINE (separate board) |
 | 10 Dec | HR CHALLENGE ESCALATION (owner's design): after 10 homers pitch locations vary more; after 20 the pitcher throws regular pitches; after 30 he can throw Juice pitches and activate Overdrive on the hitter. Each step announced. | Unity, CAMPAIGN 9 |
 | 10 Dec | PITCH AIM DEFAULT = MIDDLE-MIDDLE for every pitch type (the trajectory follows from there), so changing pitches without aiming doesn't work; a middle-middle pitch should get crushed. Replaces the per-pitch default spots. 'let's make each pitch by default start middle middle with its trajectory matching' | Unity, ONLINE (sweep of CPU damage by location) |
