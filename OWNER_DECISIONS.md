@@ -74,6 +74,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 10 Dec | LANDING OVER CELEBRATION: keep shows_landing_seen as is (the cut to the landing ~2 s before touchdown, ~1 s of box celebration on a ~430 ft homer); no cut back to finish the celly. 'Leave it like that. The landing matters most. We just need to make sure the cellys aren't too long. I'll monitor and give feedback.' | Unity, SHOWS 12 |
 | 10 Dec | UNIFORM PLAYING SURFACE: craters everywhere incl. around the K-zone/plate (reverses the old 'no craters near the zone' look rule); the in-zone ball inside the timing circle made as bright as the post-pitch location/pitch/mph ball to keep it readable. 'make the playing surface uniform texture with the craters so the home plate area doesn't look bland' | Unity, SHOWS 12 |
 | 10 Dec | D112 LEAGUE STANDINGS: A for launch (show the ladder as the standings, no rules change); show him what B (a real 5-club table) would look like. 'Let's go with a but show me what b would look like' | Unity, SCREENS League pages (B as a still/preview only) |
 | 9 Dec | CATCHER / FOUL POP-UPS SCRAPPED (for now): 'Bad camera plus it's not a result I feel like you want to get at the plate so let's scrap it whenever it makes sense unless we find a better way to do it.' Off behind one switch (batting-half catcher pops + D128 mound foul pops), code kept for a possible rework; fouls stay fouls. | Unity, FIELDING (Thu morning) |
