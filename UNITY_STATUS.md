@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 05:06: CAMPAIGN 9: moonshot chip on the payout (Unity 1472e4aa; a patch for the Foreman, NOT in the game yet)
+- FINAL's payout gets a "1 MOONSHOT" / "n MOONSHOTS" chip when the game had one (550 ft+ in Overdrive), ahead of the badge chips. One line; applies on main.
+
 ## 10 Dec, 05:05: CAMPAIGN 9: the Lunar League's story for Canva (Unity 6d0c5a69; notes only)
 - Handover/art_requests.md gains the League exposition with words drafted in the web build's lore voice (the League is a company that owns everything): two intro story panels, a line for each of the five clubs and their ace bosses (logos and portraits already exist), and SIX Moon Phase discs with lines (LUNAR has six heats; supersedes the four-disc row).
 
