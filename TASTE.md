@@ -81,3 +81,6 @@ Big homers need swagger in the box: a smooth follow-through held a beat, then a 
 
 ## THE FLIGHT IS THE FLIGHT (owner, 10 Dec, part of the Earned Rule)
 "Make sure the ball off the bat actually goes on the trajectory it shows in the camera in the box on a no-doubter." He hit a very high launch that the show drew as a line drive to the RF concourse. Every camera draws the physics flight from the contact (launch angle, direction, apex, landing). Shows add effects and cameras, never re-aim or flatten the ball. A guard test enforces it.
+
+## Cosmetics must read different (owner, 10 Dec)
+Like the bats: no two trails too similar. Trails that share (or nearly share) a primary color must have clearly different effects (shape, motion, texture), not just a shade shift. Applies to every future cosmetic kind.
