@@ -255,3 +255,5 @@ One excellent reusable ballpark before any others. If a stadium model is made el
 - Foul-ball camera and presentation polish (owner, 8 Dec).
 
 - Trail cosmetics on the shared TrailStyle system (owner, 9 Dec): rainbow, diamond, water, lightning trails, for batted balls / homers / the bat. The system is built with the Juice fire trails (SHOWS 12); the looks are the cosmetics job.
+
+- **HR Challenge short show** (10 Dec, owner: "keep it in the back pocket"). After a round's 3rd homer, cut the flight .5 s after it clears the wall, show distance/points over the next windup, next pitch right away. Same pitches, same points. Would bring ELITE CLASSIC rounds from up to ~6.5 min to ~2.5 min avg (estimate). Pull it out if Challenge runs feel long.
