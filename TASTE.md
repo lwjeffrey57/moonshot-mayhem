@@ -2,6 +2,15 @@
 
 Every lane reads this before designing anything the player sees or feels. Add a line whenever the owner says he likes or hates something, with the date and his words. Newest at the top of each section. Dispatcher keeps it current.
 
+## THE EARNED RULE (owner, 10 Dec: read this first)
+"I want the player to always feel like they EARNED the outcome with their inputs and not like it was forced. Same goes for cool things like bounces for double points. That's part of why I hate a lot of the special home run cameras right now and the weird bends in ball flight. It's obvious that the outcome was pre-coded instead of 'things happened as such so that'."
+- After contact, the ball is pure physics from the swing (timing, contact, power, aim, Juice): no steering, no magnet, no retarget, no bend, no speed change to hit a mark.
+- Presentation FOLLOWS reality: a show, call, camera or target reaction is chosen from where the ball really goes, never the other way round. If it misses, it misses.
+- Props, targets and combos: real colliders, real bounces; a double-points carom happens only when the physics produced it.
+- Cameras show the real ball on its real path; no cut or angle implies a path the ball didn't take.
+- Show targets in the sky (saucer, satellite) must look like they were already there before contact, never visibly swooping in to meet the ball.
+- Guard test for every show/target: the drawn ball path equals the physics path computed at contact.
+
 ## What he loves (the bar to hit)
 - The Canva 'ITEM UNLOCKED!' frame (9 Dec, Canva media MAHdPhdlZo4; port/look/ui_v1/reveal_card_target.jpg): a tall trading card, rarity tag + grade badge, the purple bat diagonal on a glowing swirl, nameplate, EQUIP/NEXT. Every unlock ends on this card (no stat lines: cosmetics never change play).
 - The ALIEN Overdrive homer show: the only special show he calls decent (9 Dec). Its cameras and pacing are the bar; but its ball also turns off the bat, which he flagged (9 Dec): fix that too.

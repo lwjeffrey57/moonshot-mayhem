@@ -152,3 +152,6 @@ ADDED 9 Dec night (owner): (a) a REWARD REVEAL for cosmetics after LEVEL UP (and
 
 ## Missing art goes to Canva (owner, 10 Dec)
 "If we're missing anything as far as screens go for exposition, etc, use Canva." Any lane that hits a screen needing static art that doesn't exist (story/exposition panels, club and boss intros, lore cards, icons like rally caps / Moon Rocks / League cards, backgrounds, badges, card frames) does NOT draw a placeholder by hand: add a row to Unity Handover/art_requests.md (screen, what, size + safe area, live text kept OUT of the art, due build) and tell the dispatcher in one line. The dispatcher batches them and makes them in Canva (original designs only; matched to the UI v1 suite's style), drops the exported files where the lane says, and the lane wires them. Live text and numbers always stay in game code.
+
+## The earned rule (owner, 10 Dec)
+Every lane touching flight, shows, cameras, targets, props or combos follows TASTE.md 'THE EARNED RULE': the outcome comes only from the player's inputs and real physics; presentation follows reality; guard test that the drawn path equals the physics path at contact.
