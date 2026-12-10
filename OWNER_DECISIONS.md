@@ -6,7 +6,6 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | # | Question | Asked | Where it matters | Detail |
 |---|---|---|---|---|
-| D136 | Long innings for skilled hitters: LOCKED IN lends Overdrive every at-bat (66% of a skilled half's runs). Pick: (d) LOCKED IN lends once a half / (a) one Overdrive a half / C 6-run cap / leave it | 10 Dec | Pace of play, Exhibition + League | CAMPAIGN sim (Unity Proof/pace/juice_sim_10dec.txt, 5c3f479f), 60 games/row on PRO with pacing A: skilled half 418 s now (p90 16 min) -> (d) 227 s (p90 6 min), 11.8 runs, big innings still possible. REC (d). |
 | D1 | DECIDED 8 Dec: LOCKED "Hit moonshots. Become a legend." | The one-line vision for the game (the line every feature is checked against). Starters: "Every swing could leave the planet." / "Swing big, play fast, never get cheated." / "Arcade power, real ballplayer feel." 5 Dec: he wants a better line than these, decide later. Later 5 Dec he offered "Hit moonshots. Become a legend." (his working line, not yet locked). | 2 Dec | both | `port/DESIGN_TALKS_LESSONS.md` 2.1 |
 | D6 | The Showdown banner: fix its readability in the web build too? And in Unity, keep the new VS stamp and the faces on the panels? | 2 Dec | both | review 229 |
 | D9 | DECIDED 8 Dec: check it, add only if needed; folded into D110 (Juice economy pass) | Check whether Locked In and Juice snowball, and whether the team that is behind needs a small Juice bump? | 2 Dec | web | `port/DESIGN_TALKS_LESSONS.md` 2.3 |
@@ -77,6 +76,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| D136 | DECIDED 10 Dec: (d) LOCKED IN lends Overdrive ONCE per half; after that, Overdrive is earned through the Juice meter | Long innings for skilled hitters | Pace of play | Sim: skilled half ~7 min -> ~4 min (p90 16 -> 6), runs 23 -> 12. CAMPAIGN builds it. |
 | 10 Dec | FIELD SURFACE: ASTROTURF is the default (well lit, consistent, obviously turf; regolith infield/paths; moon ground outside), with a switch to LIGHTER CRATERS or today's CRATERS; PLAYING SURFACE becomes a cosmetic kind in the Locker. | Unity, SHOWS (surfaces) + COSMETICS (Locker kind) |
 | 10 Dec | HR CHALLENGE: escalation steps can also trigger on homer STREAKS; and keep a FREE-SWING version (today's Challenge, no escalation, no extra challenges) as its own mode option. 'it's still fair to have a version where you can just hit homers freely' | Unity, CAMPAIGN (ChallengeRules presets) + SCREENS (setup chip) + ONLINE (separate board) |
 | 10 Dec | HR CHALLENGE ESCALATION (owner's design): after 10 homers pitch locations vary more; after 20 the pitcher throws regular pitches; after 30 he can throw Juice pitches and activate Overdrive on the hitter. Each step announced. | Unity, CAMPAIGN 9 |
