@@ -3,6 +3,7 @@
 Every lane reads this before designing anything the player sees or feels. Add a line whenever the owner says he likes or hates something, with the date and his words. Newest at the top of each section. Dispatcher keeps it current.
 
 ## What he loves (the bar to hit)
+- The Canva 'ITEM UNLOCKED!' frame (9 Dec, Canva media MAHdPhdlZo4; port/look/ui_v1/reveal_card_target.jpg): a tall trading card, rarity tag + grade badge, the purple bat diagonal on a glowing swirl, nameplate, EQUIP/NEXT. Every unlock ends on this card (no stat lines: cosmetics never change play).
 - The ALIEN Overdrive homer show: the only special show he calls decent (9 Dec). Its cameras and pacing are the bar; but its ball also turns off the bat, which he flagged (9 Dec): fix that too.
 - The web build's Juice pitch trails: their unique design and color per pitch (9 Dec). Keep them, just make them more visible (fire).
 - The bats in the hands after the first pass: "much much better... not perfect but way way better" (9 Dec).
