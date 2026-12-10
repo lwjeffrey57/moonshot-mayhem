@@ -1,0 +1,38 @@
+# Efficiency log: learn every day
+
+Owner, 10 Dec: "how can we learn from today and make tomorrow even more efficient in terms of effectiveness (importance of what ships and the amount/quality) and efficiency (tokens burned). I want it to be a theme that you consistently learn and can iterate and improve."
+
+## The routine (the master runs it, every day)
+1. **Morning:** read the newest scorecard and the RULES IN FORCE below; set the day's usage budget and the build slots; say both to the owner in his first report.
+2. **Through the day:** when something wastes time or tokens, add one line under today's WASTE right away (not from memory at night).
+3. **End of day / hand-over:** fill in the scorecard, write 3 lessons, turn at most 2 of them into new RULES IN FORCE (or retire a rule that didn't help), and tell the owner the score in 3 lines.
+4. A rule stays only if it shows up in the numbers. Check each rule's effect after 2 days.
+
+## Scorecard (one row a day)
+Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (fixes, features, looks), not patches written.
+
+| Day | Usage used | Phone builds | Felt items shipped | Felt per 1% | Reworked / reverted | Hours blocked (disk, perms, waiting on owner) | Notes |
+|---|---|---|---|---|---|---|---|
+| Wed 9 Dec | ~37% | several small | (not counted) | low | some | ~3 h (Zoom pauses, permission prompts) | setup day; 2x the plan |
+| Thu 10 Dec | ~17% (37 to ~54) | 13, 13b, 13c, 14, 15 (+15c, 15d/e tonight) | ~45 | ~2.6 | emoji removal (mine), 1 queue-id clash | ~2.5 h (disk full twice) | about 2x Wed per % |
+
+## Thu 10 Dec: lessons
+- **Disk cost the most.** It filled twice and stopped builds both times; the owner had to paste Terminal lines. Lanes are not allowed to delete even their own scratch.
+- **Relays cost tokens.** Every lane to master to Foreman hop is two big contexts reading a message. Direct lane to Foreman pings (started this evening) cut that.
+- **My own calls on taste caused rework.** I removed the emoji without asking; undoing it touched 3 lanes.
+- **Many small builds keep the owner happy but each costs a Foreman cycle** (stills, iOS, memory). The Foreman hit 50% memory at build 15.
+- **What landed best:** fixes he reported himself, shipped the same day (swell, field up close, zone spin, menu bug). Those are worth the most per token.
+- **Estimates:** mine ran 1.5 h fast in the morning; lanes' own guesses were closer.
+
+## RULES IN FORCE (start Fri 11 Dec)
+1. **Budget:** about 9% a day until the Wed 16 Dec reset (47% left on Thu night). At most 3 lanes awake at once, plus the Foreman. Stop new work at the day's budget unless the owner says push.
+2. **Build slots:** about noon, 5 pm and 9 pm. A job joins the next slot. Only the owner's "asap" or a broken build gets a build of its own.
+3. **Owner's reports first:** anything he reported from his phone beats new features in the queue (best value per token).
+4. **Direct pings:** lanes tell the Foreman directly when a patch is pushed; they send the master one line. The master relays only what the owner must hear.
+5. **Cheaper models for small jobs:** cleanup, doc edits, copy changes and look-ups run on Sonnet or Haiku; Opus for building and bug hunts; Fable only for big feel jobs.
+6. **Disk:** each lane deletes its own scratch after every push (needs the owner's "allow rm in own scratch" choice in the permissions chat); the Foreman checks df before every build.
+7. **Never change what he sees on my own call** (emoji, sounds, colors, words he picked): ask first.
+8. **Master stays short:** 3-line lane messages, short owner reports, no re-reading big files already summarized.
+
+## WASTE (add lines as they happen)
+- Thu 10 Dec: disk full x2; Foreman hunting homers in the editor (7 min a try); emoji removal and revert; queue ids clashing (9ar/9as/9au); duplicate messages from the master; a retitle sent to an already-retired chat.

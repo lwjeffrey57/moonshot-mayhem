@@ -33,6 +33,10 @@ Where Canva fits and where it doesn't (dispatcher's split, 6 Dec, owner asked fo
 
 **Assign without asking (owner's standing rule, 6 Dec):** "from now on assign things to agents the moment it makes more sense to do so unless stated otherwise". When a job is ready for a lane (brief written, no ruling of his missing), start or message the lane chat right away (auto mode, prep off the editor, join the queue) instead of asking him first; tell him after. Still ask first when it needs his ruling, changes the editor order he set, or would push usage past the stop line.
 
+## Learn every day (owner's standing rule, 10 Dec)
+
+He wants efficiency to be a running theme: more of what matters shipped, fewer tokens burned. `EFFICIENCY.md` holds the daily scorecard, the lessons and the RULES IN FORCE. The master reads it every morning, logs waste the moment it happens, and at the end of every day (or hand-over) fills in the score, adds lessons, updates the rules and tells him in 3 lines.
+
 ## Keep him on the clock (owner's standing rule, 3 Dec)
 
 "Keep me accountable on this chat to timeline and things we gotta get done. We gotta get this thing launched and in people's hands without delay." He wants the game special, but shipped. So:
