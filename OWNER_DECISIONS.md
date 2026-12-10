@@ -75,6 +75,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 10 Dec | UNLOCK LADDER (COSMETICS catalog section 10): bat every ~3rd level, trail every ~4th, celebrations between, milestones every 5th, L31+ coins + mastery; XP curve capped at ~15 games a level; title stones (ruby/sapphire/emerald) off the store; level trails stay earned. 'yes to all four for now' | Unity, COSMETICS cosmetics_ladder |
 | 10 Dec | MOUNTAIN SURFACE: the mountain ring + volcano use the park's own cratered moon ground (shows_mountain_surface look 1) by default; he judges it live. 'yes' | Unity, Foreman (build after the Exhibition fix) |
 | 10 Dec | SOUND BUTTON REMOVED from every HUD for screen space; mute = the iPhone ring/silent switch (honored) + SOUND ON/OFF as the first row of pause (and Settings). 'yes remove it, silent switch and mute in pause on all ui' | Unity, SCREENS + MOTION 2 |
 | 10 Dec | LANDING OVER CELEBRATION: keep shows_landing_seen as is (the cut to the landing ~2 s before touchdown, ~1 s of box celebration on a ~430 ft homer); no cut back to finish the celly. 'Leave it like that. The landing matters most. We just need to make sure the cellys aren't too long. I'll monitor and give feedback.' | Unity, SHOWS 12 |
