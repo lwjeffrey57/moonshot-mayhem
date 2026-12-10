@@ -75,6 +75,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 10 Dec | MOUNTAIN SURFACE: the mountain ring + volcano use the park's own cratered moon ground (shows_mountain_surface look 1) by default; he judges it live. 'yes' | Unity, Foreman (build after the Exhibition fix) |
 | 10 Dec | SOUND BUTTON REMOVED from every HUD for screen space; mute = the iPhone ring/silent switch (honored) + SOUND ON/OFF as the first row of pause (and Settings). 'yes remove it, silent switch and mute in pause on all ui' | Unity, SCREENS + MOTION 2 |
 | 10 Dec | LANDING OVER CELEBRATION: keep shows_landing_seen as is (the cut to the landing ~2 s before touchdown, ~1 s of box celebration on a ~430 ft homer); no cut back to finish the celly. 'Leave it like that. The landing matters most. We just need to make sure the cellys aren't too long. I'll monitor and give feedback.' | Unity, SHOWS 12 |
 | 10 Dec | UNIFORM PLAYING SURFACE: craters everywhere incl. around the K-zone/plate (reverses the old 'no craters near the zone' look rule); the in-zone ball inside the timing circle made as bright as the post-pitch location/pitch/mph ball to keep it readable. 'make the playing surface uniform texture with the craters so the home plate area doesn't look bland' | Unity, SHOWS 12 |
