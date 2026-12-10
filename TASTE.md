@@ -89,3 +89,6 @@ Trails are never so thin or faint that you cannot tell what they are: at least a
 
 ## Rating gem beside the name (owner, 10 Dec)
 Wherever a player name shows (placards, walk-up card, squad, player card, lineups, results), the rating gem sits right next to it, big enough to read at a glance. One gem look for a rating everywhere (the cut stone), and it has to read on navy and over the field.
+
+## Graphics target (owner, 10 Dec)
+"PS2-like" means AT LEAST PS2 quality, a floor, not a style to imitate. Never make it look worse for nostalgia. Push the look as far as the phone allows (lighting, materials, close-up detail) within the graphics budget (port/duet/GRAPHICS_BUDGET.md tiers) and the frame-rate/size limits; the art style stays stylized and readable.
