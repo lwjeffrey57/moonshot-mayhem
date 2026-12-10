@@ -75,6 +75,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 10 Dec | PITCH AIM DEFAULT = MIDDLE-MIDDLE for every pitch type (the trajectory follows from there), so changing pitches without aiming doesn't work; a middle-middle pitch should get crushed. Replaces the per-pitch default spots. 'let's make each pitch by default start middle middle with its trajectory matching' | Unity, ONLINE (sweep of CPU damage by location) |
 | 10 Dec | UNLOCK LADDER (COSMETICS catalog section 10): bat every ~3rd level, trail every ~4th, celebrations between, milestones every 5th, L31+ coins + mastery; XP curve capped at ~15 games a level; title stones (ruby/sapphire/emerald) off the store; level trails stay earned. 'yes to all four for now' | Unity, COSMETICS cosmetics_ladder |
 | 10 Dec | MOUNTAIN SURFACE: the mountain ring + volcano use the park's own cratered moon ground (shows_mountain_surface look 1) by default; he judges it live. 'yes' | Unity, Foreman (build after the Exhibition fix) |
 | 10 Dec | SOUND BUTTON REMOVED from every HUD for screen space; mute = the iPhone ring/silent switch (honored) + SOUND ON/OFF as the first row of pause (and Settings). 'yes remove it, silent switch and mute in pause on all ui' | Unity, SCREENS + MOTION 2 |
