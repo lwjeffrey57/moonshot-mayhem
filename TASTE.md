@@ -84,3 +84,4 @@ Big homers need swagger in the box: a smooth follow-through held a beat, then a 
 
 ## Cosmetics must read different (owner, 10 Dec)
 Like the bats: no two trails too similar. Trails that share (or nearly share) a primary color must have clearly different effects (shape, motion, texture), not just a shade shift. Applies to every future cosmetic kind.
+Trails are never so thin or faint that you cannot tell what they are: at least about ball-wide through most of their length, readable over sky, lit field and Moon ground, identifiable in the first 0.3 s (owner, 10 Dec). A test enforces it.
