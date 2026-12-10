@@ -13,3 +13,11 @@ What we take (genre conventions):
 Our tiers (match the card frames + rarity, D129): ROOKIE (steel / navy), BRONZE, SILVER, GOLD, MOON (moonstone + eclipse + comet). Higher tiers add animated touches in-game (a shimmer sweep, drifting dust), never baked into the art.
 
 Rules: live text is drawn by the game (names, numbers, stats; never baked into art); reads at phone size; Canva mock first for the owner's OK (CLAUDE.md Canva rule), then SCREENS builds it, COSMETICS owns the tier art; it replaces the old portraits (fixes the Tripo chin issue, 118).
+
+## Owner's second reference (a top-tier "diamond" card with a gold outer frame), structure only
+Adds three things to our card:
+- AN OUTER FRAME around the whole card: this is where our earned card frames go (ROOKIE ... MOON), and a premium SUPPORTER frame for the MVP Pass (flashier, never stronger).
+- A LABEL ON THE FRAME'S TOP EDGE: e.g. "SEASON 1 SUPPORTER" or "LUNAR CHAMP" (game-drawn text).
+- A TITLE LINE under the stats: the player's equipped title (from the level ladder, the trophies, League wins), in the frame's accent color.
+Also: club tag at the top left in a small box; the level in its own box at the top right; the tier badge (big number + tier name) stays over the art at the right.
+Two layers then: the INNER background = the card's tier (how good the player is); the OUTER frame = what the owner has earned/equipped. Both read at a glance.
