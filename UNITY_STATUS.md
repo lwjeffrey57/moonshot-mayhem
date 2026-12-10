@@ -10,6 +10,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, CAMPAIGN 9: progression structure, pieces 1-3 (patches for build 15)
+
+- Challenges (cp12), trophy steps (cp13, v3 no emoji), the title picker (cp14): Core + tests + rig hooks, patches in the Unity repo's Handover/patches. Checked off-editor together with the level patches cp10 + cp11. Not seen in the editor; the screens are SCREENS 5's.
+
 ## 10 Dec 16:09: HITTING D135 (d1) d135d_tier_rewards (4e1df464, queue h4)
 
 - Game XP is x1.0 at ROOKIE and PRO, rising to x2.0 at UNIVERSAL, shown on the payout as its own line.
