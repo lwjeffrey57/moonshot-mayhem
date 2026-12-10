@@ -35,4 +35,4 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 8. **Master stays short:** 3-line lane messages, short owner reports, no re-reading big files already summarized.
 
 ## WASTE (add lines as they happen)
-- Thu 10 Dec: disk full x2; Foreman hunting homers in the editor (7 min a try); emoji removal and revert; queue ids clashing (9ar/9as/9au); duplicate messages from the master; a retitle sent to an already-retired chat.
+- Thu 10 Dec: disk full x2; Foreman hunting homers in the editor (7 min a try); emoji removal and revert; queue ids clashing (9ar/9as/9au); duplicate messages from the master; a retitle sent to an already-retired chat.; CAMPAIGN's scratch wiped mid-job by the disk cleanup (work rebuilt); a lane pinged the retired Foreman 5 (tell every lane the new Foreman's id at hand-over).
