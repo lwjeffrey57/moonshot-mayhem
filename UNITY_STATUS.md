@@ -30,6 +30,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 - pitching_middle_default (queue pi2, owner rules change): every pitch's default aim is MIDDLE-MIDDLE; the break still shapes the path. Sweep (2,000 per type per aim): middle 12.0 HR per 100 pitches vs 2.0 on a corner, 1.0 corners mixed; mixing pitches without aiming 10.2. UNITY_FIRST row added. No retune.
 - Not seen in play mode (no editor turn): the Foreman's stills owed.
 
+## 10 Dec, 08:35: CAMPAIGN 9 pushed f23a3b8d (pace analysis + challenge_rules)
+- Pace sim (real loop + CPU pitching, two hitter profiles): Exhibition at PRO, a skilled half is 22 runs / 14 HR / 7.8 min on average (53% over 5 min); 95% of runs come off Juice or Overdrive swings. Options: A (short repeat shows + walk-ups) -36%; B (bears down earlier) no gain; C (6-run cap) halves end by about 2 min. Proof/pace/.
+- challenge_rules: patch + note for the Foreman (queue cp6): ChallengeRules + presets, the escalation at 10/20/30, CLASSIC as a setup-chip style. Not seen in the rig yet.
+
 ## 10 Dec, 07:35: CAMPAIGN 9: XENON gets a new body (Unity 6b68cd35; a patch for the Foreman, build 12/13; NOT in the game yet)
 
 - `xenon_body_borg13` (queue cp5): XENON wears BORG 13 (the Borgz arm STATIC's body: white and royal-blue armor, the most athletic build in the imports, blue to go with his SAPPHIRE bat); his portrait is that body's render. Every imported body is already worn, so he shares it with STATIC (they meet only when the Comets face the Borgz and STATIC pitches).
