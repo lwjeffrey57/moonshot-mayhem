@@ -25,6 +25,7 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 - The 5 menu theme candidates (9 Dec): 'fucking hell these are amazing'. High-energy electronic / hip-hop, organ-riff hooks, arena swagger: the music bar.
 
 ## What he hates (never ship these)
+- A random ball floating in a QTE shot with no thrower/receiver context (10 Dec). Running QTE cams show the runner, the bag AND the throw coming in slow motion to a fielder squared up to receive it.
 - The plain text-and-two-buttons League screens (BOSS GAME / SUSPENDED GAME interstitial, phone_235): 'I hate these screens... very hard to understand what's going on' (10 Dec). Every League moment needs a designed card: who, what's at stake, what happens next, in one look.
 - Cosmetics that look alike: 'several of the gem bat skins look way too identical; each should feel and look unique' (10 Dec).
 - Spelling out timing in words or numbers ('2 MS FROM PERFECT', an ms readout): the timing bar's picture is the feedback; players read it themselves (10 Dec).
