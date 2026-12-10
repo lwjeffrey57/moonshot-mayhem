@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 06:53: CAMPAIGN 9: the MOON PHASE pick plays (Unity fa1f2e33; a patch for the Foreman, after screens_league6; NOT in the game yet)
+
+- `moon_phase_pick` (queue cp3): once a title has opened a phase, a new LUNAR run (START A RUN, PLAY AGAIN, the intro's START) asks first on SCREENS' MOON PHASE page; START plays the run at that phase (its heat: every club a tier tougher, RESULTS +50; a title there opens the next). With none open the run starts plain, as before. No rule changed (`RoughLeague.Start` gained the heat the run already took); no new save key.
+- Proved off-editor: RoughLeagueTests 7/7 (a phase-1 title opens phase 2), LeagueMoments / LeagueSix pass, the whole Sandbox compiles on main + league6. NOT seen: the game, the page in the flow, the phone.
+
 ## 10 Dec, 06:49: CAMPAIGN 9: the PLAYER CARD, UI v1 page 37 (Unity 878525b1; a patch for the Foreman, NOT in the game yet)
 
 - `player_card_v1` (queue cp2): PROFILE gains PLAYER CARD; the card shows a face (one of his club's hitters), name, LV, `TITLE · <level title>`, three number slabs and THREE BADGE SLOTS. Badges tier BRONZE / SILVER / GOLD / MOON ROCK on one career number (homers, moonshots, longest, wins, strikeouts, daily streak, hits, robberies, brawls won); the tier is written under each badge.
