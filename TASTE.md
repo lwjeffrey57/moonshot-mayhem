@@ -95,3 +95,6 @@ Wherever a player name shows (placards, walk-up card, squad, player card, lineup
 
 ## Emoji stay (owner, 10 Dec)
 He wants to KEEP the emoji icons (Home buttons, tabs, trophies). The master removed them on its own taste call; that was wrong. Never replace emoji without his say. The drawn icon set stays on file, unused.
+
+## Field up close (owner, 10 Dec)
+Both Moon fields look solid from afar but rough up close, worst from the hitting view, which is where players look most of the time. Close-up surface quality from the batting cam is a top look priority (detail layer, filtering, no tiling), calm under the zone.
