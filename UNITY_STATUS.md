@@ -10,6 +10,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 07:58: SCREENS (owner TOP PRIORITY, via the ONLINE lane): screens_home_card_headline (main 9b4f5c4a, queue 13a, build 13)
+- Home's progress card is now the headline: two looks (1 ELECTRIC blue-violet, 2 GOLD gold-orange) with glow and rim light; the owner flips them in test builds from the pause row HOME CARD (A/B TEST). One-line big headline, a pulsing CONTINUE / PLAY chip, a thicker ring whose XP fills as Home opens, the RewardTease coin on the ring, a bigger flame, a LEVEL UP page ("1 GAME TO LEVEL 6"). The carousel is untouched.
+- Proof so far: drawings over his phone_236.jpg (Proof/ui_v1/home_card), not game stills; the Foreman's 3 scenario lines owe the real ones.
+
 ## 10 Dec 07:18: PITCHING (via the ONLINE lane): two patches for the Foreman (main 2f35eaf7, b9a915dd)
 - pitching_skip_third_out (queue pi1, bug, owner): FULL GAME + SKIP TO PITCHING kept pitching with fresh outs in the same inning. New HittingLoop.SkipToMound ends his half at the plate and starts the Krakens' half, so their third out ends it like any pitched half (MIDDLE n, next Comet). +5 tests. SKIP TO PITCHING stays (made correct, not removed).
 - pitching_middle_default (queue pi2, owner rules change): every pitch's default aim is MIDDLE-MIDDLE; the break still shapes the path. Sweep (2,000 per type per aim): middle 12.0 HR per 100 pitches vs 2.0 on a corner, 1.0 corners mixed; mixing pitches without aiming 10.2. UNITY_FIRST row added. No retune.
