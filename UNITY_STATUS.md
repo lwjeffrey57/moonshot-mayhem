@@ -788,3 +788,9 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 - New `Handover/screen_map.md`: every screen, with its trigger, how to reach it, a scenario line and its status.
 - Found: the kit's `final_menu` line captures Home instead of FINAL. The corrected line is in the map.
 
+
+## 10 Dec, MOTION 2 for build 14 (via the master)
+- 9ar motion2_reward_juice, second cut on 213a8d02 (payout punch, XP shimmer + snap, LEVEL UP shake/rays/typed title, rarity-scaled ITEM UNLOCKED).
+- 9as owner sound picks (26a0fb30 + 05bb636f): 21 takes; rarity jingle only on COMMON/RARE (EPIC lands on moon_phase_unlocked, LEGENDARY/MYTHIC on league_title).
+- 9at menu-music boot test (sources before filters; the 9v start-up crash).
+- None heard or seen in the editor yet.
