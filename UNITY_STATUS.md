@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 05:02: CAMPAIGN 9: League title moments (Unity 777b7a58; a patch for the Foreman, NOT in the game yet)
+- CLEAN RUN / FLAWLESS stamps land with their own stings (one at a time: FLAWLESS outranks CLEAN), MOON PHASE n opened gets its sting after them. MOON PHASES are the League's existing HEAT (a title opens the next). The rig now keeps the League record book (mm_book) at every run's end; it never did before. Open: no phase pick page yet (runs still start at phase 0); CLEAN = no game lost until ads exist.
+
 ## 10 Dec, 04:54: CAMPAIGN 9: personal-best alerts + goal line (Unity 6f5a9095; a patch for the Foreman, NOT in the game yet)
 - PERSONAL BEST on the achievement plate the moment a mark falls in Play Ball (longest homer, best hit streak, most homers / runs / hits in a game), once a game each; a quiet goal line between pitches when a mark is close (Play Ball and the HR Challenge). New vs the web build (it has none): asked by the owner.
 
