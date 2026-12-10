@@ -167,3 +167,9 @@ The master runs get_session on the Foreman and every running lane each time a ph
 
 ## THU 10 DEC BUDGET (owner, 9:08 am at ~38%)
 "Let's see if we can end the day at 45%; if we end at 50 we need to have gotten some great stuff built and shipped." Running only: Foreman 5 (13b, then stills) and SHOWS (ground match). All other lanes stand by. Target 13b by noon, 13c (landing cam + ground match, if he OKs the stills) late afternoon, then stop. Ask him for the % at midday; past 43% nothing new starts.
+
+## MAC DISK RULE (owner, 10 Dec, after the disk hit 0 and stopped build 13b)
+- Every lane deletes its OWN scratch repo copies under /private/tmp/claude-501/s/<its folder> when its job is pushed (only folders it made; never ~/moonshot-unity, Builds/iOS, Proof/, Handover/). Ask the owner once at the lane's first start so the delete is pre-approved in that chat.
+- The Foreman runs df -h ~ before every iOS build and stops under 12 GB free; it may clear Builds/iOS-derived and ~/Library/Developer/Xcode/DerivedData (they rebuild).
+- The master asks for the free-space number with every build note. Under 15 GB: start a one-off cleanup chat on the Mac (list, skip anything written in the last 2 h, one owner yes, delete, report).
+- 10 Dec cleanup: Builds/iOS-derived + DerivedData (owner, Terminal) + two old scratch folders (7.9 GB) -> 31 GB free. Still there, live at the time: 304306918902 (8.6 GB), 860866378197 (6 GB), 933785818260 (2.6 GB).
