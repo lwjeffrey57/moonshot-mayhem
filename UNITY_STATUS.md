@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 06:52: CAMPAIGN 9: the PLAYER CARD, UI v1 page 37 (Unity 878525b1; a patch for the Foreman, NOT in the game yet)
+
+- `player_card_v1` (queue cp2): PROFILE gains PLAYER CARD; the card shows a face (one of his club's hitters), name, LV, `TITLE · <level title>`, three number slabs and THREE BADGE SLOTS. Badges tier BRONZE / SILVER / GOLD / MOON ROCK on one career number (homers, moonshots, longest, wins, strikeouts, daily streak, hits, robberies, brawls won); the tier is written under each badge.
+- EDIT swaps numbers, badges (earned only, never a repeat) and the face; the picks are saved as `mm_card` (wiped by a profile reset).
+- The tier marks are a FIRST DRAFT for the owner (table in the patch note). No SHARE yet (needs the share-sheet plugin); the frame is a stand-in until COSMETICS' frames.
+- Proved off-editor: PlayerCardTests 5/5 (incl. the fit at six shapes), the whole Sandbox compiles; layout stills from the page's Core layout with the game's fonts (not a game capture). NOT seen: the game, motion, taps, the phone.
+
 ## 10 Dec, 06:31: CAMPAIGN 9: the bullpen to UI v1 page 10 (Unity fe570ca4; a patch for the Foreman, NOT in the game yet)
 
 - `bullpen_v1` (queue cp1) REPLACES SCREENS' screens_88 (never queued): BULLPEN header with the inning chip, ON THE MOUND card (pitch count, red GASSED stamp), WHO'S WARM cards with the state in a word (READY · NEXT UP / READY / TIRED / DONE FOR THE GAME), NEXT UP preselected, tap picks, SEND IN <NAME> / LEAVE <NAME> IN; sideways two columns. Changes still between pitches only (the duel's rule). New: a per-arm pitch count for the mound line (a count, not a rule).
