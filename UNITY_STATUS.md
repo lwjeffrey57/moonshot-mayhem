@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 14:24: CAMPAIGN 9 pushed 16df40a0 (run_rule_7, queue cp9, build 14; cp8 parked)
+- Owner re-ruled D136: THE 7-RUN RULE (a Lunar League rule) instead of limiting Overdrive; LOCKED IN unchanged. Every run on the play that gets there counts; the walk-off wins; rolled and pitched Kraken halves stop at 7 too; off in modes, Gauntlet, Daily.
+- Sim as built (60 Exhibition games, PRO, cp7 on): skilled half 123 s / 6.4 runs, 73% of halves end on the rule; average 116 s / 5.2 runs, 50%. Never over 5 min.
+- RunRuleTests 5 + PaceTests 3 off the editor; not seen in the rig or on the phone yet (scenario run_rule_slam for the Foreman).
+
 ## 10 Dec, 13:54: CAMPAIGN 9 pushed 491ec636 (d136_lockedin_once, queue cp8, build 14)
 - Owner D136: LOCKED IN lends Overdrive once a half, then the Juice meter only (a patch for the Foreman on top of cp7). Words now say ONCE AN INNING.
 - Sim as built (60 Exhibition games, PRO): skilled half 228 s mean / p90 367 / 11.8 runs (today 493 s / 23 runs); average 154 s / 6.7 runs.
