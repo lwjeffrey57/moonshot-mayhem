@@ -92,3 +92,6 @@ Wherever a player name shows (placards, walk-up card, squad, player card, lineup
 
 ## Graphics target (owner, 10 Dec)
 "PS2-like" means AT LEAST PS2 quality, a floor, not a style to imitate. Never make it look worse for nostalgia. Push the look as far as the phone allows (lighting, materials, close-up detail) within the graphics budget (port/duet/GRAPHICS_BUDGET.md tiers) and the frame-rate/size limits; the art style stays stylized and readable.
+
+## Emoji stay (owner, 10 Dec)
+He wants to KEEP the emoji icons (Home buttons, tabs, trophies). The master removed them on its own taste call; that was wrong. Never replace emoji without his say. The drawn icon set stays on file, unused.
