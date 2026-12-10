@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 07:20: PITCHING (via the ONLINE lane): two patches for the Foreman (main 2f35eaf7, b9a915dd)
+- pitching_skip_third_out (queue pi1, bug, owner): FULL GAME + SKIP TO PITCHING kept pitching with fresh outs in the same inning. New HittingLoop.SkipToMound ends his half at the plate and starts the Krakens' half, so their third out ends it like any pitched half (MIDDLE n, next Comet). +5 tests. SKIP TO PITCHING stays (made correct, not removed).
+- pitching_middle_default (queue pi2, owner rules change): every pitch's default aim is MIDDLE-MIDDLE; the break still shapes the path. Sweep (2,000 per type per aim): middle 12.0 HR per 100 pitches vs 2.0 on a corner, 1.0 corners mixed; mixing pitches without aiming 10.2. UNITY_FIRST row added. No retune.
+- Not seen in play mode (no editor turn): the Foreman's stills owed.
+
 ## 10 Dec, 07:01: CAMPAIGN 9: RAIN DELAY and HR Challenge Juice EARN IT behind flags (Unity b22ff4ff; a patch for the Foreman; NOT in the game yet)
 
 - `campaign_rain_juice` (queue cp4): two new feature flags, ON in his test builds and OFF in release until he rules. D133 RAIN DELAY: start 1, hold 2, one each 7-day milestone, spent by itself on a missed day; every streak word follows. D120 EARN IT: Challenge starts on 1 bar, a homer half a bar, a PERFECT homer a bar, one Overdrive swing, base hits and Overdrive homers earn nothing. Two UNITY_FIRST rows.
