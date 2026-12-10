@@ -158,3 +158,6 @@ Every lane touching flight, shows, cameras, targets, props or combos follows TAS
 
 ## Challenge rules are data (owner, 10 Dec)
 "Make sure HR Challenge rules etc are easily editable for if/when we include it in the League mode, chopping it up into smaller segments or challenges." All HR Challenge rules live in one Core data object (ChallengeRules presets: outs/limits, scoring, targets/combos, Juice rules, escalation steps, pitcher pool, callouts, end conditions); no Challenge numbers hard-coded in Sandbox. League stops can reuse a preset later.
+
+## Sounds: never remove or replace without the owner (10 Dec)
+"Don't get rid of certain sounds unless I give the approval, even the ones that are questionable from legal etc." No lane removes, mutes, replaces or re-synthesizes any existing sound (contact, crowd, calls, music, UI, anything) without his explicit OK. New sounds are ADDITIONS or A/B options he picks. Sounds with a rights question are FLAGGED (licenses log / the dispatcher), never pulled; he decides. Same for re-mixing a sound so it reads as a different sound.
