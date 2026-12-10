@@ -77,6 +77,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 10 Dec | LADDER 31-50 + STORE: bag signature move YES; MOLTEN/NEBULA/HOLO free on the ladder (45/48/50); the store is premium-only (its own flashier items, never stronger); placeholder store items OK for now. | Unity, COSMETICS + CAMPAIGN |
 | 10 Dec | TRAIL AUDIT FIXES approved as written (Unity Handover/trail_audit.md, 20825dab): effect changes for Comet/Frost/Stardust/Aurora/Plasma, Ember -> Lava, Diamond retired, readability cores, reserved signal colors, TrailReadabilityTests. THROWS STAY THIN (3 Dec ruling stands). | Unity, COSMETICS |
 | D136 | DECIDED 10 Dec, RE-RULED same day: 7-RUN RULE. A half ends once the batting team scores 7 in it (all runs on the scoring play count; walk-off still ends the game). LOCKED IN stays as before (lend until an out); (d) once-a-half is parked. | Long innings for skilled hitters | Pace of play | Owner: 'I like the 7 runs to advance to next half inning over limiting overdrive.' Framed as a Lunar League rule. CAMPAIGN cp9, build 14. Owner 10 Dec: keep it ON everywhere, last inning included (like a mercy rule). |
 | 10 Dec | FIELD SURFACE: ASTROTURF is the default (well lit, consistent, obviously turf; regolith infield/paths; moon ground outside), with a switch to LIGHTER CRATERS or today's CRATERS; PLAYING SURFACE becomes a cosmetic kind in the Locker. | Unity, SHOWS (surfaces) + COSMETICS (Locker kind) |
