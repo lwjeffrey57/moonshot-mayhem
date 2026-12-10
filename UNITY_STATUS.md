@@ -680,3 +680,6 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 - Aim held-back-roll fix (514010d): see UNITY_FIRST 8 Dec. Proof/A/dec8/held_back_roll.
 - Mound-half Juice tubes with true PITCHER/BATTER labels (e25f458). Proof/screens/dec8_juice_mound.
 - Tests 345 pass / 1 skip / 1 fail (CpuSteals 180 s timeout under Mac load; passed at 11:08; no aim code involved).
+
+## 10 Dec 04:53 (ONLINE 7): main f1a3fb07, patch only (Foreman lands it)
+- `Handover/patches/ui_v1_home_sheets.patch` (+ .md): UI v1 07 DAILY GIFT, 47 WHAT'S NEW, 48 UPDATE NEEDED, 50 OFFLINE, and the Home card's League page. One card per open. The gift is OFF in release (D104) and ON in test builds. What's New shows once per version, and 1.0 has no words. It carries prelaunch_8 (apply instead of it). Compiled off-editor, 14/14 tests. Layout drawings are in Proof/ui_v1/home_sheets/; there are no game stills yet. Unity-first: the web build has none of these four screens.
