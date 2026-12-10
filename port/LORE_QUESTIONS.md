@@ -124,3 +124,6 @@ The rule from `VIBE.md` and `WHAT_THE_OWNER_HATES.md` applies: never a scene tha
 - Names checked for trademarks and real-world matches (club names, the league, companies, players): `LEGAL_DUE_DILIGENCE.md`.
 - One owner-written "bible" of the answers, so every line of text, every sign and every event matches it.
 - Every line reviewed by the owner (the TEXT tab, review item 172).
+
+## Owner lore note, 10 Dec
+"Lunar League baseball is different than major league baseball." It has its own rulebook, which is good for lore: LOCKED IN (a hot hitter is lent Overdrive once a half), Juice and Overdrive, moonshots, and a possible 7-run mercy rule per half if pace still runs long ("worst comes to worst"). Use it in the story panels, the HOW IT WORKS cards and the announcer: "Lunar League rules" explain why the game plays differently from Earth ball. Keep it original; do not borrow any other game's sport, names or rules text.
