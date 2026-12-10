@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 07:01: CAMPAIGN 9: RAIN DELAY and HR Challenge Juice EARN IT behind flags (Unity b22ff4ff; a patch for the Foreman; NOT in the game yet)
+
+- `campaign_rain_juice` (queue cp4): two new feature flags, ON in his test builds and OFF in release until he rules. D133 RAIN DELAY: start 1, hold 2, one each 7-day milestone, spent by itself on a missed day; every streak word follows. D120 EARN IT: Challenge starts on 1 bar, a homer half a bar, a PERFECT homer a bar, one Overdrive swing, base hits and Overdrive homers earn nothing. Two UNITY_FIRST rows.
+- Proved off-editor: RainDelayTests 4/4, ChallengeJuiceTests 5/5 (one plays a real Challenge through the loop), the old streak / gift / flag / Derby tests pass, the whole Sandbox compiles. NOT seen: the game, the streak page, the meter on screen, the phone.
+
 ## 10 Dec, 06:53: CAMPAIGN 9: the MOON PHASE pick plays (Unity fa1f2e33; a patch for the Foreman, after screens_league6; NOT in the game yet)
 
 - `moon_phase_pick` (queue cp3): once a title has opened a phase, a new LUNAR run (START A RUN, PLAY AGAIN, the intro's START) asks first on SCREENS' MOON PHASE page; START plays the run at that phase (its heat: every club a tier tougher, RESULTS +50; a title there opens the next). With none open the run starts plain, as before. No rule changed (`RoughLeague.Start` gained the heat the run already took); no new save key.
