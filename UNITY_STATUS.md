@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 04:54: CAMPAIGN 9: personal-best alerts + goal line (Unity 6f5a9095; a patch for the Foreman, NOT in the game yet)
+- PERSONAL BEST on the achievement plate the moment a mark falls in Play Ball (longest homer, best hit streak, most homers / runs / hits in a game), once a game each; a quiet goal line between pitches when a mark is close (Play Ball and the HR Challenge). New vs the web build (it has none): asked by the owner.
+
 ## 10 Dec, 04:50: CAMPAIGN 9: the Daily screens to UI v1 (Unity e1c1ddd7; 3 patches for the Foreman, NOT in the game yet)
 - daily_card (page 23): Home's DAILY opens a card (the day, the situation, the three star goals, what it pays, the streak, PLAY TODAY'S / REPLAY +20 XP). daily_streak (page 25): flame, week row with the days a freeze saved, freezes held, milestones. daily_result (page 24): the Daily's FINAL with the stars earned named, a streak panel, an achievement panel (they were dropped when a payout showed), DONE opens the streak page on a milestone day.
 - Same rules (DailyRun now also records WHICH stars). No SHARE, no friends row (plugin / Game Center), no RAIN DELAY (a rules change: Design's call). Off-editor stills in Unity Proof/daily_ui; not seen in the game yet.
