@@ -10,6 +10,9 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 05:05: CAMPAIGN 9: the Lunar League's story for Canva (Unity 6d0c5a69; notes only)
+- Handover/art_requests.md gains the League exposition with words drafted in the web build's lore voice (the League is a company that owns everything): two intro story panels, a line for each of the five clubs and their ace bosses (logos and portraits already exist), and SIX Moon Phase discs with lines (LUNAR has six heats; supersedes the four-disc row).
+
 ## 10 Dec, 05:02: CAMPAIGN 9: League title moments (Unity 777b7a58; a patch for the Foreman, NOT in the game yet)
 - CLEAN RUN / FLAWLESS stamps land with their own stings (one at a time: FLAWLESS outranks CLEAN), MOON PHASE n opened gets its sting after them. MOON PHASES are the League's existing HEAT (a title opens the next). The rig now keeps the League record book (mm_book) at every run's end; it never did before. Open: no phase pick page yet (runs still start at phase 0); CLEAN = no game lost until ads exist.
 
