@@ -164,3 +164,6 @@ Every lane touching flight, shows, cameras, targets, props or combos follows TAS
 
 ## LANE MEMORY CHECK (owner, 10 Dec: "i thought we already had that automated")
 The master runs get_session on the Foreman and every running lane each time a phone build lands and at each hand-over. Past 50% memory: the lane finishes its job in hand, writes its Handover/<lane>.md top block, pushes, and the master starts the next numbered chat from it the same hour. The Foreman hands over only between builds. Missed 10 Dec: Foreman 4 at 84% before anyone checked.
+
+## THU 10 DEC BUDGET (owner, 9:08 am at ~38%)
+"Let's see if we can end the day at 45%; if we end at 50 we need to have gotten some great stuff built and shipped." Running only: Foreman 5 (13b, then stills) and SHOWS (ground match). All other lanes stand by. Target 13b by noon, 13c (landing cam + ground match, if he OKs the stills) late afternoon, then stop. Ask him for the % at midday; past 43% nothing new starts.
