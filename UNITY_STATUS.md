@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 08:29: PITCHING pitching_steal_test_speed (baeee8d0, queue pi3, test only)
+
+- The CpuSteals test went 103 -> 272 s. Two causes:
+  - 200 -> 272 s: build 12's middle-middle default. The test never aims, so it threw meatballs: +33% ticks.
+  - 103 -> 200 s: the Mac deep in swap. The duel's cost per tick is flat since 8 Dec on .NET and on Mono.
+- The patch aims at the knees and plays 40 games, not 120. It has not been run in the editor.
+
 ## 10 Dec 08:15: HITTING analysis, difficulty curve (32a9d114, no game code)
 
 - `Proof/hitting/difficulty_dec10/ANALYSIS.md` in moonshot-unity: since 7 Dec only D103 and D107 changed outcomes. A sim of the real loop and CPU pitcher, with a hitter at the owner's timing check, finds before vs now the same or better at every tier. The walls are old: PERFECT under one 60 Hz frame from LEGEND up, and a squared-up aim of 2 to 7 mm at the top. A proposal (floors and new levers) went to the dispatcher.
