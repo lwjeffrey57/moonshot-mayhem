@@ -75,3 +75,6 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 
 ## THE IN-BETWEEN COUNTS (owner, 10 Dec)
 "The core gameplay needs to be fantastic, but so does the in-between stuff." Every moment between swings (boot, menus, between at-bats and innings, game end, payout, level up, unlocks, Locker, Daily, League hub) gets the same care as hitting: motion, sound, vibration, no dead waits, skippable. Judge each with the grind test.
+
+## Homer swagger (owner, 10 Dec)
+Big homers need swagger in the box: a smooth follow-through held a beat, then a bat drop / flip / admire / slow first step. He believes this lifts the homer presentation more than cameras do. (PRELAUNCH 106)
