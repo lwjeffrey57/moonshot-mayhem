@@ -10,6 +10,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, 14:34: CAMPAIGN 9 pushed 5eb677bb (early_levels, queue cp10, build 14)
+- The early levels come fast: level 2 at 50 XP, 3 at 350, 4 at 1,000, 5 at 1,650, 6 at 2,350; later levels cost what they did. A median new player (260 XP a game, sim with the 7-run rule) reaches level 2 / 3 / 4 / 5 / 6 after games 1 / 2 / 4 / 7 / 10 (was 1 / 3 / 6 / 10 / 15). No new items: the existing ladder.
+- EarlyLevelsTests 4 off the editor (includes RESET PROFILE starting the curve fresh). Not seen on the phone.
+
 ## 10 Dec 14:29: HITTING D135 (a) d135a_timing_floors (213a8d02, queue h1)
 
 - Owner D135 = YES. From ALL-STAR up, PERFECT is 21..17 ms each side, squared up is 2.64..1.11 cm, and the ring is x.88...52, with one-frame / two-frame floors after the ramp.
