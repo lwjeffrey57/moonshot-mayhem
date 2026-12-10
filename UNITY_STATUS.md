@@ -10,7 +10,7 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
-## 10 Dec, 06:52: CAMPAIGN 9: the PLAYER CARD, UI v1 page 37 (Unity 878525b1; a patch for the Foreman, NOT in the game yet)
+## 10 Dec, 06:49: CAMPAIGN 9: the PLAYER CARD, UI v1 page 37 (Unity 878525b1; a patch for the Foreman, NOT in the game yet)
 
 - `player_card_v1` (queue cp2): PROFILE gains PLAYER CARD; the card shows a face (one of his club's hitters), name, LV, `TITLE · <level title>`, three number slabs and THREE BADGE SLOTS. Badges tier BRONZE / SILVER / GOLD / MOON ROCK on one career number (homers, moonshots, longest, wins, strikeouts, daily streak, hits, robberies, brawls won); the tier is written under each badge.
 - EDIT swaps numbers, badges (earned only, never a repeat) and the face; the picks are saved as `mm_card` (wiped by a profile reset).
