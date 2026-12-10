@@ -10,6 +10,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 15:51: HITTING D135 (b) d135b_cpu_pitcher (09fa2ceb, queue h2, with h1 in build 15)
+
+- The CPU paints the edges, throws two-strike chase pitches (MOONSHOT up), and throws more Juice up the tiers. ROOKIE and PRO are identical to today.
+- Skilled sim (FEEL), (a)+(b) vs the target, PERFECT % / HR per 10 PA:
+  - ALL-STAR 37.9 / .99 (target 33 / .85)
+  - MOONSHOT 27.2 / .66 (22 / .6)
+  - UNIVERSAL 9.8 / .39 (10 / .3)
+
 ## 10 Dec, 15:50: CAMPAIGN 9 pushed 09fa2ceb (ladder_to_50, queue cp11, build 15)
 - The XP ladder goes from 30 to 50, with COSMETICS 1's rewards, two new titles and a 41-50 climb. Level 50 at about 2.9 months for a regular player. LadderToFiftyTests 5, off the editor. Not seen in the rig or on the phone.
 
