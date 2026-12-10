@@ -72,3 +72,6 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 
 ## THE GRIND TEST (owner, 10 Dec)
 "I want to get to the point where I myself want to grind the game as I playtest it ... do I enjoy/want to play it as I build it without getting tired of it." This is the acid test. After each build, ask him three things: (1) did you want one more game? (2) what made you stop? (3) what got old? Log the answers in WEEKEND_LOG under the build and turn every "made me stop" or "got old" into a lane job the same day. Pace, variety (cameras, calls, shows) and a next goal always in view count more than new features.
+
+## THE IN-BETWEEN COUNTS (owner, 10 Dec)
+"The core gameplay needs to be fantastic, but so does the in-between stuff." Every moment between swings (boot, menus, between at-bats and innings, game end, payout, level up, unlocks, Locker, Daily, League hub) gets the same care as hitting: motion, sound, vibration, no dead waits, skippable. Judge each with the grind test.
