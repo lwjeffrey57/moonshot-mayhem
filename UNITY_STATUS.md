@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 16:09: HITTING D135 (d1) d135d_tier_rewards (4e1df464, queue h4)
+
+- Game XP is x1.0 at ROOKIE and PRO, rising to x2.0 at UNIVERSAL, shown on the payout as its own line.
+- New UNIVERSAL trophy.
+- The whole D135 stack h1..h4 applies on abb093d9.
+- The first-win unlocks wait on a design pick (COSMETICS' Locker).
+
 ## 10 Dec 16:04: HITTING D135 (c) d135c_cpu_fielders + optional (e) d135e_perfect_nudge (c92c97cb, queue h3 / h5)
 
 - (c): their fielders' pace +4..+20% from ALL-STAR up. Skilled hits per 10 PA at UNIVERSAL: 4.64 -> 3.70. HR unchanged. ROOKIE and PRO identical.
