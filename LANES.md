@@ -180,3 +180,6 @@ Foreman 5 spent 7+ min per try swinging homers at the Moon Mart just to photogra
 - A still of a MOMENT uses a scenario line. If it fails twice, stop: note "not seen", ship, and send the lane a "scenario missing" fault.
 - Every patch that adds something visible ships a scenario line or a camera pose that reaches it in one go (extends the scenario-kit rule).
 - The master watches the Foreman during still passes; any loop over 10 min on one still gets cut.
+
+## THREE-LINE REPORTS (owner, 10 Dec, token efficiency)
+Every lane report to the master is at most 3 lines: (1) what is pushed (patch name + commit), (2) what is NOT seen/verified, (3) what is next or the one question. Everything else (numbers, tables, causes, file lists) goes in the patch's .md note. Small mechanical jobs (cleanups, file swaps, simple re-cuts) run on the cheaper model.
