@@ -10,6 +10,15 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 16:04: HITTING D135 (c) d135c_cpu_fielders + optional (e) d135e_perfect_nudge (c92c97cb, queue h3 / h5)
+
+- (c): their fielders' pace +4..+20% from ALL-STAR up. Skilled hits per 10 PA at UNIVERSAL: 4.64 -> 3.70. HR unchanged. ROOKIE and PRO identical.
+- (e), optional: PERFECT ALL-STAR 18, LEGEND to GALACTIC 17 ms. Skilled PERFECT % / HR per 10 PA:
+  - ALL-STAR 35.2 / .92
+  - LEGEND 30.5 / .80
+  - MOONSHOT 25.4 / .62
+  - the one-frame floor stops the rest.
+
 ## 10 Dec 15:51: HITTING D135 (b) d135b_cpu_pitcher (09fa2ceb, queue h2, with h1 in build 15)
 
 - The CPU paints the edges, throws two-strike chase pitches (MOONSHOT up), and throws more Juice up the tiers. ROOKIE and PRO are identical to today.
