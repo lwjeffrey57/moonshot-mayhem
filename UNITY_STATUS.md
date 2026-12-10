@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 14:29: HITTING D135 (a) d135a_timing_floors (213a8d02, queue h1)
+
+- Owner D135 = YES. From ALL-STAR up, PERFECT is 21..17 ms each side, squared up is 2.64..1.11 cm, and the ring is x.88...52, with one-frame / two-frame floors after the ramp.
+- ROOKIE and PRO are identical swing for swing (sim digests over 3,000 PA match).
+- Skilled sim, PERFECT % today -> (a): UNIVERSAL .2 -> 18.6, MOONSHOT 5.4 -> 30.8. HR/10 PA goes .28 -> .51 at UNIVERSAL.
+- Parts (b), (c) and (d) bring the step back from the pitcher, the fielders and the rewards.
+
 ## 10 Dec, 14:24: CAMPAIGN 9 pushed 16df40a0 (run_rule_7, queue cp9, build 14; cp8 parked)
 - Owner re-ruled D136: THE 7-RUN RULE (a Lunar League rule) instead of limiting Overdrive; LOCKED IN unchanged. Every run on the play that gets there counts; the walk-off wins; rolled and pitched Kraken halves stop at 7 too; off in modes, Gauntlet, Daily.
 - Sim as built (60 Exhibition games, PRO, cp7 on): skilled half 123 s / 6.4 runs, 73% of halves end on the rule; average 116 s / 5.2 runs, 50%. Never over 5 min.
