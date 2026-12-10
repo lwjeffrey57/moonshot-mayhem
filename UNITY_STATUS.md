@@ -10,6 +10,10 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec, CAMPAIGN 9: player card levels, data only (patch for build 16)
+
+- Card levels (cp17): Core + tests, patch in the Unity repo's Handover/patches, checked off-editor on cp10 to cp17. The card still draws 3 badges until the owner OKs the mock.
+
 ## 10 Dec, CAMPAIGN 9: collection book + mastery (patches for build 16)
 
 - The collection book (cp15) and bat / trail mastery (cp16): Core + tests + rig hooks, patches in the Unity repo's Handover/patches, checked off-editor on the stack cp10 to cp16. Not seen in the editor; the screens are SCREENS 5's, the shader steps and book reward looks COSMETICS'.
