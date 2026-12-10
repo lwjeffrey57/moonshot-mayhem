@@ -2,6 +2,8 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
+- **10 Dec 8:50: master is now session_0188FLK3NFEfxCsry6fGNiUW.** Landing cam rework (owner) at SHOWS 12; still strips to him before a build.
+
 ## Right now (Thu 10 Dec, ~8:40 am ET; written by master session_0188FLK3aDpVGSz5jGFszHQp at the owner's ask; NEW MASTER = the session that reads this)
 - **Read first:** CLAUDE.md, this block, LANES.md (bottom sections are newest: efficiency plan, scenario lines, everything stays visible, COSMETICS lane, every screen by Friday, missing art = Canva, THE EARNED RULE, challenge rules are data, SOUNDS NEVER REMOVED OR REPLACED WITHOUT THE OWNER), TASTE.md (Earned Rule on top), WEEKEND_LOG.md "## Thu 10 Dec", OWNER_DECISIONS.md (OPEN D130 tap time, D132 scoreboard housing, D133 streak freeze, D134 MELTDOWN call, D135 difficulty curve, plus D38 Apple account = biggest blocker).
 - **Usage:** owner said 23% Thu morning; week resets Wed 16 Dec 6 am ET. He wants efficiency: batch Mac messages, short reports.
