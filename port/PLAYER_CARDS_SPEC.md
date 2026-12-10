@@ -1,0 +1,15 @@
+# Player cards (PRELAUNCH 117), first spec, 10 Dec
+
+Owner's reference: The Finals' player cards (his example: a "RUBY" rank card). Use it for the STRUCTURE and the feel only. Our card must be clearly our own: our names, our frames, our icons, our fonts, our colors. Never copy their layout pixel for pixel, their faceted-gem art, rank names, badge shapes or type. (The reference image is not stored here: it is another game's art.)
+
+What we take (genre conventions):
+- A tall portrait card. The player's full-body hero pose (his own stance or celebration) is big and centered, overlapping the background.
+- The background is a rich textured field that says the card's tier at a glance (ours: moon rock / crater glass / nebula, colored by tier, not cut gems).
+- The level or rating is big at the top right, with the tier name under it.
+- A row of 3 badges across the lower middle (e.g. a season badge, a signature achievement, the best League title).
+- A stat block at the bottom: 3 big rows, name left, value right (ours: HOMERS, LONGEST HR, MOONSHOTS, or for pitchers K's / WINS / ERA-style).
+- Club tag + player name across the top.
+
+Our tiers (match the card frames + rarity, D129): ROOKIE (steel / navy), BRONZE, SILVER, GOLD, MOON (moonstone + eclipse + comet). Higher tiers add animated touches in-game (a shimmer sweep, drifting dust), never baked into the art.
+
+Rules: live text is drawn by the game (names, numbers, stats; never baked into art); reads at phone size; Canva mock first for the owner's OK (CLAUDE.md Canva rule), then SCREENS builds it, COSMETICS owns the tier art; it replaces the old portraits (fixes the Tripo chin issue, 118).
