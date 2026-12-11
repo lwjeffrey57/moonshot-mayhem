@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 14:35: OD SHOWS, three more patches for the Foreman (Unity f4630766, 9bb49396, bc7c29e1)
+
+- **od_alien_3** (FIRST CONTACT): the no-doubter beat on the hitter first when the rules roll one, then a rising shot from behind and just over the ball's line with the ship small and high ahead from the first frame.
+- **one_body** (owner's bug: the batter in the box swinging AND running up the line): in a line show's first beat the man in the box is the only one of him; from the cut on the box is empty and he is the runner. Rules untouched. The same double on ordinary cameras is flagged for SHOWS 12.
+- **od_lamp_2** (LIGHTS OUT): the bank the ball is flying at burns steady until the hit (the homer flicker stays everywhere else; no lasers / light show start early); slow motion for the last meters, a far bigger hit; the lamp shot from a side angle (33 degrees sideways, 19 upright). A CHANGE FROM THE WEB BUILD only in size of the hit and the lens.
+- Compiled and tested off the editor only; no frame seen; not in a build yet.
+
 ## 11 Dec 13:40: OD SHOWS, od_cove for the Foreman: the seven-show job is all in patches
 
 - od_cove: MELTDOWN, a homer into the Cove's lava: the web's geyser (70 + 30 grains with their upward push; Unity threw 40 + 18 evenly all ways) plus a column, the lava lighting up at the spot for 1.6 s, a short shake. Camera, sound and rules untouched. NOT done here: the web's zap (the owner's own lava sound has that frame) and the count painted on the Cove's wall (COVE.paint / mm_cove).
