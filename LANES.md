@@ -199,3 +199,13 @@ Every lane report to the master is at most 3 lines: (1) what is pushed (patch na
 - Prefer `git worktree add` (shares history) or a sparse checkout of only the folders you touch; compile outputs go in one reused folder.
 - When a job is pushed, send the master ONE named delete line for its folders right away (the owner runs it; lanes can't rm). Never suggest deleting another chat's /s/ folder.
 - **BUILD TO THE APPROVED UI v1 PAGES, EXACTLY** (11 Dec: the owner called the HR Challenge FINAL 'vibe-coded, doesn't look like the Canva mockups' while the approved target, port/look/ui_v1/21.jpg, already existed). Every screen job names its ui_v1 page in the brief and ships stills side by side with it; anything not on the page doesn't go on the screen. Before a Canva mock is made, check ui_v1 for an existing target.
+
+## FABLE: GET MORE PER DOLLAR EVERY TIME (owner, 11 Dec: "get smarter and more efficient with Fable the more we use it")
+What worked today: Fable shipped 7 OD show fixes, the Moon base kit, LIGHTS OUT + real line speed, mostly at or under estimate. What wasted it: a full context reached by mid-evening (a fresh lane had to re-read), blind work with no frames, waiting on stills, small jobs any lane could do.
+1. **Fable only for feel/look jobs other lanes do worse:** cameras and shows, motion feel, hard shaders (gems), structures. Plumbing, data, UI layout, test fixes, label changes go to Opus lanes.
+2. **Brief tight:** one goal, the owner's exact words, the rules that apply (TASTE sections by name), the files, what NOT to touch, the proof wanted. No re-explaining the project.
+3. **Frames before blind code** when the problem is visual: the Foreman takes the 3-5 stills/log lines first (cheap Opus time), then Fable fixes from them.
+4. **Audit first, then fix in ranked small patches** (the OD audit pattern: 25 min read -> 8 lines -> fixes worst-first).
+5. **Fresh Fable per big job, with a hand-over file** (FABLE_SHOWS_BRIEF.md's last section): start fresh at ~60% context instead of pushing a long chat; the hand-over must list every line to change so the next one starts coding, not reading.
+6. **Batch its small follow-ups** into one patch instead of many tiny round trips.
+7. **Track it:** est vs actual and the session's cost per job go into the nightly report, so we see what Fable is worth per job type and tune what we give it.
