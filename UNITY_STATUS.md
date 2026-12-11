@@ -10,6 +10,15 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 13:13: OD SHOWS, five patches for the Foreman (Unity c78044c7 to c3d7af8a)
+
+- od_lamp second cut (c78044c7): kit lines wait for "[ball]"; no code change.
+- od_trail (d0594868): the blue fire trail on every special Overdrive homer in every shot (the four line shows drew a thin white one); no glow on the ball.
+- apollo_call (7774063c): THE EAGLE HAS LANDED / "<feet> FT · TRANQUILITY BASE" called at an Apollo homer's first touchdown, only on a real one; a rig switch for the kit.
+- od_feet (4fe5fe35): the distance pill read 0 FT once a show's ball was gone (it measured the parked ball); an Apollo homer's recorded distance is the measured plate-to-touchdown distance (it was the ricochet's when it met the lander: a rules-side change of a few feet).
+- od_junk_2 (c3d7af8a): the satellite 42 m (was 93) and a third of the picture; the hit its own beat before the break; the pink in the model's picture recolored in a start-up copy; ORBIT's Moon turned so no pole faces the lens.
+- Proved off the editor: compiles, tests pass. Seen: the Foreman's 15f-a stills only. Not seen: any frame of these five.
+
 ## 11 Dec 12:38: OD SHOWS od_lamp (Unity 80d32863, a patch for the Foreman; 5 of 7) and od_earth second cut (ccb1f09f)
 
 - LIGHTS OUT in three parts: the leaving shot; the lamps in the middle of the picture with the ball coming in under the lens, held through the smash (it used to cut to the wide before the hit, and the ball swelled past the old lens); then the wide, the park going dark one tower at a time. Length, rules and the ball's line unchanged.
