@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 12:16: OD SHOWS od_orbit (Unity d6bf7c3b, a patch for the Foreman; 2 of 7, after od_launch b2a2823f)
+
+- YOU HIT IT INTO ORBIT! goes once round the Moon again (the web's payoff; 4.6 s, the show 7.6 s in all). The small Moon now hangs high in the sky and the lens looks up at it: the ball, its blue ribbon and the whole Moon are in every frame under the call, and nothing in the park is hidden for the shot (the cause of the empty frame, phone_232).
+- od_launch has a second cut (b2a2823f): no far-ball glow in ORBIT's hold or leaving shot.
+- Proved off the editor: compiles, 7 of 7 tests in 3 s. Not seen: any frame, the Moon's look, motion, the phone.
+
 ## 11 Dec 12:05: OD SHOWS od_launch (Unity b3afe19f, a patch for the Foreman; 1 of 7)
 
 - Every Overdrive show (ORBIT, EARTH, SPACE JUNK, FIRST CONTACT, LIGHTS OUT): the batting camera holds 1.1 s off the bat like the web build, its aim turning only enough to keep the ball in the picture under the call (upright and sideways, from the contact frame). Then a new leaving shot: 26 m ahead of the ball looking back, the park falling away under it. One ball size across the cuts (no wider lens, never nearer than 22 m).
