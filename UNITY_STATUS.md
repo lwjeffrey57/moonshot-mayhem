@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 12:29: OD SHOWS od_earth (Unity 7a636ba2, a patch for the Foreman; 4 of 7, after od_launch, od_orbit, od_junk)
+
+- NEXT STOP: EARTH now has an arrival (owner, 11 Dec: the ball disappears into a star twinkle with the glint sound). The last shot is a still lens by the plate with the Earth in the middle of the picture; at 3.7 s the ball is gone and a four-point star flares and fades on the Earth (.5 s, never a bigger ball). The glint sound is wired by name (od_earth_glint_1), silent until the sound lane's file lands. Show length, rules and the ball's line unchanged.
+- Proved off the editor: compiles, 9 of 9 tests. Not seen: any frame, the star's look, sound, the phone.
+
 ## 11 Dec 12:24: OD SHOWS od_junk (Unity 7e57b1e9, a patch for the Foreman; 3 of 7, after od_launch and od_orbit)
 
 - SPACE JUNK: one shot from under the ball's line looking up at the satellite (56 to 60% of the width upright, sky behind), held through the hit with no cut. The satellite is hit in its middle and breaks into the bus and two wings that drift apart tumbling (the web's breakup); nothing is knocked through the lens. Same length as the web (5.8 s).
