@@ -115,3 +115,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 6 Dec (night): AT RISK: the honest dates read says the must-have list is about four times what one editor can finish by the 29 Dec freeze. 15 Jan holds only with a cut (D95) or a second editor.
 - 9 Dec: Apple submission moved up to Tue 5 Jan (first-review length + holiday break), manual release on 15 Jan. Save version + migrations added as a launch must (ONLINE). D38 is now blocking review submission, TestFlight, leaderboards and ads.
 - 11 Dec: checkpoint 3 MET (full 3-inning game on his phone). Pitching and defense are the weak spots (owner). New week goal set for Fri 18 Dec: he's hooked.
+- 11 Dec: D148 weekly divisions via Game Center (recurring weekly board, your neighborhood view, tiers by percentile) planned for closer to launch; needs D38. Schedule it before the 29 Dec freeze.
