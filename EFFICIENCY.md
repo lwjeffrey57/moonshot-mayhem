@@ -14,7 +14,7 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 | Day | Usage used | Phone builds | Felt items shipped | Felt per 1% | Reworked / reverted | Hours blocked (disk, perms, waiting on owner) | Notes |
 |---|---|---|---|---|---|---|---|
 | Wed 9 Dec | ~37% | several small | (not counted) | low | some | ~3 h (Zoom pauses, permission prompts) | setup day; 2x the plan |
-| Thu 10 Dec | ~17% (37 to ~54) | 13, 13b, 13c, 14, 15 (+15c, 15d/e tonight) | ~45 | ~2.6 | emoji removal (mine), 1 queue-id clash | ~2.5 h (disk full twice) | about 2x Wed per % |
+| Thu 10 Dec | ~21% (37 to ~58, est. end of day) | 13, 13b, 13c, 14, 15 (+15c, 15d/e tonight) | ~45 | ~2.6 | emoji removal (mine), 1 queue-id clash | ~2.5 h (disk full twice) | about 2x Wed per % |
 
 ## Thu 10 Dec: lessons
 - **Disk cost the most.** It filled twice and stopped builds both times; the owner had to paste Terminal lines. Lanes are not allowed to delete even their own scratch.
@@ -25,7 +25,7 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - **Estimates:** mine ran 1.5 h fast in the morning; lanes' own guesses were closer.
 
 ## RULES IN FORCE (start Fri 11 Dec)
-1. **Budget:** about 9% a day until the Wed 16 Dec reset (47% left on Thu night). At most 3 lanes awake at once, plus the Foreman. Stop new work at the day's budget unless the owner says push.
+1. **Budget:** about 8% a day until the Wed 16 Dec reset (~40% left on Thu night; Thu overshot the owner's 50% line by ~8). At most 3 lanes awake at once, plus the Foreman. Stop new work at the day's budget unless the owner says push.
 2. **Build slots:** about noon, 5 pm and 9 pm. A job joins the next slot. Only the owner's "asap" or a broken build gets a build of its own.
 3. **Owner's reports first:** anything he reported from his phone beats new features in the queue (best value per token).
 4. **Direct pings:** lanes tell the Foreman directly when a patch is pushed; they send the master one line. The master relays only what the owner must hear.
