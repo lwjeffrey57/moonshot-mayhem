@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 09:10: SHOWS 12 sky_presets_3to6 (Unity 8faf94ed, a patch for the Foreman)
+
+- Skies 3-6 built: METEOR SHOWER, LUNAR DAY, NEBULA NIGHT, SUNSET. A sun, a nebula and meteors are added to the sky shader, each off unless a sky uses it; no light or texture added. All six skies are in the rotation and can be locked.
+- Q85 = keep: the air props stay at about one meeting in 22 games.
+- Not seen: any still. The shader is not compiled off the editor.
+
 ## 11 Dec 09:05: SHOWS 12, three patches for the Foreman (Unity d2aa9833, c6240ed8; stands_mass f8ee2dab)
 
 - stands_test_fast: the stands test that hung the editor's suite runs in 5.4 s off the editor (messages built only on a failure); its skip tag removed. Foreman 7 applied it.
