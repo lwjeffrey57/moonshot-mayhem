@@ -16,7 +16,8 @@ Written by the master each night (or at hand-over), newest on top under "## Dail
 4. **Accuracy:** patches backed out or redone, faults the Foreman's stills caught, faults HE caught on the phone (the most expensive kind), tests skipped or pinned.
 5. **Mistakes and fixes:** each mistake, its cost, and the tool / check / rule that stops it coming back (from the lanes' LESSONS blocks).
 6. **Score + tomorrow:** felt items per 1% usage vs yesterday, the 1-2 rules added or retired, tomorrow's budget and focus.
-Owner's chat version: 3-5 lines (shipped, cost, biggest mistake + its fix, tomorrow).
+7. **TOMORROW'S PLAN (owner, same day):** how tomorrow will be more effective, efficient and productive than today: the top jobs in order (by importance tag), which lanes are awake and which stand by, build slots and what rides in each, the tools/checks landing to remove today's mistakes, and the USAGE BUDGET (total % for the day, split per lane/Foreman, the stop line, what gets cut first if we run hot).
+Owner's chat version: 3-5 lines (shipped, cost, biggest mistake + its fix) + tomorrow's plan and usage budget in 2-3 lines.
 
 ## Scorecard (one row a day)
 Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (fixes, features, looks), not patches written.
