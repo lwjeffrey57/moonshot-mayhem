@@ -193,3 +193,8 @@ Every lane report to the master is at most 3 lines: (1) what is pushed (patch na
 - Estimate every job (est vs actual in the report); when actual runs over 1.5x, say why in one line.
 - The master collects the day's lessons into EFFICIENCY.md each night, turns repeats into tools, and PRUNES rules that no longer change behavior. Short rule lists, more automation.
 - New lane chats get this section in their first brief.
+
+## SCRATCH COPIES (11 Dec, disk hit 1.0 GB, third disk-full this week)
+- One working copy per JOB, reused for every check of that job; never a fresh full Assets copy per check (SHOWS 12 had ~30 x 465 MB).
+- Prefer `git worktree add` (shares history) or a sparse checkout of only the folders you touch; compile outputs go in one reused folder.
+- When a job is pushed, send the master ONE named delete line for its folders right away (the owner runs it; lanes can't rm). Never suggest deleting another chat's /s/ folder.
