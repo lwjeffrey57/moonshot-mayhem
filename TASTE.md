@@ -102,3 +102,5 @@ Both Moon fields look solid from afar but rough up close, worst from the hitting
 - **The park must not get old** (owner, 10 Dec evening): "people are gonna spend a lot of time at this ballpark; if I get tired of looking at it while playtesting that is not a good sign." Treat sameness at the park as a launch problem, not polish: variety layers (sky and time of day, lighting, neon mode, surfaces, boards and crowd that change) plus fixing the weak spots up close.
 
 - **Trail cam never backs up** (owner, 11 Dec): "keep the trail cam and follow the ball through the bounce." No pull-back before an air hit; same distance and speed into the hit and through the carom. A pull-back swells the ball and reads as the ball slowing.
+
+- **Lighting must not wash out** (owner, 10 Dec night, on the NEW lighting): "I don't like how washed out everything looks from the field lights." Keep contrast and color; the lights make things pop, never flat or milky.
