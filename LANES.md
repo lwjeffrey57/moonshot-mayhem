@@ -183,3 +183,5 @@ Foreman 5 spent 7+ min per try swinging homers at the Moon Mart just to photogra
 
 ## THREE-LINE REPORTS (owner, 10 Dec, token efficiency)
 Every lane report to the master is at most 3 lines: (1) what is pushed (patch name + commit), (2) what is NOT seen/verified, (3) what is next or the one question. Everything else (numbers, tables, causes, file lists) goes in the patch's .md note. Small mechanical jobs (cleanups, file swaps, simple re-cuts) run on the cheaper model.
+
+- **FAST TESTS ONLY (11 Dec, after the freeze):** one lane's stadium test froze the whole suite for over an hour, twice (it built a failure message for every flight point). Rules: (1) every new test must run in under 10 s off the editor; the lane states the time in its 3 lines. (2) Seeded or soak tests with thousands of cases are [Explicit] or [Category("Slow")] and never in the build suite. (3) Never build strings or allocate per iteration in a loop; build the message only when a check fails. (4) The Foreman runs the suite with a time cap (20 min); if it runs over, it stops it, finds the slow test from the partial results, marks it Explicit, sends it back to its lane and ships without it.
