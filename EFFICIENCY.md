@@ -26,6 +26,7 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 |---|---|---|---|---|---|---|---|
 | Wed 9 Dec | ~37% | several small | (not counted) | low | some | ~3 h (Zoom pauses, permission prompts) | setup day; 2x the plan |
 | Fri 11 Dec (to 11:10) | ~2-4% since 58 at wake (overnight ~0) | 15b, 15c, 15d | ~40 | high | lighting NEW reverted to OLD; sting fix needed twice | ~3 h (overnight stall, 2 suite freezes) | owner allows 80% today |
+| Fri 11 Dec (11:15 pm-ish, master 2) | ~60% at 11:10 -> 78% at ~6 pm (~18%), cap ~85 | 15e, 15f-a, 15f, 15g installed; 15h/15i/15j queued tonight | ~90 (progression stack, OD shows x7, contact spin, Challenge format + card + jackpot, results pages, Moon base, trails, sky locker...) | ~5 | many: hook dice -> PCI, true-size ball scope, CF pan 2 steps, pinned test, 2 final screens off UI v1, test lines on [held] x2 | ~2.5 h (disk x2, kit waits, default-mode approvals) | master chat ~$80 in 7 h, mostly relays; 3 Foremen; owner caught many faults himself |
 | Thu 10 Dec | ~21% (37 to 58) | 13, 13b, 13c, 14, 15 (+15c, 15d/e tonight) | ~45 | ~2.6 | emoji removal (mine), 1 queue-id clash | ~2.5 h (disk full twice) | about 2x Wed per % |
 
 ## Thu 10 Dec: lessons
