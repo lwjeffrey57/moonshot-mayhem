@@ -929,3 +929,7 @@ Built to review 287 / `port/OVERDRIVE_CALL_STYLE.md`: while an Overdrive ball ju
 - 9as owner sound picks (26a0fb30 + 05bb636f): 21 takes; rarity jingle only on COMMON/RARE (EPIC lands on moon_phase_unlocked, LEGENDARY/MYTHIC on league_title).
 - 9at menu-music boot test (sources before filters; the 9v start-up crash).
 - None heard or seen in the editor yet.
+
+## 11 Dec 18:20, Foreman 10: BUILD 15h U1211.1813 on the phone (unity main e3d5b18f, hand-over e9d1e678)
+- In: daily-grind bat, HR Challenge golden swing + card, projected distance (latch), wall-ball spin, off-the-plate fair, Overdrive shows (alien 3, one body, one-body cams, LIGHTS OUT 2, ORBIT ring), volcano rock mesh, end shot then no center-field end shot, lava splash, SKIES tab in the Locker + boss ECLIPSE, results buttons, launch-tag hold, perfect-cue window (plate frame ON), reveal rim + streak emoji.
+- Not seen: lava splash in the cove, MELTDOWN, the 42-degree launch tag. Rules note: projected homer distance differs from the prototype's landing distance (CAMPAIGN to log).
