@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 12:05: OD SHOWS od_launch (Unity b3afe19f, a patch for the Foreman; 1 of 7)
+
+- Every Overdrive show (ORBIT, EARTH, SPACE JUNK, FIRST CONTACT, LIGHTS OUT): the batting camera holds 1.1 s off the bat like the web build, its aim turning only enough to keep the ball in the picture under the call (upright and sideways, from the contact frame). Then a new leaving shot: 26 m ahead of the ball looking back, the park falling away under it. One ball size across the cuts (no wider lens, never nearer than 22 m).
+- Proved off the editor: compiles (Core, Sandbox, tests), 6 of 6 tests in 3 s. The ball's path is not touched.
+- Not seen: any frame, motion, the phone. Each show's payoff is still the old one: ORBIT, SPACE JUNK, EARTH, LIGHTS OUT, APOLLO, COVE follow as their own patches.
+
 ## 11 Dec 09:10: SHOWS 12 sky_presets_3to6 (Unity 8faf94ed, a patch for the Foreman)
 
 - Skies 3-6 built: METEOR SHOWER, LUNAR DAY, NEBULA NIGHT, SUNSET. A sun, a nebula and meteors are added to the sky shader, each off unless a sky uses it; no light or texture added. All six skies are in the rotation and can be locked.
