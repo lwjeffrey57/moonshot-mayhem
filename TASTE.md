@@ -110,3 +110,5 @@ Both Moon fields look solid from afar but rough up close, worst from the hitting
 - **Old lighting wins** (owner, 11 Dec, after the wash-out fix): "Old lighting still looks better." OLD is the default; NEW lighting is parked unless he asks.
 
 - **No sting before the menu theme** (owner, 11 Dec): "The sting does not go with the theme song. It should just be the theme song." App opens straight on the theme.
+
+- **Week check-in** (owner, 11 Dec): pleased with cosmetics progress this week, not finished. The big things now: progression screens, sounds, the dopamine loop. Pitching is still a weak point; he'll give thoughts later.
