@@ -34,6 +34,13 @@ Same settings: LOW POLY start, face limit 4,000 (whale 6,000), texture 1024, PBR
 | 11 | `air_fireworks.glb` | `Original floating fireworks barge, flat hover platform with rows of colorful firework launch tubes and rockets, string lights around the edge, small thrusters underneath, red, blue and gold colors, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` | sets off a short fireworks show |
 | 12 | `air_tug.glb` | `Original small space tugboat ship towing a lumpy gray space rock on a thick cable, chunky rounded tug hull, big rear thruster, headlights, orange and white panels, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` | the rock breaks free and tumbles off |
 
+## Set 3, the big showpieces (owner, 11 Dec: "let's go bigger")
+Rare events, far out past the wall, hittable only by the biggest moonshots. Low poly, face limit 6,000, 1024, PBR on.
+13 `air_starliner` cruise starship (lights flicker, horn); 14 `air_kraken` colossal space squid (tentacle slap, sinks); 15 `air_mech` mining mech walker (stumbles, ground shake); 16 `air_ringstation` ring station (speeds up, "INTO ORBIT!"); 17 `air_mothership` saucer with beam (beam flickers, backs off; could open a boss game). Prompts as given in chat 11 Dec.
+
+## Received (11 Dec evening, owner's Google Drive)
+- `air mothership.glb` (20 MB), `air ringstation.glb` (23 MB), `air lander.zip` (100 MB, PBR set). Too heavy as is: SHOWS decimates to target and cuts textures to 1024 before they go in.
+
 Notes:
 - Balloon: the banner MUST be blank. Our made-up sponsor goes on in the game (Canva art).
 - Crane is ground-standing (tall, past the wall); the rover is a rare "launched off a ramp" moment, not a regular.
