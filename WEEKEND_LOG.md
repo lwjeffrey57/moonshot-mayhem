@@ -2,6 +2,9 @@
 
 Newest at the top. Every Unity change and every call made for you goes here, in plain words. "Mac" means tested on the Mac only, not on the phone. Nothing here is on your phone until you're back at the Mac (or TestFlight is set up, D38).
 
+## Fri 11 Dec
+- 10:36: BUILD 15c INSTALLED U1211.1031 (main 1f83f94d, Foreman 7): menu_sting, spray_cut, stands_mass + fast test, air_props_hit, skies 3-6, lighting OLD default, pitching_fast_tests, COSMETICS re-cuts + smoke colors + juice pitch/plate trails + plate cellies + mastery look, d135d_xp_round, league_hud_back, MOTION progression a/b/c1, BatSkin shader fix. Earlier: 15b U1211.0802 installed ~9:30. Not seen: mastery, smoke/juice trail, sky_sunset, league HUD, level_up stills. Next 15d: home_deck + home_live, sky_trailcam_kit, shout_plate.
+
 ## Thu 10 Dec
 - Overnight: SHOWS s12aj air_props_sky e54ca725: mothership, ringstation, starliner drift one at a time every 2-4 min, 190 m+ out, 60 m+ up, never within 18 deg of center, emissive only. Hitting + payoffs (2b) tomorrow (owner already approved hittable). Stadium fill-in held for D138. SHOWS stopped.
 - Overnight: SHOWS s12ai light_washout 24112dfa: tower light lifted darks 1.3-1.7x vs brights 1.04-1.15x (5:1 range fell to ~3.5:1) + shaft haze; settings-only fix (light .16->.07, dim .1->.13, shafts .3->.1, flares .55->.32) -> ~4.6:1. OLD stays default until owner likes NEW. Not seen.
