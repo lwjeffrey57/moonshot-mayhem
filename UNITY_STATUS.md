@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 13:40: OD SHOWS, od_cove for the Foreman: the seven-show job is all in patches
+
+- od_cove: MELTDOWN, a homer into the Cove's lava: the web's geyser (70 + 30 grains with their upward push; Unity threw 40 + 18 evenly all ways) plus a column, the lava lighting up at the spot for 1.6 s, a short shake. Camera, sound and rules untouched. NOT done here: the web's zap (the owner's own lava sound has that frame) and the count painted on the Cove's wall (COVE.paint / mm_cove).
+- Waiting for the Foreman: od_junk_2, od_alien_launch, od_alien_2, od_apollo, od_cove. Applied together off the editor in two orders: compiles, 16 of 16 tests. Not seen: any frame of them.
+
 ## 11 Dec 13:36: OD SHOWS, three more patches for the Foreman (Unity f5f44170, 0492e576, bdcfd3af)
 
 - od_alien_launch + od_alien_2: FIRST CONTACT (the saucer) in clean beats: the hold, the leaving shot, one STILL beam shot (the old swinging first camera and the panning approach are gone), the lock (the ball hangs .45 s at the beam's foot, it was .2 s), the abduction, the getaway. The ball's line and the rules clocks are unchanged; the saucer is on the ball's own line (tested left-field line to right-field line).
