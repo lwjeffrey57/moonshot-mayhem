@@ -108,3 +108,5 @@ Both Moon fields look solid from afar but rough up close, worst from the hitting
 - **3D Derby spray chart is a keeper** (owner, 10 Dec night): "Love the 3D home run challenge result. I wouldn't call it finalized but I'm impressed. Great addition." A reward screen that replays your own round in 3D is the kind of in-between he wants; polish it, don't replace it.
 
 - **Old lighting wins** (owner, 11 Dec, after the wash-out fix): "Old lighting still looks better." OLD is the default; NEW lighting is parked unless he asks.
+
+- **No sting before the menu theme** (owner, 11 Dec): "The sting does not go with the theme song. It should just be the theme song." App opens straight on the theme.
