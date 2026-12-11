@@ -198,3 +198,4 @@ Every lane report to the master is at most 3 lines: (1) what is pushed (patch na
 - One working copy per JOB, reused for every check of that job; never a fresh full Assets copy per check (SHOWS 12 had ~30 x 465 MB).
 - Prefer `git worktree add` (shares history) or a sparse checkout of only the folders you touch; compile outputs go in one reused folder.
 - When a job is pushed, send the master ONE named delete line for its folders right away (the owner runs it; lanes can't rm). Never suggest deleting another chat's /s/ folder.
+- **BUILD TO THE APPROVED UI v1 PAGES, EXACTLY** (11 Dec: the owner called the HR Challenge FINAL 'vibe-coded, doesn't look like the Canva mockups' while the approved target, port/look/ui_v1/21.jpg, already existed). Every screen job names its ui_v1 page in the brief and ships stills side by side with it; anything not on the page doesn't go on the screen. Before a Canva mock is made, check ui_v1 for an existing target.
