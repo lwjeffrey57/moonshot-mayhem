@@ -125,3 +125,4 @@ Both Moon fields look solid from afar but rough up close, worst from the hitting
   - Smooth, motivated camera moves (follow the ball, rise with it), no snap zooms or random jumps.
   - Variety from a real menu of shots, picked by what the play actually did (launch, distance, direction), never repeating the same package back to back.
   - Graphics small, clean and timed: the number when it matters, then off the screen.
+- **THE PLAY IS THE TRUTH; CAMERAS ONLY WATCH IT** (owner, 11 Dec, the biggest rule for endless presentation): never force a shot that makes what happened on the field or to the ball change to fit the camera cut or angle. Build it like a real broadcast's many cameras all covering one real event: every angle tracks the same real ball, players and timing from its own point of view, so any cut between them lines up seamlessly. Pick a shot because it suits what the play really did; if no shot fits, use a plain one; never bend the play to suit a shot.
