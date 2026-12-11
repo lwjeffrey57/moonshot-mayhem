@@ -14,7 +14,8 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 | Day | Usage used | Phone builds | Felt items shipped | Felt per 1% | Reworked / reverted | Hours blocked (disk, perms, waiting on owner) | Notes |
 |---|---|---|---|---|---|---|---|
 | Wed 9 Dec | ~37% | several small | (not counted) | low | some | ~3 h (Zoom pauses, permission prompts) | setup day; 2x the plan |
-| Thu 10 Dec | ~21% (37 to ~58, est. end of day) | 13, 13b, 13c, 14, 15 (+15c, 15d/e tonight) | ~45 | ~2.6 | emoji removal (mine), 1 queue-id clash | ~2.5 h (disk full twice) | about 2x Wed per % |
+| Fri 11 Dec (to 11:10) | ~2-4% since 58 at wake (overnight ~0) | 15b, 15c, 15d | ~40 | high | lighting NEW reverted to OLD; sting fix needed twice | ~3 h (overnight stall, 2 suite freezes) | owner allows 80% today |
+| Thu 10 Dec | ~21% (37 to 58) | 13, 13b, 13c, 14, 15 (+15c, 15d/e tonight) | ~45 | ~2.6 | emoji removal (mine), 1 queue-id clash | ~2.5 h (disk full twice) | about 2x Wed per % |
 
 ## Thu 10 Dec: lessons
 - **Disk cost the most.** It filled twice and stopped builds both times; the owner had to paste Terminal lines. Lanes are not allowed to delete even their own scratch.
