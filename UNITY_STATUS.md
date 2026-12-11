@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 17:13: OD SHOWS, two more patches for the Foreman (Unity e2cd6768, a5fdc410)
+
+- **od_trail_only** (owner: a special Overdrive homer wears the blue fire and ONLY the blue fire): no equipped homer trail and no mastery layer on any homer whose call is an Overdrive show, whatever swing hit it; ordinary homers keep their equipped trail. A rules-side test lists the cases.
+- **moon_base_kit** (owner GO: the outside of the stadium as a Moon base; SHOWS 12 places the pieces): code-built light masts, cable pylons and cables, habitat clusters joined by tubes, a comm antenna, pad beacons, a hangar and a rover garage. Two shared materials, no colliders, no hit boxes, no new shader; a sample base is about 11,500 triangles.
+- LIGHTS OUT (owner on an editor run: white trail off the bat, then an "angle up"): read in code, a fix (od_lamp_3: blue trail core, an eased hold camera, the line at the swing's real exit speed with the arrival kept between 1.6 and 3.0 s) is with a second OD SHOWS session. A CHANGE FROM THE WEB BUILD when it lands (its line speed is fixed).
+- Compiled and tested off the editor only; no frame seen; not in a build yet.
+
 ## 11 Dec 15:22: OD SHOWS, two more patches for the Foreman (Unity 8fca70e4, 1f87a041)
 
 - **lava_splash** (owner's lava rule: the effect and sound whenever a ball lands in lava; after SHOWS 12's volcano_rock): one list of every lava surface (pit, basin, Cove; the volcano's rivers by the rig's hook); a real touch of a volcano lava river gets a small geyser and a glow ring on top of its steam and lava_hit; the Cove's splash no longer homer-only. The crater cannot be reached by any real ball (measured). A CHANGE FROM THE WEB BUILD (the web has no volcano rivers).
