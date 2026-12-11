@@ -263,3 +263,4 @@ One excellent reusable ballpark before any others. If a stadium model is made el
 - **BLACK HOLE Overdrive show** (owner, 10 Dec; Fable, next week or the week after): a monster Overdrive homer tears open a black hole: the sky warps, the stars and park lights bend toward it, the ball spirals in, an event-horizon flash, a beat of silence, then a release. Fable feel/camera work; obeys the Earned Rule (the hit line leads it) and pace (skippable); the Black Hole trail and BH sound stay distinct.
 
 - **D141 (5) stakes nudge + (6) pitcher tells** (owner yes 11 Dec, after launch): after 3 easy wins offer 'TRY ALL-STAR? x1.15 XP' (never forced); each boss pitcher gets a tell and a pet pitch so a loss teaches.
+- **BLOWOUT SPEED-UP (HELD, owner 11 Dec: 'hold it until I play the knockout build'):** when he leads by 5+ late, the CPU's half-innings play fast or jump straight to the result. Ask him again once he has played the knockout / pacing build.
