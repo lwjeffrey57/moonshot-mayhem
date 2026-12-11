@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 09:05: SHOWS 12, three patches for the Foreman (Unity d2aa9833, c6240ed8; stands_mass f8ee2dab)
+
+- stands_test_fast: the stands test that hung the editor's suite runs in 5.4 s off the editor (messages built only on a failure); its skip tag removed. Foreman 7 applied it.
+- stands_mass (owner D138): a solid block under each upper deck, seen when the spray chart cuts the stands away. Picture only. Foreman 7 applied it.
+- air_props_hit (Q84 = C): the air props can be hit. On a no-doubter the prop eases onto the ball's real path; the flight is untouched up to the touch. About one in 22 games. UNITY_FIRST row; Q85 open on the rate. Patch only: not yet in a build, no stills.
+
 ## 10 Dec 20:21: HITTING pci_walkup_hidden (Unity 4eabb2db, owner bug for 11 Dec)
 
 - The oval over the CPU hitter's NOW BATTING walk-up was the start-up warm-up's timing circle + target ball. They were never put away when a game opened on the mound.
