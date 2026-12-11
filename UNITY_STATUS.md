@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 13:36: OD SHOWS, three more patches for the Foreman (Unity f5f44170, 0492e576, bdcfd3af)
+
+- od_alien_launch + od_alien_2: FIRST CONTACT (the saucer) in clean beats: the hold, the leaving shot, one STILL beam shot (the old swinging first camera and the panning approach are gone), the lock (the ball hangs .45 s at the beam's foot, it was .2 s), the abduction, the getaway. The ball's line and the rules clocks are unchanged; the saucer is on the ball's own line (tested left-field line to right-field line).
+- od_apollo: THE EAGLE HAS LANDED's picture: a hard cut to a still lens at the site, the web's apoLand beat plus a dust ring, the flag shaking; the flag moved out of the lander model.
+- Proved off the editor: compiles, the four waiting patches together pass 16 of 16. Not seen: any frame.
+
 ## 11 Dec 13:34: SHOWS 12 contact_spin + plate_marker (Unity a961e112, two patches for the Foreman, in that order)
 
 - contact_spin: hook and slice from where the PCI met the ball side to side (no dice), pull with backspin down the line, a big bat's topspin can leave, HOOKED IT / SLICED IT words. ONE switch (BattedBall.ContactSpin, on); OFF = the web build's game to the bit (rolled slice back; hash test). 24,000 seeded swings: homers +0.1%, pull-line homers 5.9% to 7.6% of homers, hooks 27% of pulled squared-up flies. Topspin homers only for the strongest bats so far (5 of 435); slice share down (561 vs 1,186).
