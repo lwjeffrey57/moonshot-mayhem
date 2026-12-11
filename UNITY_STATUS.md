@@ -10,6 +10,16 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 10 Dec 20:21: HITTING pci_walkup_hidden (Unity 4eabb2db, owner bug for 11 Dec)
+
+- The oval over the CPU hitter's NOW BATTING walk-up was the start-up warm-up's timing circle + target ball. They were never put away when a game opened on the mound.
+- Patch for Foreman 6:
+  - the warm-up puts them away on the mound;
+  - the batting marks are hidden every mound frame;
+  - one rule for when they show;
+  - an edit-mode test, and kit lines for both halves.
+- Not seen in the editor yet.
+
 ## 10 Dec, CAMPAIGN 9: player card levels, data only (patch for build 16)
 
 - Card levels (cp17): Core + tests, patch in the Unity repo's Handover/patches, checked off-editor on cp10 to cp17. The card still draws 3 badges until the owner OKs the mock.
