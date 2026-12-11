@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 12:38: OD SHOWS od_lamp (Unity 80d32863, a patch for the Foreman; 5 of 7) and od_earth second cut (ccb1f09f)
+
+- LIGHTS OUT in three parts: the leaving shot; the lamps in the middle of the picture with the ball coming in under the lens, held through the smash (it used to cut to the wide before the hit, and the ball swelled past the old lens); then the wide, the park going dark one tower at a time. Length, rules and the ball's line unchanged.
+- od_earth second cut: the sky's turn for EARTH waits for the cut out of the box, so it is never seen in the held batting shot.
+- Proved off the editor: compiles, 10 of 10 tests. Not seen: any frame, motion, the phone.
+
 ## 11 Dec 12:29: OD SHOWS od_earth (Unity 7a636ba2, a patch for the Foreman; 4 of 7, after od_launch, od_orbit, od_junk)
 
 - NEXT STOP: EARTH now has an arrival (owner, 11 Dec: the ball disappears into a star twinkle with the glint sound). The last shot is a still lens by the plate with the Earth in the middle of the picture; at 3.7 s the ball is gone and a four-point star flares and fades on the Earth (.5 s, never a bigger ball). The glint sound is wired by name (od_earth_glint_1), silent until the sound lane's file lands. Show length, rules and the ball's line unchanged.
