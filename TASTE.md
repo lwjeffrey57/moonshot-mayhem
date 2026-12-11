@@ -115,3 +115,12 @@ Both Moon fields look solid from afar but rough up close, worst from the hitting
 - **Not hooked yet** (owner, 11 Dec): "it's not that it's not fun, the dopamine loop isn't dialed in just yet... we haven't passed the test of me getting addicted to the game myself." Suspects the late game, or it's not built out yet. He knows he's a worn-out tester. Plan: D141 one-more-shot, MOTION late-game chase map, fresh testers on the 1 Jan build.
 - **"No two homers look or feel the same"** (owner, 11 Dec): the chase. Varying launch angles, exit velos, ball flights (PCI-earned hook/slice/backspin/topspin, spray down the lines) and timing together. Earned, never rigged or precoded; realism alongside spectacle; more barely-out homers and screamer liners; OD specials stay straight with the blue fire trail.
 - **Off the bat must look organic, every homer** (owner, 11 Dec): whenever the in-the-box shot shows the hit, the ball must leave the bat at its REAL launch angle and trajectory, looking natural, never 'forced', on every homer including special OD homers (e.g. the Alien's high line). No re-aiming, no snap to a show path, the camera framing what the flight really does.
+- **SHOOT IT LIKE A WORLD-CLASS TV BROADCAST** (owner, 11 Dec): "not just a video game camera but a world-class TV production... SNY as a down-to-earth analogy who still does a great job with all their shots, cuts and presentation." The bar for every homer and big play (style principles only, never another network's branding or graphics):
+  - Cut on action (the swing, the catch, the landing), never mid-nothing; a clean cut beats a wobbly half-move.
+  - Hold a shot long enough to read it; let the big moment breathe, then move on (pace of play still rules: skippable).
+  - Keep screen direction consistent (the ball keeps travelling the same way across a cut; don't cross the line).
+  - The story in order: contact -> the ball's flight -> where it lands -> the reaction (batter's admire / bat drop, dugout, crowd, the pitcher's head dropping) -> back to the field.
+  - Reaction shots are part of the show; the human moment sells the homer.
+  - Smooth, motivated camera moves (follow the ball, rise with it), no snap zooms or random jumps.
+  - Variety from a real menu of shots, picked by what the play actually did (launch, distance, direction), never repeating the same package back to back.
+  - Graphics small, clean and timed: the number when it matters, then off the screen.
