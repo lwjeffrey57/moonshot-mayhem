@@ -1,27 +1,43 @@
-# Tripo prompts: air props outside the park (PRELAUNCH 102, owner 10 Dec)
+# Tripo prompts: air props outside the park (PRELAUNCH 102, owner 10 Dec; v2 11 Dec)
+
+Owner, 11 Dec: "let's make them look as good as possible without killing frames ... I don't want them to necessarily clog up the sky either but I do want them hittable on certain big homers."
 
 Rules for every prompt: original design, no real logo, letter, number or agency mark (no NASA, no flags); plain panels only, we paint any words or the made-up sponsor in the game. Throw away any try that reads like a real brand or a known film ship.
 
+## Tripo settings (looks good, cheap on frames)
+- **Face limit: 4,000 to 6,000** (use the face-limit / smart low-poly option; the satellite and crane may need 6,000, the rest 4,000). They're seen far away; more faces don't show on a phone.
+- **Texture: 1024, PBR on.** One material per prop if it offers it.
+- **Quad / clean topology on** if offered.
+- If a try comes back noisy or lumpy: add `smooth surfaces, low detail, large shapes` to the end and generate again.
+
+## The prompts (all end with the same style line so they match each other)
+Style line (already inside each prompt): `stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers`
+
 | # | File name | Prompt |
 |---|---|---|
-| 1 | `air_lander.glb` | `Original retro-futuristic lunar lander hovering, four splayed landing legs, gold foil body, white panels, glowing orange thruster nozzles underneath, no logos or text, stylized low-poly game prop, clean simple shapes, readable silhouette` |
-| 2 | `air_drone.glb` | `Original heavy cargo drone with four ducted rotors carrying a hanging metal supply crate on cables, white and safety-orange panels, small blue lights, no logos or text, stylized low-poly game prop, clean simple shapes, readable silhouette` |
-| 3 | `air_satellite.glb` | `Original communications satellite, boxy gold-foil core, two long blue solar panel wings, one large white dish antenna, small thruster pods, no logos or text, stylized low-poly game prop, clean simple shapes, readable silhouette` |
-| 4 | `air_balloon.glb` | `Original small sci-fi advertising blimp, rounded white and navy envelope, four tail fins, small gondola underneath, one large blank rectangular banner panel along the side, no logos or text, stylized low-poly game prop, clean simple shapes` |
-| 5 | `air_shuttle.glb` | `Original chunky cargo space shuttle, long boxy hull with cargo pods, stubby wings, three glowing blue engines at the rear, white and gunmetal panels with orange stripes, no logos or text, stylized low-poly game prop, readable silhouette from below` |
-| 6 | `air_crane.glb` | `Original tall lunar mining crane, lattice steel tower with a long angled boom arm, hanging hook and ore bucket, yellow and gray industrial paint, warning lights on top, no logos or text, stylized low-poly game prop, clean simple shapes` |
-| 7 | `air_rover.glb` | `Original six-wheeled moon rover in mid-air jump, big chunky tires, open roll-cage frame, small dish antenna, white and orange body, no driver, no logos or text, stylized low-poly game prop, dynamic pose, readable silhouette` |
+| 1 | `air_lander.glb` | `Original retro-futuristic lunar lander hovering, compact body, four splayed landing legs with round foot pads, gold foil wrapped core, white panels, glowing orange thruster nozzles underneath, small round windows, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
+| 2 | `air_drone.glb` | `Original heavy cargo drone with four ducted rotors on short arms, hanging a metal supply crate on two cables, white and safety-orange panels, blue running lights, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
+| 3 | `air_satellite.glb` | `Original communications satellite, boxy gold-foil core, two long blue solar panel wings with a simple grid, one large white dish antenna, small thruster pods, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
+| 4 | `air_balloon.glb` | `Original small sci-fi advertising blimp, rounded white and navy envelope, four tail fins, small gondola underneath with lit windows, one large BLANK flat rectangular banner panel along the side, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
+| 5 | `air_shuttle.glb` | `Original chunky cargo space shuttle, long boxy hull with two side cargo pods, stubby wings, three glowing blue engines at the rear, white and gunmetal panels with orange stripes, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
+| 6 | `air_crane.glb` | `Original tall lunar mining crane, simple lattice steel tower with a long angled boom arm, hanging hook and ore bucket, yellow and gray industrial paint, red warning lights on top, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
+| 7 | `air_rover.glb` | `Original six-wheeled moon rover caught mid-air in a jump, big chunky tires, open roll-cage frame, small dish antenna, white and orange body, headlights on, no driver, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
 
-Tips:
-- If a try comes back too detailed or noisy, add `low detail, smooth surfaces` to the end and generate again.
-- Balloon: the banner MUST be blank. Our sponsor name goes on in the game (Canva makes the banner art).
-- No rig needed (these are props, not players).
+Notes:
+- Balloon: the banner MUST be blank. Our made-up sponsor goes on in the game (Canva art).
+- Crane is ground-standing (tall, past the wall); the rover is a rare "launched off a ramp" moment, not a regular.
+- No rig needed.
 
-## How to export (same as the other props)
-1. Download as **GLB** with the textures inside (the 1024 picture). FBX is fine too.
-2. Name each file as in the table (`air_lander.glb` etc.).
-3. Drop them in **`~/Downloads/tripo_new/`** on the Mac (or the same folder in Drive).
+## How to export
+1. Download as **GLB** with textures inside (1024). FBX is fine too.
+2. Name each file as in the table.
+3. Drop them in **`~/Downloads/tripo_new/`** on the Mac.
 4. Send one line: "tripo_new is in: air 1, 2, 3".
 5. Never paste a Tripo key anywhere.
 
-Then SHOWS places them (where in the sky, hitbox, call, HR Challenge points), the Foreman checks vertex count and memory, and you see stills before a build.
+## How the game uses them (for SHOWS)
+- **Never clog the sky:** at most ONE air prop in the sky at a time (two only on a rare special night), never in the batter's sight line over center field / the batter's eye, never crossing the pitch path from the hitting view. Most at-bats have none on screen near the zone.
+- **They drift through on a slow path and leave;** a new one shows up every few innings, not every pitch. Variety: a different one each time.
+- **Hittable only on big homers:** each sits on a path that only a no-doubter can reach (about 430 ft and up, high launch, to that part of the park). The hit checks the REAL flight (Earned Rule): no steering the ball into it.
+- **When hit:** a short reward beat (spark, wobble or a spin, its own sound, a call), a little bonus (rocks / HR Challenge points), and a trophy step "hit every air prop". Never a long show; skippable.
+- **Frames:** each prop under ~6k faces, one 1024 texture, no realtime lights (glows are emissive), culled when off screen; Foreman checks phone frame time with one in view.
