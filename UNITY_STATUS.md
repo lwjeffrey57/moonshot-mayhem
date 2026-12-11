@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 15:22: OD SHOWS, two more patches for the Foreman (Unity 8fca70e4, 1f87a041)
+
+- **lava_splash** (owner's lava rule: the effect and sound whenever a ball lands in lava; after SHOWS 12's volcano_rock): one list of every lava surface (pit, basin, Cove; the volcano's rivers by the rig's hook); a real touch of a volcano lava river gets a small geyser and a glow ring on top of its steam and lava_hit; the Cove's splash no longer homer-only. The crater cannot be reached by any real ball (measured). A CHANGE FROM THE WEB BUILD (the web has no volcano rivers).
+- **od_orbit_2** (ORBIT): the lap goes round the Moon's equator like a ring, the far half behind the Moon; the trail 2.6x thicker and longer, the ball's head unchanged; the Moon 64 x 128. A CHANGE FROM THE WEB BUILD (its orbit is seen face-on).
+- Compiled and tested off the editor only; no frame seen; not in a build yet.
+
 ## 11 Dec 14:35: OD SHOWS, three more patches for the Foreman (Unity f4630766, 9bb49396, bc7c29e1)
 
 - **od_alien_3** (FIRST CONTACT): the no-doubter beat on the hitter first when the rules roll one, then a rising shot from behind and just over the ball's line with the ship small and high ahead from the first frame.
