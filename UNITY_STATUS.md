@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 12:24: OD SHOWS od_junk (Unity 7e57b1e9, a patch for the Foreman; 3 of 7, after od_launch and od_orbit)
+
+- SPACE JUNK: one shot from under the ball's line looking up at the satellite (56 to 60% of the width upright, sky behind), held through the hit with no cut. The satellite is hit in its middle and breaks into the bus and two wings that drift apart tumbling (the web's breakup); nothing is knocked through the lens. Same length as the web (5.8 s).
+- Proved off the editor: compiles, 8 of 8 tests. Not seen: any frame, the model's cut into three, motion, the phone.
+
 ## 11 Dec 12:16: OD SHOWS od_orbit (Unity d6bf7c3b, a patch for the Foreman; 2 of 7, after od_launch b2a2823f)
 
 - YOU HIT IT INTO ORBIT! goes once round the Moon again (the web's payoff; 4.6 s, the show 7.6 s in all). The small Moon now hangs high in the sky and the lens looks up at it: the ball, its blue ribbon and the whole Moon are in every frame under the call, and nothing in the park is hidden for the shot (the cause of the empty frame, phone_232).
