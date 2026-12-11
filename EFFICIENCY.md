@@ -19,6 +19,17 @@ Written by the master each night (or at hand-over), newest on top under "## Dail
 7. **TOMORROW'S PLAN (owner, same day):** how tomorrow will be more effective, efficient and productive than today: the top jobs in order (by importance tag), which lanes are awake and which stand by, build slots and what rides in each, the tools/checks landing to remove today's mistakes, and the USAGE BUDGET (total % for the day, split per lane/Foreman, the stop line, what gets cut first if we run hot).
 Owner's chat version: 3-5 lines (shipped, cost, biggest mistake + its fix) + tomorrow's plan and usage budget in 2-3 lines.
 
+## Daily reports (newest on top)
+
+### Fri 11 Dec (master 2, 11:15 am - ~7:30 pm)
+1. **Shipped:** 15e, 15f-a, 15f, 15g, 15h installed (15i + 15j building overnight). ~90 felt items. LAUNCH: results screens rebuilt to UI v1 (HR Challenge FINAL p21, Exhibition p14/15), honest distance, RESET PROFILE true. HOOK: progression stack (streak moment, rarity reveals, payout beats, welcome-back, XP marks, ladder retier), D141 one-more-shot, new HR Challenge (streak multiplier, Golden Swing, 10 swings, jackpot card), SKY locker, unlock card on a swirl. FEEL: 7 OD shows to web parity + LIGHTS OUT/line shows at real speed, contact spin (PCI hook/slice/topspin), wall plays, trails full from contact, smoke from the plate, seats swallow, Moon base, volcano, CF pan gone. TOOLS: kitcheck, stackcheck, patch_check, foreman_base, kit_apply, emoji_temp, xp_pacing_sim.
+2. **Time:** lanes routinely beat estimates by 10-40x (MOTION 4 min vs 3 h): estimates are noise; Fable lane 2 on/under estimate. Blocked ~2.5 h (disk full x2, kit waits on [held] x2, default-mode approval stalls x3).
+3. **Cost:** owner ~60% -> 79% (~19%). Master chat ~$80 by 6 pm (relays were most of it); 3 Foremen (8, 9, 10) + Foreman 11 started; 2 Fable lanes.
+4. **Accuracy:** owner caught on phone/editor: dim payout, blank unlock card, HR + Exhibition FINAL off UI v1, CF pan, small pitch after homers, LIGHTS OUT / Alien off the bat, white trail, double batter. Reworks: hook as dice -> PCI; true-size ball scoped too wide; CF pan 2 steps; a test pinned off; spin fingerprint float bits.
+5. **Mistakes -> fixes:** kit waits on a tag no code prints -> kitcheck (fails fast); patches not applying on the Foreman tree -> patch_check / foreman_base / stackcheck; disk full from a full Assets copy per check -> SCRATCH COPIES rule; screens drifting from approved pages -> BUILD TO UI v1 rule; default-mode lanes stalling -> owner flips each new lane to auto (still manual).
+6. **Score:** ~5 felt items per 1% (Thu ~2.6).
+7. **TOMORROW (Sat) PLAN, owner: "fixes or strategy so we don't run out of usage":** budget ~5%/day to the Wed 6 am reset (79% now). Awake: the Foreman (stills fixes from 15i/15j only) + the master. Lanes stand by; a lane wakes only for a fix the owner reports or a still shows broken (tiny patches). Master strategy work (cheap): Canva mocks (payout page 16 dopamine pass, Home deck slides, Neon Mode, fans, outer world), the Wed push plan (mode-by-mode audit, Gauntlet fairness, results/payout, camera variety, FROST, gem bats, fireworks, ship-clean + ship-it lanes, D148 divisions), and walking the owner through open decisions (D149 numbers + perfect-perfect floor, D150 B, D147 B, D143, D121, D142, D144). Cut first if hot: Canva mocks.
+
 ## Scorecard (one row a day)
 Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (fixes, features, looks), not patches written.
 
