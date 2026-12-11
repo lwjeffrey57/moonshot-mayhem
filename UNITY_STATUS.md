@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 11 Dec 13:34: SHOWS 12 contact_spin + plate_marker (Unity a961e112, two patches for the Foreman, in that order)
+
+- contact_spin: hook and slice from where the PCI met the ball side to side (no dice), pull with backspin down the line, a big bat's topspin can leave, HOOKED IT / SLICED IT words. ONE switch (BattedBall.ContactSpin, on); OFF = the web build's game to the bit (rolled slice back; hash test). 24,000 seeded swings: homers +0.1%, pull-line homers 5.9% to 7.6% of homers, hooks 27% of pulled squared-up flies. Topspin homers only for the strongest bats so far (5 of 435); slice share down (561 vs 1,186).
+- plate_marker: one frame of every pitch drawn at the plate on the marker's spot (the flight untouched; the gap at the plate 0.000 cm over 3,840 pitches); the marker on a dirt ball's real crossing; the ball inside the ring a real ball x the tier (ROOKIE 1.6, PRO 1.3, ALL-STAR+ 1.0, never smaller; first game ROOKIE's); the PERFECT band drawn over the ball; timing untouched. One switch (plateFrame); off = today.
+- Proved off the editor: compiles (and release), new tests pass; full suite = main's failures plus two existing edges a reshuffled sample exposed (noted). Not seen: any frame, the HR Challenge run, motion, the phone.
+
 ## 11 Dec 13:13: OD SHOWS, five patches for the Foreman (Unity c78044c7 to c3d7af8a)
 
 - od_lamp second cut (c78044c7): kit lines wait for "[ball]"; no code change.
