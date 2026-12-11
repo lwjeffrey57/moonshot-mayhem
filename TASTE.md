@@ -104,3 +104,5 @@ Both Moon fields look solid from afar but rough up close, worst from the hitting
 - **Trail cam never backs up** (owner, 11 Dec): "keep the trail cam and follow the ball through the bounce." No pull-back before an air hit; same distance and speed into the hit and through the carom. A pull-back swells the ball and reads as the ball slowing.
 
 - **Lighting must not wash out** (owner, 10 Dec night, on the NEW lighting): "I don't like how washed out everything looks from the field lights." Keep contrast and color; the lights make things pop, never flat or milky.
+
+- **3D Derby spray chart is a keeper** (owner, 10 Dec night): "Love the 3D home run challenge result. I wouldn't call it finalized but I'm impressed. Great addition." A reward screen that replays your own round in 3D is the kind of in-between he wants; polish it, don't replace it.
