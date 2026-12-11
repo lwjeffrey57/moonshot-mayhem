@@ -23,6 +23,17 @@ Style line (already inside each prompt): `stylized hand-painted PBR game prop, b
 | 6 | `air_crane.glb` | `Original tall lunar mining crane, simple lattice steel tower with a long angled boom arm, hanging hook and ore bucket, yellow and gray industrial paint, red warning lights on top, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
 | 7 | `air_rover.glb` | `Original six-wheeled moon rover caught mid-air in a jump, big chunky tires, open roll-cage frame, small dish antenna, white and orange body, headlights on, no driver, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` |
 
+## Set 2 (owner, 11 Dec: "more believable and/or unbelievable and fun"), the top five
+Same settings: LOW POLY start, face limit 4,000 (whale 6,000), texture 1024, PBR on. Each has its own payoff when hit (SHOWS).
+
+| # | File name | Prompt | When hit |
+|---|---|---|---|
+| 8 | `air_camdrone.glb` | `Original broadcast camera drone, compact round body with a big front camera lens, three small rotors, red recording light, short antenna, white and dark-gray panels, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` | screen glitches for a split second, "WE LOST THE FEED!" |
+| 9 | `air_whale.glb` | `Original giant friendly space whale floating, smooth deep-blue body with a pale belly, glowing cyan spots along its sides, small gentle eyes, wide tail flukes, long side fins, stylized hand-painted PBR game creature, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive spots, no text` | slow roll, a deep whale song |
+| 10 | `air_hotdog.glb` | `Original floating hot dog vendor ship, small hover cart with a striped awning, a giant hot dog sculpture with mustard on top, little thrusters underneath, red, yellow and white colors, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` | hot dogs rain down |
+| 11 | `air_fireworks.glb` | `Original floating fireworks barge, flat hover platform with rows of colorful firework launch tubes and rockets, string lights around the edge, small thrusters underneath, red, blue and gold colors, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` | sets off a short fireworks show |
+| 12 | `air_tug.glb` | `Original small space tugboat ship towing a lumpy gray space rock on a thick cable, chunky rounded tug hull, big rear thruster, headlights, orange and white panels, stylized hand-painted PBR game prop, bold clean shapes, chunky readable silhouette from below and from far away, bright accent colors, glowing emissive lights, no logos, no text, no numbers` | the rock breaks free and tumbles off |
+
 Notes:
 - Balloon: the banner MUST be blank. Our made-up sponsor goes on in the game (Canva art).
 - Crane is ground-standing (tall, past the wall); the rover is a rare "launched off a ramp" moment, not a regular.
