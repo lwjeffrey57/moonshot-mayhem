@@ -8,6 +8,16 @@ Owner, 10 Dec: "how can we learn from today and make tomorrow even more efficien
 3. **End of day / hand-over:** fill in the scorecard, write 3 lessons, turn at most 2 of them into new RULES IN FORCE (or retire a rule that didn't help), and tell the owner the score in 3 lines.
 4. A rule stays only if it shows up in the numbers. Check each rule's effect after 2 days.
 
+## DAILY REPORT (owner, 11 Dec: run it every day usage allows; lives HERE in the repo so every master and lane can read it; the owner gets a short version in chat)
+Written by the master each night (or at hand-over), newest on top under "## Daily reports". Sections:
+1. **Shipped:** phone builds (tags) and what he can see or feel in them, each tagged by importance: LAUNCH (must ship), HOOK (the hooked goal / retention), FEEL (polish he asked for), TOOLS (makes us faster).
+2. **Time:** per lane, jobs done with est vs actual; anything over 1.5x and why. Hours blocked (disk, permissions, waiting on him, editor stuck).
+3. **Cost:** his weekly usage % at start and end of day; per-session cost from get_session (external_metadata.usage) for the master, Foreman and each lane, so we see which lanes give the most per unit.
+4. **Accuracy:** patches backed out or redone, faults the Foreman's stills caught, faults HE caught on the phone (the most expensive kind), tests skipped or pinned.
+5. **Mistakes and fixes:** each mistake, its cost, and the tool / check / rule that stops it coming back (from the lanes' LESSONS blocks).
+6. **Score + tomorrow:** felt items per 1% usage vs yesterday, the 1-2 rules added or retired, tomorrow's budget and focus.
+Owner's chat version: 3-5 lines (shipped, cost, biggest mistake + its fix, tomorrow).
+
 ## Scorecard (one row a day)
 Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (fixes, features, looks), not patches written.
 
