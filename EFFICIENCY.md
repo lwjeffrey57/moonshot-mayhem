@@ -66,6 +66,8 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 6. **Disk:** each lane deletes its own scratch after every push (needs the owner's "allow rm in own scratch" choice in the permissions chat); the Foreman checks df before every build.
 7. **Never change what he sees on my own call** (emoji, sounds, colors, words he picked): ask first.
 8. **Master stays short:** 3-line lane messages, short owner reports, no re-reading big files already summarized.
+9. **Proof right the first time (Sat 12 Dec):** today's biggest waste was builds held for proof that couldn't be taken (kit lines on timed waits, wrong camera, hung setups). Every patch ships its kit lines as HOLD-based (debugHold*, frozen at the moment) and the lane names the exact frame each still must show; the Foreman runs class-only tests (never the full suite) and kills any run past 10 min.
+10. **Batch the builds:** the Foreman installs ONE build per proven batch (not one per patch), except an owner 'asap' or a major change shipped alone. Lanes stand down the moment they push; no idle check-ins.
 
 ## WASTE (add lines as they happen)
 - Sat 12 Dec 11:35: disk 6.6 -> 3.2 GB in an hour: MOTION 1's scratch hit 20 GB (full repo copies hc4..hc7, xh, per compile check), breaking the SCRATCH COPIES rule. Told to delete now. Old 11 Dec scratch dirs s/166016248893 (6.6 GB) and s/304306918902 (2.9 GB) + Xcode iOS DeviceSupport 6.8 GB are the owner's later cleanup list (confirm owners first).
