@@ -2,6 +2,7 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
+- **11 Dec late: OWNER rejects od_behind as shipped** (batter cut off halfway, no follow-through; trail starts feet ABOVE real contact then bends; too fast). Back to OD SHOWS 2 (Fable, owner OK'd): full body framing, trail origin = ball at contact on the bat (trace log proof), straight launch, ease cam not ball. ASAP next build.
 - **11 Dec eve: SHOWS 12 pushed 0456695a one_body_whole** (owner: batter vanishes on non-homer liners on 15i): box test sampled hips/chest/feet only; now every bone + head + bat on every cam. Kit one_body_liner/gapper/deep_fly. Est 30 / 30. Relayed to Foreman 11 for 15j.
 - **11 Dec eve: SCREENS 5 pushed b78a1cb7 screens_spray_oldpace** (owner: old per-arc pace better): 15h overlapping arcs + .6 s hold back behind rig switch sprayOldPace (default ON); to Foreman 11 for 15j. Est 15 / ~20. Not seen on screen.
 - **11 Dec eve: CAMPAIGN 9 pushed e5ea4e52 juice_key_honest** (after hrc_od_charges; to Foreman 11): HR Challenge streak bar filled the Juice meter so the key lit (JUICE x2) but the round has no Juice swing, tap dropped. Key now lights only when a tap arms Juice, else grey. Exhibition unaffected. Est 30 / ~30. Owner asked: Juice swing in HR Challenge or grey (rec grey; Juice one-pager decides).
