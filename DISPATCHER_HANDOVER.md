@@ -2,6 +2,7 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
+- **11 Dec ~9:00 pm: OWNER BUG #4 to Foreman 11:** fouls into the stands no longer shown landing; cam snaps back. Rule: follow to landing, short beat, smooth return; tap skips.
 - **11 Dec ~8:50 pm: OWNER BUG #3 to Foreman 11:** ball disappears mid-flight on the trail cam (worst RF cove, some CF), no tap. Ball must stay in view to landing; only tap-to-skip ends it. Foreman to find cause, fix in 15j/15k or name lane.
 - **11 Dec ~8:40 pm: SHOWS 12 GO on a small slice** (eaten-up only on real contact, ERROR call + box score + no earned run, clear ERROR callout; <~1 h); close-up camera HELD for the Wed push (BACKLOG). No fielding lane awake.
 - **11 Dec ~8:30 pm: EATEN-UP GROUNDER fix sent to SHOWS 12 (..4QK3EEg5MBQzGGZbf)**: when pitching, eaten-up = ERROR (not BASE HIT); clip only when the ball truly reaches him (else reach-and-miss + hit); must read at a glance; close-up of him getting eaten up if clean. Next build after 15j.
