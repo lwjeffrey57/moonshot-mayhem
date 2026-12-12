@@ -2,6 +2,7 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
+- **11 Dec ~8:50 pm: OWNER BUG #3 to Foreman 11:** ball disappears mid-flight on the trail cam (worst RF cove, some CF), no tap. Ball must stay in view to landing; only tap-to-skip ends it. Foreman to find cause, fix in 15j/15k or name lane.
 - **11 Dec ~8:40 pm: SHOWS 12 GO on a small slice** (eaten-up only on real contact, ERROR call + box score + no earned run, clear ERROR callout; <~1 h); close-up camera HELD for the Wed push (BACKLOG). No fielding lane awake.
 - **11 Dec ~8:30 pm: EATEN-UP GROUNDER fix sent to SHOWS 12 (..4QK3EEg5MBQzGGZbf)**: when pitching, eaten-up = ERROR (not BASE HIT); clip only when the ball truly reaches him (else reach-and-miss + hit); must read at a glance; close-up of him getting eaten up if clean. Next build after 15j.
 - **11 Dec ~8:10 pm: OD SHOWS 2 pushed od_behind 1017f2f0** (handed to Foreman 11 at 19:08 lane time; order od_line_speed then od_behind). Curve was the hold camera turning, not the flight; new first beat = fixed lens aimed at contact, hard cut behind the hitter in his box, one body. NOT seen in frames yet (compiles, 25 tests). Risks for the strip: catcher/ump/wall near lens, ball out the top on high lines, lefty. Kill switch odBehindShot=false.
