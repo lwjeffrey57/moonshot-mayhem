@@ -21,6 +21,15 @@ Owner's chat version: 3-5 lines (shipped, cost, biggest mistake + its fix) + tom
 
 ## Daily reports (newest on top)
 
+### Sat 12 Dec (master 3, ~7:30 am - 3:05 pm)
+1. **Shipped:** 15l, 15m, 15n, 15o (revert), 15p, 15q, 15s, 15u, 15y, 15z, 16b, 16e. LAUNCH: TV broadcast pitching camera (owner refs, no mirror, fixed feedback bands), results/payout page to UI v1 p16, XP rules B (D150) + 'one more game' XP bar, eaten-up = error (prev night), level-up veil. HOOK: spray chart rebuilt (waves -> continuous flow cam, longest last, slim glass stat card top, stars, Moon to the horizon), live point count-up + ca-ching, horn cadence, streak sounds, trail reveal on unlock card, preview facing. FEEL: orange HR card fixed at top, 1B foot plant (still airborne in play: Wed), haptics on landings + XP bar.
+2. **Time:** lanes mostly 3-10x under estimate; over: spray flow 120 vs 45, pitch cam 8 rounds (v1-v3h).
+3. **Cost:** 79% -> 89% (~10%). 1 Foreman hand-over (11 -> 12, created by the master on the Mac bridge).
+4. **Accuracy:** 1 owner-hurting ship (tag_slot moved feedback; reverted in 15o). Proof-first rule then held ~12 items before the phone. Repeats: pitch cam (my brief misread the ref once; solver blockers; LHP), spray card look (5 rounds before mocks), grey sky (1 failed fix). My misreads: 'steal' for 'stall'.
+5. **Mistakes -> rules:** feedback position changes need old-vs-new stills + 'keep positions, fix by timing'; hold-based proof kits; class-only tests + 10-min kill; batch installs; mock before any look change (HTML mock in 2 min beat 2 builds); lanes report clock times; one scratch copy per job (20 GB incident).
+6. **Score:** ~45 felt items for ~10% = ~4.5 per 1% (Fri ~5). Biggest drag: proof re-shoots + design rounds.
+7. **TOMORROW (Sun) + Mon-Tue:** ~6% left to the Wed 6 am reset: owner + master riffing (calls, Wed plan, reference clips for fielding/pitching), mocks only; lanes wake only for phone-breaking faults. D38 DEADLINE SUN 9:47 am.
+
 ### Fri 11 Dec evening (master 3, ~7:45 - 11 pm)
 1. **Shipped:** 15i (U1211.1952), 15j (U1211.2154), 15k (U1211.2237). ~25 felt items, almost all owner-reported fixes the same night. LAUNCH: batter stays in box (trail cam + liners, whole-body test), lasers cleared every change of sides, eaten-up = ERROR (no H), ball followed on no-doubters (off screen 2.9 s -> 0.9 s), distance = first-touch point (no PROJECTED), smooth fouls, callouts clear of PERFECT! and the HR card. FEEL: OD launch straight off the bat (4 m ground-guard lift found), behind shot + finish held + no repeat opener, spray chart (labels, far fit, old pace, shortest-first, glide, small numbers), XP row. HOOK: OD charges built (held for his call).
 2. **Time:** lanes mostly on/under estimate (XP row 6 vs 45 min); over: distance_touch 75 vs 30 (I changed the ask mid-job). Blocked: none.
