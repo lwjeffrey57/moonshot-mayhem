@@ -2,6 +2,7 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
+- **11 Dec ~9:10 pm: SHOWS 12 pushed c3979bd0 ate_up_error** (plain hard grounder, not Moon hop; mound half never tagged it): ERROR · E(n) both halves, E counts not H, no beat-the-throw race, eaten-up only where the ball reaches him; kit lines ate_up_error_mound/_mound_call/none_mound/error_bat; relayed to Foreman for the build after 15j. Follow-up GO: no H to the hitter on an error in the batting half either. Not seen in editor yet. Est 60 / actual 65.
 - **11 Dec ~9:00 pm: OWNER BUG #4 to Foreman 11:** fouls into the stands no longer shown landing; cam snaps back. Rule: follow to landing, short beat, smooth return; tap skips.
 - **11 Dec ~8:50 pm: OWNER BUG #3 to Foreman 11:** ball disappears mid-flight on the trail cam (worst RF cove, some CF), no tap. Ball must stay in view to landing; only tap-to-skip ends it. Foreman to find cause, fix in 15j/15k or name lane.
 - **11 Dec ~8:40 pm: SHOWS 12 GO on a small slice** (eaten-up only on real contact, ERROR call + box score + no earned run, clear ERROR callout; <~1 h); close-up camera HELD for the Wed push (BACKLOG). No fielding lane awake.
