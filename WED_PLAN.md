@@ -54,3 +54,10 @@ Phone build every 2-3 jobs; push note each time.
 
 ## Waiting on the owner (not blocking the morning)
 D38 Apple sign-up; Easy Swing yes (D105); worksheet answers; copy review; Rokoko stances in Handover/mocap; the 2 missing snag files; Tripo plan screenshot.
+
+## Added Sat 12 Dec (owner yes): D154 hitting camera option + depth cues
+- SHOWS: a second hitting camera on a switch (hitCam DEFAULT / LOW): lower, centered behind the plate, closer to the zone, batter FULLY in frame; same aim system; default untouched.
+- SHOWS/SCREENS: depth cues on the default camera: ball shadow on the dirt, subtle size/glow ramp as it arrives.
+- SCREENS: onboarding line in the first at-bats: "the ring is where you swing, the ball tells you when."
+- Jan 1 friends build: A/B the two cameras; first-10-at-bat hit rate decides the default (needs the analytics event).
+- Order: after the pitching overhaul's current major change ships (one major change at a time).
