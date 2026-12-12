@@ -70,3 +70,4 @@ Owner: "this next week is going to go to fielding heavily; I'd love as much as w
 - 10% SHIP-READY: D38 Apple account follow-through, ads at natural breaks, analytics events, ship-clean lane.
 - 5% master + reports.
 Rules: one major change at a time, proof-first builds, batch installs, lanes stand down on push.
+- Owner (12 Dec): plan is loose, adjust as we go. HITTING: the OVERDRIVE SHOWS need the most work (besides more animations and camera angles). Add an OD SHOWS pass (Fable, OD SHOWS lane 2): grade each show against TASTE (straight off the bat, ball in view, no two alike, payoff, pace) and fix the weakest first; owner to name his 2-3 weakest.
