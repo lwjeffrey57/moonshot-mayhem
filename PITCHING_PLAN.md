@@ -49,3 +49,7 @@ Owner's 30 notes (12 Dec, 15o) boil down to one line: **pitching feels like some
 2. **Broadcast camera** as the pitching default? (rec yes)
 3. **Unique wheel per pitcher** (3-4 + 1 signature Juice)? (rec yes)
 4. Is this a launch must? (rec **yes**: a mode he has to "get over with" will cost us players; it's the biggest gap left.)
+
+## Added 12 Dec (owner): defense cameras + infield smoothness (TOP of the Wed fielding job, Fable)
+- "We really, really, really need to improve the smoothness of how infielders field ground balls and throw." Grounders: read the hop, an athletic approach on an angle (no skating, no sliding in place), glove down in front, clean transfer, plant and throw on ONE line feet-shoulders-ball-target (standing rule), 1B stretch on the bag. Animation blending with no pops; ball in the glove every frame of the catch.
+- More defense camera angles for balls in play (keep the batting-side cameras as they are): a low SIDE shot of the infield on routine grounders that are fielded automatically (third-base or first-base side, following the fielder through the throw), a first-base cam for bang-bang plays, varied by play so it's never the same twice. Smooth camera moves, no jerks.
