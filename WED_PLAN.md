@@ -61,3 +61,12 @@ D38 Apple sign-up; Easy Swing yes (D105); worksheet answers; copy review; Rokoko
 - SCREENS: onboarding line in the first at-bats: "the ring is where you swing, the ball tells you when."
 - Jan 1 friends build: A/B the two cameras; first-10-at-bat hit rate decides the default (needs the analytics event).
 - Order: after the pitching overhaul's current major change ships (one major change at a time).
+
+## Next week's usage split (proposed Sat 12 Dec, owner to confirm)
+Owner: "this next week is going to go to fielding heavily; I'd love as much as we can to progression and screens, but pitching and fielding need love too; progression is getting there."
+- 40% PITCHING + FIELDING: Fable fielding job (infield grounders + throw to 1B first, then catcher/outfield throws, throw-to-base play, QTEs, defense cams) + pitching overhaul steps (camera done -> input prototype -> catcher/batter reactions -> pitch looks).
+- 30% PROGRESSION + SCREENS: claim signals (D153), welcome-back (D151), level ladder/pass column, results/payout polish, Home, Locker pass (PRELAUNCH 119).
+- 15% OWNER'S PHONE REPORTS: same-day fixes (best value per token).
+- 10% SHIP-READY: D38 Apple account follow-through, ads at natural breaks, analytics events, ship-clean lane.
+- 5% master + reports.
+Rules: one major change at a time, proof-first builds, batch installs, lanes stand down on push.
