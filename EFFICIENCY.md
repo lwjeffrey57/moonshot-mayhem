@@ -59,6 +59,7 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 8. **Master stays short:** 3-line lane messages, short owner reports, no re-reading big files already summarized.
 
 ## WASTE (add lines as they happen)
+- Fri 11 Dec eve: Juice key lit but dead in HR Challenge: CAMPAIGN's streak bar reused the Juice meter's number without checking who reads it. RULE candidate: when a change gives a shared value a new meaning, grep its readers and test each.
 - Fri 11 Dec eve (master 3): owner caught 3 faults on 15h himself: batter vanishes on the trail cam (SHOWS 12 one_body_cams judged 'off screen' by hips alone: a fix for the double batter broke another shot), lasers frozen after a 7-run-rule homer (mound half never ran LaserFrame), OD high-traj cam curve + no batter. RULE candidate: any change to who is visible or to show cleanup gets a still on EVERY camera and on EVERY half-inning ending (3rd out, run rule, walk-off).
 - 11 Dec pm: disk to 1.0 GB (2nd time today): lanes made a full Assets copy (~465 MB) per check; 15g sat built-but-blocked ~1 h; owner ran 5 delete lines. RULE + fix: LANES.md SCRATCH COPIES (one copy per job, worktrees/sparse, delete line on push).
 - 11 Dec: kit lines written to wait for "[held]" when flight holds log "[ball]": twice (Fable's 58 lines, then SCREENS' 3 launch_tag lines at 8 min each), ~30+ min of editor time and a 45 min slip on 15g. RULE: kit lines that hold a flight wait for "[ball]"; lanes grep an existing working kit line before writing new ones.
