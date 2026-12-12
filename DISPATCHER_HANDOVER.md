@@ -2,6 +2,7 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
+- **12 Dec ~3:25 pm: MASTER 4 = session_0188FLK4oK9pq59Eb3bXTycy** (created by master 3 because the owner couldn't find the project folder in the iPhone app; lineage depth 7 of 8: master 4 should NOT spawn the next master; at hand-over the owner starts master 5 fresh from claude.ai/code or the desktop app).
 - **12 Dec ~3:30 pm, HAND-OVER to master 4 (master 3 session_0188FLK15ZqQ9L6Y3cJiW332 retiring at ~70% context).** Owner starts master 4 himself (fresh lineage; master 3's chain is at depth 6/8). Master 4: allow the trust card (explain first), then message Foreman 12 who you are.
   - USAGE 89% (owner allowed 95% Saturday). Sun-Tue (~6% to the Wed 6 am reset): OWNER + MASTER RIFFING ONLY (calls, Wed plan, reference clips, mocks); lanes wake only for a phone-breaking fault. D38 Apple account: free signing ends SUN 13 DEC 9:47 am (biggest blocker; push him).
   - PHONE: 16f U1212.1512 (TV broadcast pitch cam v3h, count pop, gassed, Moon to the horizon, preview facing, XP bar v2 + XP rules B, orange HR card fixed at top, slim glass spray card, continuous spray cam, live point count-up + ca-ching). Builds today: 15l..16f (see blocks below).
