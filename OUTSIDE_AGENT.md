@@ -16,6 +16,9 @@ Written 13 Dec by the master (Claude). Your companion file: `OUTSIDE_AGENT_CODE_
   - `lwjeffrey57/moonshot-mayhem` (PUBLIC): the design repo. Design docs, decisions, the plan, and the old web prototype `index.html` (7,000 huge lines: search it with Python, never grep). Public, so build facts only, never anything private.
 - **North star:** "Hit moonshots. Become a legend." **THE LOOP IS KING:** the fastest path from opening the app to playing, and from one game straight into the next (TASTE.md, top rule).
 
+## 0. THE BAR: IT FEELS LIKE THE SAME GAME (owner, 13 Dec)
+"A good indicator that this is working is that it feels like the same game." He should never be able to tell from playing which pieces you built. So: reuse what's there, never invent a parallel version. Same fonts, colors, glow, sizes and spacing as the screen next to yours (UI v1 pages); the existing Motion kit for anything that animates; the existing haptic and sound names (`Haptics.Feel("...")`, `BattingPractice.Sound.cs`) instead of new ones; callout words in the game's voice (TASTE.md, the celly/call lists in the code); the same pace (everything skippable, no dead waits). When in doubt, find the closest thing the Claude lanes built and copy its pattern. Every proof still you post is checked against this bar first.
+
 ## 1a. WORDS THE OWNER USES (read this twice)
 - **PITCHING = the mound half: the OWNER is the pitcher.** He aims, picks the pitch and throws; a CPU hitter bats against him; his defense fields. Code: `Core/Pitching/PitchingDuel.cs`, `Sandbox/BattingPractice.Pitching.cs`, `PitchingHud*`, `HitterBrain` (the CPU hitter's brain), `PlateCrew` (his catcher). (In `HittingLoop`, `LoopState.Fielding` means this half is running.)
 - **HITTING / BATTING = the other half: the OWNER bats** against a CPU pitcher (`Core/Hitting/HittingLoop.cs`, `CpuPitcher.cs`, `BattingPractice.cs`, `BattingHud`). The crown jewel: never change its feel.
