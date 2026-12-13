@@ -89,4 +89,5 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 |---|---|---|---|---|---|---|
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec (PR #1): job 1's first 'editor proof' was the BATTING side (switch `pitching` off); Astra caught it after the owner pushed. Pointed it to `tools/mound_aim_shot.sh` (opens the mound, holds the ring). Lesson for the review gate: no proof counts without the committed still.
 - 13 Dec (PR #1): no-batter needs no new resolve path: hide the hitter and make HitterBrain take every pitch, behind a playtest pause row.
