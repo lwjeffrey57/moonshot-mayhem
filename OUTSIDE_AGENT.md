@@ -110,6 +110,10 @@ You may split work across helpers, but: ONE Unity editor and ONE worktree (`~/mo
 
 17. **THE OWNER DOESN'T BABYSIT (owner, 13 Dec: "I don't want to be babysitting the editor all the time").** Never ask him to look at the editor, check a proof, confirm a still, or say "continue". Proof checks and technical questions go to the master in the PR thread; the master opens your stills and answers. The owner hears from you only for: a phone build note (7b), a decision only he can make (names, looks, rulings: one clear question with your recommendation), or a blocker on his Mac (disk yes, an approval prompt, signing).
 
+18. **ONE SOURCE OF WORK, AND A READ-BACK BEFORE EVERY JOB (owner, 13 Dec: "I've already lost time having to tell Codex it misunderstood").**
+   - Your work comes ONLY from the master's job briefs (ASTRA_LEDGER.md + MASTER comments). If the owner asks you for something directly, don't start it: post it in the PR thread as "OWNER ASK: <his exact words>"; the master turns it into a brief.
+   - Before ANY code on a job, post a READ-BACK in the PR thread: (1) the ask in your own plain words, (2) which HALF (mound = he pitches / plate = he bats) and which side (human, CPU, both), (3) exactly what he will SEE and FEEL on his phone when it's done, (4) what you will NOT change, (5) the switch he flips to try it. Then WAIT for `MASTER: GO` (keep working on another unblocked job meanwhile). No GO, no code. If the master corrects the read-back, post a new one.
+
 ## 5. How you deliver (same as every lane)
 For each job:
 0. **Identity (so nobody ever confuses who did what):** in your worktree run `git config user.name "ASTRA 1"` once (keep the repo's GitHub no-reply email; never the owner's email). Every commit message starts with `[ASTRA]` and names the job (`[ASTRA] job1 bullpen: ...`). Patches are `astra_*`, proof goes in `Proof/astra/`, phone tags end in `-ASTRA`.
