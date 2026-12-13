@@ -188,6 +188,18 @@ Anything else the owner asks you directly: write it in your mailbox first, then 
 - Any change to who is visible, or to cleanup after a show, needs a still on every camera and every half-inning ending.
 - `git add -A` swept other chats' files into commits. Name your paths.
 
+## 9a. HOW THE MASTER WORKS A JOB IN THE EDITOR (do it exactly like this, every job)
+1. **Understand the ask.** Read the brief twice. Look up every owner word in `GLOSSARY.md`. Write the read-back (rule 18): the ask in your words, the HALF, human/CPU/both, what he'll SEE on his phone, what you won't touch, the switch. Wait for `MASTER: GO`.
+2. **Find how the game already does it.** Before writing a line: grep for the closest existing feature and read it end to end (who draws it, who updates it each frame, who hides it, which HUD shows it). Search `Docs/MASTER_NOTES.md`, `UNITY_REVIEW_INDEX.md` and `git log -S` on main for past fixes of the same thing (the giant-ball bug had a history). Note every place that touches the thing you're changing: drawing, per-frame updates, cameras, HUD, sounds, haptics, saves.
+3. **Plan the smallest change.** List the files and lines you'll touch and why each one. If a thing is drawn in two places (a body AND its HUD card), plan for both. Anything outside the brief goes under CHANGES I WANTED BUT DIDN'T MAKE.
+4. **Write it in the house style.** Copy the patterns around it (comment style, switch style, `BuildInfo.Release` gates, `/* */` inside one-liners). Rules in Core with a test; drawing and touch in Sandbox.
+5. **Compile and CHECK the compile** (`tools/recompile.sh`, then look for `compilationFailed` / `error CS`). A failed compile silently runs the old code.
+6. **Run only your test classes** (each new test under 10 s). Add one test per rule you changed.
+7. **Prove it with the shot tools** (`tools/mound_*_shot.sh`, `tools/scenario.sh`, the plate tools), never by hand-driving. One still per claim, plus the OFF still (switch off = today's screen exactly).
+8. **LOOK at every still before you claim anything.** Open it and write, item by item, what is actually in the frame: which half, who is on screen, where each control sits, what is covering what. Compare against what the brief says he should see. If ANY item doesn't match, it is NOT SEEN, and you go back to step 2. Never write "checked" for a still you haven't described. (Example: a NO BATTER still that shows a hitter in the box is a failure, whatever the code says.)
+9. **Self-review the diff** before pushing: only the files in your plan; nothing visible changed with the switch OFF; both halves and both layouts considered; CPU and human the same where 1c says so; release gates on; new `mm_` keys registered; no per-frame allocations; no new sounds, fonts, colors or words.
+10. **Ship it:** commit with `[ASTRA]`, update the patch note (what, files, proof with captions, NOT seen, est vs actual), push, then ONE post: `ASTRA 1 NEEDS MASTER:` + 3 lines. Then keep working or poll every 60 s (never stall).
+
 ## 9b. Getting better every job (owner's standing rule for EVERY agent: "every agent in this system needs to get smarter, faster, more accurate and efficient every day we build Moonshot")
 Read `EFFICIENCY.md` in the design repo once (the daily scorecards and "RULES IN FORCE"), and `LANES.md` section "EVERY LANE GETS BETTER EVERY DAY". What that means for you:
 1. **Before each job:** re-read your own LESSONS block (in `Handover/astra.md`) and the Foreman's LESSONS. Copy from a working example in the repo (a patch note, a test, a scenario/kit line) instead of writing from memory.
