@@ -81,3 +81,4 @@ RULINGS / LEANS
 - F7 AFTER THE THROW: an awkward frame or two (floating at an angle after the crow-hop throw, or frozen in ready position). Cut sooner or clean the animation (Fable's call).
 - F8 CROW-HOP SCOOPS look like stumbling (janky, unathletic). Better: the fielder takes a proper route/angle (rounds the ball) when it's not hit right at him.
 - F9 ALL of this clean for CPU AND human defenders.
+- P2b NO WOBBLE (owner, 13 Dec: "don't know if I like the steady-the-pitch-as-it-wobbles idea; might be too distracting or not feel smooth"). OUT: the target never wobbles. The left thumb just places the target, smooth and steady (floating stick, see P2). ALL the skill lives in the right-thumb release (P3/P4): a miss sends the pitch off the target by how far off the release was; control, fatigue and pressure change the ring (speed, size, curve), never the aim. Aiming at a corner still shrinks the sweet spot.
