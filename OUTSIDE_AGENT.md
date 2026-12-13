@@ -16,6 +16,14 @@ Written 13 Dec by the master (Claude). Your companion file: `OUTSIDE_AGENT_CODE_
   - `lwjeffrey57/moonshot-mayhem` (PUBLIC): the design repo. Design docs, decisions, the plan, and the old web prototype `index.html` (7,000 huge lines: search it with Python, never grep). Public, so build facts only, never anything private.
 - **North star:** "Hit moonshots. Become a legend." **THE LOOP IS KING:** the fastest path from opening the app to playing, and from one game straight into the next (TASTE.md, top rule).
 
+## 1b. THE LAUNCH CLOCK (read `LAUNCH_TIMELINE.md` in the design repo every session; it is the dated plan)
+- **Fri 18 Dec, week goal: HE'S HOOKED.** The owner opens the game on his own, for fun, 3 days running. Your jobs serve this: pitching that's fun (job 1-3), defense that looks right (4-6), new clubs to play (7).
+- **Mon 21 Dec:** QA lane starts. **Wed 23 Dec:** Daily Challenge + streak on his phone; placeholder sounds cleared. **Sun 27 Dec:** level-0 check (what a brand-new player sees). **Mon 28 Dec:** upright and sideways review of every screen.
+- **Tue 29 Dec: FEATURE FREEZE.** Nothing new after this, fixes only; test switches stripped. Your work stops being used before this date: anything you build must be reviewed and landed by about Sat 26 Dec.
+- **Fri 1 Jan:** TestFlight build in 5-10 testers' hands. **Tue 5 Jan:** sent to Apple for review. **Fri 15 Jan: LIVE in the App Store.**
+- Until the freeze, every job is checked against: does the launch build need it? Polish that doesn't goes to `BACKLOG.md`.
+- The biggest open blocker is the owner's paid Apple developer account (D38): TestFlight and the Apple review both need it.
+
 ## 2. Read order (every session; ~20 minutes, worth it)
 In the Unity repo:
 1. `CLAUDE.md` (root): the never-break rules. Written for Claude chats, but every rule applies to you, except the parts about Claude-only tools (SendMessage, the editor queue hook): you follow those rules by hand.
