@@ -12,7 +12,7 @@ USE ASTRA FOR:
 - Second opinions: a read-only audit of a system a Claude lane built, written up for the master.
 DON'T USE ASTRA FOR (Claude / Fable keeps these):
 - The hitting feel (swing timing, contact, ball off the bat): the crown jewel.
-- Taste-heavy feel and animation polish: Overdrive shows and homer cameras, gloves and hands, crow-hop routes, throw tracking cams (Fable).
+- Taste-heavy feel and animation polish: Overdrive shows and homer cameras (EXCEPTION 13 Dec, owner: the mound pitch cam goes to Astra with his pitching jobs), gloves and hands, crow-hop routes, throw tracking cams (Fable).
 - Anything that needs the owner's unwritten history or a ruling he hasn't made.
 - Changes that touch many systems at once, or anything a Claude lane is working on the same week.
 - Release, signing, store, accounts, money, privacy (D38 and friends).
@@ -46,6 +46,7 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 |---|---|---|---|
 | 1 | Bullpen prototype: new pitching input (floating left stick, hold-and-release ring, Juice row, haptics; with/without batter) | OUTSIDE_AGENT.md section 8 job 1; PITCHING_PLAN.md P1-P4, P2b | PASS for phone (c7aa7778, 13 Dec ~4:40 pm: no-batter clean; floating to be judged by his thumb). Before: FIX (owner gave one more shot ~4:25 pm). Was PAUSED by master 13 Dec ~4:20 pm after a 3rd false 'seen' (cf47a1e3: batter visible in the NO-BATTER still; stick not at the claimed spot); owner to decide stop/continue. Earlier: FIX x2 (c912f9c8: giant ball graphic still in the 'checked' stick still; stick at the old spot) (13 Dec review of e4668157/9beed9bf, PR #1: add a playtest pause toggle, no-batter via take-every-pitch + hidden hitter, real stills; then OK for phone) |
 | 2 | 2-seamer + ball life in the bullpen | section 8 job 2; P7, P8 | WAITING on job 1 review |
+| 2b | PITCH CAM v4 (mound): longer lens from farther back + slightly lower, behind a test row; 4 handedness stills side by side with the owner's refs (owner, 13 Dec: makes sense since Astra is on pitching) | PR #1 brief 13 Dec; WED_PLAN pitch cam note | OPEN, after the jobs 1+2 phone build |
 | 3 | Catcher receiving that feels like playing catch: blend between the nearest poses of the owner's capture (`k_c_catch9`, `PlateCrew.Receive`), mitt meets the ball on the catch frame with the pop; catcher sets up on the target; both halves | PITCHING_PLAN.md P5 + P5 CORRECTION | OPEN (owner yes 13 Dec), after job 2 |
 | 4 | Loop quick wins: L1 (replay after a WIN as fast as after a loss), L5 (one tap ends the HR Challenge spray chart, GO AGAIN visible), L4 (ads by game count: every 3rd finished game at most, never after a loss by any route, never early sessions) | LOOP.md plan table | MOVED TO CLAUDE (owner, 13 Dec: 'I'll wait on the quick loop wins for you later') |
 | 5 | Baserunning QTE at a bag: fielder squared to the throw, slow-mo ball heading to him when possible; kill the stray ball (seen at 3B) and check EVERY defender and EVERY base (owner, 13 Dec: 'or any other defender/location'), CPU and human | PITCHING_PLAN.md F5 | OPEN (owner yes 13 Dec) |
