@@ -92,6 +92,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
 - 13 Dec (PR #1): job 1's first 'editor proof' was the BATTING side (switch `pitching` off); Astra caught it after the owner pushed. Pointed it to `tools/mound_aim_shot.sh` (opens the mound, holds the ring). Lesson for the review gate: no proof counts without the committed still.
