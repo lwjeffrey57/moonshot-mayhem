@@ -12,6 +12,7 @@ The chat that built this ran too long and was retired. Everything it knew is in 
 3. `UNITY_QUESTIONS.md`: the questions board. Unity chats add rows and send one ping ("Questions Q12 to Q13 added"); answer each as a numbered item at the top of the numbered list in `UNITY_REVIEW.md` (insert above the current highest number), fill in the board's Answer column, run `python3 tools/review_index.py`, commit, push. Any row still OPEN is yours.
 4. `UNITY_FIRST.md`: where Unity is ahead of this build. Check it before saying what "the web build does".
 5. `tools/checks/README.md`: how to test and ship (wrap, 23 checks, publish from `tools/checks/page.html`), and the rigs for stills.
+5b. `GLOSSARY.md`: every term the owner and the team use (shared with ASTRA 1); fix or add an entry the same day any agent misreads a word.
 6. `port/LOOK_IT_UP_YOURSELF.md`: how to search `index.html` (never print whole lines).
 
 Who is who: this session is the web build ("the other Claude" / "Moonshot Mayhem Design" to the Unity chats). The Unity chats run on the owner's Mac in `~/moonshot-unity` (a read-only clone is usually at `/home/user/moonshot-unity`; never edit it). Direct messages to them were refused in the old chat; in a fresh one, a first refused send gives a digest for `confirm_repository_trust`: explain to the owner what the card does (it limits the session to his trusted devices for good), then call it. Until then, answers reach Unity only through this repo.

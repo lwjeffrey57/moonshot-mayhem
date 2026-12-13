@@ -52,7 +52,7 @@ In the Unity repo:
 4. `tools/README.md` (helper scripts; what each one needs).
 
 In the design repo (`gh repo clone lwjeffrey57/moonshot-mayhem` into a scratch folder, read-only except your mailbox rule below):
-5. This file and `OUTSIDE_AGENT_CODE_MAP.md`.
+5. This file, `GLOSSARY.md` (EVERY word the owner and the team use: read it in full once, then look up any word you're unsure of BEFORE acting on it), and `OUTSIDE_AGENT_CODE_MAP.md`.
 6. `TASTE.md`: what the owner loves and hates. Check your work against it before you call it done.
 7. `PITCHING_PLAN.md` (whole file, especially "Owner notes, Sun 13 Dec" P1-P10 and F1-F9).
 8. `LANES.md` sections: "Rules for every lane", "FAST TESTS ONLY", "SCRATCH COPIES", "THREE-LINE REPORTS", "BUILD TO THE APPROVED UI v1 PAGES", "Sounds: never remove", "The earned rule".
