@@ -26,6 +26,12 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 |---|---|---|---|
 | 1 | Bullpen prototype: new pitching input (floating left stick, hold-and-release ring, Juice row, haptics; with/without batter) | OUTSIDE_AGENT.md section 8 job 1; PITCHING_PLAN.md P1-P4, P2b | OPEN (plan first) |
 | 2 | 2-seamer + ball life in the bullpen | section 8 job 2; P7, P8 | WAITING on job 1 review |
+| 3 | Catcher receiving that feels like playing catch: blend between the nearest poses of the owner's capture (`k_c_catch9`, `PlateCrew.Receive`), mitt meets the ball on the catch frame with the pop; catcher sets up on the target; both halves | PITCHING_PLAN.md P5 + P5 CORRECTION | PROPOSED (owner yes needed) |
+| 4 | Loop quick wins: L1 (replay after a WIN as fast as after a loss), L5 (one tap ends the HR Challenge spray chart, GO AGAIN visible), L4 (ads by game count: every 3rd finished game at most, never after a loss by any route, never early sessions) | LOOP.md plan table | PROPOSED (owner yes on L1/L4/L5 needed) |
+| 5 | Baserunning QTE at a bag: fielder squared to the throw, slow-mo ball heading to him when possible; kill the stray ball (plays at 3B) | PITCHING_PLAN.md F5 | PROPOSED |
+| 6 | QTE throw to 1B as a rocket like the outfield throw-ins (fast off the hand, same fire trail), runner timing fixed some other way; 1B stretch timed to and pointed at the ball | PITCHING_PLAN.md F2 + F2 NUMBERS | PROPOSED |
+| 7 | Import the 3 Tripo clubs (THE BOTZ, THE FISH, THE GIFTED; D116), same recipe as the existing clubs; owner downloads the bodies from Drive into a folder Astra names | OWNER_DECISIONS D116; WED_PLAN | PROPOSED (owner: bodies + go) |
+Rule for 3-7: no look changes without the owner (rule 15); each job its own patch and its own phone build note. Fable keeps the hard fielding animation work (gloves, crow-hop routes, post-throw frames, tracking cam, make-the-play cam).
 
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
