@@ -116,6 +116,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 20:55 UTC (PR #1): 0923e773 (1e readout + .28 hum) PASS for fast lane after stills upTake1/2 checked. GO: 3a release comparison moved right after the first 10 job-10 strips, before 2b/3; editor only, strips per variant, owner gets plain pick.
 - 13 Dec 20:46 UTC (PR #1): GO on 1d follow-up: PERFECT release hum .22 to .28 s only (owner asked), same build as the 1e readout fix; proofs: emitted .28, power haptic unchanged, muted fires nothing. Then job 10.
 - 13 Dec (PR #1): job 1's first 'editor proof' was the BATTING side (switch `pitching` off); Astra caught it after the owner pushed. Pointed it to `tools/mound_aim_shot.sh` (opens the mound, holds the ring). Lesson for the review gate: no proof counts without the committed still.
 - 13 Dec (PR #1): no-batter needs no new resolve path: hide the hitter and make HitterBrain take every pitch, behind a playtest pause row.
