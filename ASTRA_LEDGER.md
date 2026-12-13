@@ -38,6 +38,8 @@ The master runs Astra exactly like a Claude lane PLUS its own Foreman on paused 
 ## Credit on everything shipped
 Every phone build note and LEDGER row tags each item **[CLAUDE: lane]** or **[ASTRA]**. Main commits from Astra jobs are titled `[ASTRA] ...` and keep "ASTRA 1" as the author line in the message body.
 
+## ORDER (master, 13 Dec 1:40 pm): 2b pitch cam -> 3 catcher -> 5 bag plays -> 8 QTE 1B rocket -> 9 fielding fault stills -> 7 clubs (BOTZ first). From Wed, Claude Fable keeps gloves, crow-hop routes, post-throw frames, OF skating/wall, throw-tracking cam, make-the-play cam.
+
 ## Phone builds from Astra (owner, 13 Dec: yes)
 Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replies `MASTER: OK for phone` on that job's proof in the PR thread. Log each -ASTRA tag in the LEDGER below. The next Claude Foreman build replaces it.
 
