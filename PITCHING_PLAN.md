@@ -94,3 +94,4 @@ RULINGS / LEANS
 - P12 (owner, 13 Dec): the release SHAKE hides the ball coming out of the hand. In 3a: same pitch steady vs shake; options later.
 - P11h (owner, 13 Dec ~3:10 pm): supersedes the small guide: the RESTING guide is FULL size (the held diameter, ~29% of screen width), subdued when idle, centered within his thumb starts; wheel B (59%, 70%).
 - P13 (owner, 13 Dec ~3:15 pm): HOLD a pitch-type key to arm its JUICE version (tap = the regular pitch; hold = its Juice twin; lifting never throws; PITCH still throws). Open questions for the brief: which Juice pitch pairs with each regular pitch (e.g. FB->METEOR/RISER, CB->SKY DROP?), cancel (slide off / tap again), not enough Juice (key shakes, no arm), Overdrive (hold shows the Overdrive-only pitches?). Brief after the current build.
+- P13b (owner): on the hold threshold, ONE haptic tick; the WHOLE wheel switches to the Juice pitches and the one under the thumb is auto-selected.
