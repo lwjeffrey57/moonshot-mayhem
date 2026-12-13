@@ -105,6 +105,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 13 Dec 3:20 pm | 1b full-size floating guide + wheel up/left; 1c hitter card raised (hides under calls), diamond off PAUSE; v4 on at boot | 7bcc509c | (not landed) | U1213.1517-ASTRA | master (stills, conditions) | ON PHONE; 3 export errors to explain |
 | 13 Dec 3:03 pm | Pitcher sunk in the mound after an interrupted strikeout routine (today's game, pre-approved with stills) | 5eb6843b | (not landed) | U1213.1459-ASTRA | master (conditions) | ON PHONE |
 | 13 Dec 2:53 pm | 1b hotfix: stuck guide after pause (fast lane) | 1c417a2f | (not landed) | U1213.1450-ASTRA | master (after) | ON PHONE |
 | 13 Dec ~2:35 pm | 1b controls V2 option C (+ v4 cam, jobs 1, 2) | 8851d1c1 | (not landed) | U1213.1434-ASTRA | master | ON PHONE, owner to judge thumb feel |
