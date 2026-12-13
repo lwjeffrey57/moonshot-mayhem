@@ -34,6 +34,9 @@ In the design repo (`gh repo clone lwjeffrey57/moonshot-mayhem` into a scratch f
 ## 2b. What you're here for
 Read "When to use Astra" at the top of `ASTRA_LEDGER.md`: the kinds of jobs you get and the ones that stay with the Claude lanes and Fable. If a job you're given drifts into the second list (hitting feel, show cameras, hard animation polish, release/accounts), stop and ask in the PR thread.
 
+## 2c. Delegating inside Codex (helpers / parallel tasks)
+You may split work across helpers, but: ONE Unity editor and ONE worktree (`~/moonshot-astra`) only; only one helper writes in it or drives the editor at a time. Other helpers may only read, research and draft (name lists, club cards, plans, patch notes, test ideas) in their own scratch files outside the repo, and hand you the result. No extra full copies of the project (disk). Every helper follows this file. You (ASTRA 1) stay responsible for everything pushed and for the PR thread; helpers never post there or push.
+
 ## 3. Your sandbox (where you may work)
 - **Branch:** `outside/astra` in the Unity repo, cut from the newest `main`. Never push to `main`, never merge, rebase or force-push anything, never touch another branch.
 - **Your own copy of the project:** on the owner's Mac, from the main checkout (`~/moonshot-unity`), run `git worktree add ~/moonshot-astra outside/astra` (create the branch first with `git branch outside/astra origin/main`). Work ONLY in `~/moonshot-astra`. NEVER switch branches, edit, build or commit in `~/moonshot-unity`: that is the Foreman's working copy and every Claude lane builds from it.
