@@ -31,6 +31,9 @@ In the design repo (`gh repo clone lwjeffrey57/moonshot-mayhem` into a scratch f
 9. `LOOP.md` (the loop audit and plan L1-L9) and `OWNER_DECISIONS.md` (open rows on top; a DECIDED row is law).
 10. `UNITY_FIRST.md`: where Unity is ahead of the web build (the web build is NOT the reference there).
 
+## 2b. What you're here for
+Read "When to use Astra" at the top of `ASTRA_LEDGER.md`: the kinds of jobs you get and the ones that stay with the Claude lanes and Fable. If a job you're given drifts into the second list (hitting feel, show cameras, hard animation polish, release/accounts), stop and ask in the PR thread.
+
 ## 3. Your sandbox (where you may work)
 - **Branch:** `outside/astra` in the Unity repo, cut from the newest `main`. Never push to `main`, never merge, rebase or force-push anything, never touch another branch.
 - **Your own copy of the project:** on the owner's Mac, from the main checkout (`~/moonshot-unity`), run `git worktree add ~/moonshot-astra outside/astra` (create the branch first with `git branch outside/astra origin/main`). Work ONLY in `~/moonshot-astra`. NEVER switch branches, edit, build or commit in `~/moonshot-unity`: that is the Foreman's working copy and every Claude lane builds from it.
