@@ -105,6 +105,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 13 Dec ~2:35 pm | 1b controls V2 option C (+ v4 cam, jobs 1, 2) | 8851d1c1 | (not landed) | U1213.1434-ASTRA | master | ON PHONE, owner to judge thumb feel |
 | 13 Dec ~2:15 pm | 2b pitch cam v4 (test row, OFF by default) + jobs 1, 2 | 5cc758e2 | (not landed) | U1213.1411-ASTRA | master (RHP only; LHP pending) | ON PHONE, owner to judge angles |
 | 13 Dec ~12:30 pm | 1 + 2 (2-seamer) + EMPTY PLATE row fix | 7299d323 | (not landed) | U1213.1225-ASTRA | master | ON PHONE, owner to test the row + 2S |
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
