@@ -46,6 +46,21 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 | 5 | Baserunning QTE at a bag: fielder squared to the throw, slow-mo ball heading to him when possible; kill the stray ball (seen at 3B) and check EVERY defender and EVERY base (owner, 13 Dec: 'or any other defender/location'), CPU and human | PITCHING_PLAN.md F5 | OPEN (owner yes 13 Dec) |
 | 6 | QTE throw to 1B as a rocket like the outfield throw-ins (fast off the hand, same fire trail), runner timing fixed some other way; 1B stretch timed to and pointed at the ball | PITCHING_PLAN.md F2 + F2 NUMBERS | PROPOSED |
 | 7 | Import the 3 Tripo clubs (THE BOTZ, THE FISH, THE GIFTED; D116), same recipe as the existing clubs; bodies: see SOURCE below | OWNER_DECISIONS D116 (also: BOTZ vs the existing BORGZ look: flag if they read alike); `Handover/patches/pronouns.md` (each new name goes in its table) | OPEN (owner yes 13 Dec) |
+| 8 | QTE throw to 1B as a rocket like the outfield throw-ins (fast off the hand, same fire trail); runner timing fixed another way; 1B stretch timed to and pointed at the ball (job 6 above, renumbered; owner said "give me everything", 13 Dec) | PITCHING_PLAN.md F2 + F2 NUMBERS | OPEN |
+| 9 | FRAMES BEFORE FABLE: stills (and short log lines) of every fielding fault in PITCHING_PLAN.md F3, F4, F6, F7, F8 + the 1B airborne at the bag, at the exact frame, CPU and human, upright and sideways, into `Proof/astra/fielding_faults/` with a one-page index (fault, scenario/hold that reaches it, file:line suspected). NO fixes: this is the brief Fable starts from on Wednesday | LANES.md "FABLE: GET MORE PER DOLLAR" rule 3 | OPEN |
+
+## Model and effort per task (suggestions for Astra's own picks; Astra runs its top model)
+| Task | Model | Effort |
+|---|---|---|
+| Feel and look: the pitching input, ball life, catcher receiving, fielding fixes | top model | high |
+| Bug hunts with a repro (the stray ball), "why does it look wrong" | top model | high |
+| Plans and PR replies, patch notes, build notes to the owner | top model | medium |
+| Club cards: names, ratings, stances (judgment, balance) | top model | medium |
+| Mechanical: importing/slimming bodies, portraits, wiring data, tests for known behavior | smaller/faster model | medium |
+| Stills, contact sheets, test runs, log reading, file look-ups | smaller/faster model | low |
+| Helpers that only read and summarize | smaller/faster model | low |
+Never max effort as a habit. If a job goes wrong, ask: did it not KNOW enough (bigger model) or not TRY enough (higher effort)?
+
 SOURCE for job 7 (master checked the Drive and the Unity notes, 13 Dec; all loose in one Drive folder, uploaded 4 Dec; probably also still in his Mac's ~/Downloads):
 - THE GIFTED (Greek-god-style aliens): "14 unique PS2-style Greek mythology god… #N.zip" (~13-14).
 - THE FISH (aquatic): "14 unique PS2-style aquatic alien chara… #N.zip" (~12-14).
