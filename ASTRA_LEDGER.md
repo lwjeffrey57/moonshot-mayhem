@@ -117,6 +117,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 21:17 UTC (PR #1): owner wants sluggish OF dives (esp. CPU) reviewed: separate scope after comebacker, findings first. Low catch: sample the real catch event, not HasBall; stop after 2 more passes if residual > ~15 cm (Fable Wed).
 - 13 Dec 21:14 UTC (PR #1): GO comebacker presentation (follow-up to review 404; owner phone: empty plate, no readable liner, jarring cut to ARROWS IN ORDER), own OFF row, mound dcatch only; queued after job-10 proof and 3a. Diagnostic first.
 - 13 Dec 21:12 UTC (PR #1): P14b logged into 3a. Lefty gloves on LeftHand: check the mirror flip first (port/LEFT_HANDED_PITCHERS.md); a still, and report, don't fix in job 10. HasBall: show the flip frame first.
 - 13 Dec 21:09 UTC (PR #1): GO low line-drive catches inside RUNNING CATCH V2 (TEST, OFF): build to review 359 (pose by height/side, glove cone last .15 s, never between legs, no snap after), no root lift, lefty glove tested; 3a keeps 17:00-17:30 ET.
