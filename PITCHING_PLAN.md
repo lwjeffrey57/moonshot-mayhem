@@ -97,3 +97,4 @@ RULINGS / LEANS
 - P13b (owner): on the hold threshold, ONE haptic tick; the WHOLE wheel switches to the Juice pitches and the one under the thumb is auto-selected.
 - P13c (owner): not a tick: a POWER-UP VIBRATION when the hold activates Juice (a short rising rumble cresting as the wheel flips), respecting the haptics setting.
 - P13d (owner): a firm TICK when selecting a NEW pitch from the wheel (only on a change, not when re-tapping the same pitch), clearly different from the Juice power-up vibration; respects the haptics setting. Use an existing haptic name if one fits ("pitch key" exists today).
+- P13e (owner): haptics priority: PERFECT location (release) = much firmer; PERFECT power = clear, slightly subtler. Bundled as Astra job 1d with hold-to-Juice and the pick tick.
