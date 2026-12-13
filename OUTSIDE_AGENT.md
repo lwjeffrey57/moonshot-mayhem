@@ -20,6 +20,12 @@ Full background: `PITCHING_PLAN.md` (P1-P10). The goal: pitching is fun on its o
 5. No new paid packages or SDKs.
 6. Original work only.
 
+## Using the Unity editor (allowed, owner 13 Dec, only while no Claude lane uses it)
+- NEVER open or switch the Foreman's project folder (the main checkout the Claude lanes build from). Do not `git checkout` another branch in it: that changes the Foreman's files.
+- Make your OWN copy with `git worktree add <new folder outside the main checkout> outside/bullpen-proto` and open THAT folder in Unity. Its Library folder will take a few GB: check free disk first (stop and tell the owner if under 15 GB free).
+- One editor per project folder. Don't run a full build or the full test suite; play the scene in the editor.
+- Before Wed 16 Dec, 6 am Eastern: commit and push your branch, quit your Unity editor, and tell the owner the folder path so the team can clear it after review (don't delete it yourself).
+
 ## How to talk to the team
 Write everything to `Assets/Game/Prototype/Bullpen/NOTES.md` on your branch:
 - WHAT I BUILT (files, how to open the scene, what to tap)
