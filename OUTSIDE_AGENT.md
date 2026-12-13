@@ -53,6 +53,22 @@ You may split work across helpers, but: ONE Unity editor and ONE worktree (`~/mo
 - **What you may change on your branch:** anything under `Assets/Game` and `Handover/` that your job needs. Keep changes as small as the job allows. Each job's changes must also come out as a patch file (section 5) so the Foreman can land it on `main` on Wednesday.
 - **Never touch:** `ProjectSettings/`, `Packages/` (no new packages or SDKs without the owner's OK), `Assets/Scenes/Main.unity` unless the job truly needs it (say so in the patch note), `owner/` (private, never copied anywhere), anything in the design repo other than your mailbox file, the owner's phone (until section 7 allows it).
 
+## 3b. Mac disk cleanups (safe and accurate; the disk filled three times last week and stopped builds)
+**When:** run `df -h ~` before every phone build and every big import. Under **15 GB** Avail: do a cleanup before going on. Under **12 GB**: no phone build until it's back over.
+**How (every time, in this order):**
+1. MEASURE: `df -h ~`, then sizes of the candidates below with `du -sh <exact path>`.
+2. LIST for the owner: each folder, its size, why it's safe, and that it rebuilds. Skip anything modified in the last 2 hours (`ls -ld`, check the time).
+3. ONE YES: the owner approves the exact list. Nothing is deleted without his yes in that moment.
+4. DELETE by full exact path only, one path per command. Never wildcards (`*`), never variables, never `sudo`, never anything outside the list he approved.
+5. RE-MEASURE with `df -h ~` and report before/after free space in one line; log it under WASTE in your mailbox if a cleanup was needed.
+**Safe candidates (rebuild by themselves):**
+- `~/Library/Developer/Xcode/DerivedData` (Xcode's build cache).
+- `~/moonshot-astra/Builds/iOS-derived` (YOUR folder's phone build cache; rebuilt on the next build).
+- `~/Library/Developer/Xcode/iOS DeviceSupport/<old version>`: only versions OLDER than the owner's current iPhone (today 27.2.1). Never the current one.
+- Your own scratch files outside the repo (helpers' drafts you've finished with).
+- Last resort, ask first and warn it costs 20-40 min to rebuild: `~/moonshot-astra/Library` (your Unity cache; quit Unity first).
+**NEVER delete:** anything in `~/moonshot-unity` (the real game: its Builds, Library, Proof, Handover, Logs); `~/moonshot-astra/Proof` or `Handover`; anything under `/private/tmp/claude-501/` (the Claude chats' scratch, even if it looks old; the master decides); the owner's `~/Downloads`, Desktop, Documents, Photos or Drive files (the Tripo zips live there); your worktree itself (`git worktree remove` is the master's call after Wednesday's review). If you're not 100% sure what a folder is, it stays and you ask in the PR thread.
+
 ## 4. Never-break rules (the short list; the full ones are in the Unity CLAUDE.md)
 1. **Don't disturb the hitting feel.** Hitting is the crown jewel. If your change could touch swing timing, contact or ball flight off the bat, stop and write it as a question.
 2. **Throw-line rule (hard rule):** every throw follows one line: feet (stride), shoulders, the ball's flight, the target. Check with `debugThrowAudit` (a fail is over 5 degrees at the shoulders). Only exception: the SS drop-step flip on a double play (hand and ball still on a clear line to the bag).
