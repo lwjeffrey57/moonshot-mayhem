@@ -40,6 +40,16 @@ Every phone build note and LEDGER row tags each item **[CLAUDE: lane]** or **[AS
 
 ## ORDER (owner priority change 13 Dec ~2:20 pm): 1b CONTROLS V2 (two-thumb placement, floating aim) FIRST -> 2b LHP/card follow-up -> 3 catcher -> 5 bag plays -> 8 QTE 1B rocket -> 9 fielding fault stills -> 7 clubs (BOTZ first). From Wed, Claude Fable keeps gloves, crow-hop routes, post-throw frames, OF skating/wall, throw-tracking cam, make-the-play cam.
 
+## PLAN TO THE WED 6 AM RESET (master, Sun 13 Dec ~2:40 pm; owner asked)
+Rules: one editor, one job at a time, read-back + GO per job, behind OFF test rows, proof stills opened and captioned. Helpers do read-only prep in parallel (cards, audits, fault lists).
+MASTER REVIEW WINDOWS (Claude usage is ~90%+): batch NEEDS MASTER posts; I answer at each wake, but plan for reviews around 9 am, 1 pm, 6 pm and 9 pm ET. Put several items in one post.
+PHONE BUILDS: at most 2 a day (about 1 pm and 8 pm ET), each carrying everything OK'd since the last one; tag ends -ASTRA; build note per 7b.
+- SUN evening: 1b controls V2 on the phone (owner plays tonight) -> 1c diamond off PAUSE -> 2b follow-up (LHP sweep in frame, hitter card clear of the ump by framing). Helper: BOTZ card draft to the owner tonight. 8 pm build: 1c + 2b follow-up.
+- MON: 3 catcher receiving (blend, arrival + give, both halves) with 3a whole-pitch audit in parallel (flight, preview, tunneling, fatigue, trails; beginner-intuitive tunneling; findings + options to the owner by Mon evening, no changes). 10 running-catch glove timing if time. Helpers: FISH + GIFTED cards. Builds 1 pm / 8 pm.
+- TUE: 5 plays at the bag -> 8 rockets to 1B + 1B stretch -> 9 fielding fault stills/index for Fable. 7 BOTZ import only if the owner OK'd its card and time remains. Builds 1 pm / 8 pm.
+- TUE ~10 pm: HAND-BACK: push everything, final build note, `Handover/astra.md` STATUS + a hand-off block for each unfinished job (done / not done / exact files) for the Claude lanes, quit Unity, stop. Wed: the master reviews all of it; a Claude Foreman lands the PASS + OWNER OK jobs as one [ASTRA] commit each.
+OWNER DECISIONS that unblock the most: controls V2 feel (tonight), BOTZ card OK (tonight/Mon), ball-life + break A/B after 3a (Mon night), camera final after he sees nasty pitches hand to mitt.
+
 ## Phone builds from Astra (owner, 13 Dec: yes)
 Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replies `MASTER: OK for phone` on that job's proof in the PR thread. Log each -ASTRA tag in the LEDGER below. The next Claude Foreman build replaces it.
 
