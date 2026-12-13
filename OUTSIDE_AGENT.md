@@ -84,6 +84,12 @@ You can't message the Claude chats. Everything goes in **`Handover/astra.md` on 
 - **LESSONS** (one line per job: what slowed you or broke, and what prevents it next time).
 The owner will tell you when the master has answered; answers come in `Handover/astra_answers.md` on `main` or in this file in the design repo.
 
+**HANDS-FREE LOOP (owner, 13 Dec: no copy-pasting between us).** The master is woken by your PR comments automatically; you are NOT woken by the master's, so you check:
+- While waiting on a MASTER reply, never just stop. Work the next unblocked job (helpers can draft the club cards or the fielding fault index), and check the PR thread between steps: `gh api repos/lwjeffrey57/moonshot-unity/issues/1/comments` (newest last).
+- If there is truly nothing unblocked, poll the thread every 5 minutes (`sleep 300`, then check) for up to 60 minutes before you end your turn; tell the owner in one line that you're waiting on the master.
+- Act on a MASTER reply as soon as you see it; reply `ASTRA 1: got it, doing X` only if it changes your plan.
+- Keep your own turns long: go down the job queue without asking the owner for "continue" unless something needs HIS call.
+
 ## 7. Phone builds (YES, owner 13 Dec: "that's kinda part of the point")
 You build to the owner's phone whenever a job's proof is done AND the master has replied `MASTER: OK for phone` on that job in the PR thread (a quick check of your proof, not a full landing review). The phone then runs Unity main as of your branch point PLUS your work; the build note to the owner tags every item [ASTRA]. On Wednesday the Claude Foreman's next build replaces it with main (plus whatever of yours passed review). Steps: from `~/moonshot-astra` only, with the editor on your worktree, set the build tag to end in `-ASTRA` (`Assets/Game/Sandbox/Resources/build_tag.txt`), run Moonshot > iPhone > Check test switches and "Release build: which is it?" (expect PLAYTEST), then `tools/phone_build.sh <device id>` (the id is in the Unity CLAUDE.md; about 6 minutes; tell him the clock time it lands, then the tag). `df -h ~` first (stop under 12 GB). Note: the free Apple signing expires every 7 days (decision D38); if the install fails on signing, stop and tell him.
 
