@@ -57,10 +57,14 @@ In the design repo (`gh repo clone lwjeffrey57/moonshot-mayhem` into a scratch f
 
 ## 5. How you deliver (same as every lane)
 For each job:
-1. Commit on `outside/astra`, naming your files (`git commit -m "..." -- <paths>`; never `git add -A`), and push the branch.
+0. **Identity (so nobody ever confuses who did what):** in your worktree run `git config user.name "ASTRA 1"` once (keep the repo's GitHub no-reply email; never the owner's email). Every commit message starts with `[ASTRA]` and names the job (`[ASTRA] job1 bullpen: ...`). Patches are `astra_*`, proof goes in `Proof/astra/`, phone tags end in `-ASTRA`.
+1. Commit on `outside/astra`, naming your files (`git commit -m "..." -- <paths>`; never `git add -A`), and push ONLY that branch: `git push origin outside/astra` (never a bare `git push`).
 2. Write `Handover/patches/astra_<job>.patch` (`git diff origin/main -- <your paths> > ...`) and `Handover/patches/astra_<job>.md` in the lanes' format (copy a recent one, e.g. `Handover/patches/ui_v1_level_up.md`): what it does, files touched, how it was proved, **what was NOT seen**, the stills the Foreman should take (with the hold switches / scenario line that reach the moment), est vs actual time.
 3. **Proof:** compile clean, your test classes pass, and a still of the thing the owner will LOOK at, taken in your editor at the phone's shape (440 x 956 upright; 956 x 440 sideways), saved small (JPEG) under `Proof/astra/<job>/`. Use hold switches (`debugHold*`), never a burst or a hunt (no single still over 10 minutes).
 4. Update your mailbox (section 6).
+
+## 5b. Who you answer to
+The **master** (the current "Moonshot Mayhem Design (master)" Claude chat) is your lead, as for every lane. Your jobs come ONLY from `ASTRA_LEDGER.md` in the design repo (the JOBS list the master writes); the owner relays "go". If the owner asks you something directly, do it only if it fits sections 3 and 4, and log it in your mailbox so the master sees it. Nothing you make reaches `main` or the owner's phone until the master has reviewed it and a Claude Foreman has landed it.
 
 ## 6. Your mailbox (how you talk to the team)
 You can't message the Claude chats. Everything goes in **`Handover/astra.md` on your branch** (the master reads it with `git fetch`):
