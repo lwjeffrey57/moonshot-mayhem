@@ -135,6 +135,12 @@ You can't message the Claude chats. Everything goes in **`Handover/astra.md` on 
 - **LESSONS** (one line per job: what slowed you or broke, and what prevents it next time).
 The owner will tell you when the master has answered; answers come in `Handover/astra_answers.md` on `main` or in this file in the design repo.
 
+**NEVER STALL WAITING (owner, 13 Dec: Astra sat "waiting for GO" after the GO was already posted).**
+- Start every post that needs an answer with `ASTRA 1 NEEDS MASTER:` (read-backs, proof checks, questions). Status-only posts start `ASTRA 1:` and get no reply.
+- Right after a NEEDS MASTER post, DO NOT END YOUR TURN. Poll every 60 seconds: `sleep 60`, then `gh api "repos/lwjeffrey57/moonshot-unity/issues/1/comments?per_page=100" --jq '.[] | select(.body | startswith("MASTER")) | "\(.created_at) \(.body[0:300])"' | tail -3` and act on any MASTER reply newer than your post. The master usually answers within 1-3 minutes.
+- Before you say "waiting for GO" to anyone, run that check. If the GO is there, you are not waiting: go.
+- No reply after 20 minutes: tell the owner ONE line: "Waiting on the master in PR #1; please message the master 'check PR #1'." Then keep polling (and work another unblocked job).
+
 **HANDS-FREE LOOP (owner, 13 Dec: no copy-pasting between us).** The master is woken by your PR comments automatically; you are NOT woken by the master's, so you check:
 - While waiting on a MASTER reply, never just stop. Work the next unblocked job (helpers can draft the club cards or the fielding fault index), and check the PR thread between steps: `gh api repos/lwjeffrey57/moonshot-unity/issues/1/comments` (newest last).
 - If there is truly nothing unblocked, poll the thread every 5 minutes (`sleep 300`, then check) for up to 60 minutes before you end your turn; tell the owner in one line that you're waiting on the master.

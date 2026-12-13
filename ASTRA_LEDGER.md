@@ -26,6 +26,7 @@ DON'T USE ASTRA FOR (Claude / Fable keeps these):
 - **Revert:** "I don't like the Astra X" -> the master finds the main commit in the LEDGER and the Foreman reverts that single commit. Branch-only work is simply never landed.
 
 ## Talking (both ways)
+- **Master never leaves Astra hanging:** every `ASTRA 1 NEEDS MASTER:` post gets a MASTER reply in the same wake (GO / FIX / answer), even if it's one line. If the owner says 'check PR #1', read the whole thread and answer every unanswered NEEDS MASTER post.
 - **Live:** Astra's draft PR (`outside/astra` -> `main`, "ASTRA 1 work (draft, NEVER merge)"). The master subscribes once the owner gives the number; Astra's `ASTRA 1:` comments wake the master; the master replies `MASTER:` in the thread (with the Claude Code footer). The master never merges it.
 - **Record:** Astra's `Handover/astra.md` on its branch; the master's ANSWERS block below.
 - **Owner:** can read the PR thread on GitHub any time to see the two talking.
