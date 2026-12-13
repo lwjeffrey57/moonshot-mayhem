@@ -55,6 +55,8 @@ In the design repo (`gh repo clone lwjeffrey57/moonshot-mayhem` into a scratch f
 13. **Security:** never write a key, token, password or the Apple team ID into any file, commit or log. The owner's email is private. No network calls. Ask before anything that costs money or is public.
 14. **Code style traps:** never put a `//` comment in the middle of a one-line statement (use `/* */`); never put a log line between an `if` and its `else if`; never edit scripts in play mode. After changing code, recompile and CHECK it compiled (a failed compile silently runs the old code).
 
+15. **NO LOOK CHANGES WITHOUT THE OWNER'S OK (owner, 13 Dec).** Never change how anything that already exists looks or sits: HUD, joystick, buttons, placards, menus, callouts, fonts, colors, cameras. New things you build (like the bullpen input) live ONLY behind a test switch that is OFF by default, so the game he plays looks exactly as it does today unless he flips it on. Any new visual starts as a plain, clearly temporary look and goes to the master as a picture in the PR thread first; the master mocks it (Canva) and gets the owner's yes before it gets its final look. If you're unsure whether something counts as a look change, it does: ask in the thread.
+
 ## 5. How you deliver (same as every lane)
 For each job:
 0. **Identity (so nobody ever confuses who did what):** in your worktree run `git config user.name "ASTRA 1"` once (keep the repo's GitHub no-reply email; never the owner's email). Every commit message starts with `[ASTRA]` and names the job (`[ASTRA] job1 bullpen: ...`). Patches are `astra_*`, proof goes in `Proof/astra/`, phone tags end in `-ASTRA`.
