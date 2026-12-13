@@ -25,7 +25,7 @@ Phone build every 2-3 jobs; push note each time.
 - Loaned editor turns from the Foreman; patches otherwise.
 
 ## 3. Fielding lane (new chat, Opus high for bugs; Fable for glove/hand/IK feel)
-- FROM ASTRA (13 Dec), Fable: low line-drive/below-waist running catches (review 359; owner phone: glove between the legs, snap overhead). Astra stopped at 28.4 cm pocket error at the out event (needs <15, no root lift); attempt + numbers in moonshot-unity branch outside/astra Handover/patches/astra_job10_lowcatch.*. The out is marked by PitchingDuel Finish at Play.EndT, not HasBall. Running catches (job 10) are all yours now.
+- FROM ASTRA (13 Dec), Fable: low line-drive/below-waist running catches (review 359; owner phone: glove between the legs, snap overhead). Astra stopped at 28.4 cm pocket error at the out event (needs <15, no root lift); attempt + numbers in moonshot-unity branch outside/astra Handover/patches/astra_job10_lowcatch.*. The out is marked by PitchingDuel Finish at Play.EndT, not HasBall. Running catches (job 10) are all yours now. Handoff commit ee953783; also the owner's concern about a sideways head/shoulder roll at +151 ms (Proof/astra/run10/lowCstrip.png; Astra suspects stacked spine lean, test with lean off).
 - 89 fielding smoothness: (a) ball in the glove/hand through the transfer (Fable); (b) base QTE shot: ball only when thrown, fielder sets up as a target; (c) courtesy jog always; (d) no double spin off the wall; (e) crow hop gains ground; (f) MAKE THE PLAY camera pulled back/left, seeds to first; (g) DP throws straight, no rise; (h) surprised snag variations (owner checks Drive for the 2 missing files).
 - 80: CPU infielders never collide on a liner (forced test).
 - Hook up unused clips through the gallery once it exists.
