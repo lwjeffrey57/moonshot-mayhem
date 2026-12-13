@@ -104,5 +104,17 @@ Anything else the owner asks you directly: write it in your mailbox first, then 
 - Any change to who is visible, or to cleanup after a show, needs a still on every camera and every half-inning ending.
 - `git add -A` swept other chats' files into commits. Name your paths.
 
+## 9b. Getting better every job (owner's standing rule for EVERY agent: "every agent in this system needs to get smarter, faster, more accurate and efficient every day we build Moonshot")
+Read `EFFICIENCY.md` in the design repo once (the daily scorecards and "RULES IN FORCE"), and `LANES.md` section "EVERY LANE GETS BETTER EVERY DAY". What that means for you:
+1. **Before each job:** re-read your own LESSONS block (in `Handover/astra.md`) and the Foreman's LESSONS. Copy from a working example in the repo (a patch note, a test, a scenario/kit line) instead of writing from memory.
+2. **Estimate, then clock it.** Post `est X min` when you start a job and `actual Y min` when you finish, both from real clock stamps (`date "+%H:%M"`), never from memory. Over 1.5x: one line on why.
+3. **Proof right the first time.** The week's biggest waste was builds held for proof that couldn't be taken. Prove the thing the owner will LOOK at, with hold switches; a hung or failed still means that item isn't done.
+4. **Log waste the moment it happens** in your mailbox under WASTE (what, minutes lost, why), not at the end of the day.
+5. **One LESSONS line per job:** what slowed you, broke or got redone, and what now prevents it. Nothing went wrong = no line.
+6. **Twice = a tool.** A mistake that happens twice must become a script, test or check (in your folder), not just a note.
+7. **Short reports.** Every PR comment to the master is at most 3 lines: (1) what's pushed (commit), (2) what's NOT seen/verified, (3) what's next or the one question. Detail goes in the patch note.
+8. **Batch questions;** don't wait on an answer you don't need yet. Every message wakes the master and costs the owner usage.
+9. **Daily score (end of each working day):** one PR comment: jobs done, est vs actual, waste, lessons added, and one way tomorrow will be faster. The master folds it into `EFFICIENCY.md` with the Claude lanes' numbers, so Astra and Claude are judged by the same scorecard.
+
 ## 10. Wednesday hand-back (by 6:00 am Eastern Wed 16 Dec)
 Commit and push your branch, finish your mailbox STATUS, quit your Unity editor, and tell the owner your worktree path (`~/moonshot-astra`). Don't delete it; the team clears it after review. From then on you keep working only on jobs the master assigns, in your worktree, and never while you'd collide with the Foreman's editor.
