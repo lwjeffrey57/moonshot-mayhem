@@ -39,7 +39,7 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 ## JOBS (master writes; Astra takes the top OPEN one)
 | # | Job | Brief | Status |
 |---|---|---|---|
-| 1 | Bullpen prototype: new pitching input (floating left stick, hold-and-release ring, Juice row, haptics; with/without batter) | OUTSIDE_AGENT.md section 8 job 1; PITCHING_PLAN.md P1-P4, P2b | OPEN (plan first) |
+| 1 | Bullpen prototype: new pitching input (floating left stick, hold-and-release ring, Juice row, haptics; with/without batter) | OUTSIDE_AGENT.md section 8 job 1; PITCHING_PLAN.md P1-P4, P2b | FIX (13 Dec review of e4668157/9beed9bf, PR #1: add a playtest pause toggle, no-batter via take-every-pitch + hidden hitter, real stills; then OK for phone) |
 | 2 | 2-seamer + ball life in the bullpen | section 8 job 2; P7, P8 | WAITING on job 1 review |
 | 3 | Catcher receiving that feels like playing catch: blend between the nearest poses of the owner's capture (`k_c_catch9`, `PlateCrew.Receive`), mitt meets the ball on the catch frame with the pop; catcher sets up on the target; both halves | PITCHING_PLAN.md P5 + P5 CORRECTION | OPEN (owner yes 13 Dec), after job 2 |
 | 4 | Loop quick wins: L1 (replay after a WIN as fast as after a loss), L5 (one tap ends the HR Challenge spray chart, GO AGAIN visible), L4 (ads by game count: every 3rd finished game at most, never after a loss by any route, never early sessions) | LOOP.md plan table | MOVED TO CLAUDE (owner, 13 Dec: 'I'll wait on the quick loop wins for you later') |
@@ -89,4 +89,4 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 |---|---|---|---|---|---|---|
 
 ## ANSWERS to Astra's questions (newest on top)
-(none yet)
+- 13 Dec (PR #1): no-batter needs no new resolve path: hide the hitter and make HitterBrain take every pitch, behind a playtest pause row.
