@@ -91,3 +91,4 @@ RULINGS / LEANS
 - P11e (owner, 13 Dec ~2:30 pm): picked option C from Astra's editor stills: compact idle guide (50%, grows on touch) at 9% across / 61% down, right cluster at 'dial A' height. Ships behind CONTROLS: V2 (TEST).
 - P11f (owner, 13 Dec, on U1213.1434): prefers floating C but dislikes the tiny idle guide; wants the right cluster farther UP and LEFT. Bug: after a pause, a stuck yellow guide sat over the batter and blocked aiming until the next half (hotfix first).
 - P11g (owner, 13 Dec ~3 pm): his comfortable left-thumb starts on the portrait screen: (27%, 73%), (25%, 66%), (20%, 72%) [across, down]; wheel farther up-left; compare 65% vs 80% idle guide; the hitter card still hides the ump's head (2b follow-up).
+- P12 (owner, 13 Dec): the release SHAKE hides the ball coming out of the hand. In 3a: same pitch steady vs shake; options later.
