@@ -92,3 +92,4 @@ RULINGS / LEANS
 - P11f (owner, 13 Dec, on U1213.1434): prefers floating C but dislikes the tiny idle guide; wants the right cluster farther UP and LEFT. Bug: after a pause, a stuck yellow guide sat over the batter and blocked aiming until the next half (hotfix first).
 - P11g (owner, 13 Dec ~3 pm): his comfortable left-thumb starts on the portrait screen: (27%, 73%), (25%, 66%), (20%, 72%) [across, down]; wheel farther up-left; compare 65% vs 80% idle guide; the hitter card still hides the ump's head (2b follow-up).
 - P12 (owner, 13 Dec): the release SHAKE hides the ball coming out of the hand. In 3a: same pitch steady vs shake; options later.
+- P11h (owner, 13 Dec ~3:10 pm): supersedes the small guide: the RESTING guide is FULL size (the held diameter, ~29% of screen width), subdued when idle, centered within his thumb starts; wheel B (59%, 70%).
