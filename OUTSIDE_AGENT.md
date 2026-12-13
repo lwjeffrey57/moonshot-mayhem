@@ -16,6 +16,13 @@ Written 13 Dec by the master (Claude). Your companion file: `OUTSIDE_AGENT_CODE_
   - `lwjeffrey57/moonshot-mayhem` (PUBLIC): the design repo. Design docs, decisions, the plan, and the old web prototype `index.html` (7,000 huge lines: search it with Python, never grep). Public, so build facts only, never anything private.
 - **North star:** "Hit moonshots. Become a legend." **THE LOOP IS KING:** the fastest path from opening the app to playing, and from one game straight into the next (TASTE.md, top rule).
 
+## 1a. WORDS THE OWNER USES (read this twice)
+- **PITCHING = the mound half: the OWNER is the pitcher.** He aims, picks the pitch and throws; a CPU hitter bats against him; his defense fields. Code: `Core/Pitching/PitchingDuel.cs`, `Sandbox/BattingPractice.Pitching.cs`, `PitchingHud*`, `HitterBrain` (the CPU hitter's brain), `PlateCrew` (his catcher). (In `HittingLoop`, `LoopState.Fielding` means this half is running.)
+- **HITTING / BATTING = the other half: the OWNER bats** against a CPU pitcher (`Core/Hitting/HittingLoop.cs`, `CpuPitcher.cs`, `BattingPractice.cs`, `BattingHud`). The crown jewel: never change its feel.
+- So "pitching feels like something to get over with", "the pitching input", "the catcher receiving", "the bullpen" all mean the MOUND half. "The CPU batter's load and bat speed" = the hitter he pitches to.
+- **One shared thing to watch:** the pitch's flight path (`PitchPath.Pos` in `Core/Hitting/Pitches.cs`) is used by BOTH halves. Any change to how pitches move or look (job 2: ball life, the 2-seamer) must leave the BATTING half's pitch timing and look exactly as it is, unless the master says otherwise: gate visual changes to the mound half, and prove the batting side is unchanged (a test that hashes batting-side pitch paths before/after).
+- **Fielding / defense** = his fielders when he pitches, and the CPU's fielders when he bats. **QTE** = the quick-tap events (throws, plays at bags). **OD / Overdrive** = the super-charged swing (and pitch) with its special shows.
+
 ## 1b. THE LAUNCH CLOCK (read `LAUNCH_TIMELINE.md` in the design repo every session; it is the dated plan)
 - **Fri 18 Dec, week goal: HE'S HOOKED.** The owner opens the game on his own, for fun, 3 days running. Your jobs serve this: pitching that's fun (job 1-3), defense that looks right (4-6), new clubs to play (7).
 - **Mon 21 Dec:** QA lane starts. **Wed 23 Dec:** Daily Challenge + streak on his phone; placeholder sounds cleared. **Sun 27 Dec:** level-0 check (what a brand-new player sees). **Mon 28 Dec:** upright and sideways review of every screen.
