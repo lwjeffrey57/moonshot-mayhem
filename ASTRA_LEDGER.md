@@ -117,6 +117,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 21:09 UTC (PR #1): GO low line-drive catches inside RUNNING CATCH V2 (TEST, OFF): build to review 359 (pose by height/side, glove cone last .15 s, never between legs, no snap after), no root lift, lefty glove tested; 3a keeps 17:00-17:30 ET.
 - 13 Dec 21:05 UTC (PR #1): P14a logged; warned that the preview bow at Pitching.cs:759 is the owner's 2 Dec 'bendy' ask: measure it, don't clean it up.
 - 13 Dec 21:02 UTC (PR #1): 8475acd1 Juice hold-again PASS (strip + OD test checked). Owner strategy feedback logged as P14; folded into 3a as findings only (pair vs varied sequence comparison, spdCh quirk, optional arc mock still). No build.
 - 13 Dec 20:56 UTC (PR #1): GO (owner ask) hold-again to deselect Juice on V2 mound; one toggle per hold at .40 s; entry buzz .48/.76/1, exit existing; OD rules untouched with a test; bundled next build; 3a still 17:00-17:30 ET.
