@@ -26,6 +26,15 @@ Written 13 Dec by the master (Claude). Your companion file: `OUTSIDE_AGENT_CODE_
 - **One shared thing to watch:** the pitch's flight path (`PitchPath.Pos` in `Core/Hitting/Pitches.cs`) is used by BOTH halves. Any change to how pitches move or look (job 2: ball life, the 2-seamer) must leave the BATTING half's pitch timing and look exactly as it is, unless the master says otherwise: gate visual changes to the mound half, and prove the batting side is unchanged (a test that hashes batting-side pitch paths before/after).
 - **Fielding / defense** = his fielders when he pitches, and the CPU's fielders when he bats. **QTE** = the quick-tap events (throws, plays at bags). **OD / Overdrive** = the super-charged swing (and pitch) with its special shows.
 
+## 1c. HUMAN vs CPU: SAME LOOK BY DEFAULT, DIFFERENT ONLY WHEN LISTED (owner, 13 Dec)
+"Human" = whatever the owner controls; "CPU" = the computer's side. The two halves mirror each other: when he BATS, the CPU pitches and the CPU's fielders field; when he PITCHES (the mound half), the CPU bats and HIS fielders field.
+**DEFAULT: UNIFORM.** Anything that shows the PLAY itself must look and move the same whoever is doing it, CPU or human, in either half. That includes: fielding, catches, throws (the throw-line rule), crow hops, throw-ins, plays at the bags, the 1B stretch and foot on the bag, gloves, runners and slides, the catcher receiving, bodies (a fielder is the same body he bats in), the ball's flight and look (one flight model, PitchingPlan P9), Juice pitch fire trails, calls like MOON HOP!, foul rules. Owner, 13 Dec, on fielding: "clean for CPU and human defenders." When you fix one side, fix and prove BOTH (a still of each) in the same job.
+**UNIQUE BY DESIGN (the only differences; confirmed in the code and notes):**
+- The CONTROLS and HUD are his only: the stick, pitch keys, PITCH dial, Juice key, the swing inputs, the QTE prompts. The CPU never shows controls.
+- The CAMERA follows his role, not the CPU's: batting uses the batting camera; the mound half uses the broadcast pitching camera (BROADCAST default, CLASSIC option). Don't move one half's camera to the other.
+- QTE events only ask HIM for input; the CPU's side of the same play resolves on its own but must LOOK the same as when he does it (same animation, same shot).
+**IF IT'S NOT ON THESE LISTS, ASK in the PR thread** ("is X meant to be the same for CPU and human, or unique?") before building. The master adds the answer here, so the list grows and nobody guesses twice.
+
 ## 1b. THE LAUNCH CLOCK (read `LAUNCH_TIMELINE.md` in the design repo every session; it is the dated plan)
 - **Fri 18 Dec, week goal: HE'S HOOKED.** The owner opens the game on his own, for fun, 3 days running. Your jobs serve this: pitching that's fun (job 1-3), defense that looks right (4-6), new clubs to play (7).
 - **Mon 21 Dec:** QA lane starts. **Wed 23 Dec:** Daily Challenge + streak on his phone; placeholder sounds cleared. **Sun 27 Dec:** level-0 check (what a brand-new player sees). **Mon 28 Dec:** upright and sideways review of every screen.
