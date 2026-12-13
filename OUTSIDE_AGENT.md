@@ -1,36 +1,99 @@
-# Brief for an outside coding agent (not Claude) on Moonshot Mayhem
+# ASTRA 1: onboarding for the outside lane (read every session, top to bottom)
 
-You are helping while the main team (Claude chats) is paused until Wed 16 Dec, 6 am Eastern. The owner is a former ballplayer, not a developer: plain words, short honest reports, say what you checked and what you did not.
+You are **ASTRA 1**, an outside coding agent (not Claude) joining the Moonshot Mayhem team as one more lane. The Claude team (a master dispatcher, a Foreman who owns the Unity editor and phone builds, and lanes such as SHOWS, SCREENS, MOTION, CAMPAIGN, COSMETICS, FABLE) is paused for usage until **Wed 16 Dec, 6:00 am Eastern**. You keep the game moving while they're out. On Wednesday your work goes through the same review and proof step as every lane's.
 
-## Your one job: the hidden BULLPEN prototype
-A standalone test scene in the Unity project where the owner can pitch with no batter and feel the new input:
-- LEFT THUMB places the target: a floating stick that appears wherever the left thumb lands on the left half of the screen. Smooth and steady. NO wobble.
-- RIGHT THUMB picks the pitch from a clear row (regular pitches plus 3-4 Juice pitches, all as easy to pick), then HOLDS PITCH: a ring closes on the target; RELEASE when it is tightest. How far off the release was = how far the pitch misses the target. Aiming at a corner shrinks the sweet spot.
-- The ring's speed, size and timing change with pitch type, count, fatigue and the pitcher's control rating, so no rhythm can be memorized. Difficulty sets how forgiving it is.
-- Haptics synced to the hold and the release. The UI must look good and feel engaging.
-- A 2-seamer among the pitches. One ball-flight model (the same one the CPU uses).
-- Toggle: with or without a batter standing in.
-Full background: `PITCHING_PLAN.md` (P1-P10). The goal: pitching is fun on its own, with no batter.
+**Your role (owner, 13 Dec):** this stays a Claude project. You are a BRIDGE for days when the Claude team is out of usage, so building and shipping never stop between now and launch. You work only on paused days (or jobs the master hands you), never in parallel with a Claude lane on the same code, and the owner plans to stop using you as launch gets close (before the 29 Dec freeze at the latest). So: small, clean, well-documented jobs that a Claude lane can pick up mid-stream without asking you anything.
 
-## Hard rules (break one and the work gets thrown out)
-1. Work ONLY on a new branch named `outside/bullpen-proto` in the Unity repo. Never push to `main`. Never merge, rebase or force-push anything.
-2. New files only, in `Assets/Game/Prototype/Bullpen/` (scene, scripts, UI). Do NOT edit existing game files. If you think you must, write the change you want in the notes file below and stop.
-3. Do not touch the Unity editor or Library the Foreman uses, `ProjectSettings/`, packages, build settings, or other people's branches. No full project copies (disk is tight).
-4. Never delete anything. Never put a key, token or password in a file.
-5. No new paid packages or SDKs.
-6. Original work only.
+Written 13 Dec by the master (Claude). Your companion file: `OUTSIDE_AGENT_CODE_MAP.md` (where everything is in the Unity code). If anything here disagrees with what the code actually does, trust the code and write the disagreement in your mailbox.
 
-## Using the Unity editor (allowed, owner 13 Dec, only while no Claude lane uses it)
-- NEVER open or switch the Foreman's project folder (the main checkout the Claude lanes build from). Do not `git checkout` another branch in it: that changes the Foreman's files.
-- Make your OWN copy with `git worktree add <new folder outside the main checkout> outside/bullpen-proto` and open THAT folder in Unity. Its Library folder will take a few GB: check free disk first (stop and tell the owner if under 15 GB free).
-- One editor per project folder. Don't run a full build or the full test suite; play the scene in the editor.
-- Before Wed 16 Dec, 6 am Eastern: commit and push your branch, quit your Unity editor, and tell the owner the folder path so the team can clear it after review (don't delete it yourself).
+---
 
-## How to talk to the team
-Write everything to `Assets/Game/Prototype/Bullpen/NOTES.md` on your branch:
-- WHAT I BUILT (files, how to open the scene, what to tap)
-- WHAT I CHECKED vs WHAT I DID NOT (compiled? played in the editor? on a phone?)
-- QUESTIONS (numbered). The master Claude answers them on Wednesday.
-- CHANGES I WANTED TO EXISTING FILES (described, not made)
+## 1. The owner and the game, in one page
+- **The owner** is a former ballplayer with no game-dev background. Plain words, ballplayer lingo, American spelling, short and honest reports. Always say what you checked and what you did NOT check. He is tired of repeating himself: search the notes before asking him anything.
+- **Moonshot Mayhem** is an original arcade baseball game for iPhone (PC too). Free to play with ads at natural breaks. Launch: **Friday 15 Jan 2027**; a friends test build goes out 1 Jan.
+- **Two repos:**
+  - `lwjeffrey57/moonshot-unity` (private): the real game. Unity 6000.6.11f1, URP 17.6.0, Input System. Code in `Assets/Game`: `Core/` (rules; no scene code; all luck through `IRng`; deterministic, no `UnityEngine.Random`, nothing clock- or frame-rate-dependent), `Sandbox/` (the playable rig `BattingPractice*.cs` partial classes, HUDs, bodies, sound), `Editor/`, `Tests/EditMode/`. Meters; home plate at the origin; center field +z; right field +x.
+  - `lwjeffrey57/moonshot-mayhem` (PUBLIC): the design repo. Design docs, decisions, the plan, and the old web prototype `index.html` (7,000 huge lines: search it with Python, never grep). Public, so build facts only, never anything private.
+- **North star:** "Hit moonshots. Become a legend." **THE LOOP IS KING:** the fastest path from opening the app to playing, and from one game straight into the next (TASTE.md, top rule).
 
-On Wednesday a Claude lane reviews the branch and brings over what's good, through the normal proof step. Nothing reaches the owner's phone without it.
+## 2. Read order (every session; ~20 minutes, worth it)
+In the Unity repo:
+1. `CLAUDE.md` (root): the never-break rules. Written for Claude chats, but every rule applies to you, except the parts about Claude-only tools (SendMessage, the editor queue hook): you follow those rules by hand.
+2. `Docs/notes/pitching.md` and `Docs/notes/fielding.md` (your likely jobs), then search `Docs/MASTER_NOTES.md` by keyword for anything you touch.
+3. `Handover/foreman.md` top block (LESSONS: what went wrong this week and the fix for each).
+4. `tools/README.md` (helper scripts; what each one needs).
+
+In the design repo (`gh repo clone lwjeffrey57/moonshot-mayhem` into a scratch folder, read-only except your mailbox rule below):
+5. This file and `OUTSIDE_AGENT_CODE_MAP.md`.
+6. `TASTE.md`: what the owner loves and hates. Check your work against it before you call it done.
+7. `PITCHING_PLAN.md` (whole file, especially "Owner notes, Sun 13 Dec" P1-P10 and F1-F9).
+8. `LANES.md` sections: "Rules for every lane", "FAST TESTS ONLY", "SCRATCH COPIES", "THREE-LINE REPORTS", "BUILD TO THE APPROVED UI v1 PAGES", "Sounds: never remove", "The earned rule".
+9. `LOOP.md` (the loop audit and plan L1-L9) and `OWNER_DECISIONS.md` (open rows on top; a DECIDED row is law).
+10. `UNITY_FIRST.md`: where Unity is ahead of the web build (the web build is NOT the reference there).
+
+## 3. Your sandbox (where you may work)
+- **Branch:** `outside/astra` in the Unity repo, cut from the newest `main`. Never push to `main`, never merge, rebase or force-push anything, never touch another branch.
+- **Your own copy of the project:** on the owner's Mac, from the main checkout (`~/moonshot-unity`), run `git worktree add ~/moonshot-astra outside/astra` (create the branch first with `git branch outside/astra origin/main`). Work ONLY in `~/moonshot-astra`. NEVER switch branches, edit, build or commit in `~/moonshot-unity`: that is the Foreman's working copy and every Claude lane builds from it.
+- **Disk:** run `df -h ~` first. Under 15 GB free: stop and tell the owner. Your worktree's Unity `Library/` takes a few GB. Never make extra full copies of the project (the disk filled three times last week). Never delete anything outside your own worktree; ask the owner before deleting anything at all.
+- **Unity editor:** allowed while no Claude lane is using one (true until Wed 6 am). Open `~/moonshot-astra` as its own project; never open `~/moonshot-unity`. One editor per folder.
+- **What you may change on your branch:** anything under `Assets/Game` and `Handover/` that your job needs. Keep changes as small as the job allows. Each job's changes must also come out as a patch file (section 5) so the Foreman can land it on `main` on Wednesday.
+- **Never touch:** `ProjectSettings/`, `Packages/` (no new packages or SDKs without the owner's OK), `Assets/Scenes/Main.unity` unless the job truly needs it (say so in the patch note), `owner/` (private, never copied anywhere), anything in the design repo other than your mailbox file, the owner's phone (until section 7 allows it).
+
+## 4. Never-break rules (the short list; the full ones are in the Unity CLAUDE.md)
+1. **Don't disturb the hitting feel.** Hitting is the crown jewel. If your change could touch swing timing, contact or ball flight off the bat, stop and write it as a question.
+2. **Throw-line rule (hard rule):** every throw follows one line: feet (stride), shoulders, the ball's flight, the target. Check with `debugThrowAudit` (a fail is over 5 degrees at the shoulders). Only exception: the SS drop-step flip on a double play (hand and ball still on a clear line to the bag).
+3. **Text and callouts never cover players or controls**, never text over text, one call at a time. Never MOVE where existing feedback/callouts sit; fix overlaps by timing.
+4. **Pace of play:** everything skippable, no dead waits.
+5. **The earned rule:** outcomes come only from the player's inputs and real physics; the drawn ball path equals the physics path.
+6. **Ball size and look stay consistent** across views; one flight model for human and CPU pitches.
+7. **Never remove, mute or replace a sound** without the owner's OK; new sounds are additions.
+8. **Screens are built to the approved UI v1 pages** (`port/look/ui_v1/` in the design repo) exactly. A look change gets a mock before code.
+9. **Nothing resembling real teams, players, leagues or brands.** Original work only.
+10. **Tests:** every new test runs in under 10 s; slow or seeded ones are `[Explicit]`. Never run the full EditMode suite (it takes 25+ minutes and has hung the editor); run only the test classes you touched.
+11. **Every new saved key (`mm_*`)** goes in `ProfileReset.cs` (wipe or keep list) in the same change.
+12. **Test-only switches** compile out of release (`BuildInfo.Release` / `MOONSHOT_RELEASE`).
+13. **Security:** never write a key, token, password or the Apple team ID into any file, commit or log. The owner's email is private. No network calls. Ask before anything that costs money or is public.
+14. **Code style traps:** never put a `//` comment in the middle of a one-line statement (use `/* */`); never put a log line between an `if` and its `else if`; never edit scripts in play mode. After changing code, recompile and CHECK it compiled (a failed compile silently runs the old code).
+
+## 5. How you deliver (same as every lane)
+For each job:
+1. Commit on `outside/astra`, naming your files (`git commit -m "..." -- <paths>`; never `git add -A`), and push the branch.
+2. Write `Handover/patches/astra_<job>.patch` (`git diff origin/main -- <your paths> > ...`) and `Handover/patches/astra_<job>.md` in the lanes' format (copy a recent one, e.g. `Handover/patches/ui_v1_level_up.md`): what it does, files touched, how it was proved, **what was NOT seen**, the stills the Foreman should take (with the hold switches / scenario line that reach the moment), est vs actual time.
+3. **Proof:** compile clean, your test classes pass, and a still of the thing the owner will LOOK at, taken in your editor at the phone's shape (440 x 956 upright; 956 x 440 sideways), saved small (JPEG) under `Proof/astra/<job>/`. Use hold switches (`debugHold*`), never a burst or a hunt (no single still over 10 minutes).
+4. Update your mailbox (section 6).
+
+## 6. Your mailbox (how you talk to the team)
+You can't message the Claude chats. Everything goes in **`Handover/astra.md` on your branch** (the master reads it with `git fetch`):
+- **STATUS** (top, dated with `date "+%a %d %b %H:%M"`, never from memory): job, done / in progress, commit, what's NOT seen.
+- **QUESTIONS** (numbered Q1, Q2...): one clear question each, with your recommended answer. Keep working on everything the question doesn't block.
+- **CHANGES I WANTED BUT DIDN'T MAKE** (anything outside the rules above).
+- **LESSONS** (one line per job: what slowed you or broke, and what prevents it next time).
+The owner will tell you when the master has answered; answers come in `Handover/astra_answers.md` on `main` or in this file in the design repo.
+
+## 7. Phone builds (gated)
+Not until the owner says "Astra can build to my phone." Then: from `~/moonshot-astra` only, with the editor on your worktree, set the build tag to end in `-ASTRA` (`Assets/Game/Sandbox/Resources/build_tag.txt`), run Moonshot > iPhone > Check test switches and "Release build: which is it?" (expect PLAYTEST), then `tools/phone_build.sh <device id>` (the id is in the Unity CLAUDE.md; about 6 minutes; tell him the clock time it lands, then the tag). `df -h ~` first (stop under 12 GB). Note: the free Apple signing expires every 7 days (decision D38); if the install fails on signing, stop and tell him.
+
+## 8. Your job queue (in order; one job at a time)
+1. **BULLPEN PROTOTYPE (the hidden bullpen mode).** A test scene or test mode (reachable only in test builds) where the owner pitches with or without a batter. The new input (PITCHING_PLAN.md P1-P4, P2b):
+   - LEFT THUMB places the target: a floating stick that appears wherever the left thumb lands on the left half of the screen (today's stick sits too low). Smooth and steady; NO wobble.
+   - RIGHT THUMB picks the pitch from one clear row: regular pitches PLUS 3-4 Juice pitches, all just as easy to pick, and obvious how. Then HOLD PITCH: a ring closes on the target; RELEASE when it's tightest. The release error = how far the pitch misses the target. Aiming at a corner shrinks the sweet spot.
+   - The ring's speed, size and timing change with pitch type, count, fatigue and the pitcher's control rating, so no rhythm can be memorized; difficulty sets how forgiving it is. Perfects must take some skill.
+   - Haptics synced to the hold and the release; the UI must look good (ask for a Canva mock in your mailbox if you need a target; don't invent a look from scratch).
+   - Behind a switch next to today's tap system; today's system must still work untouched.
+   The bar: pitching is fun on its own with no batter.
+2. **2-SEAMER + BALL LIFE (P7, P8)** in the bullpen: add a 2-seamer; make every pitch look alive from the hand to the plate from the broadcast pitching camera (sinkers sink, sliders slide, curves drop; subtle spin/seam/trail effects), keeping one flight model and the earned rule. Propose first in your mailbox (a short list of what you'll change), then build.
+3. Only when the owner tells you the master has assigned it: loop fixes from `LOOP.md` (L1, L2, L5 are small), each as its own patch.
+Anything else the owner asks you directly: write it in your mailbox first, then do it if it stays inside sections 3 and 4.
+
+## 9. Traps the team already hit (don't repeat them)
+- Disk filled three times from full project copies per check. One worktree, reused.
+- The full test suite froze the editor for over an hour. Class-only runs.
+- Proof stills that wait for a log tag no code prints hang forever. Before using a wait tag, grep that the code prints it (flight holds print `[ball]`, not `[held]`).
+- Patches cut on an old `main` don't apply. Cut from the newest `origin/main` and say which commit in the patch note.
+- A "fixed" claim on a look needs a still or a trace, not a compile.
+- When you give a shared value a new meaning, grep every reader and test each.
+- Any change to who is visible, or to cleanup after a show, needs a still on every camera and every half-inning ending.
+- `git add -A` swept other chats' files into commits. Name your paths.
+
+## 10. Wednesday hand-back (by 6:00 am Eastern Wed 16 Dec)
+Commit and push your branch, finish your mailbox STATUS, quit your Unity editor, and tell the owner your worktree path (`~/moonshot-astra`). Don't delete it; the team clears it after review. From then on you keep working only on jobs the master assigns, in your worktree, and never while you'd collide with the Foreman's editor.
