@@ -117,6 +117,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 21:33 UTC (PR #1, OWNER ASK): comebacker catch must feel like catching a bullet: real speed into the glove after the slow-mo, glove pushed back + arm/body jolt, small camera kick, glove pop + one haptic (existing name first). Same OFF row/stop rule.
 - 13 Dec 21:30 UTC (PR #1, OWNER ASK): comebacker job now includes the CATCH: stiff surprise snag, weird jump-catch landing; bar = at least the web build (index.html ~4442/4457-4477/4996/5151). Web-vs-Unity findings table first, then fix behind the same OFF row, side-by-side web stills; stop after 2 passes -> Fable Wed.
 - 13 Dec 21:22 UTC (PR #1): job 10 low catch stopped at 28.4 cm (fails 15): full handoff to Fable Wed via Handover/patches/astra_job10_lowcatch.*; GO ship 8475acd1 alone (no job-10 code) as next -ASTRA build; then 3a.
 - 13 Dec 21:17 UTC (PR #1): owner wants sluggish OF dives (esp. CPU) reviewed: separate scope after comebacker, findings first. Low catch: sample the real catch event, not HasBall; stop after 2 more passes if residual > ~15 cm (Fable Wed).
