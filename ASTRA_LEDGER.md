@@ -3,6 +3,7 @@
 ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Claude team is out of usage (owner, 13 Dec). This stays a Claude project; Astra stops before the 29 Dec freeze at the latest. Onboarding: `OUTSIDE_AGENT.md`, `OUTSIDE_AGENT_CODE_MAP.md`.
 
 ## When to use Astra (like LANES.md's "when to use Fable"; master's first call 13 Dec, re-judged on the scorecard after its first 3 jobs)
+Owner, 13 Dec: Astra runs OpenAI's top model (their Fable-level). So the DON'T list below is about owner trust and who-owns-what, not skill: after 2 PASS jobs the master re-judges whether feel/animation jobs can move to Astra.
 USE ASTRA FOR:
 - Any work on days the Claude team is out of usage (its main reason to exist).
 - Well-specified, self-contained jobs with a clear finish line: a written brief, a clear "done looks like", a test or still that proves it.
@@ -41,7 +42,7 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 | 1 | Bullpen prototype: new pitching input (floating left stick, hold-and-release ring, Juice row, haptics; with/without batter) | OUTSIDE_AGENT.md section 8 job 1; PITCHING_PLAN.md P1-P4, P2b | OPEN (plan first) |
 | 2 | 2-seamer + ball life in the bullpen | section 8 job 2; P7, P8 | WAITING on job 1 review |
 | 3 | Catcher receiving that feels like playing catch: blend between the nearest poses of the owner's capture (`k_c_catch9`, `PlateCrew.Receive`), mitt meets the ball on the catch frame with the pop; catcher sets up on the target; both halves | PITCHING_PLAN.md P5 + P5 CORRECTION | OPEN (owner yes 13 Dec), after job 2 |
-| 4 | Loop quick wins: L1 (replay after a WIN as fast as after a loss), L5 (one tap ends the HR Challenge spray chart, GO AGAIN visible), L4 (ads by game count: every 3rd finished game at most, never after a loss by any route, never early sessions) | LOOP.md plan table | PROPOSED (owner yes on L1/L4/L5 needed) |
+| 4 | Loop quick wins: L1 (replay after a WIN as fast as after a loss), L5 (one tap ends the HR Challenge spray chart, GO AGAIN visible), L4 (ads by game count: every 3rd finished game at most, never after a loss by any route, never early sessions) | LOOP.md plan table | MOVED TO CLAUDE (owner, 13 Dec: 'I'll wait on the quick loop wins for you later') |
 | 5 | Baserunning QTE at a bag: fielder squared to the throw, slow-mo ball heading to him when possible; kill the stray ball (seen at 3B) and check EVERY defender and EVERY base (owner, 13 Dec: 'or any other defender/location'), CPU and human | PITCHING_PLAN.md F5 | OPEN (owner yes 13 Dec) |
 | 6 | QTE throw to 1B as a rocket like the outfield throw-ins (fast off the hand, same fire trail), runner timing fixed some other way; 1B stretch timed to and pointed at the ball | PITCHING_PLAN.md F2 + F2 NUMBERS | PROPOSED |
 | 7 | Import the 3 Tripo clubs (THE BOTZ, THE FISH, THE GIFTED; D116), same recipe as the existing clubs; bodies: see SOURCE below | OWNER_DECISIONS D116 (also: BOTZ vs the existing BORGZ look: flag if they read alike); `Handover/patches/pronouns.md` (each new name goes in its table) | OPEN (owner yes 13 Dec) |
