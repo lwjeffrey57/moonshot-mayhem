@@ -118,6 +118,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 21:55 UTC (PR #1, OWNER ruling D156): GO let the play finish before the pitching change/next batter; no repeat-HR shortening for human batting, tap still skips at once, no added waits, PaceTests updated with a D156 comment; own row ON in -ASTRA; after OD buzz, same build if ready.
 - 13 Dec 21:45 UTC (PR #1, OWNER reports): GO 'overdrive on' haptic (one onset + ~350 ms rising full buzz, real OFF->ON only, all entry paths, no double fire) after 3a/3b, next phone build. CF double off the wall (picks low then re-charges a fresh roll; skating/crow hop): findings after dives; fix behind OFF row only if single cause, else Fable. Queue: 3a,3b,OD buzz,follow-through,comebacker,dives,CF wall,2b.
 - 13 Dec 21:38 UTC (PR #1): follow-through read-back OK (after 3a). Owner's pre-release pause = new 3b editor A/B right after 3a, before follow-through; 3a+3b on one page for the owner.
 - 13 Dec 21:36 UTC (PR #1, OWNER report): pitcher snaps back to the rubber after contact (MoundDelivery resets at T0+1.5 s). GO follow-through first inside the comebacker job: momentum over the lead foot, blend to f_ready, reset only between plays; both halves, lefty too; OFF row; stop rule.
