@@ -18,6 +18,9 @@ ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Clau
 ## Credit on everything shipped
 Every phone build note and LEDGER row tags each item **[CLAUDE: lane]** or **[ASTRA]**. Main commits from Astra jobs are titled `[ASTRA] ...` and keep "ASTRA 1" as the author line in the message body.
 
+## Phone builds from Astra (owner, 13 Dec: yes)
+Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replies `MASTER: OK for phone` on that job's proof in the PR thread. Log each -ASTRA tag in the LEDGER below. The next Claude Foreman build replaces it.
+
 ## JOBS (master writes; Astra takes the top OPEN one)
 | # | Job | Brief | Status |
 |---|---|---|---|
