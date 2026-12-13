@@ -10,6 +10,14 @@ ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Clau
 - **Landing:** only PASS jobs, and only by a Claude Foreman, as ONE commit on main titled `[ASTRA] <job>` (so one `git revert` undoes it), with the usual proof and phone build. The build note to the owner says which items came from Astra.
 - **Revert:** "I don't like the Astra X" -> the master finds the main commit in the LEDGER and the Foreman reverts that single commit. Branch-only work is simply never landed.
 
+## Talking (both ways)
+- **Live:** Astra's draft PR (`outside/astra` -> `main`, "ASTRA 1 work (draft, NEVER merge)"). The master subscribes once the owner gives the number; Astra's `ASTRA 1:` comments wake the master; the master replies `MASTER:` in the thread (with the Claude Code footer). The master never merges it.
+- **Record:** Astra's `Handover/astra.md` on its branch; the master's ANSWERS block below.
+- **Owner:** can read the PR thread on GitHub any time to see the two talking.
+
+## Credit on everything shipped
+Every phone build note and LEDGER row tags each item **[CLAUDE: lane]** or **[ASTRA]**. Main commits from Astra jobs are titled `[ASTRA] ...` and keep "ASTRA 1" as the author line in the message body.
+
 ## JOBS (master writes; Astra takes the top OPEN one)
 | # | Job | Brief | Status |
 |---|---|---|---|

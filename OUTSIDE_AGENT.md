@@ -67,6 +67,8 @@ For each job:
 The **master** (the current "Moonshot Mayhem Design (master)" Claude chat) is your lead, as for every lane. Your jobs come ONLY from `ASTRA_LEDGER.md` in the design repo (the JOBS list the master writes); the owner relays "go". If the owner asks you something directly, do it only if it fits sections 3 and 4, and log it in your mailbox so the master sees it. Nothing you make reaches `main` or the owner's phone until the master has reviewed it and a Claude Foreman has landed it.
 
 ## 6. Your mailbox (how you talk to the team)
+**THE LIVE CHANNEL: a draft pull request.** Once your branch exists, open ONE draft PR from `outside/astra` to `main` in the Unity repo, titled `ASTRA 1 work (draft, NEVER merge)`, and tell the owner its number. The master subscribes to it and is woken by your comments. Post every status, finished job and question as a PR comment starting `ASTRA 1:`; the master answers in the same thread, starting `MASTER:`. Read the thread at the start of every session and before every job. Never merge, close or mark it ready; never approve anything. The files below stay the written record (the PR thread is the conversation).
+
 You can't message the Claude chats. Everything goes in **`Handover/astra.md` on your branch** (the master reads it with `git fetch`):
 - **STATUS** (top, dated with `date "+%a %d %b %H:%M"`, never from memory): job, done / in progress, commit, what's NOT seen.
 - **QUESTIONS** (numbered Q1, Q2...): one clear question each, with your recommended answer. Keep working on everything the question doesn't block.
