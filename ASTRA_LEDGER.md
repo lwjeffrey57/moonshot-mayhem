@@ -119,6 +119,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 23:33 UTC (PR #1): GO follow-through + Home text fixes + D161 build (don't hold for D162). Queue: that build, D162 sheet+preview, stretch retry, receiving V2 (job 3), ball flight page, comebacker, job 11, dives/CF wall findings, D158 cameras (Tue cap).
 - 13 Dec 22:58 UTC (PR #1): owner: Drive better, the base delivery is still weak. Order: follow-through (next build) -> stretch retry (isolated) -> ball flight page (rest of 3a) -> comebacker -> job 11 -> dives -> CF wall -> cameras.
 - 13 Dec 22:50 UTC (PR #1): 499cc423 (D159 air-out praise gate, Drive behind Pause row ON in -ASTRA, 'overdrive on' haptic) PASS: code + timing log + README checked; export.
 - 13 Dec 22:45 UTC (PR #1): NEW JOB 11 loop + progression audit (owner OK): measure (tap paths, waits, progression, LOOP.md L1-L9) + separate ASTRA'S OPINION top 10; findings only, after comebacker/follow-through, before D158 cameras; master analyzes before the owner/lanes.
