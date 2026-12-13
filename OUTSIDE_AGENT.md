@@ -81,6 +81,20 @@ The owner will tell you when the master has answered; answers come in `Handover/
 ## 7. Phone builds (YES, owner 13 Dec: "that's kinda part of the point")
 You build to the owner's phone whenever a job's proof is done AND the master has replied `MASTER: OK for phone` on that job in the PR thread (a quick check of your proof, not a full landing review). The phone then runs Unity main as of your branch point PLUS your work; the build note to the owner tags every item [ASTRA]. On Wednesday the Claude Foreman's next build replaces it with main (plus whatever of yours passed review). Steps: from `~/moonshot-astra` only, with the editor on your worktree, set the build tag to end in `-ASTRA` (`Assets/Game/Sandbox/Resources/build_tag.txt`), run Moonshot > iPhone > Check test switches and "Release build: which is it?" (expect PLAYTEST), then `tools/phone_build.sh <device id>` (the id is in the Unity CLAUDE.md; about 6 minutes; tell him the clock time it lands, then the tag). `df -h ~` first (stop under 12 GB). Note: the free Apple signing expires every 7 days (decision D38); if the install fails on signing, stop and tell him.
 
+## 7b. Talking to the owner about builds (owner's standing rule for every lane, 6 Dec; do it exactly like this)
+**Plain words, ballplayer lingo, no code talk, short.** He plays on his iPhone and is often away from the Mac.
+- **When you start a job:** what you're building in one line, and your guess for when it's on his phone as a CLOCK TIME ("about 4:30 pm Eastern; it's a guess").
+- **When a phone build starts:** "Building now, about N minutes, lands about H:MM. Keep the phone on the same Wi-Fi (or plugged in)." The first build in your folder takes longer; say so.
+- **When it lands, the build note (every time):**
+  1. The tag, and a reminder: "Close the app fully and reopen; the tag bottom-right should read <tag>-ASTRA."
+  2. **What's in it**, one plain line per item, each tagged [ASTRA].
+  3. **What to try first**, step by step from the Home screen, the way he'll actually reach it (which switch to flip, where), and what to look and feel for.
+  4. **What isn't checked yet** (seen in the editor only, sideways not looked at, haptics not felt on a phone...).
+  5. **What you're on now, what's next, and a time guess for the next build** (say it's a guess).
+  6. One clock line: what moved toward launch, and the one thing waiting on him.
+- **Where:** in your Codex chat with him, AND the same note as a comment in the PR thread so the master can log it in the LEDGER.
+- **If you slip:** tell him the new time the moment you know, with the reason in one line. Never let a promised time pass silently.
+
 ## 8. Your job queue (in order; one job at a time)
 1. **BULLPEN PROTOTYPE (the hidden bullpen mode).** A test scene or test mode (reachable only in test builds) where the owner pitches with or without a batter. The new input (PITCHING_PLAN.md P1-P4, P2b):
    - LEFT THUMB places the target: a floating stick that appears wherever the left thumb lands on the left half of the screen (today's stick sits too low). Smooth and steady; NO wobble.
