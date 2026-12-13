@@ -118,6 +118,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 22:45 UTC (PR #1): NEW JOB 11 loop + progression audit (owner OK): measure (tap paths, waits, progression, LOOP.md L1-L9) + separate ASTRA'S OPINION top 10; findings only, after comebacker/follow-through, before D158 cameras; master analyzes before the owner/lanes.
 - 13 Dec 22:16 UTC (PR #1): 3a/3b proof 98ebd4f5 reviewed (Now + Drive strips opened; same release frame/hand). Astra's pick DRIVE (retimed pose, no shake, no freeze) sent to the owner; nothing ships until he picks. Stretch retry waits for that. Ground view read-back OK.
 - 13 Dec 22:10 UTC (PR #1): D159 read-back OK (+ mound half). Stretch delivery: pointed to ROKOKU_RAW + review 204; isolated editor retry after the pause ruling (one throw line, clear set, stop for the owner). dmake grounder to the pitcher folded into the comebacker job (= review 404), restore THROW HIM OUT!, real pickup shown, throw on one line.
 - 13 Dec 21:55 UTC (PR #1, OWNER ruling D156): GO let the play finish before the pitching change/next batter; no repeat-HR shortening for human batting, tap still skips at once, no added waits, PaceTests updated with a D156 comment; own row ON in -ASTRA; after OD buzz, same build if ready.
