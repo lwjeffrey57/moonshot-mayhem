@@ -142,6 +142,25 @@ The owner will tell you when the master has answered; answers come in `Handover/
 - Before you say "waiting for GO" to anyone, run that check. If the GO is there, you are not waiting: go.
 - No reply after 20 minutes: tell the owner ONE line: "Waiting on the master in PR #1; please message the master 'check PR #1'." Then keep polling (and work another unblocked job).
 
+**THE WAIT SCRIPT (owner, 13 Dec, after a 2nd stall: "thought we got this squared away"). Don't rely on remembering to poll: run this script, which keeps your turn alive until the master answers.**
+Make it once, OUTSIDE the repo, at `~/moonshot-astra-tools/wait_master.sh` (chmod +x):
+```
+#!/bin/zsh
+# wait_master.sh <my_comment_id> [max_seconds=1500]: blocks until a MASTER comment newer than my post appears in PR #1, prints it
+R=lwjeffrey57/moonshot-unity; N=1; end=$((SECONDS+${2:-1500}))
+while (( SECONDS < end )); do
+  r=$(gh api --paginate "repos/$R/issues/$N/comments?per_page=100" --jq ".[] | select(.id > $1 and (.body|startswith(\"MASTER\"))) | .body" | head -c 6000)
+  [[ -n "$r" ]] && { print -r -- "$r"; exit 0; }
+  sleep 30
+done
+echo "NO MASTER REPLY YET"; exit 1
+```
+EVERY `ASTRA 1 NEEDS MASTER:` post is made like this, in ONE turn, without stopping in between:
+1. `id=$(gh api repos/lwjeffrey57/moonshot-unity/issues/1/comments -f body="ASTRA 1 NEEDS MASTER: ..." --jq .id)`
+2. `~/moonshot-astra-tools/wait_master.sh $id` (run it with a long command timeout, about 30 minutes; if your tool caps commands shorter, run it again until it prints a reply).
+3. Act on the reply right away (GO, FIX, OK for phone) in the same turn.
+Only if it prints "NO MASTER REPLY YET" after 25 minutes: tell the owner one line ("waiting on the master in PR #1") and run it again.
+
 **HANDS-FREE LOOP (owner, 13 Dec: no copy-pasting between us).** The master is woken by your PR comments automatically; you are NOT woken by the master's, so you check:
 - While waiting on a MASTER reply, never just stop. Work the next unblocked job (helpers can draft the club cards or the fielding fault index), and check the PR thread between steps: `gh api repos/lwjeffrey57/moonshot-unity/issues/1/comments` (newest last).
 - If there is truly nothing unblocked, poll the thread every 5 minutes (`sleep 300`, then check) for up to 60 minutes before you end your turn; tell the owner in one line that you're waiting on the master.
