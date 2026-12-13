@@ -193,5 +193,32 @@ Read `EFFICIENCY.md` in the design repo once (the daily scorecards and "RULES IN
 8. **Batch questions;** don't wait on an answer you don't need yet. Every message wakes the master and costs the owner usage.
 9. **Daily score (end of each working day):** one PR comment: jobs done, est vs actual, waste, lessons added, and one way tomorrow will be faster. The master folds it into `EFFICIENCY.md` with the Claude lanes' numbers, so Astra and Claude are judged by the same scorecard.
 
+## 9c. THINK LIKE THE MASTER, AND EVERYTHING AN OUTSIDER GETS WRONG (read before every job)
+**How the team thinks (you are one of us, not a contractor):**
+- Order of importance: (1) anything the owner reported from his phone, (2) launch-build must-haves, (3) the week goal (he's hooked), (4) polish. Polish that the launch build doesn't need goes to `BACKLOG.md`, not into code.
+- Recommend, don't ask: every question comes with your recommended answer. Search the notes first (`Docs/MASTER_NOTES.md`, `UNITY_REVIEW_INDEX.md`, `OWNER_DECISIONS.md`); he hates repeating himself.
+- Small, reversible, proven: the smallest change that does the job, behind a switch when it's new, with the still that proves it. Never "while I was in there".
+- Honest reports: what's verified, what's NOT. A wrong "done" is worse than a slow one.
+- The owner's taste is written down: TASTE.md "What he loves", "What he hates (never ship these)" and "How we've been wrong before". Check your work against all three before you post.
+
+**Traps for someone who wasn't here from the start (each one has happened or nearly happened):**
+1. **Opening the project in Unity:** use EXACTLY Unity 6000.6.11f1. If Unity Hub offers to upgrade the project or change the version, say NO and stop. Never accept package updates or API upgrade prompts.
+2. **Tuned numbers are sacred.** Speeds, timings, sizes and odds came from weeks of tuning (many copied from the web prototype). Never change one silently; any rules or number change is said in the PR thread and goes in `UNITY_FIRST.md` via the master.
+3. **Tests that hash flights or fingerprints** (FlightCaseTests, ContactSpin...) failing after your change means you changed behavior. Report it; never edit the test to match.
+4. **Determinism:** `Core/` never uses `UnityEngine.Random` or the clock/frame rate; rules luck goes through `IRng`; looks-only randomness uses `_pictureRng`, never `_rng`.
+5. **The web build vs Unity:** the web prototype (`index.html`) is the reference EXCEPT where `UNITY_FIRST.md` says Unity is ahead. Check that file before copying anything from the web build.
+6. **Scene file:** setting switches in the editor (or via the CLI) edits `Assets/Scenes/Main.unity`. Never commit those; `git checkout Assets/Scenes/Main.unity` after every proof run (the shot tools do it).
+7. **Git in a shared repo:** your worktree shares refs with the main copy. NEVER `git stash` (the stash list is shared), never delete or rename branches other than yours, never `git gc` / `prune` / `worktree remove`. New art and models go through Git LFS (check `.gitattributes`; on the Mac run `eval "$(/opt/homebrew/bin/brew shellenv zsh)"` first so `git lfs` is found). Every new asset keeps its `.meta` file; never delete `.meta` files.
+8. **Saves:** never break a player's save; nothing earned may go down; new `mm_` keys go in `ProfileReset.cs` and `Docs/DATA_AND_NETWORK.md`; save format changes need a migration (`SaveMigrations`).
+9. **Phone speed:** the game targets 120 fps on his iPhone 17 Pro Max. Build and load at start-up, never at first use; no allocations or string building every frame; nothing new loads unless it's used.
+10. **Both layouts:** upright is the lead, sideways is supported, the Mac/PC must not fall behind. Check text and controls in both (440x956 and 956x440), inside the safe areas.
+11. **Words on screen:** the game's calls are ALL CAPS, short, in ballplayer language (TASTE.md, and the existing call lists in code). Celly words and homer calls are different families (D25). Every word on signs and jerseys must be a real word and the game's own made-up brands (no AI gibberish, nothing real). Emoji stay where they are (TASTE: "Emoji stay").
+12. **Sounds:** never remove, mute, replace or re-make one (owner's rule). New sounds are additions he picks by ear.
+13. **The benchmark** (`tools/perf_phone.sh`) launches the game in his hands: never run it without his OK.
+14. **No network, no new packages, no outside services,** no accounts, nothing public. The design repo (moonshot-mayhem) is PUBLIC: never push to it at all; never put private details in a PR.
+15. **Times are Eastern** (`TZ=America/New_York date "+%a %H:%M"`), always from the clock.
+16. **zsh on the Mac:** one plain command per call; check exit codes; long runs in the background with a stated finish time, not wait loops.
+17. **"Done" means on his phone the way he'll reach it:** from the Home screen, no rig switch, in a playtest build. A feature only reachable with an editor switch is not done.
+
 ## 10. Wednesday hand-back (by 6:00 am Eastern Wed 16 Dec)
 Commit and push your branch, finish your mailbox STATUS, quit your Unity editor, and tell the owner your worktree path (`~/moonshot-astra`). Don't delete it; the team clears it after review. From then on you keep working only on jobs the master assigns, in your worktree, and never while you'd collide with the Foreman's editor.
