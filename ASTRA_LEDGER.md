@@ -106,6 +106,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 13 Dec 3:53 pm | 1e speed+type only with the ball marker (call alone after); PERFECT release hum .22 to .28 s | 0923e773 | (not landed) | U1213.1550-ASTRA | master PASS (stills + haptic table checked) | ON PHONE, feel unverified |
 | 13 Dec 3:41 pm | 1d haptics + hold-to-Juice + OD heartbeat; 1e batting-style speed readout; wheel up/left; V2 + V4 at boot | 3046980e | (not landed) | U1213.1538-ASTRA | master (conditions) | ON PHONE, owner to feel haptics |
 | 13 Dec 3:20 pm | 1b full-size floating guide + wheel up/left; 1c hitter card raised (hides under calls), diamond off PAUSE; v4 on at boot | 7bcc509c | (not landed) | U1213.1517-ASTRA | master (stills, conditions) | ON PHONE; 3 export errors to explain |
 | 13 Dec 3:03 pm | Pitcher sunk in the mound after an interrupted strikeout routine (today's game, pre-approved with stills) | 5eb6843b | (not landed) | U1213.1459-ASTRA | master (conditions) | ON PHONE |
@@ -116,6 +117,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 13 Dec 20:56 UTC (PR #1): GO (owner ask) hold-again to deselect Juice on V2 mound; one toggle per hold at .40 s; entry buzz .48/.76/1, exit existing; OD rules untouched with a test; bundled next build; 3a still 17:00-17:30 ET.
 - 13 Dec 20:55 UTC (PR #1): 0923e773 (1e readout + .28 hum) PASS for fast lane after stills upTake1/2 checked. GO: 3a release comparison moved right after the first 10 job-10 strips, before 2b/3; editor only, strips per variant, owner gets plain pick.
 - 13 Dec 20:46 UTC (PR #1): GO on 1d follow-up: PERFECT release hum .22 to .28 s only (owner asked), same build as the 1e readout fix; proofs: emitted .28, power haptic unchanged, muted fires nothing. Then job 10.
 - 13 Dec (PR #1): job 1's first 'editor proof' was the BATTING side (switch `pitching` off); Astra caught it after the owner pushed. Pointed it to `tools/mound_aim_shot.sh` (opens the mound, holds the ring). Lesson for the review gate: no proof counts without the committed still.
