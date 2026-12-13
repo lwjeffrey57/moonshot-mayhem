@@ -17,6 +17,9 @@ DON'T USE ASTRA FOR (Claude / Fable keeps these):
 - Changes that touch many systems at once, or anything a Claude lane is working on the same week.
 - Release, signing, store, accounts, money, privacy (D38 and friends).
 
+## Astra = one of the master's lanes (owner, 13 Dec: "take ownership over codex. treat it like you would any one of your sub agents ... pretend like it's claude")
+The master runs Astra exactly like a Claude lane PLUS its own Foreman on paused days: lane-style briefs (goal, the owner's exact words, the rules that apply by name, files and line areas, what NOT to touch, the proof wanted, est), the read-back, the master's code-level pointers before it starts (where the thing is drawn, updated, hidden), the Foreman's tools and lessons for proof, and the same review and build-note standard. Its model doesn't change the standard.
+
 ## How control works
 - **Jobs:** only the JOBS list below (written by the master). The owner pastes "go on job N" into Astra.
 - **Where Astra works:** branch `outside/astra`, worktree `~/moonshot-astra` on the Mac. Never `main`, never `~/moonshot-unity`.
