@@ -1,5 +1,7 @@
 # Stop & twist deck (master 6, 14 Dec PM)
 
+**THE GOAL (owner, 14 Dec):** "Every league run should feel like a highlight reel into key moments of winning each league, and each run is a unique story... this game is really just one big highlight reel."
+
 For: D117 (what the launch campaign is) and D149 (start scrappy, earn your stars). Owner's conditions (14 Dec): real replay value, every run feels different, a clear reason to go again, grinders can't blow through it, every stop fun (no "get this over with" or "I already did that"), easy to understand for someone who never played a roguelite, good for grinding XP and cosmetics.
 
 **How to answer:** next to each stop, twist and boost, mark KEEP, CUT or MAYBE (or just list the ones you love and hate). Then the 5 calls at the bottom. Lanes prototype your top-rated twists Wed to Fri so you can feel them on the phone.
@@ -151,3 +153,9 @@ Generator idea (master): a moment = GOAL (score / prevent / homer / hit / outs) 
 - Build them around each player's PERKS so the moment fits him: RAZOR (Professional Hitter, two-strike ring) = 'get a hit with two strikes'; VREL (low-ball hitter) = 'drive a low pitch'; XENON (bad-ball hitter) = 'hit one out of the zone'; BRICKHOUSE (mistake crusher) = 'homer on a hanger to tie it'; GORMAK (pinch hitter) = 'pinch-hit homer'; your ace = 'strike out their cleanup man'.
 - Why: variety, players learn who their guys are (makes 'my squad' matter), a natural home for player cards later (D71) and for unlocking stars (D149: a new star's first stop is his own moment).
 - Rewards can be tied to that player (card XP, a trail mastery tick for his bat), which feeds the cosmetics loop.
+
+## 12. Making each run a STORY (master, 14 Dec PM)
+- RIVAL MEMORY: the team that beat you comes back later in the run with a card line ('They beat you at stop 3. Settle it.'); beating them pays a bit more.
+- YOUR HEROES: the run tracks your clutch moments (who hit the tying homer, who got the save) and names them on the stop cards and the boss card.
+- THE BOSS BUILD-UP: each stop card has one line about the boss ('Their ace hasn't lost at home all season'), so the final feels earned.
+- THE RUN RECAP: winning a league plays YOUR run's highlight reel: 4-6 best moments from the run, replayed with the trail cam, then the CONQUERED stamp; a share card for social (D125). This is the payoff screen players will remember and post.

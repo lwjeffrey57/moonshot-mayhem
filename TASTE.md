@@ -2,6 +2,10 @@
 
 Every lane reads this before designing anything the player sees or feels. Add a line whenever the owner says he likes or hates something, with the date and his words. Newest at the top of each section. Dispatcher keeps it current.
 
+## THE HIGHLIGHT REEL (owner, 14 Dec: the whole game's design idea)
+"This game is really just one big highlight reel, that's how it's being designed." "Every league run should feel like a highlight reel into key moments of winning each league, and each run is a unique story... it gets you invested and caring about wanting to beat x team or win y league."
+So: every stop is a big moment, never filler; every run tells its own story (rivals you lost to, your guy's clutch homer, the boss you finally beat); cut anything that plays like 'getting it over with'.
+
 ## THE EARNED RULE (owner, 10 Dec: read this first)
 "I want the player to always feel like they EARNED the outcome with their inputs and not like it was forced. Same goes for cool things like bounces for double points. That's part of why I hate a lot of the special home run cameras right now and the weird bends in ball flight. It's obvious that the outcome was pre-coded instead of 'things happened as such so that'."
 - After contact, the ball is pure physics from the swing (timing, contact, power, aim, Juice): no steering, no magnet, no retarget, no bend, no speed change to hit a mark.
