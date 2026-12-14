@@ -106,6 +106,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 13 Dec 8:47 pm | D166 mastery look first pass (test-only); D168 Blue Day sky test tile; geode shader fixed (0 Metal errors) | 3ae38ff6 (+0f8a7086, ceade4c1) | (not landed) | U1213.2047-ASTRA | master PASS (sheets checked) | ON PHONE |
 | 13 Dec 8:06 pm | D165 endless HR distance ladder on Trophies + after-game distance meter; career feet to long | d3e4371a | (not landed) | U1213.2006-ASTRA | master PASS (stills + clip) | ON PHONE |
 | 13 Dec 7:44 pm | D162 Locker mastery preview (test only); D163 5% bonus slice/hook; D164 BP fastball 71->74 mph | 120815d6 (+ef10dcc, f192a46) | (not landed) | U1213.1944-ASTRA | master PASS | ON PHONE |
 | 13 Dec 6:57 pm | Drive follow-through into ready (both halves); Home titles fit + MOON ROCKS; XP screen paid positives only (D161) | 3f2fd873 (+f6142f53, 82919ef0) | (not landed) | U1213.1857-ASTRA | master PASS (stills + samples) | ON PHONE, feel unverified |
