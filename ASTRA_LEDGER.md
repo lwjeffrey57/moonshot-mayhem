@@ -130,6 +130,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 14 Dec 14:46 UTC (PR #1): PERFECT!/upper HUD covers the flight on Sky Drop R/L, Knuckle Curve L, Eephus R/L, 2S R: delegated to Astra as HUD CLEARANCE (TEST), own OFF row, mound half only, timing/fade before moving, contact tag + batting HUD untouched, old-vs-new pairs, not fast lane. Flight ships without it.
 - 14 Dec 13:46 UTC (PR #1): owner (via Astra) wants catcher receiving ASAP: GO RECEIVING V3 on top of V2 (soft hands, visible pocket entry, give + settle, set up on target), own OFF row, same-seed outcome check, fast lane OK, may ride the flight build; speed readout over the mitt left for the Claude HUD fix Wed. Order: flight + receiving -> wall -> stretch 5 -> job 12.
 - 14 Dec 13:38 UTC (PR #1): today's order: ball flight (fast lane) -> wall prototype (master OK) -> ACE stretch 5 -> job 12 board; Tue jobs 5 + 8. Blocked = move to the next.
 - 14 Dec 13:35 UTC (PR #1): owner (via Astra) wants BALL FLIGHT (mound, visual-only separation + spin, same pitch underneath, fast lane OK) and ACE RH STRETCH pass 5 (release/plant/recovery must pass; not fast lane; fail -> Fable Wed) AHEAD of job 12. Separate OFF rows; ball flight not held for mocap.
