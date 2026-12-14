@@ -6,6 +6,9 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 "This game is really just one big highlight reel, that's how it's being designed." "Every league run should feel like a highlight reel into key moments of winning each league, and each run is a unique story... it gets you invested and caring about wanting to beat x team or win y league."
 So: every stop is a big moment, never filler; every run tells its own story (rivals you lost to, your guy's clutch homer, the boss you finally beat); cut anything that plays like 'getting it over with'.
 
+## NOTHING RIGGED (owner, 14 Dec)
+Air props that slide into the ball's path or have giant hit boxes 'feel rigged, like it was predestined'. Targets stay where they are; hit boxes match what you see; a prop hit must be EARNED by the flight. (Reverses 11 Dec 'the prop comes to the ball'.)
+
 ## AN OUT MUST LOOK LIKE AN OUT (owner, 14 Dec)
 A comebacker caught by the CPU pitcher 'wasn't clear that the ball was caught so it felt cheap'. A fair result still feels cheap if the player can't SEE why: every catch shows the ball entering the glove, holds a beat, and gets a call.
 
