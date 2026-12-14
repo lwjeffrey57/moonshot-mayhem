@@ -128,6 +128,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 14 Dec 12:34 UTC (PR #1, master 5): heartbeat format = one line `ASTRA 1: HEARTBEAT <job> | now | next | last push <sha> | df N GB | blocked: none/<what>`; task-only OK, silence never. Fielding animation review = Claude FIELDING lane (Fable) from Wed; Astra gives evidence only via job 9 (Proof/astra/fielding_faults/ + index, linking dives/CF-wall findings). Order unchanged: D158 -> job S -> 7 audits -> job 9.
 - 14 Dec 12:05 UTC (PR #1): next read-only queue after cameras/postgame: 1 throw-line audit, 2 text-over-players, 3 CPU soak, 4 handedness sweep, 5 strings/copy, 6 sound+haptic coverage, 7 frame-cost map. Tripo clubs stay queued as build work.
 - 14 Dec 02:38 UTC (PR #1): Receiving V2 93b39241 + TWINKLE 940aa03b PASS (catch gap 9.3 -> 0.08 cm mean); export. Finding: speed readout covers the mitt at the catch.
 - 14 Dec 02:25 UTC (PR #1, OWNER ASK): job G gloves: plan first (size, angle, hand through glove at 1B (357), right hand everywhere (item 32), ball in the pocket), then safe fixes behind an OFF row before Wed 6 am; after TWINKLE+RECEIVING build, before stretch passes.
