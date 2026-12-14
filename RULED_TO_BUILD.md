@@ -45,5 +45,7 @@ Status: QUEUED → BUILDING → ON PHONE → OK'D (or HELD + why).
 | R30 | D151, 14 Dec | Welcome-back gifts for returning players: relevant + cool, capped (cosmetics / Moon Rocks / XP), back into the loop | Campaign | before freeze | QUEUED |
 | R31 | D69, 14 Dec | EXPERIMENT: PERFECT earlier on inside pitches, later outside, behind a test switch | Hitting | with R16 | QUEUED |
 | R32 | D115, 14 Dec | SCOREBOARD HARD REPASS before launch: design, location, size, animations (Canva target first); it gets hit a bit too often | Shows + Canva | before freeze | QUEUED |
+| R33 | D116 + D49, 14 Dec | TRIPO HARD PASS: one contact sheet of EVERY Tripo model (bodies + props) in game lighting, front/side, so the owner marks KEEP / REDO / CUT; then the club count for launch vs update 1 follows | Art (cheap helper renders) | Wed-Thu | QUEUED |
+| R34 | D119, 14 Dec | Live content file (events, shop rotation without an App Store update) | Online | first update | QUEUED |
 
 BACKFILL (not done yet): rulings in OWNER_DECISIONS.md DECIDED from before 14 Dec are not on this list. After the Wed reset a cheap helper checks each against the Unity repo and adds a row only for what is NOT built yet. Until then, older rulings can still slip.
