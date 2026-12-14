@@ -7,6 +7,7 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 | M1 | 2B fields a grounder and FLIPS/feeds to the SS covering second (4-6-3 start) | R51 double play turn | 14 Dec | TO CAPTURE (Drive checked 14 Dec: NOT filmed) |
 | M2 | SS turn at second (take the feed on the bag, pivot, throw to 1B: the 4-6-3 / 5-6-3 pivot) | R51, same care as the 2B turn | 14 Dec | TO CAPTURE (Drive checked: NOT filmed) |
 | M4 | Outfielder dive-and-miss ROLL TO FEET (quick, athletic), plus a backup fielder pickup on the run | R56 | 14 Dec | TO CAPTURE (or Mixamo roll) |
+| M5 | ERRORS: bad hop off the chest, bobble off the glove, ball through the legs, dropped fly, a throw that sails (a few takes each) | R60 | 14 Dec | TO CAPTURE |
 | M3 | Seated fan idles / cheers (if Mixamo looks off on raked rows) | R49 fans | 14 Dec | OPTIONAL |
 
 ## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
