@@ -4,8 +4,14 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 
 | # | Motion | Why / where it's used | Asked | Status |
 |---|---|---|---|---|
-| M1 | 2B flip / feed to second on a double play | R51 double play turn | 14 Dec | TO CAPTURE |
-| M2 | SS turn at second (take the feed, pivot, throw to 1B) | R51, same care as the 2B turn | 14 Dec | TO CAPTURE |
+| M1 | 2B fields a grounder and FLIPS/feeds to the SS covering second (4-6-3 start) | R51 double play turn | 14 Dec | TO CAPTURE (Drive checked 14 Dec: NOT filmed) |
+| M2 | SS turn at second (take the feed on the bag, pivot, throw to 1B: the 4-6-3 / 5-6-3 pivot) | R51, same care as the 2B turn | 14 Dec | TO CAPTURE (Drive checked: NOT filmed) |
 | M3 | Seated fan idles / cheers (if Mixamo looks off on raked rows) | R49 fans | 14 Dec | OPTIONAL |
+
+## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
+- ss fielding groundball and flip to 2b for DP (6-4-3 start)
+- 2b turning dp (2B pivot at the bag)
+- 3b field gb sidearm throw to 2b for dp (5-4-3 start)
+- catcher throw to 2b; catch and tag at 2b throw from catcher on steal
 
 Next: Unity's count of what exists vs what's missing (D66) adds the rest: stances, walk-ups, cellys, reactions, running catches.
