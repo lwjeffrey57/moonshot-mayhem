@@ -83,3 +83,6 @@ Rules: one major change at a time, proof-first builds, batch installs, lanes sta
 
 ## FROM 13 Dec night: STRETCH DELIVERY (owner: 'keep going with Astra; if it comes down to it Fable can take a look Wed')
 - Astra's editor retry (39ab9b1a, port/look/astra/stretch_retry_batting.jpg) strides home now but misses: shoulders 9.8° off (bar 5°), plant foot slides, ball origin 79 cm from Drive's. Astra gets 5 more passes (owner); if still short, Fable picks up Handover/patches/astra_stretch.md.
+
+## FROM 13 Dec night: speed readout covers the catcher's mitt at the catch (mound view, Receiving V2 proof Take.png on outside/astra)
+- Breaks "text never covers players". Astra's finding: keep it by the crossing but move it to the outside edge of the zone on the open side at the same height, checking the projected mitt and player bounds; if neither side clears, show it only once the glove settles. Small HUD job (PitchingHud radar row).
