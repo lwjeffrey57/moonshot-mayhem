@@ -109,6 +109,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 14 Dec ~8:24 am ET | COMEBACKER default ON (Pause row kept); wall + D158 forced off in the player | cb95b458 + proof fdc4b8bf | (not landed) | U1214.0824-ASTRA | master 5 PASS (4 stills opened) | BUILDING |
 | 13 Dec 11:23 pm | COMEBACKER test (Pause row, OFF by default): staging, landing, no camera jump, no duplicate batter | 815ff4a7 | (not landed) | U1213.2323-ASTRA | master PASS as test | ON PHONE; disk under 15 GB, Astra paused |
 | 13 Dec 10:07 pm | GLOVE FIT per-body palm socket (35 fielders); STEADY MITT (no camera kick on takes/whiffs); TWINKLE boosted | 138355d0 + a53757eb + a7c83482 | (not landed) | U1213.2204-ASTRA | master PASS (1B before/after checked) | ON PHONE |
 | 13 Dec 9:38 pm | Receiving V2 (catcher mitt meets the ball, give + settle, both halves); TWINKLE test sky | 93b39241 + 940aa03b | (not landed) | U1213.2135-ASTRA | master PASS | ON PHONE |
@@ -129,6 +130,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 14 Dec 13:33 UTC (PR #1): fdc4b8bf comebacker proof PASS. Pitch Lab ball-flight test = next phone review after the wall, own OFF row, Pitch Lab only, fast lane OK. D158 overhead cam to phone after the wall as an OFF test row, NOT fast lane (stills incl. OD homer + pause/skip, master OK first). Order: wall -> job 12 -> Tue jobs 5 + 8.
 - 14 Dec 13:20 UTC (PR #1): GO phone build now (owner wants it promptly): comebacker default ON (Pause row kept; ON+OFF stills from the build commit); wall CF prototype NOT in it; D158 editor only; df first; push when the owner approves Codex.
 - 14 Dec 12:45 UTC (PR #1): 3 fielding findings: pcF portrait look + 1B separation from fixed 2.6 m -> Fable Wed (WED_PLAN section 3); staged stretch bypassing the 1B plant -> Astra job 8 done-list.
 - 14 Dec 12:42 UTC (PR #1): Astra reports the owner explicitly authorized the OF wall pickup->throw animation now. Reserved to Astra (OFF prototype). Phone path: proof stills + throw-line numbers -> NEEDS MASTER -> master opens stills -> OK for phone; no fast lane; lands only on owner OK; 2-pass stop -> Fable. Owner confirmation to master still pending.
