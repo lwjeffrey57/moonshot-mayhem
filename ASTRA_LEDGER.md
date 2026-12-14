@@ -2,7 +2,7 @@
 
 ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Claude team is out of usage (owner, 13 Dec). This stays a Claude project; Astra stops before the 29 Dec freeze at the latest. Onboarding: `OUTSIDE_AGENT.md`, `OUTSIDE_AGENT_CODE_MAP.md`.
 
-Current master: MASTER 5 = session_0188FLK37unKiKPkB1RrY5nC (from 14 Dec ~7:20 am ET; master 4 session_0188FLK4oK9pq59Eb3bXTycy retired). Channel: PR #1. ASTRA STOOD DOWN 14 Dec ~10:15 am ET (Codex usage out until Sun 20 Dec 9:18 am ET); hand-off Handover/astra.md at 4f917282.
+Current master: MASTER 6 = session_0188FLK11gSFemL6Qd3Fk6VE (from 14 Dec PM ET; master 5 session_0188FLK37unKiKPkB1RrY5nC retired). Channel: PR #1. ASTRA STOOD DOWN 14 Dec ~10:15 am ET (Codex usage out until Sun 20 Dec 9:18 am ET); hand-off Handover/astra.md at 4f917282.
 
 ## When to use Astra (like LANES.md's "when to use Fable"; master's first call 13 Dec, re-judged on the scorecard after its first 3 jobs)
 Owner, 13 Dec: Astra runs OpenAI's top model (their Fable-level). So the DON'T list below is about owner trust and who-owns-what, not skill: after 2 PASS jobs the master re-judges whether feel/animation jobs can move to Astra.
