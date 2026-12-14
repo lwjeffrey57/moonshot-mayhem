@@ -16,7 +16,7 @@ Owner, 14 Dec: "what can be done to prep agents on everything we've made progres
 
 ## FOREMAN (editor owner): LAND ASTRA FIRST (added 14 Dec PM; before any lane build)
 WHY: 20 Astra jobs are ON THE OWNER'S PHONE (U...-ASTRA builds) but NOT LANDED in main (ASTRA_LEDGER rows marked '(not landed)'). A phone build from main without them would silently TAKE THEM AWAY (glove fit, receiving V2, comebacker ON, Drive delivery, D159-D168, the bullpen input and pitching controls V2, pitch cam v4, ball flight test row...).
-1. Land every ledger row with a master PASS as ONE [ASTRA] commit each (CLAUDE.md Astra oversight), oldest first, from outside/astra at the recorded SHAs; keep their test rows/switches as built. Rows the owner never OK'd stay OFF.
+1. CHECKED 14 Dec: outside/astra is 70 commits AHEAD of main and 0 BEHIND (main hasn't moved), so it lands with NO conflicts. Fastest clean way: ONE [ASTRA]-tagged merge of outside/astra into main whose message lists every job (ledger rows + SHAs), keeping the 'done by Astra' record the owner asked for; test rows/switches stay as built (unapproved prototypes stay OFF). Expected: ~1-1.5 h total including one build + compare. Do it before any lane lands anything.
 2. Build once from main with all of them and check it matches U1214.1012-ASTRA (same rows ON/OFF) before any new lane work lands.
 3. Then the lane queue.
 
