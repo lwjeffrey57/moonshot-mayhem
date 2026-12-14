@@ -32,6 +32,8 @@ Phone build every 2-3 jobs; push note each time.
 - 80: CPU infielders never collide on a liner (forced test).
 - Hook up unused clips through the gallery once it exists.
 
+- LOOP QUICK WINS lane (L4 ads by game count), owner 14 Dec: the placeholder-ads build needs a test-only counter (ads seen this session / today, games played) so he can playtest ad frequency himself; strip from release. See MONEY_GUIDE.md conservative math.
+
 ## 4. Screens lane (Sonnet high; Opus where judgment is needed)
 - First-time experience: the three beats (location, aim, timing), "watch the zone", a one-line tip the first time each control shows (AIM, CONTACT, POWER, JUICE, OVERDRIVE).
 - 85 parts 2-3 (HBP/brawl after-effects like the web, outline to every edge).
