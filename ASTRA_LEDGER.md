@@ -2,7 +2,7 @@
 
 ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Claude team is out of usage (owner, 13 Dec). This stays a Claude project; Astra stops before the 29 Dec freeze at the latest. Onboarding: `OUTSIDE_AGENT.md`, `OUTSIDE_AGENT_CODE_MAP.md`.
 
-Current master: MASTER 5 (from 14 Dec ~7:20 am ET; master 4 session_0188FLK4oK9pq59Eb3bXTycy retired). Channel: PR #1.
+Current master: MASTER 5 = session_0188FLK37unKiKPkB1RrY5nC (from 14 Dec ~7:20 am ET; master 4 session_0188FLK4oK9pq59Eb3bXTycy retired). Channel: PR #1. ASTRA STOOD DOWN 14 Dec ~10:15 am ET (Codex usage out until Sun 20 Dec 9:18 am ET); hand-off Handover/astra.md at 4f917282.
 
 ## When to use Astra (like LANES.md's "when to use Fable"; master's first call 13 Dec, re-judged on the scorecard after its first 3 jobs)
 Owner, 13 Dec: Astra runs OpenAI's top model (their Fable-level). So the DON'T list below is about owner trust and who-owns-what, not skill: after 2 PASS jobs the master re-judges whether feel/animation jobs can move to Astra.
@@ -109,6 +109,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 14 Dec ~10:12 am ET | BALL FLIGHT (TEST, Pause row, OFF): seam roll per pitch, clean release, ball visible through the catch; 150 matched pairs same outcome. Receiving V3 editor-only (batting pairs failed). Known: upper HUD covers 6 pitch/hand pairs | 67775d4e (tag 09ca06d7) | (not landed) | U1214.1012-ASTRA | master 5: fast lane, seam stills spot-checked (one row looks broken: Wed) | ON PHONE, no on-device check yet |
 | 14 Dec ~8:24 am ET | COMEBACKER default ON (Pause row kept); wall + D158 forced off in the player | cb95b458 + proof fdc4b8bf | (not landed) | U1214.0824-ASTRA | master 5 PASS (4 stills opened) | ON PHONE, feel unverified |
 | 13 Dec 11:23 pm | COMEBACKER test (Pause row, OFF by default): staging, landing, no camera jump, no duplicate batter | 815ff4a7 | (not landed) | U1213.2323-ASTRA | master PASS as test | ON PHONE; disk under 15 GB, Astra paused |
 | 13 Dec 10:07 pm | GLOVE FIT per-body palm socket (35 fielders); STEADY MITT (no camera kick on takes/whiffs); TWINKLE boosted | 138355d0 + a53757eb + a7c83482 | (not landed) | U1213.2204-ASTRA | master PASS (1B before/after checked) | ON PHONE |
