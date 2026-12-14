@@ -1,0 +1,29 @@
+# Ruled → built (the one list that keeps rulings from being forgotten)
+
+Owner, 14 Dec: "how do we make sure they actually happen and aren't forgotten?"
+
+RULES (master owns this file):
+1. The moment the owner rules on anything, the master adds a row here in the same commit that logs it in OWNER_DECISIONS.md. No row, not logged.
+2. Lanes take work from this list (WED_PLAN.md and lane briefs point at rows by ID). A job not on this list doesn't get built.
+3. A row is DONE only when the owner has seen it on his phone ("ON PHONE" = installed; "OK'D" = he looked at it and agreed). Build notes name the rows they close.
+4. Every report's clock line says: rows open / rows with no movement for 3+ days. Any row stale 3+ days goes to the owner by name.
+5. If a ruling is reversed, strike the row with the date; never delete it.
+
+Status: QUEUED → BUILDING → ON PHONE → OK'D (or HELD + why).
+
+| ID | Ruled | What gets built | Lane | Target | Status |
+|---|---|---|---|---|---|
+| R1 | D126, 14 Dec | One-time STARTER PACK ~$2.99 (exclusive bat skin + trail + a few Pass days; NO Moon Rocks); offered once after day 2-3, after a game | Campaign/purchases | before 29 Dec freeze | QUEUED |
+| R2 | D126, 14 Dec | 13+ rating + one neutral age question (under 13: non-personalized ads, no tracking prompt) | Purchases | before freeze | QUEUED |
+| R3 | D124, 14 Dec | Gameplay events, no tracking: stop reached, boss attempts, quit-after-loss, rewarded ad offered/taken, Starter Pack shown/bought, Pass opened/bought, store visits, Moon Rocks earned/spent + where players run dry; hooked to remote settings | Online | before freeze | QUEUED |
+| R4 | D86, 14 Dec | Language system (auto-detect + Settings switch), English + Spanish; text freeze Tue 22 Dec; owner checks Spanish by 27 Dec | Screens | 22 Dec / 27 Dec | QUEUED |
+| R5 | D170, 14 Dec (for now) | Campaign = fixed climb, no picker; picker in other modes; quiet free help kept | Campaign | after review | QUEUED |
+| R6 | owner, 14 Dec | DIFFICULTY REVIEW: curve sheet + bot runs + loop/money lens (19 Dec); owner plays top tiers (24 Dec) | Master + Unity lane + owner | 19 / 24 Dec | QUEUED |
+| R7 | D143, 14 Dec | No ad between a loss and RUN IT BACK; free instant boss replay; optional rewarded ad "start with a rally cap" on boss retries | Screens/campaign | before freeze | QUEUED |
+| R8 | D62, 14 Dec | LEAGUE MAP: Canva target first, then build; future leagues clouded, "UNDISCOVERED · Something's out there. Keep climbing.", tap = teaser card only | Campaign + Canva | Wed mock | QUEUED |
+| R9 | P14 1-3, 14 Dec | Pitching: true preview path; tunnel lane + confirmed split; graded miss + hollow aim ring | Pitching (Fable for feel) | phone ~Fri 18 Dec | QUEUED |
+| R10 | P14 findings 5, 14 Dec | Signature pitch per pitcher; speed-change reward by real arrival time (fix the four-seam-only check) | Pitching | with R9 | QUEUED |
+| R11 | P14 findings 6, 14 Dec | Wheel strength cue: mock A (thin ring) vs B (tiny marker) on the real wheel; owner picks | Pitching + Canva | Wed mock | QUEUED |
+| R12 | owner, 14 Dec | Effects side-by-side: our homer burst/trail vs free Asset Store samples, same framing, before any pack is bought | Shows | Wed | QUEUED |
+
+BACKFILL (not done yet): rulings in OWNER_DECISIONS.md DECIDED from before 14 Dec are not on this list. After the Wed reset a cheap helper checks each against the Unity repo and adds a row only for what is NOT built yet. Until then, older rulings can still slip.
