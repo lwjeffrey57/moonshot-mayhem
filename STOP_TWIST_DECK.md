@@ -106,3 +106,34 @@ Each lasts that game only. Earned by climbing, never sold.
 ## 8. Owner's shape, 14 Dec PM (after the first read)
 - LEAGUE MODE: every league has its own teams; 10 stops then the boss; win it, move up a league. At launch: the Lunar League's teams are our clubs (how many depends on the Tripo hard pass, R33). New leagues = new teams = the big content need for updates.
 - ENDLESS: Helldivers-style, keep generating sectors / systems / galaxies with made-up names. Cheapest way to fill it: GENERATED TEAMS built from the existing player pool (mixed rosters, new names, new uniform colors, a captain with a boosted card), plus twists and boss quirks. Lots of 'new' opponents with no new models.
+
+## 9. Owner's idea for stops, 14 Dec PM: BIG MOMENTS (rates S1 'good')
+"The stops are like highlights into each series with a team in the league: we pick the more fun moments and turn them into challenges."
+So each stop is a SCENARIO from a series against one of the league's teams (about 2 stops per team before the boss), short (a half inning to an inning), with one clear goal on the card. Twists still layer on top.
+
+PITCHING moments (owner's list + master's adds; need pitching to feel fun first, Wed work):
+- TAKE DOWN THE 3-4-5: retire the heart of their order.
+- KEEP THE LEAD: up by 1-2, finish the inning.
+- GET THE SAVE: top of the last, protect a 1-3 run lead.
+- COMPLETE THE SHUTOUT: last inning, zero runs allowed so far.
+- DON'T GIVE UP A RUN: a full inning, scoreless.
+- PITCH, THEN RETAKE THE LEAD: hold them in the top, then score in the bottom.
+- ESCAPE THE JAM (master): bases loaded, nobody out, get out of it.
+- STRIKE OUT THE SIDE (master): three K's in one inning.
+- FACE THEIR SLUGGER (master): one at-bat, their best bat, game on the line.
+
+HITTING moments (master's adds):
+- WALK-OFF: tied, bottom of the last.
+- COMEBACK: down 2-3, last inning.
+- GRAND SLAM CHANCE: bases loaded, one swing.
+- TWO-OUT RALLY: two outs, nobody on, score anyway.
+- AMBUSH THE CLOSER: beat their closer and his signature pitch.
+- BREAK UP THE NO-HITTER: they've got one going; get a hit, then win it.
+- BACK-TO-BACK: hit consecutive homers.
+- EXTRA INNINGS: runner on second, score him, then hold them.
+
+DEFENSE moments (master's adds; after fielding feels right):
+- TURN TWO TO ESCAPE: runner on first, one out, get the double play.
+- SAVE IT AT THE BAG: win the Showdown (the play at the bag) to end the game.
+
+Why this works for the loop: short scenarios fit a phone session, each has a clear win, and replays differ because the scenario, the opponent and the twist all re-roll. Rate these KEEP / CUT / MAYBE like the rest.
