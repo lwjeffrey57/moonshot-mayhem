@@ -9,7 +9,7 @@ For: D117 (what the launch campaign is) and D149 (start scrappy, earn your stars
 ## 1. The shape (your structure, 14 Dec)
 
 **LEAGUE MODE: conquer the league, then ascend.**
-- One league = a board of 10 stops: 4 stops, a MINI-BOSS at stop 5, 4 stops, the BOSS at stop 10.
+- **Owner, 14 Dec:** each league has its OWN set of teams. One league = 10 board stops, then the BOSS match (11th game). Win the boss = win the league and move to the next (Lunar first). A mini-boss at stop 5 is optional (your call).
 - Lose a stop: replay that stop (free RUN IT BACK). No run resets. No roguelite words.
 - Beat the boss: the league is CONQUERED, and the next league's cloud lifts (at launch only Lunar is open; the rest say UNDISCOVERED).
 - Re-climb a conquered league at the next tier (ROOKIE, PRO, ALL-STAR, LEGEND, MOONSHOT, GALACTIC, INTERGALACTIC, UNIVERSAL): the stops and twists re-roll, the boss gets nastier, rewards go up.
@@ -102,3 +102,7 @@ Each lasts that game only. Earned by climbing, never sold.
 3. **Stops:** which to KEEP / CUT. Rec: launch with S1, S2, S3, S4, S6, S7, S8, S9, S10; S5 (Hold the Lead) only once pitching and defense feel fun.
 4. **Twists:** which to KEEP / CUT. Rec: start with the cheap S-cost ones you like; lanes prototype your top 5 first.
 5. **Boosts:** which to KEEP / CUT. Rec: launch with 6 to 8.
+
+## 8. Owner's shape, 14 Dec PM (after the first read)
+- LEAGUE MODE: every league has its own teams; 10 stops then the boss; win it, move up a league. At launch: the Lunar League's teams are our clubs (how many depends on the Tripo hard pass, R33). New leagues = new teams = the big content need for updates.
+- ENDLESS: Helldivers-style, keep generating sectors / systems / galaxies with made-up names. Cheapest way to fill it: GENERATED TEAMS built from the existing player pool (mixed rosters, new names, new uniform colors, a captain with a boosted card), plus twists and boss quirks. Lots of 'new' opponents with no new models.
