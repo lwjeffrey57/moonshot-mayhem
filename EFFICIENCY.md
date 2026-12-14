@@ -99,3 +99,8 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - Fri 11 Dec (owner): work also stalls when the Claude app on the Mac or phone needs a fresh sign-in. Before stepping away or bed: re-sign in on both, Mac plugged in, lid open, Claude app open; the Foreman runs caffeinate. Master asks for this check before any away time.
 - 14 Dec PM (master 6): pitched "coin packs" + coins in the Starter Pack before reading D121/D126: the currency is MOON ROCKS and they are never sold. Owner OK'd a wrong detail; corrected the same hour. Lesson: grep OWNER_DECISIONS for the topic before recommending on it.
 - 14 Dec PM (master 6): told the owner Juice doesn't widen PERFECT (from a parked decision row) before checking Unity code; it does (x1.35 Juice, x1.85 OD). Lesson: for "what does the game do today" questions, check the code (UNITY_FIRST + the repo) before answering.
+
+## Score, Mon 14 Dec PM (master 6)
+- Shipped: ~20 owner calls ruled, RULED_TO_BUILD (37 rows), LANE_PACKS (Wed start), STOP_TWIST_DECK, OPEN_CALLS_SHEET cleared A-D; Wed wake scheduled.
+- Waste: 3 wrong facts given before checking (coins vs Moon Rocks, Juice/PERFECT window, D146 'ruled'); all corrected same hour.
+- Lesson/rule: before stating what the game does or what was ruled, grep OWNER_DECISIONS + the Unity code first (one cheap call beats a correction).
