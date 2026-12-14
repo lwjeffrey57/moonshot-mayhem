@@ -106,6 +106,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 13 Dec 10:07 pm | GLOVE FIT per-body palm socket (35 fielders); STEADY MITT (no camera kick on takes/whiffs); TWINKLE boosted | 138355d0 + a53757eb + a7c83482 | (not landed) | U1213.2204-ASTRA | master PASS (1B before/after checked) | ON PHONE |
 | 13 Dec 9:38 pm | Receiving V2 (catcher mitt meets the ball, give + settle, both halves); TWINKLE test sky | 93b39241 + 940aa03b | (not landed) | U1213.2135-ASTRA | master PASS | ON PHONE |
 | 13 Dec 8:47 pm | D166 mastery look first pass (test-only); D168 Blue Day sky test tile; geode shader fixed (0 Metal errors) | 3ae38ff6 (+0f8a7086, ceade4c1) | (not landed) | U1213.2047-ASTRA | master PASS (sheets checked) | ON PHONE |
 | 13 Dec 8:06 pm | D165 endless HR distance ladder on Trophies + after-game distance meter; career feet to long | d3e4371a | (not landed) | U1213.2006-ASTRA | master PASS (stills + clip) | ON PHONE |
