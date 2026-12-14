@@ -86,3 +86,6 @@ Rules: one major change at a time, proof-first builds, batch installs, lanes sta
 
 ## FROM 13 Dec night: speed readout covers the catcher's mitt at the catch (mound view, Receiving V2 proof Take.png on outside/astra)
 - Breaks "text never covers players". Astra's finding: keep it by the crossing but move it to the outside edge of the zone on the open side at the same height, checking the projected mitt and player bounds; if neither side clears, show it only once the glove settles. Small HUD job (PitchingHud radar row).
+
+## FROM 13 Dec night: GLOVES (job G, Astra plan 7685770678)
+- Finding: every glove is the same scale though palms run 8.6-12.2 cm; glove sits on the wrist with fixed cuff depth. Astra builds a per-body palm socket behind GLOVE FIT (ON in -ASTRA). Finding 2: LEFTY FIELDERS (11 of 35 roster slots) always animate as RIGHT throwers; mirroring the pose/transfer/throw needs its own proof. Fable Wed: whatever fits/clips failed + the lefty-fielder mirror path, from Astra's handoff.
