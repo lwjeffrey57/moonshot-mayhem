@@ -137,3 +137,10 @@ DEFENSE moments (master's adds; after fielding feels right):
 - SAVE IT AT THE BAG: win the Showdown (the play at the bag) to end the game.
 
 Why this works for the loop: short scenarios fit a phone session, each has a clear win, and replays differ because the scenario, the opponent and the twist all re-roll. Rate these KEEP / CUT / MAYBE like the rest.
+
+## 10. Owner's ratings + adds, 14 Dec PM
+- S3 SLUGFEST: not sure it works. ALTERNATIVES (owner): 'SCORE X RUNS WITH Y OUTS' (a comeback feel) and 'HIT A HOMER IN X AT-BATS / TRIES'.
+- KEEP (owner): WALK-OFF, RETAKE THE LEAD, TIE THE GAME, KNOCK OUT THEIR STARTER, GET A HIT OFF THEIR CLOSER IN OVERDRIVE.
+- Principle: every moment comes in SIZES for variety: from one batter to three outs to X batters (e.g. 'retire the next 2', 'get 3 outs before 2 runs score', 'score 2 with 1 out left'). The same moment at a different size and count feels new on a replay.
+- Defense gets the same treatment: fun, exciting scenarios at different sizes.
+Generator idea (master): a moment = GOAL (score / prevent / homer / hit / outs) x SIZE (batters, outs, runs) x STATE (inning, score, runners) x OPPONENT x TWIST. A few dozen hand-tuned goals then make hundreds of distinct stops, and Endless sectors can pull from the same generator.
