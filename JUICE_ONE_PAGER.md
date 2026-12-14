@@ -53,3 +53,11 @@ Why it matters now: the owner is leaning toward the campaign as a CLIMB with sea
 - **What the owner rules:** calls 1-4 above, plus "Juice boosts/twists go in the deck: yes/no", plus "one ad-for-a-bar on boss retries: yes/no".
 - **Owner 14 Dec PM:** weaker bats' PERFECT-PERFECT homers can be made more common on the GOLDEN SWING in HR Challenge (already ~90-95% for any batter per D146; confirm the weak-bat number in the sim). Asked what D106 means: explained (Juice/OD wider PERFECT timing window, parked 8 Dec).
 - **Owner 14 Dec PM (weak bats):** unlocking players not decided (D149); worried weaker bats need at least a slim chance in HR Challenge, especially if the game ever puts players in a spot where they must homer with one; he personally likes the challenge of nuking with weak bats; decide by what's most fun for most players + best for loop/money. Master 6 rec: (a) PERFECT-PERFECT floor for every bat outside Golden Swing, weak bats ~20% at PRO (avg 35-40%), with Juice ~60%+; (b) UNDERDOG BONUS: homers by weaker bats score more (e.g. x1.5 for the weakest tier), shown on the card, so nuking with a weak bat is a choice that pays; (c) any forced weak-bat moment (twist, daily) always has Golden Swing/Juice as the out; (d) weak bats + earned upgrades (D149, never sold) = the growth players chase.
+
+## 7. Owner's principle, 14 Dec PM (THE POWER LADDER)
+"Fair to generally make a weaker power bat need Juice to get it out vs a stronger power bat... but still fun to have the smaller moments where a normal swing does hit one out, especially if the campaign is chopped into stops... a lot of it is good as is."
+- WEAK bat: Juice is the usual way out; a plain perfect swing goes out rarely (~10-15%: the 'did that just happen' moment).
+- AVERAGE bat: a plain perfect swing sometimes (~25-35%); Juice makes it likely.
+- STRONG bat: a plain perfect swing often (~60%+); Juice nearly sure and deeper.
+- Change as little as possible from today (owner: mostly good as is): the R16 test switch checks whether the weak-bat floor needs a small bump (6% today) and whether anything else moves. Distance must scale with power too (strong bats land deeper).
+- Perfecting it for the loop is not done before launch: feel test (Wed-Fri) -> sim table -> difficulty review (19/24 Dec) -> gameplay events after launch -> remote settings, tuned weekly.
