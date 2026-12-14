@@ -14,6 +14,19 @@ Owner, 14 Dec: "what can be done to prep agents on everything we've made progres
 2. Start PITCHING + CAMPAIGN prep first (they feed the Fri phone build); SHOWS for R12/R22 stills in the first editor hour.
 3. Cheap helper (Haiku/Sonnet): BACKFILL older DECIDED rulings into RULED_TO_BUILD (only what is NOT built).
 
+## FOREMAN (editor owner): LAND ASTRA FIRST (added 14 Dec PM; before any lane build)
+WHY: 20 Astra jobs are ON THE OWNER'S PHONE (U...-ASTRA builds) but NOT LANDED in main (ASTRA_LEDGER rows marked '(not landed)'). A phone build from main without them would silently TAKE THEM AWAY (glove fit, receiving V2, comebacker ON, Drive delivery, D159-D168, the bullpen input and pitching controls V2, pitch cam v4, ball flight test row...).
+1. Land every ledger row with a master PASS as ONE [ASTRA] commit each (CLAUDE.md Astra oversight), oldest first, from outside/astra at the recorded SHAs; keep their test rows/switches as built. Rows the owner never OK'd stay OFF.
+2. Build once from main with all of them and check it matches U1214.1012-ASTRA (same rows ON/OFF) before any new lane work lands.
+3. Then the lane queue.
+
+ASTRA'S UNSHIPPED FINDINGS, now owned by lanes (Handover/astra.md at 4f917282 on outside/astra):
+- PITCHING: P14 findings (Proof/astra/p14) -> R9/R10/R11; ACE stretch passes 1-5 (Handover/patches/astra_stretch.md: lead leg sweep + hands 42 cm off the glove at reset) -> Fable; Receiving V3 (editor only, failed the batting pairs) -> retry.
+- FIELDING: running catch (job 10), low catch patch, dives, CF wall prototype, 1B stretch, fault stills -> FIELDING pack below.
+- SHOWS: D158 homer cams (editor comparison only) -> R65; seam-look jagged in the ballFlight stills -> check.
+- SCREENS: HUD clearance (upper HUD covers 6 pitch/hand pairs) -> with R59; job 12 campaign board test.
+- AUDITS (Handover/astra-wip-1214/): status sweep (sweep-*), throw-line (audit1-*), text-over-players (textaudit-*), handedness (handed-* + CSVs), copy pass (strings-3.csv -> D67), sound/haptic coverage (audio-* -> R70/R71), CPU soak prep (soakprep-*). Each lane reads its audit before starting.
+
 ## PITCHING (Opus high; Fable for feel)  rows R22, R9, R10, R11, R16, R18
 - FIRST, before R22 (owner: ASAP): R59 pitching camera righty-vs-righty: placards cover the pitcher (port/look/phone_254). Slim matchup bar at the top for every handedness; the cam solve keeps the pitcher's full body clear; stills for all 4 matchups.
 - FIRST HOUR: R22 Juice pitch-key fire LOOK A (in game) vs LOOK B (even ring) stills on the real wheel -> master sends to owner.
