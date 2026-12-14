@@ -2,6 +2,9 @@
 
 Every lane reads this before designing anything the player sees or feels. Add a line whenever the owner says he likes or hates something, with the date and his words. Newest at the top of each section. Dispatcher keeps it current.
 
+## PITCHING AND DEFENSE AS SMOOTH AS HITTING (owner, 14 Dec)
+"Would love this game to feel as smooth on pitching and defense as it does hitting. Would have something really special if and when that happens." Hitting is the bar; every pitching and defense job is judged against how hitting feels.
+
 ## THE HIGHLIGHT REEL (owner, 14 Dec: the whole game's design idea)
 "This game is really just one big highlight reel, that's how it's being designed." "Every league run should feel like a highlight reel into key moments of winning each league, and each run is a unique story... it gets you invested and caring about wanting to beat x team or win y league."
 So: every stop is a big moment, never filler; every run tells its own story (rivals you lost to, your guy's clutch homer, the boss you finally beat); cut anything that plays like 'getting it over with'.
