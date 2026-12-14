@@ -180,3 +180,11 @@ Generator idea (master): a moment = GOAL (score / prevent / homer / hit / outs) 
 - T18 Double Header: YES, with pause and resume any time.
 - T19 Juice Pitcher: YES.
 - T20 Lefty Day: CUT for launch (no handedness matchups built yet).
+
+## 14. Owner's boost ratings + CARD PRESENTATION, 14 Dec PM
+- B1 Start Hot YES. B2 Lefty Power YES. B3 Tired Ace OK if not overdone. B6 Closer's Surge YES. B9 Scouting Report OK if not overdone. B10 Overtime Overdrive OK if not overdone.
+- B4 Extra Rally Cap: owner unsure for money/loop. Master: keep as a RARE card only (a taste of the rescue makes players value rally caps; common would undercut the boss-retry ad).
+- B5 Juice on Walks: CUT (boring; walks are rare; don't make players want to walk).
+- B7 Big Ring / B8 Clutch: don't assume the RING (not every swing mode shows one). Word boosts by EFFECT: 'easier contact', 'more power', 'easier timing'. B8 becomes CLUTCH: with runners in scoring position, more power OR easier timing.
+- CARDS (owner): boosts AND twists (and any card in this deck) are DRAWN and FLIPPED like playing / baseball cards to reveal the effect; each has a RARITY with its own background (like other rarities in the game). Cards STACK across a run = 'a unique build per run', with caps so it never gets OP. Priority: THIS WEEK, with the UI/screens overhaul. R39.
+- Stacking rule (master rec): up to 3 boosts held per run; a duplicate UPGRADES the card's rarity instead of doubling it; every effect has a ceiling.
