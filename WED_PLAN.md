@@ -1,6 +1,6 @@
 # Wednesday 9 Dec plan
 
-**16 Dec: lanes take jobs from RULED_TO_BUILD.md rows (R1-R12 from 14 Dec PM) first; first cheap job after reset: BACKFILL older DECIDED rulings not yet built (see that file).**
+**16 Dec: START FROM LANE_PACKS.md (one paste-ready block per lane). Lanes take jobs from RULED_TO_BUILD.md rows (R1-R26 from 14 Dec PM) first; first cheap job after reset: BACKFILL older DECIDED rulings not yet built (see that file).**
 
 HOLD LIFTED 9 Dec morning: owner said go on Fable (bat in hands) and the Foreman's queue. Earlier: HOLD (owner, 8 Dec night): "Don't start the queues until I say so." He is choosing the order from the numbered list of 38 jobs. Nothing starts until his order arrives.
 
