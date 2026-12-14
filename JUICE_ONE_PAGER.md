@@ -61,3 +61,4 @@ Why it matters now: the owner is leaning toward the campaign as a CLIMB with sea
 - STRONG bat: a plain perfect swing often (~60%+); Juice nearly sure and deeper.
 - Change as little as possible from today (owner: mostly good as is): the R16 test switch checks whether the weak-bat floor needs a small bump (6% today) and whether anything else moves. Distance must scale with power too (strong bats land deeper).
 - Perfecting it for the loop is not done before launch: feel test (Wed-Fri) -> sim table -> difficulty review (19/24 Dec) -> gameplay events after launch -> remote settings, tuned weekly.
+- **Owner 14 Dec PM:** likes that Juice is REQUIRED at the higher levels. So: keep the Juice timing boost full (x1.35+) from LEGEND up; any trim (x1.2) only tested at ROOKIE/PRO/ALL-STAR. Higher tiers: plain perfect swings rarely go out for anyone but strong bats; Juice + OD carry the homers.
