@@ -92,3 +92,4 @@ Rules: one major change at a time, proof-first builds, batch installs, lanes sta
 
 ## FROM 13 Dec night: LOW CATCHES after glove fit (Astra 82bdf3dd, proof only)
 - From 76 cm to 40 / 19.7 / 14.9 cm at the out in 3 passes, but REJECTED by Astra: the lead knee blocks the glove in view (Proof/astra/lowG/C-incoming.png). Fable: finish from that attempt (body/knee clearance), plus the 11 lefty-fielder slots. Also small glove-fit nits: a HOPPER fleck, mm-scale ball/leather overlap in some hands.
+- STRETCH after 5 Astra passes (d0e83970, Handover/patches/astra_stretch.md): set, shoulders, release point and plant foot all on target; remaining for Fable: the lead leg sweeps and the hands end 42 cm off the glove pocket at the reset. Owner judges the look from port/look/astra/stretch_try4_batting.jpg / stretch5 strip before it goes live.
