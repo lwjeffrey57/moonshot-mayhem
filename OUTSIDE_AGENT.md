@@ -74,7 +74,7 @@ You may split work across helpers, but: ONE Unity editor and ONE worktree (`~/mo
 - **Never touch:** `ProjectSettings/`, `Packages/` (no new packages or SDKs without the owner's OK), `Assets/Scenes/Main.unity` unless the job truly needs it (say so in the patch note), `owner/` (private, never copied anywhere), anything in the design repo other than your mailbox file, the owner's phone (until section 7 allows it).
 
 ## 3b. Mac disk cleanups (safe and accurate; the disk filled three times last week and stopped builds)
-**When:** run `df -h ~` before every phone build and every big import. Under **15 GB** Avail: do a cleanup before going on. Under **12 GB**: no phone build until it's back over.
+**When:** run `df -h ~` before every phone build and every big import. Under **30 GB** Avail: post the cleanup list to the owner at once (owner, 14 Dec: we lost ~6 h of editor time to a full disk). Under **15 GB**: stop and clean before going on. Under **12 GB**: no phone build until it's back over. Check before EVERY export, not only once a session.
 **How (every time, in this order):**
 1. MEASURE: `df -h ~`, then sizes of the candidates below with `du -sh <exact path>`.
 2. LIST for the owner: each folder, its size, why it's safe, and that it rebuilds. Skip anything modified in the last 2 hours (`ls -ld`, check the time).
