@@ -15,6 +15,7 @@ Owner, 14 Dec: "what can be done to prep agents on everything we've made progres
 3. Cheap helper (Haiku/Sonnet): BACKFILL older DECIDED rulings into RULED_TO_BUILD (only what is NOT built).
 
 ## PITCHING (Opus high; Fable for feel)  rows R22, R9, R10, R11, R16, R18
+- FIRST, before R22 (owner: ASAP): R59 pitching camera righty-vs-righty: placards cover the pitcher (port/look/phone_254). Slim matchup bar at the top for every handedness; the cam solve keeps the pitcher's full body clear; stills for all 4 matchups.
 - FIRST HOUR: R22 Juice pitch-key fire LOOK A (in game) vs LOOK B (even ring) stills on the real wheel -> master sends to owner.
 - R9: true preview path (no 37 cm bow), tunnel lane faint + split lights only when it really worked (confirm after release), graded miss + hollow aim ring vs the crossing marker. Astra's findings: Proof/astra/p14/index.html on outside/astra (f0d188e6). Keep the spinning ball, seams, wheel glow/letters/MPH.
 - R10: signature pitch per pitcher from ratings; speed-change reward by real arrival time (FB 463 / SL 588 / CH 825 ms), fix the four-seam-only spdCh check.
