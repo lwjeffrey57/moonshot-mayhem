@@ -106,6 +106,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 13 Dec 7:44 pm | D162 Locker mastery preview (test only); D163 5% bonus slice/hook; D164 BP fastball 71->74 mph | 120815d6 (+ef10dcc, f192a46) | (not landed) | U1213.1944-ASTRA | master PASS | ON PHONE |
 | 13 Dec 6:57 pm | Drive follow-through into ready (both halves); Home titles fit + MOON ROCKS; XP screen paid positives only (D161) | 3f2fd873 (+f6142f53, 82919ef0) | (not landed) | U1213.1857-ASTRA | master PASS (stills + samples) | ON PHONE, feel unverified |
 | 13 Dec 5:45 pm | D159 no praise on foul/pop/fly outs (line outs allowed); Drive delivery (Pause row, ON); 'overdrive on' haptic once per activation | 499cc423 | (not landed) | U1213.1743-ASTRA | master PASS (code + timing log) | ON PHONE, Drive/OD feel unverified |
 | 13 Dec 4:25 pm | V2 hold Juice again to return to regular (stronger entry buzz, old exit buzz; no spend, OD lock kept) | 8475acd1 | (not landed) | U1213.1621-ASTRA | master PASS (strip + OD test checked) | ON PHONE, feel unverified |
