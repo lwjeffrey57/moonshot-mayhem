@@ -122,6 +122,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 14 Dec 01:24 UTC (PR #1): geode shader fix ceade4c1 PASS (5 renames only, iOS 3 -> 0 errors, geode no longer pink); next combined build. Owner bumped D168 day sky ahead of D166.
 - 14 Dec 01:08 UTC (PR #1): D165 d3e4371a PASS (card stills + meter clip checked), export; D166 next, then stretch retry.
 - 14 Dec 00:46 UTC (PR #1): D163 re-measure OK (18/355 bonus = 5.07%, HR/robs/fouls/pole unchanged); D164 71->74 MPH; export D162 preview + D163 + D164 after 'ready' + 10 min.
 - 14 Dec 00:42 UTC (PR #1): D163 bonus never fired (HRs excluded). Ruling: include homers; only guards = same fair/foul + same HomeRun status; re-run robbery on the bent flight; re-measure seed 163; ship once firing. Pole sim: no wrong call found (3 over the top all HR, 2 pole touches /1000). Earned hook 9 / slice 3 per 1,000: owner's call on widening.
