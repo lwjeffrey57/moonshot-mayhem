@@ -26,5 +26,7 @@ Status: QUEUED → BUILDING → ON PHONE → OK'D (or HELD + why).
 | R11 | P14 findings 6, 14 Dec | Wheel strength cue: mock A (thin ring) vs B (tiny marker) on the real wheel; owner picks | Pitching + Canva | Wed mock | QUEUED |
 | R12 | owner, 14 Dec | Effects side-by-side: our homer burst/trail vs free Asset Store samples, same framing, before any pack is bought | Shows | Wed | QUEUED |
 | R13 | D117 direction, 14 Dec | STOP & TWIST DECK: every stop type + twist + boost card on one page, each with what makes it fun; owner rates keep/cut; top twists prototyped for feel before the 19 Dec difficulty review; content math for grinders (how long a heavy player lasts) | Master drafts; lane prototypes | deck by Tue 15 Dec; prototypes Wed-Fri | QUEUED |
+| R14 | owner, 14 Dec | HEAVY MENU/UI REWORK for every mode, HR Challenge first: Canva target per screen (from a real screenshot), then build; 'anyone gets it in 5 seconds' test | Screens + Canva | targets this week; HR Challenge first | QUEUED |
+| R15 | owner, 14 Dec (D144) | Cosmetic fit: keep design + animation, smaller/less goofy, no clipping through the upper chest; check on EVERY body, not just Razor; side-by-side stills per body | Cosmetics | Wed-Thu | QUEUED |
 
 BACKFILL (not done yet): rulings in OWNER_DECISIONS.md DECIDED from before 14 Dec are not on this list. After the Wed reset a cheap helper checks each against the Unity repo and adds a row only for what is NOT built yet. Until then, older rulings can still slip.

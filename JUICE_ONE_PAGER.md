@@ -40,3 +40,14 @@ Juice is the **"make it count" button**: you earn it by playing well, you spend 
 4. Perfect floor: ~35-40% without Juice, ~85-90% with, at PRO, average bat? **Rec: yes, tuned by sim.**
 
 **Cost if all yes:** about one lane-day after the Wed 6 am reset (CAMPAIGN: rules + sim; SCREENS: start-bar wording on mode cards). Nothing changes on his phone until he says yes.
+
+## 6. Update 14 Dec PM (master 6): how Juice fits the climb, the boosts and the money
+Why it matters now: the owner is leaning toward the campaign as a CLIMB with seasoning (D117: a twist on each stop, pick 1 of 3 boosts before each boss, higher tiers after the boss). Juice is the easiest lever for all three, so the base rule has to be simple and stable first.
+
+- **The base rule stays dead simple (calls 1-4 above).** A new player should be able to say it in one breath: "you earn Juice by playing well, and you spend it when it matters." Every exception lives on a card you can see.
+- **Boost cards that touch Juice (examples for the stop & twist deck):** START HOT (begin the boss game with 2 bars); JUICE ON A WALK (+1 extra bar on walks); CLOSER'S SURGE (Juice pitches cost half in the 9th). Why: a boost should change how you play that game, not just add power quietly.
+- **Twists that touch Juice:** DRY STOP (no Juice earned until your first homer); POWER OUTAGE (Overdrive lasts one swing); FULL TANK (both teams start at 3 bars, a slugfest). Why: stops feel different without new art, and each one asks a different question of the player.
+- **Higher tiers:** start bars go 1 → 0 as tiers climb (call 1), so the climb gets harder for a reason players feel and understand.
+- **Money and the loop:** Juice is NEVER sold and never a currency (D121 rule spirit: no pay-for-power). A rewarded ad may give ONE "start with 1 bar" on a boss retry, the same spot as the rally-cap ad (D143); one per attempt, the free replay is always there. Why: Juice you buy would make homers bought, which kills leaderboards and trust; a single ad-for-a-bar at a close boss loss is the kind of help players thank you for.
+- **Catch-up (call 3) helps the loop:** a team down 3+ still has a reason to keep swinging instead of quitting the game early, and quitting early is the worst thing for the loop.
+- **What the owner rules:** calls 1-4 above, plus "Juice boosts/twists go in the deck: yes/no", plus "one ad-for-a-bar on boss retries: yes/no".
