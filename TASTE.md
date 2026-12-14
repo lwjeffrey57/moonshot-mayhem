@@ -7,6 +7,7 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 So: every stop is a big moment, never filler; every run tells its own story (rivals you lost to, your guy's clutch homer, the boss you finally beat); cut anything that plays like 'getting it over with'.
 
 ## FIRE MUST LOOK LIKE FIRE (owner, 14 Dec)
+Also (14 Dec): LOCKED IN must show on homers, never leave a player standing awkwardly at the base, and play as ONE sequence with the celly; its fire looks bad and unbelievable.
 "Flame animation on bat for juice and od both need a hard revision. Same with their bat path through the zone. Neither looks like fire and the ignition animation is boring. Also need to take another look at how the flames are drawn on the border."
 
 ## THE EARNED RULE (owner, 10 Dec: read this first)
