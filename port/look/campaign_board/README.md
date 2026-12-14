@@ -9,3 +9,10 @@ Owner, 14 Dec: show the campaign as a board of stops up to each boss, a unique b
 - boards_v1_side_by_side.jpg: the three together.
 
 Stop discs and their colors are painted in; in the game they are covered by code-drawn markers (state, tap, current). Final art = a board KIT (backdrop layers, props, discs, boss landmark) assembled by code (D169).
+
+## ref_owner_league_map_other_game.jpg (owner, 14 Dec PM) — REFERENCE ONLY
+Another studio's licensed mobile game (its campaign "Main Stages" screen). The owner's source for the LEAGUE MAP + clouded future leagues (D62). Never copy its art, characters, logos or layout; ours is original, made in Canva. What to take from it:
+- A zoomed-out LEAGUE MAP above the per-league 10-stop boards (D169): leagues as big nodes on one glowing path through space (Lunar -> Galactic -> Intergalactic -> Universal), each with its boss club's star + our league badge.
+- Beaten leagues get a CONQUERED stamp; the current one glows; future ones fade into nebula/cloud with vague text (owner: "UNDISCOVERED"-style).
+- Side modes (challenges, Derby) sit as cards on the same map, so the map is a hub, not a dead-end menu.
+- Note: that game shows the words "COMING SOON" as text on the art; text on art is fine, the Apple risk is a tappable placeholder that opens nothing.
