@@ -4,6 +4,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
+| D174 | CROWD LOOK (owner asked 14 Dec 'what did we ever decide for crowds'): never decided. Ruled so far are only crowd SOUND (2 Dec: less excited, never silent; 5 Dec: roar cut at the inning call) and D138 (stands get solid mass). Today: a painted/pixel-block crowd. Open: (1) WHO the fans are (lore: the clubs' own species in team colors? moon colonists? mixed); (2) how alive (stand on homers, a wave, signs, reacting to Overdrive and walk-offs); (3) tech: animated rows near the camera + layered moving crowd cards behind, frame cost checked on iPhone. Master rec: a mixed alien crowd in home/away colors, 3-4 reactions tied to big moments, built with R49 from a Canva target. | 14 Dec | owner | R49 |
+
 | D173 | TAP TO SKIP A BALL IN PLAY (owner, 14 Dec): keep the skip (pace) or force watching the play? Today skips aren't synced: he rarely sees cellies at the bags because the runner has already passed the bag or hasn't reached it. Master rec: KEEP the skip but make it a SMART SKIP: tap 1 = jump straight to the result (runners snap onto their final bases, the ball where it ends), then the short celly/call beat at the bag (~1 s); tap 2 = skip that too. Nothing important is ever skipped into a wrong or half state. | 14 Dec | owner | R45 |
 
 | # | Question | Asked | Where it matters | Detail |
