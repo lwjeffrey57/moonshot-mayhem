@@ -168,6 +168,13 @@ Only if it prints "NO MASTER REPLY YET" after 25 minutes: tell the owner one lin
 - Act on a MASTER reply as soon as you see it; reply `ASTRA 1: got it, doing X` only if it changes your plan.
 - Keep your own turns long: go down the job queue without asking the owner for "continue" unless something needs HIS call.
 
+## 6c. Talking to the CURRENT master (hand-overs)
+The master chat is replaced when its context fills (a "hand-over"). You never need its session id: **PR #1 is the permanent channel.** Whichever chat is master subscribes to PR #1 and answers there as "MASTER:". After a hand-over:
+- The new master posts "MASTER: master N+1 has taken over" on PR #1. Treat any "MASTER:" post as the current master.
+- If a "NEEDS MASTER" goes unanswered for 30 minutes, keep working on the next safe item and repost once; also check ASTRA_LEDGER.md (design repo) "Current master" line.
+- The design repo files (ASTRA_LEDGER.md, OUTSIDE_AGENT.md, WED_PLAN.md, OWNER_DECISIONS.md) are the memory that survives every hand-over: re-read the ledger's ANSWERS after one.
+- Your own hand-over (your context fills, or a new Codex chat): write Handover/astra.md STATUS (done / in flight / next, last push, free disk) BEFORE you stop, so the next Astra chat starts from it.
+
 ## 7. Phone builds (YES, owner 13 Dec: "that's kinda part of the point")
 You build to the owner's phone whenever a job's proof is done AND the master has replied `MASTER: OK for phone` on that job in the PR thread (a quick check of your proof, not a full landing review). The phone then runs Unity main as of your branch point PLUS your work; the build note to the owner tags every item [ASTRA]. On Wednesday the Claude Foreman's next build replaces it with main (plus whatever of yours passed review). Steps: from `~/moonshot-astra` only, with the editor on your worktree, set the build tag to end in `-ASTRA` (`Assets/Game/Sandbox/Resources/build_tag.txt`), run Moonshot > iPhone > Check test switches and "Release build: which is it?" (expect PLAYTEST), then `tools/phone_build.sh <device id>` (the id is in the Unity CLAUDE.md; about 6 minutes; tell him the clock time it lands, then the tag). `df -h ~` first (stop under 12 GB). Note: the free Apple signing expires every 7 days (decision D38); if the install fails on signing, stop and tell him.
 
