@@ -120,6 +120,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 14 Dec 00:42 UTC (PR #1): D163 bonus never fired (HRs excluded). Ruling: include homers; only guards = same fair/foul + same HomeRun status; re-run robbery on the bent flight; re-measure seed 163; ship once firing. Pole sim: no wrong call found (3 over the top all HR, 2 pole touches /1000). Earned hook 9 / slice 3 per 1,000: owner's call on widening.
 - 13 Dec 00:00 UTC 14 Dec (PR #1): 3f2fd873 follow-through into ready PASS (Right/CPU strips + foot samples checked); export with Home text + D161.
 - 13 Dec 23:56 UTC (PR #1): f6142f53 (Home titles fit + MOON ROCKS) + 82919ef0 (D161 paid positives) PASS, stills checked; drop +0 lines; ride the follow-through build.
 - 13 Dec 23:33 UTC (PR #1): GO follow-through + Home text fixes + D161 build (don't hold for D162). Queue: that build, D162 sheet+preview, stretch retry, receiving V2 (job 3), ball flight page, comebacker, job 11, dives/CF wall findings, D158 cameras (Tue cap).
