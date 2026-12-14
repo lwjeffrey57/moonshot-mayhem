@@ -128,6 +128,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 14 Dec 12:35 UTC (PR #1): OF wall crow-hop QTE: Fable (FIELDING) owns camera AND motion changes; Astra adds wall/stands-blocking-lens to its CF-wall findings (pickup -> release -> cut to base, stills + file:line) in Proof/astra/fielding_faults/, linked from job 9 index. No changes; goes with job 9, order unchanged.
 - 14 Dec 12:34 UTC (PR #1, master 5): heartbeat format = one line `ASTRA 1: HEARTBEAT <job> | now | next | last push <sha> | df N GB | blocked: none/<what>`; task-only OK, silence never. Fielding animation review = Claude FIELDING lane (Fable) from Wed; Astra gives evidence only via job 9 (Proof/astra/fielding_faults/ + index, linking dives/CF-wall findings). Order unchanged: D158 -> job S -> 7 audits -> job 9.
 - 14 Dec 12:05 UTC (PR #1): next read-only queue after cameras/postgame: 1 throw-line audit, 2 text-over-players, 3 CPU soak, 4 handedness sweep, 5 strings/copy, 6 sound+haptic coverage, 7 frame-cost map. Tripo clubs stay queued as build work.
 - 14 Dec 02:38 UTC (PR #1): Receiving V2 93b39241 + TWINKLE 940aa03b PASS (catch gap 9.3 -> 0.08 cm mean); export. Finding: speed readout covers the mitt at the catch.
