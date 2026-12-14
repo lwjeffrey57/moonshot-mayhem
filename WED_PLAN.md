@@ -47,6 +47,7 @@ Phone build every 2-3 jobs; push note each time.
 - 90 bag cellies survive a skip.
 
 ## 6. Campaign lane (Opus high), after 82 lands
+- ADDED 14 Dec PM (master 6): LEAGUE MAP above the 10-stop boards. Canva target first (original art): leagues as nodes on one glowing path (Lunar -> Galactic -> Intergalactic -> Universal), CONQUERED stamp on beaten ones, future leagues clouded with 'UNDISCOVERED · Something's out there. Keep climbing.' (D62), tap = teaser card only, side-mode cards on the map. Owner's reference: port/look/campaign_board/ref_owner_league_map_other_game.jpg (reference only, never copy).
 - 83 Lunar League presentation (hub, matchup card, standings, matchup intro, results).
 - Resume saves R5-R8 patch (already written).
 
