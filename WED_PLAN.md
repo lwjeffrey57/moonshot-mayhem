@@ -34,6 +34,8 @@ Phone build every 2-3 jobs; push note each time.
 
 - LOOP QUICK WINS lane (L4 ads by game count), owner 14 Dec: the placeholder-ads build needs a test-only counter (ads seen this session / today, games played) so he can playtest ad frequency himself; strip from release. See MONEY_GUIDE.md conservative math.
 
+- COSMETICS (Fable for the look), owner 14 Dec: BAT MASTERY V3 from port/look/mastery_target_canva_v3.jpg (D166): shared steps 1 GLOW, 2 ENERGY FLOW, 3 SWING STREAK (swing only + contact burst), 4 AURA (stance), all stacking; step 5 ASCENDED per family (wood fire grain, gem crystal core without whiteout, metal plasma arcs). Must read at the PLATE camera. Mastery also on WOOD bats. MOON ROCK + INLAY become standalone bats. Astra's pass = Proof/astra/mastery166 (what not to do). Then D171 Locker trail preview (trail cam angle) and trail mastery v3 (target to come).
+
 ## 4. Screens lane (Sonnet high; Opus where judgment is needed)
 - First-time experience: the three beats (location, aim, timing), "watch the zone", a one-line tip the first time each control shows (AIM, CONTACT, POWER, JUICE, OVERDRIVE).
 - 85 parts 2-3 (HBP/brawl after-effects like the web, outline to every edge).
