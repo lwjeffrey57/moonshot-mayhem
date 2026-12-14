@@ -104,3 +104,4 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - Shipped: ~20 owner calls ruled, RULED_TO_BUILD (37 rows), LANE_PACKS (Wed start), STOP_TWIST_DECK, OPEN_CALLS_SHEET cleared A-D; Wed wake scheduled.
 - Waste: 3 wrong facts given before checking (coins vs Moon Rocks, Juice/PERFECT window, D146 'ruled'); all corrected same hour.
 - Lesson/rule: before stating what the game does or what was ruled, grep OWNER_DECISIONS + the Unity code first (one cheap call beats a correction).
+- 14 Dec PM (master 6): told the owner the crowd look was never decided; it was ruled 11 Dec (space-suit fans + a few aliens) but lived only in BACKLOG.md. Lesson: search the whole repo (grep -r), not just OWNER_DECISIONS, before saying 'never decided'. The R-row backfill must sweep BACKLOG rulings too.
