@@ -50,5 +50,6 @@ Status: QUEUED → BUILDING → ON PHONE → OK'D (or HELD + why).
 | R35 | D6, 14 Dec | OVERDRIVE DUEL (OD vs OD) as a 1-on-1 FACEOFF: pitcher vs batter, tension and drama, both boosted stats + player cards side by side; must work on a phone (the old banner never did). Canva target first | Screens + Shows | before freeze | QUEUED |
 | R36 | D63, 14 Dec | OD HOMER SHOWS PASS: Unity's are far below the web game's; target = the web build's shows (clips side by side), then push past them | Shows (Fable for look) | before freeze | QUEUED |
 | R37 | D101, 14 Dec | BAT PATH revision + ZONE pass (owner plays zone a lot) | Hitting | after R16 | QUEUED |
+| R38 | owner, 14 Dec (loves it) | CUSTOMIZABLE BALLPARKS + PARK VARIANTS: park pieces as cosmetics AND stop variety (short porch, deep park, suspended structures...), each variant with accurate ground rules; design page first (what changes, cost per variant, launch vs update), stadium models must look good | Master design page; Shows + Art | page this week; build after | QUEUED |
 
 BACKFILL (not done yet): rulings in OWNER_DECISIONS.md DECIDED from before 14 Dec are not on this list. After the Wed reset a cheap helper checks each against the Unity repo and adds a row only for what is NOT built yet. Until then, older rulings can still slip.

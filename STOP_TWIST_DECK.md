@@ -159,3 +159,24 @@ Generator idea (master): a moment = GOAL (score / prevent / homer / hit / outs) 
 - YOUR HEROES: the run tracks your clutch moments (who hit the tying homer, who got the save) and names them on the stop cards and the boss card.
 - THE BOSS BUILD-UP: each stop card has one line about the boss ('Their ace hasn't lost at home all season'), so the final feels earned.
 - THE RUN RECAP: winning a league plays YOUR run's highlight reel: 4-6 best moments from the run, replayed with the trail cam, then the CONQUERED stamp; a share card for social (D125). This is the payoff screen players will remember and post.
+
+## 13. Owner's twist ratings + adds, 14 Dec PM
+- NEW STOP FAMILY: HR CHALLENGE STOPS: hit X total feet, Y in a row, Z moonshots, reach a score, hit N total.
+- T1 Low Gravity: MAYBE, must feel meaningfully different, fun, unique, never overdone.
+- T2 / T3 Wind out / in: MAYBE, interesting, unique not unfair; LORE QUESTION: wind in space (domes? atmosphere generators?) not settled.
+- T4 Night Game: CUT (not a twist).
+- T5 / T6 Short Porch / Deep Park: YES, LOVES IT -> grows into CUSTOMIZABLE BALLPARKS + PARK VARIANTS (cosmetics AND variety/new parks), like a shooter's map variants (e.g. suspended structures vs standard); stadium models must look good; ground rules must feel accurate. Big new system: R38.
+- T7 Dry Stop: OK, a counterweight to the positive twists.
+- T8 Full Tank: OK; also need TAMER options.
+- T9 Power Outage: change to ONE Overdrive per stop.
+- T10 Ace on the Mound: YES.
+- T11 Tired Bullpen: CUT (filler).
+- T12 Tight Zone: CUT. LORE: the league uses ROBO UMPS (no umpire twists).
+- T13 Rally Mode: CUT (not unique enough).
+- T14 Golden Inning: YES. ALT (owner): MOST HOMERS WINS (not most runs), an offense stop.
+- T15 Bounty: YES; XP bounty OK too if good for the loop and it can't be out-grinded (cap it).
+- T16 Hot Hand: depends on team stop vs player stop.
+- T17 Bad Blood: OK if not overdone.
+- T18 Double Header: YES, with pause and resume any time.
+- T19 Juice Pitcher: YES.
+- T20 Lefty Day: CUT for launch (no handedness matchups built yet).
