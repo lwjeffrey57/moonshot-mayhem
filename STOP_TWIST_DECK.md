@@ -1,0 +1,104 @@
+# Stop & twist deck (master 6, 14 Dec PM)
+
+For: D117 (what the launch campaign is) and D149 (start scrappy, earn your stars). Owner's conditions (14 Dec): real replay value, every run feels different, a clear reason to go again, grinders can't blow through it, every stop fun (no "get this over with" or "I already did that"), easy to understand for someone who never played a roguelite, good for grinding XP and cosmetics.
+
+**How to answer:** next to each stop, twist and boost, mark KEEP, CUT or MAYBE (or just list the ones you love and hate). Then the 5 calls at the bottom. Lanes prototype your top-rated twists Wed to Fri so you can feel them on the phone.
+
+---
+
+## 1. The shape (your structure, 14 Dec)
+
+**LEAGUE MODE: conquer the league, then ascend.**
+- One league = a board of 10 stops: 4 stops, a MINI-BOSS at stop 5, 4 stops, the BOSS at stop 10.
+- Lose a stop: replay that stop (free RUN IT BACK). No run resets. No roguelite words.
+- Beat the boss: the league is CONQUERED, and the next league's cloud lifts (at launch only Lunar is open; the rest say UNDISCOVERED).
+- Re-climb a conquered league at the next tier (ROOKIE, PRO, ALL-STAR, LEGEND, MOONSHOT, GALACTIC, INTERGALACTIC, UNIVERSAL): the stops and twists re-roll, the boss gets nastier, rewards go up.
+
+**ENDLESS: conquer the galaxy, sector by sector.**
+- Opens after your first league title.
+- Each SECTOR = 5 random stops with random twists, then a sector boss: the best team you've faced, at its strongest.
+- Sectors never end; each one is a notch harder and pays a bit more. Your best sector goes on a leaderboard.
+- Uses the same teams, so variety comes from stop types x twists x boosts x tiers (section 5 has the math).
+
+## 2. Stop types (mark KEEP / CUT / MAYBE)
+
+| # | Stop | What happens | Why it's fun | Risk |
+|---|---|---|---|---|
+| S1 | **Ballgame** | A normal 3-inning game | The baseline, the real thing | Gets old alone: always paired with a twist |
+| S2 | **Pitcher's Duel** | Their ace on the mound, low-scoring; win it 2-1 | Every run matters; one swing wins it | Needs pitching to feel good (Wed work) |
+| S3 | **Slugfest** | Both teams start juiced; outslug them | Homers everywhere; pure fun | Can feel random if pitching is weak |
+| S4 | **Comeback** | Start down 3 in the last inning | The "one more" stop; huge when you pull it off | Must be winnable, tuned by the bots |
+| S5 | **Hold the Lead** | Up 1, you pitch and field the last inning | Shows off pitching and defense | Only after pitching and defense are fun |
+| S6 | **Walk-Off** | Bottom of the last, tied, one run wins | Your opener design; instant drama, short | Short, so pays less |
+| S7 | **Bad Blood** | Rivalry game: hit batters, brawls likely, Overdrive after a brawl | The brawl from the old opener, now earned | Brawls must not feel cheap |
+| S8 | **Home Run Duel** | Batting only: out-homer their slugger in 10 swings | Uses HR Challenge; fast; a change of pace | Must not feel like a different game |
+| S9 | **Mini-boss (stop 5)** | Their second-best team, one boss quirk | A checkpoint that feels like a test | - |
+| S10 | **Boss (stop 10)** | Their best team, a signature ace, a boss quirk (e.g. he never throws the same pitch twice) | The wall you plan for; boosts matter here | Must be a test, never a paywall |
+
+## 3. Twists: one per stop, re-rolled each climb (mark KEEP / CUT / MAYBE)
+Cost: S = a settings change (cheap), M = a small new rule.
+
+| # | Twist | What changes | Why it might be fun | Cost |
+|---|---|---|---|---|
+| T1 | **Low Gravity** | Balls carry farther (moon gravity) | Moonshots everywhere; on-theme | S |
+| T2 | **Wind Blowing Out** | Fly balls carry to one side | Aim matters; pull hitters shine | S |
+| T3 | **Wind Blowing In** | Homers die at the track | Forces line drives and small ball | S |
+| T4 | **Night Game** | Lights on; homers off the lights count big | Spectacle; shows off the night look | S |
+| T5 | **Short Porch** | One fence much closer | Pick your spot; lefties or righties shine | S |
+| T6 | **Deep Park** | Fences pushed back | Only true bombs go; rewards strong bats | S |
+| T7 | **Dry Stop** | No Juice until your first homer | Earn your first one the hard way | S |
+| T8 | **Full Tank** | Both teams start with 3 bars | Fireworks from pitch one | S |
+| T9 | **Power Outage** | Overdrive lasts one swing | Make the one swing count | S |
+| T10 | **Ace on the Mound** | Their best pitch gets nastier | Study the pitcher, wait for a mistake | S |
+| T11 | **Tired Bullpen** | Their pitchers tire fast | Grind out at-bats, then pounce | S |
+| T12 | **Tight Zone** | A stingy umpire | Patience pays: walks, deep counts | S |
+| T13 | **Rally Mode** | Every hit gives +1 bar to both teams | Back-and-forth, big swings in score | S |
+| T14 | **Golden Inning** | Last inning: perfect swings get the Golden Swing | A guaranteed big finish | S |
+| T15 | **Bounty** | Every homer pays extra Moon Rocks | A reason to swing for the fences | S |
+| T16 | **Hot Hand** | LOCKED IN after one hit, not two | Streaks start fast | S |
+| T17 | **Bad Blood** (on any stop) | Brawls more likely | Chaos, but fair | M |
+| T18 | **Double Header** | Two short games back to back, win both | Longer stop for big rewards | M |
+| T19 | **Juice Pitcher** | Their pitcher throws Juice pitches early | Squaring up a Juice pitch feels huge | S |
+| T20 | **Lefty Day** | Their staff is all lefties | Your lineup choices matter | M |
+
+Rule: the twist is on the stop's card before you play. Never a hidden gotcha.
+
+## 4. Boost cards: pick 1 of 3 before the mini-boss and the boss (mark KEEP / CUT / MAYBE)
+Each lasts that game only. Earned by climbing, never sold.
+
+| # | Boost | What it does |
+|---|---|---|
+| B1 | **Start Hot** | Start with 2 Juice bars |
+| B2 | **Lefty Power** | Your lefties get +1 power step |
+| B3 | **Tired Ace** | Their ace starts the game gassed |
+| B4 | **Extra Rally Cap** | One free rally cap this game |
+| B5 | **Juice on Walks** | Walks give +1 extra bar |
+| B6 | **Closer's Surge** | Your Juice pitches cost half in the last inning |
+| B7 | **Big Ring** | Your contact ring is a little bigger this game |
+| B8 | **Clutch** | Bigger ring with runners in scoring position |
+| B9 | **Scouting Report** | See their ace's signature pitch coming once per at-bat |
+| B10 | **Overtime Overdrive** | Your Overdrive lasts one extra out |
+
+## 5. Will grinders blow through it? (honest content math)
+- **League mode at launch:** 1 league x 10 stops x 8 tiers = 80 stops. At ~5 minutes a stop plus some losses, that's about **8 to 10 hours**. A heavy grinder playing 2 hours a day finishes every tier in **about a week**.
+- **What keeps them after that:**
+  - **Endless sectors:** never run out; stop types x twists = 200 combinations before boosts and tiers, and each sector gets harder.
+  - **Leaderboards:** best sector and the weekly board give bragging rights.
+  - **Mastery and cosmetics:** trail and bat mastery, Locker unlocks, the Pass track.
+  - **Daily Challenge and streak.**
+- **What we still need:** an update every ~6 weeks that lifts a cloud: a new league (Galactic), new clubs (Los Dominicanos / Los Venezolanos, the three new clubs), and new twists. Grinders will finish things; the plan is that there's always a harder climb and something new coming.
+- **Honest risk:** with 5 clubs, the teams repeat. Twists and boss quirks hide it for a while, not forever. More clubs is the real fix, and that's after launch.
+
+## 6. Start scrappy, earn your stars (D149)
+- **Start:** one club (the Comets), rated lower (.92; your two best bats at 1.00). Real flaws, still able to homer in game 1 (Golden Swing and Juice help).
+- **Unlock the other clubs:** club 2 at your first league title, club 3 at level 10, club 4 at level 20, club 5 at level 30. Each club's star player is a trophy unlock (e.g. 25 homers with that club), with a reveal and a walk-up.
+- **Permanent upgrades you feel:** card levels 5 / 10 / 15 each add a power step (+~25 ft on homers), capped. The ring visibly grows; the trail tier shows it.
+- **Never sold.** Growth comes from playing; money comes from the Pass, cosmetics and ads.
+- **Why:** you said there's no sense of growth today. This is the growth, and it's what players come back for.
+
+## 7. Your calls
+1. **D117:** the climb (League mode + Endless sectors, no resets) at launch, true roguelite runs later as their own mode? **Rec: yes.**
+2. **D149:** start scrappy with one club and earn the rest? **Rec: yes.**
+3. **Stops:** which to KEEP / CUT. Rec: launch with S1, S2, S3, S4, S6, S7, S8, S9, S10; S5 (Hold the Lead) only once pitching and defense feel fun.
+4. **Twists:** which to KEEP / CUT. Rec: start with the cheap S-cost ones you like; lanes prototype your top 5 first.
+5. **Boosts:** which to KEEP / CUT. Rec: launch with 6 to 8.
