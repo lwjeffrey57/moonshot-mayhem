@@ -32,6 +32,7 @@ Status: QUEUED → BUILDING → ON PHONE → OK'D (or HELD + why).
 | R17 | Juice call 2, 14 Dec | HR Challenge OD split: 10 Swings = OD until a non-homer; Outs/Marathon = 3 OD swings, refill after 5 homers in a row (378a4ba7 was HELD: land it) | Campaign | Wed | QUEUED |
 | R18 | Juice call 3, 14 Dec (see first) | Catch-up (+1 bar per hit when down 3+, CPU too) behind a TEST switch; owner decides after seeing it | Campaign | with R16 | QUEUED |
 | R19 | Juice money, 14 Dec | One rewarded ad 'start with 1 bar' on a boss retry, beside the rally-cap ad (R7); one per attempt | Screens/campaign | with R7 | QUEUED |
-| R20 | owner, 14 Dec ('at some point') | HR Challenge BULLSEYE / target variant (BACKLOG: rings outside the park, bonus by band, own board); timing TBD: launch vs update 1 | Campaign + Shows | owner to set | QUEUED (timing open) |
+| R20 | owner, 14 Dec ('at some point') | HR Challenge BULLSEYE / target variant (BACKLOG: rings outside the park, bonus by band, own board); FIRST UPDATE (owner 'sure', 14 Dec) | Campaign + Shows | update 1 | QUEUED |
+| R21 | Juice call 1, 14 Dec | Start bars: 1 at ROOKIE/PRO, 0 from ALL-STAR up, every mode; boss cards may break it and say so; start-bar wording on mode cards | Campaign + Screens | Wed | QUEUED |
 
 BACKFILL (not done yet): rulings in OWNER_DECISIONS.md DECIDED from before 14 Dec are not on this list. After the Wed reset a cheap helper checks each against the Unity repo and adds a row only for what is NOT built yet. Until then, older rulings can still slip.
