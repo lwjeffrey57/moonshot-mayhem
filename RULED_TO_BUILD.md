@@ -34,5 +34,6 @@ Status: QUEUED → BUILDING → ON PHONE → OK'D (or HELD + why).
 | R19 | Juice money, 14 Dec | One rewarded ad 'start with 1 bar' on a boss retry, beside the rally-cap ad (R7); one per attempt | Screens/campaign | with R7 | QUEUED |
 | R20 | owner, 14 Dec ('at some point') | HR Challenge BULLSEYE / target variant (BACKLOG: rings outside the park, bonus by band, own board); FIRST UPDATE (owner 'sure', 14 Dec) | Campaign + Shows | update 1 | QUEUED |
 | R21 | Juice call 1, 14 Dec | Start bars: 1 at ROOKIE/PRO, 0 from ALL-STAR up, every mode; boss cards may break it and say so; start-bar wording on mode cards | Campaign + Screens | Wed | QUEUED |
+| R22 | D75, 14 Dec (owner asked to see it) | Juice PITCH KEY fire: render LOOK A (flames lean up, in the game now) and LOOK B (an even ring) as side-by-side stills on the real pitch wheel; no stills of B exist yet | Pitching (editor) | Wed, first hour | QUEUED |
 
 BACKFILL (not done yet): rulings in OWNER_DECISIONS.md DECIDED from before 14 Dec are not on this list. After the Wed reset a cheap helper checks each against the Unity repo and adds a row only for what is NOT built yet. Until then, older rulings can still slip.
