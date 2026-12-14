@@ -41,6 +41,17 @@ Owner, 14 Dec: "what can be done to prep agents on everything we've made progres
 - R23: trail mastery to port/look/trail_mastery_target_canva_v3.jpg (Fire / Aurora / Lightning x Base..Ascended); target vs game side by side.
 - R25: Equip = whole lineup; one-tap 'JUST FOR <PLAYER>' for bats + trails; SHUFFLE per slot (bat, trail, chain; never twice in a row).
 
+## FIELDING (Fable for motion; Opus high for bugs)  owner's #2 priority after pitching (added 14 Dec PM)
+Start from Astra's hand-offs (moonshot-unity, branch outside/astra, Handover/astra.md at 4f917282; stills in Proof/astra/):
+- RUNNING-CATCH GLOVE TIMING (Astra job 10, never finished): body and glove TURN to meet the ball, glove up late in rhythm with the stride, never the ball vanishing into the chest; don't touch ball flight or the fielding circle.
+- LOW LINE-DRIVE CATCH: Astra stopped at 28.4 cm off (target under 15): Handover/patches/astra_job10_lowcatch.* is the start point.
+- OF DIVES feel sluggish (esp. CPU): findings in Proof/astra/dives.
+- CF WALL pickup + crow hop + throw: Astra's OFF prototype + findings (Proof/astra/fielding_faults); Fable owns camera and motion.
+- 1B STRETCH (stretch 1-5 tries) + 1B airborne at the bag; plays at the bag (Showdown) + rockets to 1B (Astra jobs 5/8, not started).
+- Fielding fault stills index (job 9): Proof/astra/fielding_faults: work it top down.
+- Already ON PHONE from Astra (verify, don't redo): GLOVE FIT per-body palm socket (35 fielders) + steady mitt; catcher RECEIVING V2 (V3 is editor-only, failed its batting check).
+- Throw rule always: feet, shoulders, ball flight, target on one line (CLAUDE.md).
+
 ## SHOWS (Opus)  row R12
 - R12: effects side-by-side: our homer burst + trail vs FREE Unity Asset Store samples at the same framing, before any pack is bought (owner wants convincing examples; budget ~$100-250 only if it clearly wins).
 
