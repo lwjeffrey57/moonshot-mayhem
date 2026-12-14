@@ -144,3 +144,10 @@ Why this works for the loop: short scenarios fit a phone session, each has a cle
 - Principle: every moment comes in SIZES for variety: from one batter to three outs to X batters (e.g. 'retire the next 2', 'get 3 outs before 2 runs score', 'score 2 with 1 out left'). The same moment at a different size and count feels new on a replay.
 - Defense gets the same treatment: fun, exciting scenarios at different sizes.
 Generator idea (master): a moment = GOAL (score / prevent / homer / hit / outs) x SIZE (batters, outs, runs) x STATE (inning, score, runners) x OPPONENT x TWIST. A few dozen hand-tuned goals then make hundreds of distinct stops, and Endless sectors can pull from the same generator.
+
+## 11. PLAYER MOMENTS (owner, 14 Dec PM)
+"Individual player moments, e.g. get a hit with RAZOR in at least 1 of 3 at-bats, hit a homer with BRICKHOUSE to tie it" (genre reference: sports-game player challenges; our own versions only).
+- Adds a 6th building block to the generator: PLAYER (who must do it).
+- Build them around each player's PERKS so the moment fits him: RAZOR (Professional Hitter, two-strike ring) = 'get a hit with two strikes'; VREL (low-ball hitter) = 'drive a low pitch'; XENON (bad-ball hitter) = 'hit one out of the zone'; BRICKHOUSE (mistake crusher) = 'homer on a hanger to tie it'; GORMAK (pinch hitter) = 'pinch-hit homer'; your ace = 'strike out their cleanup man'.
+- Why: variety, players learn who their guys are (makes 'my squad' matter), a natural home for player cards later (D71) and for unlocking stars (D149: a new star's first stop is his own moment).
+- Rewards can be tied to that player (card XP, a trail mastery tick for his bat), which feeds the cosmetics loop.
