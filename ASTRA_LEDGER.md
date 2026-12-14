@@ -106,6 +106,12 @@ JOB 7 = THE FULL CLUB RECIPE, the same as the Vixens / 'Borgz / Bugz got (Unity 
 
 Rule for 3-7: no look changes without the owner (rule 15); each job its own patch and its own phone build note. Fable keeps the hard fielding animation work (gloves, crow-hop routes, post-throw frames, tracking cam, make-the-play cam).
 
+## WHERE ASTRA'S ANALYSIS LIVES (master 5, 14 Dec; all on GitHub, moonshot-unity branch outside/astra, 652 files)
+- Handover/astra.md: STATUS + one hand-off section per unfinished job (read first).
+- Handover/astra-wip-1214/: drafts + findings: sweep-* (status sweep, incl. daily42 streak payoff), audit1-* (throw-line), textaudit-*, handed-* (+ roster CSVs: handedness sweep), strings-3.csv (copy pass), audio-* (sound/haptic coverage), soakprep-* (CPU soak), job8-*, job9view-*, 943-*/948-* (flight, HUD over pitches, wall), boardprep-1 (D169), d166/d167 perf hand-offs.
+- Proof/astra/<job>/: stills + READMEs: loop11 (job 11 loop + progression audit), fielding_faults, dives, p14 (pitching strategy findings), ballFlight, receivingV2/V3, stretch1-5 + stretchRetry, gloveFit, lowG (low catch), comebacker, d158, distance165, mastery/mastery166, locker162, bends163, sky168, twinkle167, geode.
+- Not on GitHub: a capture script at /private/tmp on the owner's Mac (receiving V3 batting check; noted in the hand-off).
+
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
