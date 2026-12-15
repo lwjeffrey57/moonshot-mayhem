@@ -121,6 +121,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 14 Dec 8:18 pm ET | R63 a finished league stop no longer rolls into PLAY BALL (delayed batting call + hitter reload after the pitching half; stop settles once, board holds) | aa3b9013 | (not landed) | U1214.2016-ASTRA | master 6 PASS (scenario traces) | ON PHONE, device unverified |
 | 14 Dec 8:02 pm ET | R57 START touch no longer becomes a swing (menu touch ids consumed at handoff; all menu-to-play paths) | 9bd6f90f | (not landed) | U1214.1959-ASTRA | master 6 PASS (synthetic-touch run) | ON PHONE, real thumb unverified |
 | 14 Dec 7:51 pm ET | R59 matchup row: pitcher + batter cards in one slim row under score/diamond, all handedness; camera unchanged | 515c7a64 | (not landed) | U1214.1946-ASTRA | master 6 PASS (8 renders opened) | ON PHONE, device look unverified |
 | 14 Dec ~10:12 am ET | BALL FLIGHT (TEST, Pause row, OFF): seam roll per pitch, clean release, ball visible through the catch; 150 matched pairs same outcome. Receiving V3 editor-only (batting pairs failed). Known: upper HUD covers 6 pitch/hand pairs | 67775d4e (tag 09ca06d7) | (not landed) | U1214.1012-ASTRA | master 5: fast lane, seam stills spot-checked (one row looks broken: Wed) | ON PHONE; OWNER: 'doesn't seem too much different' (visual-only pass doesn't read at game speed; real flight change = P14, Claude Wed) |
