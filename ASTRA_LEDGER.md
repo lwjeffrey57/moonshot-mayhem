@@ -121,6 +121,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 15 Dec 12:15 am ET | R75 badge chips without the dark line + R76 Trophies list stops above BACK; AM SUMMARY; queue complete, hand-off 5f3e982d | eba12b49 + e5cf9c1d | (not landed) | U1215.0012-ASTRA | master 6 PASS | ON PHONE (final of the night) |
 | 15 Dec 12:05 am ET | R52 spray chart arcs readable: outlined, colored by landing type, 30% wash, landing rings, labels on leader lines; gold longest | b4cb8b66 | (not landed) | U1215.0002-ASTRA | master 6 PASS (upright opened) | ON PHONE, legibility unverified |
 | 14 Dec 11:52 pm ET | R74 trails readable from overhead (~5x on screen) and blimp (~2x); close views unchanged | 1f19b4b3 | (not landed) | U1214.2349-ASTRA | master 6 PASS | ON PHONE, perf unverified |
 | 14 Dec 11:37 pm ET | R17 + R21 Juice rules: Classic/Marathon 3 OD swings + recharge on 5, Ten Swings unlimited until a non-homer; start bars 1 ROOKIE/PRO, 0 ALL-STAR+ (HR Challenge, Daily, card overrides excepted) | 375cb8ee | (not landed) | U1214.2334-ASTRA | master 6 PASS | ON PHONE, feel unverified |
