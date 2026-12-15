@@ -80,6 +80,7 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 | 15 | R58 (D157): held GONE!/boom/trail duck on rare high long-hang flies + barely-out topspin liners, row HELD CALL | same post | OPEN |
 | 16 | R27: verify TOUCH distance = true flat distance (10 seeded homers), then tiny wall-scraper carry boost behind a test row | same post | OPEN |
 | 20 | R24 LOCKER TRAIL PREVIEW REDO (owner: 'this sucks', phone_260): real 3D ball + real TrailFx emitter, equipped skin + mastery step, trail-cam framing | PR #1 15 Dec ~5:25 am | OPEN, right after the R72 guard fix (before R78) |
+| 21 | R82 CONTACT HAPTICS: homer floor on the contact buzz (weak-contact homers still felt; no-doubters biggest), row OFF = today | PR #1 15 Dec ~6:10 am | OPEN, after R24 + R79 |
 | 19 | R78 SPRAY CHART: keep the new thick trails + labels; no ring on the ball or at landings; real 3D ball in flight instead of the 2D icon | PR #1 15 Dec ~5:10 am (owner stills phone_258/259) | OPEN, right after the R72 fix (before R77) |
 | 18 | R77 TERRAIN V2: break the ground repeat (multi-scale + albedo noise) + 6-10 big deep craters baked into the existing mesh, no frame cost, row TERRAIN V2 | PR #1 15 Dec ~5 am (owner screenshot phone_257) | OPEN, after the R72 fix, before R58 |
 | 17 | R33: Tripo contact sheet, every body + prop, front/side, Proof/astra/tripo_sheet/ (read-only) | same post | OPEN |
