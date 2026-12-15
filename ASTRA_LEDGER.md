@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~1:25 pm ET (MASTER 8, PR #1): CPU HR in-box reaction stays with Fable 2 (R95, same show/cam files, D185 no overlap); Astra writes a read-only hook note in Handover/ for Fable. Owner: 1253 flight + R10 improved; low-away slider tracking still open. R147 (trail cam RF concourse) assigned after pitching/defense.
 - 15 Dec ~1 pm ET (MASTER 8, PR #1): PASS for phone 0d595508 ball flight + seams (SL.mp4 frames + FASTBALL-R-turn opened; ball small mid-flight at game speed, watch). 1214 installed 12:17 ET.
 - 15 Dec ~12:20 pm ET (MASTER 8, PR #1): GO on Pause persistence (mm_trial_* PlayerPrefs, test builds only): all under !MOONSHOT_RELEASE + release-compile test, restore-defaults clears them, relaunch still, listed rows only; after current pitching job, not ahead of defense.
 - 15 Dec ~12:15 pm ET (MASTER 8, PR #1): PASS for phone through 1a95300a: df464423 Home field (4 stills opened; watch PLAY glow on gray), 5d79e3fd Juice ignition sound, 1a95300a R10 change speeds (double-gated off in release). R92 (CPU bat slow, defeated pose rushed) -> Fable Wed, Astra hands off. Pause-choices-remembered = save change, propose keys first.
