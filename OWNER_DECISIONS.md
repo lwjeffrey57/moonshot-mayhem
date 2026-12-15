@@ -4,6 +4,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
+- D183 UNIFORMS (owner 15 Dec: 'our players don't even wear baseball uniforms lol. It might fly but idk', worried code-painted ones look cheap): keep as is, or teams in uniforms? Rec: decide from a one-player test three ways (code-painted, Tripo re-gen in uniform, licensed pack) side by side at plate view and close-up. Row R126.
+
 - D181 LEAGUE MODE NAME (owner 15 Dec: maybe CAMPAIGN / CONQUEST / CAREER / SEASON / SEASONS instead of LUNAR LEAGUE).
 
 - D179 CELLY PLACEMENT CHOICE (owner 15 Dec, leaning YES: 'more freedom of expression, not overwhelming for people who don't care'): master rec: every celly is tagged with where it fits (BOX / HOME PLATE / BASES; bat drops and pimp jobs = BOX only); default AUTO (the game picks, nothing to set); a Locker 'CELLYS' page lets players pin one per slot. Timing: needs the owner's in-the-box follow-through mocap; rec = AUTO + tags at launch, the Locker slot picker in update 1. Owner to confirm launch vs update 1.
