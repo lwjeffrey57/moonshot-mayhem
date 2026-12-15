@@ -121,6 +121,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 14 Dec 10:59 pm ET | R66B air props stay on their own paths (no sliding to the ball), mesh-accurate hits, reachability plotted | b4a2ecaa | (not landed) | U1214.2255-ASTRA | master 6 PASS | ON PHONE, perf unverified |
 | 14 Dec 10:38 pm ET | R54 OVERDRIVE READY call 3.2 s -> 1.5 s so the batter card is readable (~1.9 s) | b004520d | (not landed) | U1214.2236-ASTRA | master 6 PASS | ON PHONE, feel unverified |
 | 14 Dec 10:29 pm ET | R61 pitching camera holds still from release to catch (default); Pause ZOOM ON restores the push | 72674969 | (not landed) | U1214.2226-ASTRA | master 6 PASS (per-frame FOV) | ON PHONE, feel unverified |
 | 14 Dec 10:17 pm ET | R26 scripted opener only on a fresh profile's first Exhibition; Replay Tutorial in Settings > Help; campaign stops keep their situation; ordinary brawls/OD still possible | 6313f82a | (not landed) | U1214.2214-ASTRA | master 6 PASS | ON PHONE, device unverified |
