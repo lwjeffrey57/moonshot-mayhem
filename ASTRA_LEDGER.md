@@ -121,6 +121,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 14 Dec 11:37 pm ET | R17 + R21 Juice rules: Classic/Marathon 3 OD swings + recharge on 5, Ten Swings unlimited until a non-homer; start bars 1 ROOKIE/PRO, 0 ALL-STAR+ (HR Challenge, Daily, card overrides excepted) | 375cb8ee | (not landed) | U1214.2334-ASTRA | master 6 PASS | ON PHONE, feel unverified |
 | 14 Dec 11:20 pm ET | R71 batting aim: one soft tick per zone exit (mound hum audited, too faint at the edge -> Claude haptics pass) | ad831946 | (not landed) | U1214.2318-ASTRA | master 6 PASS | ON PHONE, feel unverified |
 | 14 Dec 11:10 pm ET | R36ab OD behind-hitter cam: no satellite/saucer/beam in frame, rise held 1.10 -> 1.65 s | 22b569ec | (not landed) | U1214.2307-ASTRA | master 6 PASS | ON PHONE, landscape unverified |
 | 14 Dec 10:59 pm ET | R66B air props stay on their own paths (no sliding to the ball), mesh-accurate hits, reachability plotted | b4a2ecaa | (not landed) | U1214.2255-ASTRA | master 6 PASS | ON PHONE, perf unverified |
