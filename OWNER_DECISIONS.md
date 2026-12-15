@@ -113,6 +113,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 15 Dec | D188 EDITOR SHIFTS from Wed: Claude Foreman has the Mac's Unity 6 am-6 pm ET, Astra 6 pm-6 am, one Unity open at a time, written hand-offs on PR #1 with disk checks. Owner: 'Shifts seems reasonable if it's the most effective and efficient method and it's smooth between hand offs and the Mac is cycling storage dumps correctly and there's no miscommunication'. Protocol in RULED_TO_BUILD R148. | master chat |
 | 15 Dec | D173 SMART SKIP: YES ("sure. would love the skips to be as smooth and well timed as possible"). Tap 1 = jump to the result (runners on final bases) + a short celly beat at the bag; tap 2 skips that; never a runner between bases, never a cut celly; transitions eased, no hard pops. | RULED_TO_BUILD R45 |
 | 15 Dec | D186 CRATER BATTER'S EYE: YES, behind a switch and/or as a FIELD VARIANT cosmetic (like the planned variable dimensions, R38). A crater that doubles as the batter's eye with a feature that goes off on every homer; he picks the feature from 3 Canva mocks. | master chat |
 | 15 Dec | D185 ASTRA RUNS ALONGSIDE CLAUDE every day until the 29 Dec freeze (not only a backup). Split by strength (Astra: spec + test jobs; Claude: taste/feel), no overlapping files, every item still through the master's gate and tagged. Owner: 'sure but let's be mindful of usage for both'. | master chat |
