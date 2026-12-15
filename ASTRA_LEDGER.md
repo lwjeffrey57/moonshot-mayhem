@@ -176,6 +176,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~7:55 am ET (master 7): R82 005a8b8e verified (Release || _homerBuzz): PASS, installing.
 - 15 Dec ~7:40 am ET (master 7): R82 248afb98 FIX one line (release gate disabled the homer floor in release: use Release || _homerBuzz), then PASS; table OK (homers floor step 4, no-doubter 7).
 - 15 Dec 5:49 am ET: R24 f03598f5 + R79 baeed114 ON PHONE U1215.0546-ASTRA.
 - 15 Dec ~7:20 am ET (master 7): R79 baeed114 PASS for phone with R24 (overhead/blimp/skip trail matched to trail-cam weight; port/look/astra_r79_check_1.jpg). Watch: overhead tail short.
