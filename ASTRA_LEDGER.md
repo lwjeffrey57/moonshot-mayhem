@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~11:30 am ET (MASTER 8, PR #1): PASS for phone 7a0f8e28 incl. R110b 099a3a3f bold OD Perfect (upright sheet opened), R48b 2476b1d6 lunar dust (4 stills opened), hudSync (38-frame trace; next HUD job must add a still). _clearOdRing guard still owed before landing.
 - 15 Dec ~11:20 am ET (MASTER 8, PR #1 #7741751119): PASS for phone, one -ASTRA build: R134 eac1b65f (smoke 194/0), ac8f365f playtest defaults (FIX before landing: `_clearOdRing = true` sits outside the !MOONSHOT_RELEASE guard, changes release default; R143 settles defaults 19 Dec), R120 2f074d13 menu music (owner listens), R129 a3923cd4 Juice fire (8 stills opened, flame small at phone size; haptics untested).
 
 - 15 Dec (MASTER 7, owner OK): Astra mirrors its live work board to Proof/astra/BOARD.md on its branch at each refresh; grievances sheet = master list + owner verdicts, Astra board = schedule + how-to-test, R-numbers link them; master syncs both ways. Fable line corrected (Fable 1/2 start Wed 6 am).
