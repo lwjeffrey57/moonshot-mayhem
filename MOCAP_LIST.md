@@ -17,6 +17,7 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 | M10 | PITCHER K CELLYS + TAUNTS (owner 15 Dec: 'the game is still missing a lot of the flair/taunting I want before launch'): 6-10 takes: fist pump off the mound, glove pop, the stare-down walk off, finger guns, 'sit down' point at the batter, shush, chest pound, hat tip, dust off the shoulder, a big scream for inning-ending K's | R100, mound | 15 Dec | TO CAPTURE (launch) |
 | M11 | HITTER FLAIR + TAUNTS: admire variants (2-3), bat flip, bat drop, slow trot start, point to the dugout, pound the chest, 'too small' gesture at the pitcher, taunts at 1B/2B/3B after extra-base hits, a reaction to a bad call | R95, D179 | 15 Dec | TO CAPTURE (launch) |
 | M12 | PITCHER/BATTER REACTIONS: frustrated after giving up a homer, kicking dirt, slamming the bat after a K, glaring at the ump | variety | 15 Dec | TO CAPTURE (nice to have) |
+| M13 | CATCHES AT THE BAG: taking throws at 1B/2B/3B/home (stretch, short hop, high throw), applying TAGS on sliding runners at each base, a sweep tag, a catcher's tag at the plate (owner: 'I owe you more catches at the bag') | R115, R114 | 15 Dec | TO CAPTURE (launch) |
 | M3 | Seated fan idles / cheers (if Mixamo looks off on raked rows) | R49 fans | 14 Dec | OPTIONAL |
 
 ## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
