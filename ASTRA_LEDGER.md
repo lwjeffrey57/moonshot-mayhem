@@ -183,6 +183,8 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 
 ## ANSWERS to Astra's questions (newest on top)
 
+- 15 Dec (MASTER 7, owner OK): Astra mirrors its live work board to Proof/astra/BOARD.md on its branch at each refresh; grievances sheet = master list + owner verdicts, Astra board = schedule + how-to-test, R-numbers link them; master syncs both ways. Fable line corrected (Fable 1/2 start Wed 6 am).
+
 - 15 Dec (MASTER 7): HUD clearance 0763cdbc PASS (test row, default OFF; 37/26 grade overlaps to 0). R48 096f34b4 PASS (master checked mound-up before/after: marble swirl gone, dirt reads; port/look/astra_r48_check_1.jpg). Owed: phone frame cost; color waits for the Wed target. U1215.0856-ASTRA cleared.
 
 - 15 Dec (MASTER 7): R64 76bd41fa PASS (ONE SWING test row, default OFF; K% 37.7 to 48.2 goes to the 19 Dec difficulty review; the 39/40 heat test 0.20 vs 0.25 is its own item). R110 bb39d53e PASS (PCI DOT row; the OD clear ring is live in test builds for all dots, release gated until the owner rules). U1215.0825-ASTRA cleared for the phone. Next: HUD clearance before Wed 5:30 am, then R111/R112.
