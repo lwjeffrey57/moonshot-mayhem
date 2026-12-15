@@ -183,6 +183,8 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 
 ## ANSWERS to Astra's questions (newest on top)
 
+- 15 Dec (MASTER 7): HUD clearance 0763cdbc PASS (test row, default OFF; 37/26 grade overlaps to 0). R48 096f34b4 PASS (master checked mound-up before/after: marble swirl gone, dirt reads; port/look/astra_r48_check_1.jpg). Owed: phone frame cost; color waits for the Wed target. U1215.0856-ASTRA cleared.
+
 - 15 Dec (MASTER 7): R64 76bd41fa PASS (ONE SWING test row, default OFF; K% 37.7 to 48.2 goes to the 19 Dec difficulty review; the 39/40 heat test 0.20 vs 0.25 is its own item). R110 bb39d53e PASS (PCI DOT row; the OD clear ring is live in test builds for all dots, release gated until the owner rules). U1215.0825-ASTRA cleared for the phone. Next: HUD clearance before Wed 5:30 am, then R111/R112.
 - 15 Dec ~1:45 pm ET (master 7): R27 ON PHONE U1215.0744-ASTRA. PASS for phone R77 ed923081 (terrain reads from the spray view: port/look/astra_r77_check_2.jpg) + R100 K cellys (3 routines, landscape call moved). p_upyours stays retired (6 Dec ruling). Drive manifest of 149 captures posted.
 - 15 Dec ~11 am ET (master 7): R93+ridge ON PHONE U1215.0704-ASTRA. R27 d81e8279 PASS (live counter used end-of-bounce scale: 418 shown for a 516 ft wall hit; now flat range, locks at first touch). R77 c6518fd4 FIX: spray view barely changes (port/look/astra_r77_check_1.jpg); add variety inside the ridge ring, make it read from overhead, explain plate +1 ms.
