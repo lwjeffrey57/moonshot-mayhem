@@ -4,7 +4,6 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
-- D180 KEEP THE CONTACT SWING? (owner 15 Dec copy review: 'need to think through whether or not we're even keeping contact swing'; ties to the tutorial + default swing/PCI rethink and D175 one swing).
 - D181 LEAGUE MODE NAME (owner 15 Dec: maybe CAMPAIGN / CONQUEST / CAREER / SEASON / SEASONS instead of LUNAR LEAGUE).
 
 - D179 CELLY PLACEMENT CHOICE (owner 15 Dec, leaning YES: 'more freedom of expression, not overwhelming for people who don't care'): master rec: every celly is tagged with where it fits (BOX / HOME PLATE / BASES; bat drops and pimp jobs = BOX only); default AUTO (the game picks, nothing to set); a Locker 'CELLYS' page lets players pin one per slot. Timing: needs the owner's in-the-box follow-through mocap; rec = AUTO + tags at launch, the Locker slot picker in update 1. Owner to confirm launch vs update 1.
@@ -108,6 +107,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 15 Dec | D180 DROP THE CONTACT SWING (button): "let's do away with contact swing honestly and keep its contact type for now when the user makes contact with that part of the PCI" = D175 one swing (R64) becomes the plan. Balance by playtest: not too easy, outer-ring contact must not turn into too many hits; outer-ring ball flights must READ off-center (far from middle-middle of the ball). | RULED_TO_BUILD R64 |
 | 15 Dec | D178 TWO FABLE CHATS IN PARALLEL from Wed: fielding (Fable 1) + OD homer shows R86 (Fable 2): "parallel is fine if it's efficient, accurate and effective". Master pauses Fable 2 first if usage runs hot or its first proof misses. | LANE_PACKS.md |
 | 15 Dec | D177 PITCHING CAMERA: NO ZOOM-IN while pitching ("I think the no camera zoom in when pitching helps"): the pause-row ZOOM OFF becomes the default. | RULED_TO_BUILD R91 |
 | 15 Dec | D176 DAILY STREAK COUNTS ANY FINISHED PLAY: "tie the streak to just completing a game/round/stop/challenge instead of just the daily challenge if that's simple enough". Master's read (simple): a day counts the first time you FINISH any game, HR Challenge round, campaign stop or the daily challenge, win or lose; quitting mid-game doesn't count. Rain Delay rules (D133) unchanged. | RULED_TO_BUILD R89 |
