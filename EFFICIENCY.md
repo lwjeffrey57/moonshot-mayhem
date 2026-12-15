@@ -6,6 +6,7 @@ Owner, 10 Dec: "how can we learn from today and make tomorrow even more efficien
 1. **Morning:** read the newest scorecard and the RULES IN FORCE below; set the day's usage budget and the build slots; say both to the owner in his first report.
 2. **Through the day:** when something wastes time or tokens, add one line under today's WASTE right away (not from memory at night).
 3. **End of day / hand-over:** fill in the scorecard, write 3 lessons, turn at most 2 of them into new RULES IN FORCE (or retire a rule that didn't help), and tell the owner the score in 3 lines.
+- (15 Dec, D185) Two engines, one queue: Astra (owner's Codex) takes spec+test jobs, Claude takes taste/feel; route each row the moment it's written; never two engines on the same files; watch BOTH usages (Astra reports Codex usage daily; master checks Claude usage at noon and 6 pm).
 4. A rule stays only if it shows up in the numbers. Check each rule's effect after 2 days.
 
 ## DAILY REPORT (owner, 11 Dec: run it every day usage allows; lives HERE in the repo so every master and lane can read it; the owner gets a short version in chat)
