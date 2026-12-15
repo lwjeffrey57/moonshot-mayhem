@@ -1,5 +1,7 @@
 # Mocap the owner will capture (started 14 Dec)
 
+LAUNCH CUT-OFF (master 15 Dec): captures in by ~MON 21 DEC so they can be imported, tagged and checked before the 29 Dec freeze. Priority for launch: M10, M11, M6/M7 (ump), M1/M2 (DP), M5 (errors).
+
 Owner, 14 Dec: "mocap animation is something i need to grind out soon. would love as much variety as possible for replayability/loop" (D66). Lanes add a line when a motion needs his capture; he ticks it when sent. Variety beats count: several takes of each.
 
 | # | Motion | Why / where it's used | Asked | Status |
@@ -12,6 +14,9 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 | M7 | PLATE UMPIRE everyday calls: 2-3 strike calls, a ball (subtle), an out and a safe at the plate | R99 | 15 Dec | TO CAPTURE |
 | M8 | IN-THE-BOX follow-through cellys: bat drops, bat flips, pimp jobs (box-only cellys) | R95, D179 | 15 Dec | TO CAPTURE |
 | M9 | BIG SWING-AND-MISS re-take: massive cut that loses balance (only if Fable's retime of the old clip can't sell it) | R81 | 15 Dec | MAYBE |
+| M10 | PITCHER K CELLYS + TAUNTS (owner 15 Dec: 'the game is still missing a lot of the flair/taunting I want before launch'): 6-10 takes: fist pump off the mound, glove pop, the stare-down walk off, finger guns, 'sit down' point at the batter, shush, chest pound, hat tip, dust off the shoulder, a big scream for inning-ending K's | R100, mound | 15 Dec | TO CAPTURE (launch) |
+| M11 | HITTER FLAIR + TAUNTS: admire variants (2-3), bat flip, bat drop, slow trot start, point to the dugout, pound the chest, 'too small' gesture at the pitcher, taunts at 1B/2B/3B after extra-base hits, a reaction to a bad call | R95, D179 | 15 Dec | TO CAPTURE (launch) |
+| M12 | PITCHER/BATTER REACTIONS: frustrated after giving up a homer, kicking dirt, slamming the bat after a K, glaring at the ump | variety | 15 Dec | TO CAPTURE (nice to have) |
 | M3 | Seated fan idles / cheers (if Mixamo looks off on raked rows) | R49 fans | 14 Dec | OPTIONAL |
 
 ## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
