@@ -20,6 +20,8 @@ WHY: 20 Astra jobs are ON THE OWNER'S PHONE (U...-ASTRA builds) but NOT LANDED i
 2. Build once from main with all of them and check it matches U1214.1012-ASTRA (same rows ON/OFF) before any new lane work lands.
 3. Then the lane queue.
 
+ASTRA BACK 15 Dec (queue on PR #1: R59, R57, R63, R70-contact, then R26, R61, R54, R65 step 1, R66B, R36ab, R71 tick, R17+R21). Lanes SKIP any row Astra posted as CLAIMED; land Astra's finished jobs with the rest.
+
 ASTRA'S UNSHIPPED FINDINGS, now owned by lanes (Handover/astra.md at 4f917282 on outside/astra):
 - PITCHING: P14 findings (Proof/astra/p14) -> R9/R10/R11; ACE stretch passes 1-5 (Handover/patches/astra_stretch.md: lead leg sweep + hands 42 cm off the glove at reset) -> Fable; Receiving V3 (editor only, failed the batting pairs) -> retry.
 - FIELDING: running catch (job 10), low catch patch, dives, CF wall prototype, 1B stretch, fault stills -> FIELDING pack below.
