@@ -83,6 +83,7 @@ Start from Astra's hand-offs (moonshot-unity, branch outside/astra, Handover/ast
 
 ## FABLE 2 (also R104 trail-cam hitch over the halo/objects: plan the path ahead, fade thin objects, no dodge) (OWNER 15 Dec ~9:50 am: PARALLEL OK 'if it's efficient, accurate and effective'): start a SECOND Fable chat Wed 6 am on R86 OD shows alongside Fable 1 on fielding. Guardrails: each has a target (web build side-by-side for R86), one patch = one proof, Foreman owns the editor queue, master watches usage at noon and 6 pm and pauses Fable 2 first if pacing runs hot or its first proof misses.
 - ADDED 15 Dec evening: R122 more camera angles + fix the side angle tried a week or two ago (with R86/R107); R121 wire the in-box finish / rounding-first / scoring-at-home pools once his mocap lands (tags per D179).
+- ADDED 15 Dec evening: R43 LOCKED IN rework (one sequence with the celly, homers too, real fire, body moment + ignition, harder call) after the R86 first proof; shares the fire look with R42/R118.
 
 ## FABLE NEXT (after the fielding pass)
 - R107 LONG-HOMER VARIETY (landing-spot cam, 3D mini-park, mid-flight angle switch, leaving shot; never twice running) and R108 BRAWLS (replace the combo punches with the owner's fight captures) are Fable's too.
