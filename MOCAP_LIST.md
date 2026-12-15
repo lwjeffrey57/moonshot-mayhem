@@ -1,5 +1,7 @@
 # Mocap the owner will capture (started 14 Dec)
 
+OWNER CHECKLIST PAGE (15 Dec): https://claude.ai/artifact/4ahtDK6eX69jBcKhY3KSYB (ticks save on his device; he pastes "Copy what's done"). Keep it in step with this file.
+
 LAUNCH CUT-OFF (master 15 Dec): captures in by ~MON 21 DEC so they can be imported, tagged and checked before the 29 Dec freeze. Priority for launch (updated 15 Dec evening): SESSION 1 = M13, M21, M19, M17, M16 (plays at the bag + outfield, fixes the most visible fielding rows); SESSION 2 = M10, M11/M8, M14, M15, M20 (cellys + swagger); SESSION 3 = M6/M7 (ump), M22 (stances), M1/M2 (DP), M5 (errors), M18 (dives); optional M9, M12, M23, M3.
 
 Owner, 14 Dec: "mocap animation is something i need to grind out soon. would love as much variety as possible for replayability/loop" (D66). Lanes add a line when a motion needs his capture; he ticks it when sent. Variety beats count: several takes of each.
