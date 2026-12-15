@@ -170,6 +170,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~5:30 am ET (master 7), owner trail ruling (R79): trail cam untouched (reference); overhead homer shot + skipped-ahead ball match it (thin the overhead); spray chart stays thick. Bundled with the R72 guard fix.
 - 15 Dec ~5:00 am ET (master 7), R72 correction 03290a1e: FIX: restore the zone + release corridor guard (dropped with the old disc) for the head and trail during Windup/Pitch, then PASS. 'Thinner overhead trail' HELD: conflicts with the owner's 5:10 am R78 note (likes the thick spray trails); master confirming with him.
 - 15 Dec ~4:30 am ET (master 7), R47 fresh profile: LEVEL 1 / 0 XP like the real first run = yes; the fresh career must PERSIST across app kills (second key namespace, e.g. mmf_), real save never touched while ON, separate RESET FRESH PROFILE with confirm; test builds only.
 - 15 Dec 4:10 am ET (master 7), R46: late taps after the plate cross drew a WAY LATE swing animation with BALL called (Dec 2 practice-swing window). GO: a tap within 100 ms after the mitt on an out-of-zone pitch = a swing (whiff/strike); after that, no swing animation on a called ball; row LATE SWING COUNTS (default ON, OFF = today); called strikes, robo-ump and skips untouched.
