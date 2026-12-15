@@ -30,6 +30,12 @@ ASTRA'S UNSHIPPED FINDINGS, now owned by lanes (Handover/astra.md at 4f917282 on
 - SCREENS: HUD clearance (upper HUD covers 6 pitch/hand pairs) -> with R59; job 12 campaign board test.
 - AUDITS (Handover/astra-wip-1214/): status sweep (sweep-*), throw-line (audit1-*), text-over-players (textaudit-*), handedness (handed-* + CSVs), copy pass (strings-3.csv -> D67), sound/haptic coverage (audio-* -> R70/R71), CPU soak prep (soakprep-*). Each lane reads its audit before starting.
 
+## FROM ASTRA'S UNFINISHED ANALYSIS (master 7, 15 Dec): Claude lanes start from these, not from scratch
+- PITCHING: HUD clearance drafts (W/astra-948-0/3/5, W/astra-943-0 frames), ball-flight four-seam trial (W/astra-943-1, 948-1), receiving V3 (W/astra-948-4.md, Handover/receiving_motion_review.md).
+- FIELDING (Fable): wall throw (W/astra-943-5.*), stretch 5 (Handover/patches/astra_stretch.md), job 8 plant, job 9 frames, P/lowG; Astra's F3 throw-line table when it lands.
+- CAMPAIGN: D169 board prep (W/astra-boardprep-1.md), loop11 findings (P/loop11).
+- SHOWS/Fable R86: D158 overhead (P/d158).
+
 ## PITCHING (Opus high; Fable for feel)  rows R22, R9, R10, R11, R16, R18
 - ADDED 15 Dec (owner): R91 zoom-in OFF: ALREADY DONE by Astra (owner liked it), just confirm the default after the landing; R92 CPU BATTER SWINGS + LOADS timing and believability from the pitching cam (Fable for feel, reference clips first): high on the list after R59/R22.
 - FIRST, before R22 (owner: ASAP): R59 pitching camera righty-vs-righty: placards cover the pitcher (port/look/phone_254). Slim matchup bar at the top for every handedness; the cam solve keeps the pitcher's full body clear; stills for all 4 matchups.
