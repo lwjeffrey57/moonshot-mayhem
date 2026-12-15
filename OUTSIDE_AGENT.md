@@ -60,6 +60,7 @@ In the design repo (`gh repo clone lwjeffrey57/moonshot-mayhem` into a scratch f
 8. `LANES.md` sections: "Rules for every lane", "FAST TESTS ONLY", "SCRATCH COPIES", "THREE-LINE REPORTS", "BUILD TO THE APPROVED UI v1 PAGES", "Sounds: never remove", "The earned rule".
 9. `LOOP.md` (the loop audit and plan L1-L9) and `OWNER_DECISIONS.md` (open rows on top; a DECIDED row is law).
 10. `UNITY_FIRST.md`: where Unity is ahead of the web build (the web build is NOT the reference there).
+11. `GRIEVANCES.md` (on branch `claude/serene-allen-b7ek6h`): the owner's grievance list, mirrored from his sheet. You write back ONLY in `Proof/astra/GRIEVANCES_ASTRA.md` on your branch (format in the file's header). Added 15 Dec at the owner's ask.
 
 ## 2b. What you're here for
 Read "When to use Astra" at the top of `ASTRA_LEDGER.md`: the kinds of jobs you get and the ones that stay with the Claude lanes and Fable. If a job you're given drifts into the second list (hitting feel, show cameras, hard animation polish, release/accounts), stop and ask in the PR thread.
