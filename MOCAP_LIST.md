@@ -18,6 +18,8 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 | M11 | HITTER FLAIR + TAUNTS: admire variants (2-3), bat flip, bat drop, slow trot start, point to the dugout, pound the chest, 'too small' gesture at the pitcher, taunts at 1B/2B/3B after extra-base hits, a reaction to a bad call | R95, D179 | 15 Dec | TO CAPTURE (launch) |
 | M12 | PITCHER/BATTER REACTIONS: frustrated after giving up a homer, kicking dirt, slamming the bat after a K, glaring at the ump | variety | 15 Dec | TO CAPTURE (nice to have) |
 | M13 | CATCHES AT THE BAG: taking throws at 1B/2B/3B/home (stretch, short hop, high throw), applying TAGS on sliding runners at each base, a sweep tag, a catcher's tag at the plate (owner: 'I owe you more catches at the bag') | R115, R114 | 15 Dec | TO CAPTURE (launch) |
+| M14 | ROUNDING FIRST PUMPED UP after a homer (owner 15 Dec): fist pump, shout, point to the dugout, clap; 3-4 takes, both directions of the turn, at trot speed so it stitches into the trot (R121) | by ~21 Dec |
+| M15 | SCORING AT HOME (owner 15 Dec): stomp/touch the plate, point up, jump into teammates, a calm one-step; 3-4 takes (R121) | by ~21 Dec |
 | M3 | Seated fan idles / cheers (if Mixamo looks off on raked rows) | R49 fans | 14 Dec | OPTIONAL |
 
 ## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
