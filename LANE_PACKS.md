@@ -82,7 +82,7 @@ Start from Astra's hand-offs (moonshot-unity, branch outside/astra, Handover/ast
 - Throw rule always: feet, shoulders, ball flight, target on one line (CLAUDE.md).
 
 ## FABLE NEXT (after the fielding pass)
-- R86 SPECIAL OD HOMER SHOWS hard pass (START by porting the WEB BUILD's organic off-the-bat camera variety from index.html: every OD homer today has the same opener; owner says the web does this better) incl. the behind-the-batter cam (owner 15 Dec: 'still need a lot of work'): target clips/frames first, side-by-side per show; launch-critical.
+- R86 SPECIAL OD HOMER SHOWS hard pass (START by porting the WEB BUILD's organic off-the-bat camera variety from index.html: every OD homer today has the same opener; owner says the web does this better) incl. the behind-the-batter cam (keep the spaceship/satellite in view; kill the awkward gap between shots) and the above-the-ball cam sequence for ALL homers from that angle (owner 15 Dec: 'still need a lot of work'): target clips/frames first, side-by-side per show; launch-critical.
 - R81 big swing-and-miss: retime + cap the twirl + real balance loss and recover, 1-2 variants, row OFF = today; side-by-side vs a reference whiff clip.
 
 ## SHOWS (Opus)  row R12
