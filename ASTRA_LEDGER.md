@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~11 am ET (master 7): R93+ridge ON PHONE U1215.0704-ASTRA. R27 d81e8279 PASS (live counter used end-of-bounce scale: 418 shown for a 516 ft wall hit; now flat range, locks at first touch). R77 c6518fd4 FIX: spray view barely changes (port/look/astra_r77_check_1.jpg); add variety inside the ridge ring, make it read from overhead, explain plate +1 ms.
 - 15 Dec ~10:30 am ET (master 7): PASS for phone R93 f99f4ed0 (trail through bounces until still/fielded) + R84 ridge 9ef27263 (collision = drawn triangles, gap 1.19 m -> 0). R77 must update MoonGround's height function with any baked craters (+ test).
 - 15 Dec ~9:55 am ET: OWNER VERDICT R71 batting stick/PCI haptics: 'feel good, keep as default'.
 - 15 Dec 6:37 am ET: R84 63252d71 ON PHONE U1215.0634-ASTRA. Next R93 (est 25-40 min), the R84 visibility follow-up, R77 pass 1.
