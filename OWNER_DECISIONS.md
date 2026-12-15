@@ -103,6 +103,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 15 Dec | D178 TWO FABLE CHATS IN PARALLEL from Wed: fielding (Fable 1) + OD homer shows R86 (Fable 2): "parallel is fine if it's efficient, accurate and effective". Master pauses Fable 2 first if usage runs hot or its first proof misses. | LANE_PACKS.md |
 | 15 Dec | D177 PITCHING CAMERA: NO ZOOM-IN while pitching ("I think the no camera zoom in when pitching helps"): the pause-row ZOOM OFF becomes the default. | RULED_TO_BUILD R91 |
 | 15 Dec | D176 DAILY STREAK COUNTS ANY FINISHED PLAY: "tie the streak to just completing a game/round/stop/challenge instead of just the daily challenge if that's simple enough". Master's read (simple): a day counts the first time you FINISH any game, HR Challenge round, campaign stop or the daily challenge, win or lose; quitting mid-game doesn't count. Rain Delay rules (D133) unchanged. | RULED_TO_BUILD R89 |
 | 13 Dec | D168 EXPERIMENT: A BLUE DAY SKY COSMETIC ("for if we do a ball park on earth in the future but it might look neat on the moon too"). Astra: sky-only preset first, check ball/trail readability, list what else a real day look needs (lighting etc.) as findings. Test-only; not a launch item. | Unity sky presets (Astra, after D167) |
