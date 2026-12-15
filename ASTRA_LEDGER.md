@@ -121,6 +121,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 14 Dec 9:52 pm ET | R72 skipped HR Challenge homers keep flying (2 pooled silent balls, real paths, tapered trail, landing fade; never crosses the pitch corridor/zone in 91 samples) | 7b740b4c | (not landed) | U1214.2149-ASTRA | master 6 PASS | ON PHONE, frame pacing unverified |
 | 14 Dec 9:39 pm ET | R65 step 1 homer camera variety (no type twice within two; aerials start ~1.1 s before the wall; editor run: rocket, above-ball, straight-down) | 6239cd07 | (not landed) | U1214.2136-ASTRA (installed 9:46 pm via Wi-Fi) | master 6 PASS | ON PHONE, feel unverified |
 | 14 Dec 9:21 pm ET | R73 pause menu: Resume + Main Menu pinned, Test Switches folded + scrollable | 769648f9 | (not landed) | U1214.2118-ASTRA | master 6 PASS | ON PHONE, feel unverified |
 | 14 Dec 9:01 pm ET | R70 contact haptic never cut off (crowd rumble StopAll killed it; own native channel, engine started first, one retry, sent on resolution) + R54 batting cards return quickly after calls | 063698b0 + 60a4a3cf | (not landed) | U1214.2058-ASTRA | master 6 PASS (200-swing log) | ON PHONE, feel unverified; authorized queue complete, hand-off f72c40c4 |
