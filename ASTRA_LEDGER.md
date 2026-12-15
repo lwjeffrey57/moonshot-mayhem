@@ -121,6 +121,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 ## LEDGER (one row per thing that reached main or the phone)
 | Date | Job | Branch commit | Main commit | Phone tag | Reviewed by | Status |
 |---|---|---|---|---|---|---|
+| 14 Dec 9:01 pm ET | R70 contact haptic never cut off (crowd rumble StopAll killed it; own native channel, engine started first, one retry, sent on resolution) + R54 batting cards return quickly after calls | 063698b0 + 60a4a3cf | (not landed) | U1214.2058-ASTRA | master 6 PASS (200-swing log) | ON PHONE, feel unverified; authorized queue complete, hand-off f72c40c4 |
 | 14 Dec 8:43 pm ET | R54 cards fade at the windup (first pitch holds a beat; back on dead ball; score/count stay; CARDS FADE switch default ON) + R59 league objective clears the card row | c9128a2f + f945273f | (not landed) | U1214.2040-ASTRA | master 6 PASS (traces + stills) | ON PHONE, device unverified |
 | 14 Dec 8:18 pm ET | R63 a finished league stop no longer rolls into PLAY BALL (delayed batting call + hitter reload after the pitching half; stop settles once, board holds) | aa3b9013 | (not landed) | U1214.2016-ASTRA | master 6 PASS (scenario traces) | ON PHONE, device unverified |
 | 14 Dec 8:02 pm ET | R57 START touch no longer becomes a swing (menu touch ids consumed at handoff; all menu-to-play paths) | 9bd6f90f | (not landed) | U1214.1959-ASTRA | master 6 PASS (synthetic-touch run) | ON PHONE, real thumb unverified |
