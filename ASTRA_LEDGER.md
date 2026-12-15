@@ -83,6 +83,7 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 | 21 | R82 CONTACT HAPTICS: homer floor on the contact buzz (weak-contact homers still felt; no-doubters biggest), row OFF = today | PR #1 15 Dec ~6:10 am | OPEN, after R24 + R79 |
 | 22 | R83 CRUISE LINER INTO THE LAVA deep right: floating at the waterline, bob/drift, lava wake, horn + lights; same rare reach + landing rule | PR #1 15 Dec ~6:30 am | OPEN, after R82 |
 | 23 | R84 DISTANCE COUNTER STOPPED AT 2300 while the ball flew on (phone_262): counter follows the ball to first touch, no cap; do with R27 | PR #1 15 Dec ~6:40 am | OPEN, right after R24 + R79 |
+| 24 | R85 OD HOMER HIGH CAM: hold the ball's climb longer/higher before the cut on most OD homers (lights show may stay) | PR #1 15 Dec ~6:50 am (phone_263) | OPEN, after R84 |
 | 19 | R78 SPRAY CHART: keep the new thick trails + labels; no ring on the ball or at landings; real 3D ball in flight instead of the 2D icon | PR #1 15 Dec ~5:10 am (owner stills phone_258/259) | OPEN, right after the R72 fix (before R77) |
 | 18 | R77 TERRAIN V2: break the ground repeat (multi-scale + albedo noise) + 6-10 big deep craters baked into the existing mesh, no frame cost, row TERRAIN V2 | PR #1 15 Dec ~5 am (owner screenshot phone_257) | OPEN, after the R72 fix, before R58 |
 | 17 | R33: Tripo contact sheet, every body + prop, front/side, Proof/astra/tripo_sheet/ (read-only) | same post | OPEN |

@@ -71,6 +71,7 @@ Start from Astra's hand-offs (moonshot-unity, branch outside/astra, Handover/ast
 - Throw rule always: feet, shoulders, ball flight, target on one line (CLAUDE.md).
 
 ## FABLE NEXT (after the fielding pass)
+- R86 SPECIAL OD HOMER SHOWS hard pass incl. the behind-the-batter cam (owner 15 Dec: 'still need a lot of work'): target clips/frames first, side-by-side per show; launch-critical.
 - R81 big swing-and-miss: retime + cap the twirl + real balance loss and recover, 1-2 variants, row OFF = today; side-by-side vs a reference whiff clip.
 
 ## SHOWS (Opus)  row R12
