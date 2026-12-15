@@ -608,3 +608,5 @@ Calls, sound, look
 Waiting on you
 - 3D roster expansion chat: you said wait. It holds until next Wednesday's reset (told it Sat).
 
+
+- 15 Dec GRIND TEST (owner): 'def feels a little grindy... not awful but it's def a grind'. Wants: more happening between level-ups, faster leveling, more given away, more variety. Caveats he named: Lunar League still sucks, loop not perfected, no fresh-profile replay yet, MVP pass/ads untried. -> R139.
