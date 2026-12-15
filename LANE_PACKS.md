@@ -84,6 +84,7 @@ Start from Astra's hand-offs (moonshot-unity, branch outside/astra, Handover/ast
 ## FABLE 2 (also R104 trail-cam hitch over the halo/objects: plan the path ahead, fade thin objects, no dodge) (OWNER 15 Dec ~9:50 am: PARALLEL OK 'if it's efficient, accurate and effective'): start a SECOND Fable chat Wed 6 am on R86 OD shows alongside Fable 1 on fielding. Guardrails: each has a target (web build side-by-side for R86), one patch = one proof, Foreman owns the editor queue, master watches usage at noon and 6 pm and pauses Fable 2 first if pacing runs hot or its first proof misses.
 
 ## FABLE NEXT (after the fielding pass)
+- R107 LONG-HOMER VARIETY (landing-spot cam, 3D mini-park, mid-flight angle switch, leaving shot; never twice running) and R108 BRAWLS (replace the combo punches with the owner's fight captures) are Fable's too.
 - R86 SPECIAL OD HOMER SHOWS hard pass (START by porting the WEB BUILD's organic off-the-bat camera variety from index.html: every OD homer today has the same opener; owner says the web does this better) incl. the behind-the-batter cam (keep the spaceship/satellite OUT of view, as now; kill the awkward gap between shots) and the above-the-ball cam sequence for ALL homers from that angle (owner 15 Dec: 'still need a lot of work'): target clips/frames first, side-by-side per show; launch-critical.
 - R81 big swing-and-miss: retime + cap the twirl + real balance loss and recover, 1-2 variants, row OFF = today; side-by-side vs a reference whiff clip.
 
