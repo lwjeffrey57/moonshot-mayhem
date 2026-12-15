@@ -75,6 +75,11 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 | 7 | Import the 3 Tripo clubs (THE BOTZ, THE FISH, THE GIFTED; D116), same recipe as the existing clubs; bodies: see SOURCE below | OWNER_DECISIONS D116 (also: BOTZ vs the existing BORGZ look: flag if they read alike); `Handover/patches/pronouns.md` (each new name goes in its table) | OPEN (owner yes 13 Dec) |
 | 8 | QTE throw to 1B as a rocket like the outfield throw-ins (fast off the hand, same fire trail); runner timing fixed another way; 1B stretch timed to and pointed at the ball (job 6 above, renumbered; owner said "give me everything", 13 Dec) | PITCHING_PLAN.md F2 + F2 NUMBERS | OPEN |
 | 9 | FRAMES BEFORE FABLE: stills (and short log lines) of every fielding fault in PITCHING_PLAN.md F3, F4, F6, F7, F8 + the 1B airborne at the bag, at the exact frame, CPU and human, upright and sideways, into `Proof/astra/fielding_faults/` with a one-page index (fault, scenario/hold that reaches it, file:line suspected). NO fixes: this is the brief Fable starts from on Wednesday | LANES.md "FABLE: GET MORE PER DOLLAR" rule 3 | OPEN |
+| 13 | R46 BUG: swing on a ball out of the zone called BALL; reproduce with logs, root-cause fix + tests | PR #1 15 Dec ~12:30 am ET (master 7; owner: keep Astra working) | OPEN (top) |
+| 14 | R47 part 2: FRESH-PROFILE test switch, separate save slot, real save untouched | same post | OPEN |
+| 15 | R58 (D157): held GONE!/boom/trail duck on rare high long-hang flies + barely-out topspin liners, row HELD CALL | same post | OPEN |
+| 16 | R27: verify TOUCH distance = true flat distance (10 seeded homers), then tiny wall-scraper carry boost behind a test row | same post | OPEN |
+| 17 | R33: Tripo contact sheet, every body + prop, front/side, Proof/astra/tripo_sheet/ (read-only) | same post | OPEN |
 | 12 | CAMPAIGN BOARD TEST (D169, owner 14 Dec): League map shows a board image (port/look/campaign_board moon/Mars/ice drafts) with code-drawn stop markers, marker hop after a win, behind OFF row BOARD MAP (TEST); no rule changes | PR #1 14 Dec 13:3x UTC | OPEN, queued at Astra's first natural gap (owner: don't disrupt the queue, but sooner than later) |
 
 ## Model and effort per task (suggestions for Astra's own picks; Astra runs its top model)

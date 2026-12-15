@@ -15,6 +15,7 @@ Owner, 14 Dec: "what can be done to prep agents on everything we've made progres
 3. Cheap helper (Haiku/Sonnet): BACKFILL older DECIDED rulings into RULED_TO_BUILD (only what is NOT built).
 
 ## FOREMAN (editor owner): LAND ASTRA FIRST (added 14 Dec PM; before any lane build)
+- CUTOFF (master 7, 15 Dec ~12:30 am): land outside/astra UP TO 5f3e982d only. Astra jobs 13-17 (R46, R47 fresh profile, R58, R27, R33) come after it and land one by one, only on a master PASS in ASTRA_LEDGER.
 WHY: 20 Astra jobs are ON THE OWNER'S PHONE (U...-ASTRA builds) but NOT LANDED in main (ASTRA_LEDGER rows marked '(not landed)'). A phone build from main without them would silently TAKE THEM AWAY (glove fit, receiving V2, comebacker ON, Drive delivery, D159-D168, the bullpen input and pitching controls V2, pitch cam v4, ball flight test row...).
 1. CHECKED 14 Dec: outside/astra is 70 commits AHEAD of main and 0 BEHIND (main hasn't moved), so it lands with NO conflicts. Fastest clean way: ONE [ASTRA]-tagged merge of outside/astra into main whose message lists every job (ledger rows + SHAs), keeping the 'done by Astra' record the owner asked for; test rows/switches stay as built (unapproved prototypes stay OFF). Expected: ~1-1.5 h total including one build + compare. Do it before any lane lands anything.
 2. Build once from main with all of them and check it matches U1214.1012-ASTRA (same rows ON/OFF) before any new lane work lands.
