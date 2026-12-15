@@ -4,6 +4,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
+- D186 BATTER'S EYE (owner 15 Dec): keep the batter's eye, or replace it with a unique CRATER area that doubles as the batter's eye and has something that goes off on every homer? Rec: YES, the crater. It's a signature spot for screenshots and homer shows. Pick the feature from 3 Canva mocks (a moon-dust geyser, a rocket that fires off its pad, a lunar rover/beacon that lights up and spins); ours, not a copy of any real park's. Row R135.
+
 - D184 MIXAMO PLAYERS AT LAUNCH (owner 15 Dec: 'i also don't know if we should launch with mixamo players if it looks/feels cheap even though many of them look better than most tripo models'): keep / disguise / replace? Rec: the real risk is RECOGNITION (stock Mixamo faces are known; reviews call it an asset flip), not quality. So DISGUISE the good ones: our uniform (D183), new hair/face/skin, caps/gear and color per team, so no one is the stock character; replace only the ones that still read as stock. Decide from the same one-player test (add one Mixamo player to it). License is fine for a paid game (D92). Row R126.
 
 - D183 UNIFORMS (owner 15 Dec: 'our players don't even wear baseball uniforms lol. It might fly but idk', worried code-painted ones look cheap): keep as is, or teams in uniforms? Rec: decide from a one-player test three ways (code-painted, Tripo re-gen in uniform, licensed pack) side by side at plate view and close-up. Row R126.
