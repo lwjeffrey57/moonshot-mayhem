@@ -34,6 +34,7 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 | M30 | PITCHING DELIVERY PILOT (first, before any batch; owner 15 Dec: start from the EXISTING 1 Dec RHP stretch clip k_p_stretch, re-aimed at the plate; refilm only if that fails): 1 windup + 1 stretch, right-handed, full speed, filmed side-on AND front-on, whole body in frame from set to follow-through; then a batch of more deliveries if the pilot looks right on the phone | R149 | 15 Dec | TO CAPTURE (pilot first) |
 
 ## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
+- 15 Dec ~5:05 pm (owner): 8 new RECEIVING takes, Drive folder 'Moonshot Mayhem', Mixamo FBX: catching_9_quadrants_(2) [re-uploaded today], (3), (3) (1), (4), (5), (6), (6) (1), (7). Owner: they import with the SPINE AT A WEIRD ANGLE (R97 note). Astra uses them for P5 receiving (lean corrected per clip, non-destructive, method written down for Fable/R97).
 - ss fielding groundball and flip to 2b for DP (6-4-3 start)
 - 2b turning dp (2B pivot at the bag)
 - 3b field gb sidearm throw to 2b for dp (5-4-3 start)
