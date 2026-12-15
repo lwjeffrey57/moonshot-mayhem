@@ -174,6 +174,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~6:55 am ET (master 7): R24 c7356148 FIX: real ball + trail now, but the Locker frames the ball as a tiny dot at the top with a thin stub (port/look/astra_r24_check_1.jpg); frame like the trail cam (ball upper third, ~trail-cam size, trail down the window). Steps BASE/3/5 look alike: if also alike in play, it's R23 (Fable).
 - 15 Dec 5:27 am ET: R72 landing fix 4cf105e4 ON PHONE U1215.0524-ASTRA.
 - 15 Dec ~6:35 am ET (master 7): R72 landing fix 4cf105e4 PASS for phone (skip-point start, retire at touch/catch/landing, out-of-park or 3 s+ hang only, Golden Thread fades and clears by Ready, regular games clear before the next pitch).
 - 15 Dec 5:08 am ET: R72 (same fire + corridor guard) ON PHONE U1215.0505-ASTRA (d9ef1734). R71 batting PCI exit tick REOPENED (owner: nothing felt on device; probe was synthetic): low priority, verify the real touch path, batting only, mound untouched.
