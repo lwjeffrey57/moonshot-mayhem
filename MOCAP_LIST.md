@@ -31,6 +31,7 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 | M22 | BATTING STANCES + SWING STYLES for player identity: 4-6 different stances (open, closed, crouched, upright, leg-kick, toe-tap) with a swing for each | R123 | 15 Dec | TO CAPTURE (high value) |
 | M23 | LOCKED IN body moment: a short 'I'm locked in' beat (stare, bat point, deep breath) that plays into the celly | R43 | 15 Dec | MAYBE |
 | M3 | Seated fan idles / cheers (if Mixamo looks off on raked rows) | R49 fans | 14 Dec | OPTIONAL |
+| M30 | PITCHING DELIVERY PILOT (first, before any batch): 1 windup + 1 stretch, right-handed, full speed, filmed side-on AND front-on, whole body in frame from set to follow-through; then a batch of more deliveries if the pilot looks right on the phone | R149 | 15 Dec | TO CAPTURE (pilot first) |
 
 ## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
 - ss fielding groundball and flip to 2b for DP (6-4-3 start)
