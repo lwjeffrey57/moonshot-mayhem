@@ -31,7 +31,7 @@ ASTRA'S UNSHIPPED FINDINGS, now owned by lanes (Handover/astra.md at 4f917282 on
 - AUDITS (Handover/astra-wip-1214/): status sweep (sweep-*), throw-line (audit1-*), text-over-players (textaudit-*), handedness (handed-* + CSVs), copy pass (strings-3.csv -> D67), sound/haptic coverage (audio-* -> R70/R71), CPU soak prep (soakprep-*). Each lane reads its audit before starting.
 
 ## PITCHING (Opus high; Fable for feel)  rows R22, R9, R10, R11, R16, R18
-- ADDED 15 Dec (owner): R91 zoom-in OFF by default (D177, small, do early); R92 CPU BATTER SWINGS + LOADS timing and believability from the pitching cam (Fable for feel, reference clips first): high on the list after R59/R22.
+- ADDED 15 Dec (owner): R91 zoom-in OFF: ALREADY DONE by Astra (owner liked it), just confirm the default after the landing; R92 CPU BATTER SWINGS + LOADS timing and believability from the pitching cam (Fable for feel, reference clips first): high on the list after R59/R22.
 - FIRST, before R22 (owner: ASAP): R59 pitching camera righty-vs-righty: placards cover the pitcher (port/look/phone_254). Slim matchup bar at the top for every handedness; the cam solve keeps the pitcher's full body clear; stills for all 4 matchups.
 - FIRST HOUR: R22 Juice pitch-key fire LOOK A (in game) vs LOOK B (even ring) stills on the real wheel -> master sends to owner.
 - R9: true preview path (no 37 cm bow), tunnel lane faint + split lights only when it really worked (confirm after release), graded miss + hollow aim ring vs the crossing marker. Astra's findings: Proof/astra/p14/index.html on outside/astra (f0d188e6). Keep the spinning ball, seams, wheel glow/letters/MPH.
