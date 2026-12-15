@@ -70,6 +70,9 @@ Start from Astra's hand-offs (moonshot-unity, branch outside/astra, Handover/ast
 - Already ON PHONE from Astra (verify, don't redo): GLOVE FIT per-body palm socket (35 fielders) + steady mitt; catcher RECEIVING V2 (V3 is editor-only, failed its batting check).
 - Throw rule always: feet, shoulders, ball flight, target on one line (CLAUDE.md).
 
+## FABLE NEXT (after the fielding pass)
+- R81 big swing-and-miss: retime + cap the twirl + real balance loss and recover, 1-2 variants, row OFF = today; side-by-side vs a reference whiff clip.
+
 ## SHOWS (Opus)  row R12
 - R12: effects side-by-side: our homer burst + trail vs FREE Unity Asset Store samples at the same framing, before any pack is bought (owner wants convincing examples; budget ~$100-250 only if it clearly wins).
 
