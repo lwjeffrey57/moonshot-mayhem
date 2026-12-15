@@ -49,6 +49,7 @@ ASTRA'S UNSHIPPED FINDINGS, now owned by lanes (Handover/astra.md at 4f917282 on
 - R1/R2 (Starter Pack $2.99: exclusive bat skin + trail + a few Pass days, NO Moon Rocks, offered once after day 2-3 after a game; 13+ with one neutral age question) need D38 to test purchases; prep the screens + rules now.
 
 ## SCREENS (Sonnet high; Opus where judgment)  rows R14, R4, R25 (with Cosmetics)
+- FIRST (owner, 15 Dec: important): R88 STREAK SCREEN redo from the master's Canva target (port/look/phone_265 = today) + R89 streak counts any finished game/round/stop/challenge (D176).
 - R14: heavy menu/UI rework, HR CHALLENGE FIRST: Canva target from a real screenshot, then build; test 'would someone who never played get this in 5 seconds?'. The HR Challenge default (D146) is NOT decided: show both 10 Swings and Outs/Marathon clearly.
 - R4: language system (auto-detect + Settings switch), every string through it; EN + ES; text freeze Tue 22 Dec.
 
@@ -81,5 +82,6 @@ Start from Astra's hand-offs (moonshot-unity, branch outside/astra, Handover/ast
 - R3: gameplay events, no tracking (stop reached, boss attempts, quit-after-loss, rewarded ad offered/taken, Starter Pack shown/bought, Pass opened/bought, store visits, Moon Rocks earned/spent + where players run dry); hooked to remote settings. ~half a day.
 
 ## MASTER (this chat)
+- Wed 6 am FIRST: Canva target for R88 streak screen from port/look/phone_265.jpg, hand to SCREENS.
 - Tue 15 Dec: R13 stop & twist deck (with Juice boosts/twists, brawl 'bad blood' stop, D149 start scrappy) + one-page sheet of the ~65 small rows + the sound must-replace list (D93, owed since 8 Dec).
 - Sat 19 Dec: R6 difficulty curve sheet + loop/money lens; lanes run the bots.
