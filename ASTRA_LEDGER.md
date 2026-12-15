@@ -79,6 +79,7 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 | 14 | R47 part 2: FRESH-PROFILE test switch, separate save slot, real save untouched | same post | ON PHONE U1215.0444-ASTRA (4:47 am ET; audit 16956644: no save access bypasses the fresh slot); PASS bbf7a1d4 (15 Dec ~4:45 am ET): Home > Settings > More > FRESH PROFILE, persistent mmf_slot_ namespace, RESET FRESH PROFILE; real save hash unchanged; NOT seen: device kill/relaunch; asked to list any save access outside Moonshot.Sandbox |
 | 15 | R58 (D157): held GONE!/boom/trail duck on rare high long-hang flies + barely-out topspin liners, row HELD CALL | same post | OPEN |
 | 16 | R27: verify TOUCH distance = true flat distance (10 seeded homers), then tiny wall-scraper carry boost behind a test row | same post | OPEN |
+| 18 | R77 TERRAIN V2: break the ground repeat (multi-scale + albedo noise) + 6-10 big deep craters baked into the existing mesh, no frame cost, row TERRAIN V2 | PR #1 15 Dec ~5 am (owner screenshot phone_257) | OPEN, after the R72 fix, before R58 |
 | 17 | R33: Tripo contact sheet, every body + prop, front/side, Proof/astra/tripo_sheet/ (read-only) | same post | OPEN |
 | 12 | CAMPAIGN BOARD TEST (D169, owner 14 Dec): League map shows a board image (port/look/campaign_board moon/Mars/ice drafts) with code-drawn stop markers, marker hop after a win, behind OFF row BOARD MAP (TEST); no rule changes | PR #1 14 Dec 13:3x UTC | OPEN, queued at Astra's first natural gap (owner: don't disrupt the queue, but sooner than later) |
 
