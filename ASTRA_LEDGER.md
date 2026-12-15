@@ -4,6 +4,12 @@ ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Clau
 
 Current master: MASTER 6 = session_0188FLK11gSFemL6Qd3Fk6VE (from 14 Dec PM ET; master 5 session_0188FLK37unKiKPkB1RrY5nC retired). Channel: PR #1. ASTRA STOOD DOWN 14 Dec ~10:15 am ET (Codex usage out until Sun 20 Dec 9:18 am ET); hand-off Handover/astra.md at 4f917282.
 
+
+## ASTRA SELF-REVIEW 13-14 Dec (owner pasted, 15 Dec) + master 6 read
+Astra's own grades: overall B-; speed A, builds A, handoff A; first-pass C+, usage efficiency C, prioritization C+. Its numbers: 20 phone installs, 70 commits (43 touch game code/assets), 37 grouped asks = 15 shipped / 7 partial / 15 unshipped; BOTH of Monday's priorities (nasty pitching, smooth fielding) INCOMPLETE; 6+ h editor lost overnight (disk). Verified by master: outside/astra is 70 commits ahead of main (matches); 20 '-ASTRA' installs matches the ledger.
+Lessons adopted for any Astra return (and for Claude lanes): PROVE THE FUN FIRST on the phone with 2-3 strong examples before wide validation (ball flight: 150 comparison images, owner felt little difference); finished features over started ones; implementation-ready jobs, not open research; parallel work no wider than one editor can integrate; the owner's screenshots and picks are the acceptance test; keep the last 10% for landing.
+Astra reports its Codex meter now reads 0% used / zero banked resets (cause unknown). If real, Astra could work before Wed: ONLY concrete fix jobs, phone first (master's pick: R59 placards over the pitcher, R57 start-tap swing, R63 stop rolls into PLAY BALL, R70 missing contact haptic), on outside/astra, landed by the Foreman. Needs the owner's go.
+
 ## When to use Astra (like LANES.md's "when to use Fable"; master's first call 13 Dec, re-judged on the scorecard after its first 3 jobs)
 Owner, 13 Dec: Astra runs OpenAI's top model (their Fable-level). So the DON'T list below is about owner trust and who-owns-what, not skill: after 2 PASS jobs the master re-judges whether feel/animation jobs can move to Astra.
 USE ASTRA FOR:
