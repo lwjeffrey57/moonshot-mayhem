@@ -1,6 +1,6 @@
 # Grievances (mirror of the owner's sheet)
 
-Source of truth for the OWNER is the sheet: https://claude.ai/artifact/KAZ3qiL2BevSUF2i2k9HPq . This file mirrors it for the agents (Claude master/lanes and ASTRA 1). Exported 2026-12-15 at sheet revision 89.
+Source of truth for the OWNER is the sheet: https://claude.ai/artifact/KAZ3qiL2BevSUF2i2k9HPq . This file mirrors it for the agents (Claude master/lanes and ASTRA 1). Exported 2026-12-15 at sheet revision 90 (statuses synced from Astra 15 Dec ~5 pm).
 Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Still wrong, After launch.
 
 ## How Claude and Astra use this (owner, 15 Dec: "so you and codex can freely communicate there")
@@ -43,8 +43,8 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 29 | Errors on defense aren't clear | Fielding | Open | Fable 1 |  | R60 |
 | 30 | Big swing-and-miss: too quick, twirls instead of losing balance | Animation | Open | Fable (after fielding) | Recapture the mocap if the retime can't sell it? | R81 |
 | 31 | CPU batter loads and swings: timing not believable | Pitching | Open | Pitching lane (Fable feel) |  | R92 |
-| 32 | Pitch preview path bows away from the real flight | Pitching | Open | Astra (its research) |  | R9 |
-| 33 | Speed-change reward only counts four-seamers | Pitching | Open | Astra (its research) |  | R10 |
+| 32 | Pitch preview path bows away from the real flight | Pitching | On your phone: check it | Astra (its research) |  | R9 |
+| 33 | Speed-change reward only counts four-seamers | Pitching | On your phone: check it | Astra (its research) |  | R10 |
 | 34 | HUD covers the pitch in flight | Pitching | Being built | Astra |  | HUD clearance |
 | 35 | Crowd isn't in it on defense | Sound | Open | Astra (audio pass) / Claude |  | R96 |
 | 36 | Streak screen and animation suck | Screens | Open | Master (Canva) + Screens (Wed) |  | R88 |
@@ -56,7 +56,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 42 | Copy: wordy tips, LV vs LVL, hard-coded THE, renames | Copy | Being built | Screens (Wed) | Batch 2 logged; re-copy pending | copy sheets |
 | 43 | Mode presentation before each league stop is jumbled | Leagues | Open | Screens + Campaign |  | R50 |
 | 44 | Light towers still disliked | Look | Open | Master mocks |  | R44 |
-| 45 | Playing surface ugly up close on mobile (pitching view) | Look | Open | Fable |  | R48 |
+| 45 | Playing surface ugly up close on mobile (pitching view) | Look | Still wrong | Fable |  | R48 |
 | 46 | Backstop wall + fans | Look | Open | Fable |  | R49 |
 | 47 | Scoreboard gets hit too often; needs a hard repass | Look | Open | Shows + Canva |  | R32 |
 | 48 | Juice/OD bat fire doesn't read as real fire; ignition is boring | Look | Open | Fable |  | R42 |
@@ -75,7 +75,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 61 | Missing flair and taunting (pitcher K cellys, hitter bat flips/admires/taunts) before launch | Animation | Open | You (mocap by ~21 Dec), then Astra/Fable | Shot list: MOCAP_LIST M6-M12 | M10, M11 |
 | 62 | Every pitch feels about equally effective; no skill in the input | Pitching | Being built | Astra (P14 research) + Pitching lane | Graded miss, true preview, tunnel lane, signature pitches | R9, R10, R11 |
 | 63 | Pitching controls placement (two-thumb, floating stick, wheel up-left) | Pitching | On your phone: check it | Astra (V2) |  | P11 |
-| 64 | Pitches don't look alive / nasty out of the hand; no 2-seamer | Pitching | Open | Astra (phase 2) + Fable feel |  | P7, P8 |
+| 64 | Pitches don't look alive / nasty out of the hand; no 2-seamer | Pitching | On your phone: check it | Astra (phase 2) + Fable feel |  | P7, P8 |
 | 65 | Juice pitch trails thin, some Juice breaks jagged mid-path, fatigue doesn't change the pitch | Pitching | Open | Pitching lane |  | Theme 3 |
 | 66 | Juice pitch key fire: Look A vs Look B | Pitching | Open | Pitching lane (stills for you) |  | R22 |
 | 67 | Pitch strength cue on the wheel (thin ring vs tiny marker) | Pitching | Open | Pitching lane + Canva |  | R11 |
@@ -215,7 +215,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 201 | Pitching input not final: left-thumb scheme still undecided; hold-and-release as built felt unintuitive | Pitching | Open | Pitching lane | Controls V2 on your phone | P2, P3, P11 |
 | 202 | PERFECTs must take skill: no timing rhythm you can repeat every pitch | Pitching | Open | Pitching lane | Ring speed varies by pitch, count, fatigue, control | P4 |
 | 203 | Inputs feel too alike: a pitcher's command (and each pitch's) should make PERFECT easier | Pitching | Open | Astra (P14) + Pitching lane |  | P14b |
-| 204 | Chasing PERFECT isn't a hook yet: a small miss should visibly separate aim from result | Pitching | Being built | Astra (graded miss, hollow ring) |  | P14c, R9 |
+| 204 | Chasing PERFECT isn't a hook yet: a small miss should visibly separate aim from result | Pitching | On your phone: check it | Astra (graded miss, hollow ring) |  | P14c, R9 |
 | 205 | Unique wheel per pitcher (3-4 pitches + signature) not built | Pitching | Open | Astra (R10) + Pitching lane |  | Plan call 3, R10 |
 | 206 | Hold-to-Juice: which Juice pitch pairs with each regular pitch, and how to cancel, still open | Pitching | On your phone: check it | Astra | Hold built; pairs/cancel to settle | P13 |
 | 207 | Fatigue doesn't change the pitch shape (GASSED should look tired) | Pitching | Open | Pitching lane |  | Theme 3 |
@@ -291,7 +291,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 277 | Baserunning timing vs the ball in play vs the fielder feels off (runner, ball and fielder not on one believable clock) | Base running | Open | Astra (timing audit) + Fable 1 |  | R109 |
 | 278 | Runner diamond UI on balls in play (done well) + rework the GO / HOLD system around it | Base running | Open | Screens + Canva target | Needs a design first; your example from another game helps | D152, R109 |
 | 279 | Yellow center dot in the PCI may cover too much of the ball (too big when Overdrive is on); keep a solid aim reference without hiding the ball | Hitting | Open | Astra (with R64 one swing) | Test options side by side: smaller dot, hollow dot, a tiny 3-dot/short tick, dot that thins as the ball arrives; fix OD size | R110 |
-| 280 | With Overdrive on, the bigger green timing ring covers the ball icon (feels like a disadvantage) | Hitting | Open | Astra (with R110) | Visual only: keep the timing window and OD buff exactly as is; thinner stroke, no fill over the ball, a clear gap around the ball | R110 |
+| 280 | With Overdrive on, the bigger green timing ring covers the ball icon (feels like a disadvantage) | Hitting | On your phone: check it | Astra (with R110) | Visual only: keep the timing window and OD buff exactly as is; thinner stroke, no fill over the ball, a clear gap around the ball | R110 |
 | 281 | Batting view: the CPU pitcher's OVERDRIVE ACTIVATED callout competes with the pitcher and feels unfair; should hit big once, then shrink into his placard as a red OD badge, with a one-time line on what it does and what ends it | Hitting | Open | Screens |  | R55 |
 | 282 | Overdrive duel today vs the vision: today a plain banner (wider than a phone at its stamp); vision = a 1-on-1 FACEOFF, pitcher vs batter, both cards side by side with boosted stats, real tension and drama, works on a phone | OD shows | Open | Screens + Shows (Canva target first) |  | R35, D6 |
 | 283 | Top-tier PERFECT window is close to frame luck (one 60 Hz frame above LEGEND): floor it at ~1.5-2 frames, make top tiers harder through the pitcher instead | Timing | Open | Difficulty review 19 Dec |  | R67 |
@@ -339,7 +339,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 325 | Juice pitch key fire (Look A vs B) on the pitch wheel | Flames | Open | Pitching lane (stills for you) |  | R22 |
 | 326 | Rocket outside the park: weak flame trail, no smoke; loading screen rocket fire faces the wrong way | Flames | Open | Shows + Screens |  | Backlog, Wed queue |
 | 327 | Some sound effects carried over from the web game still sound bad; the Sound Review worksheet is only partly done | Sound | Open | You (finish the worksheet, Copy my picks, paste) then the sound lane | Picks save on your phone only: I can't see them until you paste | R119 |
-| 328 | Menu music: the switches between songs aren't smooth (bad mixing). Fallback: each song plays whole, back to back, with a clean transition | Sound | Open | Screens / sound lane | Your bar: a clean transition every time | R120 |
+| 328 | Menu music: the switches between songs aren't smooth (bad mixing). Fallback: each song plays whole, back to back, with a clean transition | Sound | On your phone: check it | Screens / sound lane | Your bar: a clean transition every time | R120 |
 | 329 | Not enough in-the-box finishes after a homer: more follow-throughs, bat drops, bat flips | Presentation | Open | You (mocap M11) then Fable 2 | Pairs with in-box cellys on no-doubters (R95) | R121 |
 | 330 | No pumped-up animations of you rounding first after a homer | Presentation | Open | You (mocap M14) then Fable 2 |  | R121 |
 | 331 | Not enough animations of you scoring at home (touching the plate, celebrating) | Presentation | Open | You (mocap M15) then Fable 2 |  | R121 |
@@ -370,11 +370,11 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 356 | LOCKED IN fire: the blue fire looks bad and unbelievable (dots, not real flame); needs the same fire pass as the bat flames | Locked In / Flames | Open | Fable 2 (with the fire pass) |  | R43, R118 |
 | 357 | LOCKED IN animation: no real 'locked in' body moment for the hitter; the moment of locking in (the ignition) is boring and doesn't feel earned or hype | Locked In | Open | Fable 2 (+ your mocap if needed) |  | R43 |
 | 358 | LOCKED IN presentation: the call/graphic doesn't land hard enough (placement, timing, sound, haptic), and it must never slow the pace or cover the player | Locked In | Open | Fable 2 + screens | Skippable, no dead wait | R43 |
-| 359 | Hitting: Juice activated needs a sharper haptic (less than Overdrive's, but you should clearly feel it) | Haptics | Being built | Astra |  | R129 |
-| 360 | Pitching: selecting a Juice pitch needs the same sharper haptic (below Overdrive) | Haptics / Pitching | Being built | Astra |  | R129 |
-| 361 | Pitching: the ball in the pitcher's hand should light on fire when a Juice pitch is selected, like the bat does for hitting | Pitching / Flames | Being built | Astra (then the fire pass) | Astra already knows this one | R129, R118 |
+| 359 | Hitting: Juice activated needs a sharper haptic (less than Overdrive's, but you should clearly feel it) | Haptics | On your phone: check it | Astra |  | R129 |
+| 360 | Pitching: selecting a Juice pitch needs the same sharper haptic (below Overdrive) | Haptics / Pitching | On your phone: check it | Astra |  | R129 |
+| 361 | Pitching: the ball in the pitcher's hand should light on fire when a Juice pitch is selected, like the bat does for hitting | Pitching / Flames | On your phone: check it | Astra (then the fire pass) | Astra already knows this one | R129, R118 |
 | 362 | Pitcher OVERDRIVE flame needs to be MUCH better: on the pitcher, the ball and the screen it should look like a real power surge, a clear step above Juice | Pitching / Flames | Open | Fable 2 (fire pass, with LOCKED IN) | Same fire look as bat, ball in hand and LOCKED IN | R118, R129, R43 |
-| 363 | BIG: the playing surface is SO ugly up close, worst from the mound view (smeared grey swirl, no grass/dirt read, blocky lines). Moved to the top of Astra's line | Field / Look | On your phone: check it | Astra (U1215.0856: technical pass; color pass after the Wed target) | On screen every pitch: top look priority | R48 |
+| 363 | BIG: the playing surface is SO ugly up close, worst from the mound view (smeared grey swirl, no grass/dirt read, blocky lines). Moved to the top of Astra's line | Field / Look | Still wrong | Astra (U1215.0856: technical pass; color pass after the Wed target) | On screen every pitch: top look priority | R48 |
 | 364 | OFF THE BAG! needs another pass: not clear or convincing what happened (the ball off the base, the carom, the call) | Presentation / Plays | Open | Fable 1 (fielding cams) + Astra (physics check) | Must look earned: real bounce off the real bag | R130 |
 | 365 | Moon hop is better but still needs at least one more pass | Gameplay / Presentation | Open | Astra |  | R131 |
 | 366 | Outfielder throw-ins: after the crow hop and throw, he floats in the air at an angle for a frame or two. Feet must land and plant | Fielding / Animation | Open | Fable 1 (with grounding, first job Wed) |  | R117, R97 |
