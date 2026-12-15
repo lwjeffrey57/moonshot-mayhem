@@ -176,6 +176,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~8:10 am ET (master 7): R71 batting stick feel 6abe92c1 PASS for phone (45 ms grab pulse, speed hum capped 20 Hz, crisp zone exit, release gate on).
 - 15 Dec 6:02 am ET: R82 005a8b8e ON PHONE U1215.0558-ASTRA.
 - 15 Dec ~7:55 am ET (master 7): R82 005a8b8e verified (Release || _homerBuzz): PASS, installing.
 - 15 Dec ~7:40 am ET (master 7): R82 248afb98 FIX one line (release gate disabled the homer floor in release: use Release || _homerBuzz), then PASS; table OK (homers floor step 4, no-doubter 7).
