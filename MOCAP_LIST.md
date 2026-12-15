@@ -1,6 +1,6 @@
 # Mocap the owner will capture (started 14 Dec)
 
-LAUNCH CUT-OFF (master 15 Dec): captures in by ~MON 21 DEC so they can be imported, tagged and checked before the 29 Dec freeze. Priority for launch: M10, M11, M6/M7 (ump), M1/M2 (DP), M5 (errors).
+LAUNCH CUT-OFF (master 15 Dec): captures in by ~MON 21 DEC so they can be imported, tagged and checked before the 29 Dec freeze. Priority for launch (updated 15 Dec evening): SESSION 1 = M13, M21, M19, M17, M16 (plays at the bag + outfield, fixes the most visible fielding rows); SESSION 2 = M10, M11/M8, M14, M15, M20 (cellys + swagger); SESSION 3 = M6/M7 (ump), M22 (stances), M1/M2 (DP), M5 (errors), M18 (dives); optional M9, M12, M23, M3.
 
 Owner, 14 Dec: "mocap animation is something i need to grind out soon. would love as much variety as possible for replayability/loop" (D66). Lanes add a line when a motion needs his capture; he ticks it when sent. Variety beats count: several takes of each.
 
@@ -20,6 +20,14 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 | M13 | CATCHES AT THE BAG: taking throws at 1B/2B/3B/home (stretch, short hop, high throw), applying TAGS on sliding runners at each base, a sweep tag, a catcher's tag at the plate (owner: 'I owe you more catches at the bag') | R115, R114 | 15 Dec | TO CAPTURE (launch) |
 | M14 | ROUNDING FIRST PUMPED UP after a homer (owner 15 Dec): fist pump, shout, point to the dugout, clap; 3-4 takes, both directions of the turn, at trot speed so it stitches into the trot (R121) | by ~21 Dec |
 | M15 | SCORING AT HOME (owner 15 Dec): stomp/touch the plate, point up, jump into teammates, a calm one-step; 3-4 takes (R121) | by ~21 Dec |
+| M16 | OUTFIELD CATCHES: camped under a fly (2-3 takes), ONE-HANDED fly catch (2 takes), running catch at full speed (both directions), catch at the wall/leap | R117 | 15 Dec | TO CAPTURE (launch) |
+| M17 | OUTFIELD THROW-IN: clean crow hop + throw to a base, feet landing and planting after (3 takes; replaces the stumbly one) | R117 | 15 Dec | TO CAPTURE (launch) |
+| M18 | DIVES (infield + outfield): dive to the glove side and backhand side, quick pop-up to feet and throw; dive-and-miss roll | R113, M4 | 15 Dec | TO CAPTURE |
+| M19 | CATCHER ON A STEAL: smooth catch, quick transfer, pop up and throw to 2B (less abrupt than today) | R114 | 15 Dec | TO CAPTURE (launch) |
+| M20 | FIST PUMPS / PUMPED-UP moments with a CLOSED fist, arms and shoulders loose (fielder after a tag out, hitter after a big hit) | R114 | 15 Dec | TO CAPTURE |
+| M21 | 1B: stretch to the throw, foot planted on the bag (both sides, a short hop pick) | R115, 1B float | 15 Dec | TO CAPTURE (launch) |
+| M22 | BATTING STANCES + SWING STYLES for player identity: 4-6 different stances (open, closed, crouched, upright, leg-kick, toe-tap) with a swing for each | R123 | 15 Dec | TO CAPTURE (high value) |
+| M23 | LOCKED IN body moment: a short 'I'm locked in' beat (stare, bat point, deep breath) that plays into the celly | R43 | 15 Dec | MAYBE |
 | M3 | Seated fan idles / cheers (if Mixamo looks off on raked rows) | R49 fans | 14 Dec | OPTIONAL |
 
 ## Already on Drive (checked 14 Dec, folder of 1 Dec captures; video + Mixamo FBX each)
