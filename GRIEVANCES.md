@@ -58,7 +58,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 44 | Light towers still disliked | Look | Open | Master mocks |  | R44 |
 | 45 | Playing surface ugly up close on mobile (pitching view) | Look | Still wrong | Fable | 16 Dec: field still looks very ugly (see row 363) | R48 |
 | 46 | Backstop wall + fans | Look | Open | Fable |  | R49 |
-| 47 | Scoreboard gets hit too often; needs a hard repass | Look | Open | Shows + Canva |  | R32 |
+| 47 | Scoreboard gets hit too often; needs a hard repass | Look | Open | Shows + Canva |  16 Dec: keep as is for now (as long as flights read true); the scoreboard needs a full rethink later: location, design, how often it is hit (goes with the R135 stadium layout pass). | R32 |
 | 48 | Juice/OD bat fire doesn't read as real fire; ignition is boring | Look | Open | Fable |  | R42 |
 | 49 | CPU OVERDRIVE ACTIVE callout competes with the pitcher | Screens | Open | Screens |  | R55 |
 | 50 | Locked In: missing on homers, awkward stand at the base | Shows | Open | Fable |  | R43 |
