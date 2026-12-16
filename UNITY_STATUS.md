@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 07:30: FABLE 2 (shows), aerial_beats for the Foreman (Unity d5833292)
+
+- **aerial_beats** (R161, owner's playtest note: the overhead homer shots feel rushed): the views from the air keep the ball, then its landing spot, in the picture (no pan to center field while it flies; the above-the-ball view no longer lifts its eye to center after the landing); they come up 1.7 s before the wall (the web build's 1.15); the rocket leaves its pad just after the ball is down and no view turns to it sooner. A CHANGE FROM THE WEB BUILD (its views go to their fixed aims). One switch; shot lengths unchanged.
+- The rig compiles off the editor; no test covers it; no frame seen; not in a build yet.
+
 ## 16 Dec 07:25: FABLE 2 (shows), two patches for the Foreman (Unity 5c503b7b, 8a1e2976)
 
 - **od_openers** (R86 step 1): the web build's chase off the bat as a third opener for the special Overdrive homers (the batting camera pushing out after the ball on its own line, the web's numbers); three openers, never the same twice running, the front shot on the hitter only on a no-doubter; from behind the aim now follows the ball on every show (no dead air before the cut); the satellite and the ship stay out of the opener.
