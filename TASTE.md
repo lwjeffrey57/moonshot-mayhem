@@ -198,3 +198,4 @@ His words: "(a) I don't want to alter the ball fielding circle in response. (b) 
 - It goes to the CPU batter first. The human version gets its own row, OFF by default.
 
 - GEM BATS = THE WHOLE BAT IS THE GEM (owner 16 Dec, on the ruby v2 inlay stills): "not too impressed... a decent design for a bat, but I like the full gemstone covered look of the current gemstone bats." Upgrade the material (real facets, depth, glints), keep the full coverage; inlaid stones on wood are not a gem bat.
+- BAT SHEEN IN PLAY = AS GOOD AS THE LOCKER (owner 16 Dec): the ruby v2 lacquer wrap shining in the Locker preview "looks much better than a lot of our bats", but in game it "looks flat/boring comparatively". Every bat skin must read with sheen at the plate camera, not only in the Locker. (R172)
