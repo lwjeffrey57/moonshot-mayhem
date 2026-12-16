@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 07:25: FABLE 2 (shows), two patches for the Foreman (Unity 5c503b7b, 8a1e2976)
+
+- **od_openers** (R86 step 1): the web build's chase off the bat as a third opener for the special Overdrive homers (the batting camera pushing out after the ball on its own line, the web's numbers); three openers, never the same twice running, the front shot on the hitter only on a no-doubter; from behind the aim now follows the ball on every show (no dead air before the cut); the satellite and the ship stay out of the opener.
+- **trail_plan** (R104, the trail cam's pan up over objects): three causes found and planned along the known flight: the late climb over the seats and halo board, the heading set level on one frame before the ball's first hit, and a shallow skip that was never counted as a hit. Worst one-frame change of aim into the first hit: up to 60 degrees before, about 2 after (off the editor). A CHANGE FROM THE WEB BUILD: the 58 m climb over the center scoreboard is off by default (it looks almost straight down on every homer to center); a switch puts it back.
+- Compiled and tested off the editor only; no frame seen; not in a build yet. Still owed on R104: fading thin objects near the lens.
+
 ## 11 Dec 17:13: OD SHOWS, two more patches for the Foreman (Unity e2cd6768, a5fdc410)
 
 - **od_trail_only** (owner: a special Overdrive homer wears the blue fire and ONLY the blue fire): no equipped homer trail and no mastery layer on any homer whose call is an Overdrive show, whatever swing hit it; ordinary homers keep their equipped trail. A rules-side test lists the cases.
