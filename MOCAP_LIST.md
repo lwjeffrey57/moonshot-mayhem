@@ -41,3 +41,5 @@ Owner, 14 Dec: "mocap animation is something i need to grind out soon. would lov
 - catcher throw to 2b; catch and tag at 2b throw from catcher on steal
 
 Next: Unity's count of what exists vs what's missing (D66) adds the rest: stances, walk-ups, cellys, reactions, running catches.
+
+- 16 Dec (D197/R168): SHORTSTOP DOUBLE-PLAY TURN: take the feed at second, cross or drag the bag, throw to first. Replaces the mirrored 2B clip. Owner owes.
