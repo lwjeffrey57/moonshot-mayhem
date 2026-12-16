@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 15:49: FABLE 2 (shows lane): bat round light seen, calls-clear patch
+
+- BAT ROUND LIGHT (R172, test row): every bat skin lit as a round barrel. Seen in the editor on all 20 skins, on vs off: none broke; MOLTEN, NEBULA, ECLIPSE, WORMHOLE lose a white wash. Handed to the foreman for the next build with the gem sparkle levers (two numbers, no look change). Not seen: a swing, sideways, the phone.
+- CALLS CLEAR (R177, new test row, patch only): on the mound half the read-out line (TOO LATE / HUNG IT) steps off every player and the ball while a ball is in play. Compiles; NOT seen in the game yet. Only that one line moves; the big call and the batting half's calls are untouched.
+
 ## 16 Dec 13:45: FABLE 2 (shows lane): zone ball 3-way, ruby v3, CROWN JEWEL (patches)
 
 - zone_ball_3way (R171, in build #10): row ZONE BALL OLD / SOONER / MOVING + ZONE RING LATE. SOONER (test default) = the one fixed spot shown from release; release build = OLD (the web build's 22% / 42%). A CHANGE FROM THE WEB BUILD only in test builds. No rules file touched; the ring lands on the target 0.000 ms from the PERFECT center in every mode (numbers in the private repo). Not seen in the game by me.
