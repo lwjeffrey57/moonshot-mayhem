@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 08:37, FABLE 2 (shows lane): patches waiting on the Foreman, none seen in the editor
+
+- tunnel view page for the v2 pitch paths (836d6cb8): gap from the fastball at the hitter's decision point per pitch; a model.
+- juice_bite v1 (2d2b1b2e): Juice pitch paths, the trick held back out of the hand and peaking three quarters of the way in; rows JUICE BITE (mound / at the plate), ON in test builds. Same hand, spot and time to the plate. A change from the web build's Juice shapes behind a test row.
+- ground_cam v1 (3065cad9, R153 step 1): a camera on the ground outside the stadium for homers that land out there; row GROUND CAM (TEST). Picture only. Whether the back of the stadium is fit to show is not known yet.
+- Release point: the path already starts at the rig's hand on the release frame; Fable 1's mocap delivery v4 now does the same for the filmed arm (no ease). Open question to Design: the hand's extension is about a meter short of a real one on both clips.
+
 ## 16 Dec 08:15: FABLE 2, pitch paths (late_bite v2 patch + target pages; awaiting the Foreman)
 
 - Pushed to the Unity repo (42be83eb): `Proof/pitching/paths_target/` (target pages v1 and v2 with numbers) and `Handover/patches/late_bite.*`.
