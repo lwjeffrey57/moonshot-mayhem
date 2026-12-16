@@ -2,6 +2,8 @@
 
 Budget: 36% used at 6:30 pm Wed 16 Dec. About 60% left to the Wed 23 Dec 6 am reset over 6 days: ~9% a day, plus ~6% reserve for phone-breaking faults. Stop line 95%.
 
+Astra (Codex): 54% of its week left at ~7 pm Wed 16 Dec (owner). Pace it ~8-9%/day to its reset; spec-and-test sweeps first.
+
 ## Split by strength (D185)
 - ASTRA (Codex usage, not Claude's): every job with a clear spec and a pass/fail test. Moved here this week:
   - SWEEPS: CPU chases 2-strike outside pitches (49/59), S vs F CPU power, ADVANCE/HOLD buttons late, runners teleporting (after R176), comebacker snag clarity, CPU OF throw with no animation, R154 launch-defaults sheet, Level 0 check prep, QA smoke/soak, text freeze + Spanish strings (22 Dec).
