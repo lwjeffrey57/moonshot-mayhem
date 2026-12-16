@@ -4,7 +4,6 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
-- D197 (16 Dec, Fable 1): SHORTSTOP'S DOUBLE-PLAY TURN. Today both middle infielders play the owner's second-baseman turn clip (k_dp_2b). Options: (a) owner films a shortstop's turn (taking the feed at second, crossing or dragging the bag, throwing to first); (b) mirror the 2B clip as a stopgap; (c) both: mirror now behind a switch, replace with his capture when filmed. REC (c). Footwork-by-position is parked until ruled.
 
 - D193 CPU PITCHES WHEN YOU BAT, same new paths as the mound? (16 Dec) Owner: "I'd have to playtest. Part of it depends on if we do end up properly balancing the mix between prospi and mlb the show hitting and what feels good/fun/fair/balanced." Built behind its own test row, default OFF, for his A/B at the plate. Rec: yes if the plate still feels fair.
 
@@ -115,6 +114,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## DECIDED (newest first)
 
+- D197 RULED 16 Dec: shortstop's DP turn = (c): mirror the owner's k_dp_2b clip now behind a switch, ONLY if it reads good/smooth/athletic/well timed; replace with the owner's own shortstop capture when he films it (owner owes; mocap list). Row R168.
 - D196 RULED 16 Dec: CpuSteals test upper bound 3 -> 3.2 steals a game. With HOT BALLS ONLY on, one club (bugz) lands at exactly 3.00 over 40 games, on the old 'less than 3' line; total steals actually drop (732 -> 694). Fable 1 cuts the one-line test change + .md. Row R167.
 - D195 RULED 16 Dec: CPU timing and spray = option A: one timing value drives the EARLY/LATE word, the swing pose and the ball's side (Fable 1's TimingSpray), and the CPU's base fastball timing is re-centered so hitters are on time or a bit early. LATE only when the pitcher really beats him (today ~84% late on fastballs). Constraint: "don't want to mess up anything we have in place about how you can set up hitters, how hitters can pick up on tendencies": only the base offset moves, and every sequencing and tendency modifier stays, proven by before/after gaps. Row CPU TIMING CENTER.
 
