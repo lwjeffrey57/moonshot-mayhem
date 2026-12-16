@@ -10,6 +10,15 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 10:05, FABLE 2: five more patches at Foreman 14 (none seen in the editor; each behind its own TEST row)
+
+- ball_ride (R142 piece 1): before MAKE THE CATCH the camera rides the liner's real flight at the fielder (about .55 s of slow motion, until the ball is 5 m from the glove), then the event as before. A CHANGE FROM THE WEB BUILD (it cuts about .1 s off the bat, no slow motion). Off in release.
+- overhead_hold: the from-above leaving shot runs 1 s longer on EARTH / IN ORBIT; the show is no longer.
+- easy_wins_1: base umpires hidden during Overdrive show shots; the PITCHER / OVERDRIVE ACTIVE tag stays in its top band, off the pitcher (A CHANGE FROM THE WEB BUILD: its tag sits over him).
+- earned_sat: the satellite hangs in the sky all game (430 m out, about 250 m up, drifting after each ball in play); SPACE JUNK only when a 1,200 ft+ Overdrive homer leaves the bat within 5 degrees of it. A CHANGE FROM THE WEB BUILD (rolled and placed there). Off in release.
+- earned_saucer: the saucer is parked past right field all game (230 m out); FIRST CONTACT only when an Overdrive homer's real flight passes within 16 m of its beam's foot. A CHANGE FROM THE WEB BUILD. Off in release.
+- Apply order after no_forced_sat: ball_ride, overhead_hold, easy_wins_1, earned_sat, earned_saucer.
+
 ## 16 Dec 09:45, FABLE 2: six more show patches at Foreman 14 (none seen in the editor; each behind its own TEST row)
 
 - earned_shows_2: EARTH only when hit within 5 degrees of the real Earth (no sky turn); IN ORBIT only at 1,739 ft and up. RULES CHANGE behind rows, off in release.
