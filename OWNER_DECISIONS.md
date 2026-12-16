@@ -115,7 +115,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## DECIDED (newest first)
 
-- D199 RULED 16 Dec: RUNNER REAL SPEED uses a PACE SETTING: real proportions by speed tier (ref: fastest triple ~10.8 s, Elly De La Cruz), with one pace factor shortening the WHOLE play together (runner, throw, fielder on one clock) for mobile pacing; never runners alone. Fable 3 proposes the factor + resulting times; owner OKs the number. Row R176.
+- D199 RULED 16 Dec: RUNNER REAL SPEED uses a PACE SETTING: real proportions by speed tier (ref: fastest triple ~10.8 s, Elly De La Cruz), with one pace factor shortening the WHOLE play together (runner, throw, fielder on one clock) for mobile pacing; never runners alone. OWNER OK'd FACTOR 0.80 (16 Dec): home-to-1st 3.68 slowest / 3.38 avg / 3.12 fastest; triple 10.56 / 9.54 / 8.64 s; ball-before-foot OUT, tie SAFE; test row to feel 0.80/0.90/1.00. Row R176.
 - D198 RULED 16 Dec: CPU ON TIME band, YES but not pressing: goes in NEXT WEEK'S FABLE SPRINT (ball within ~8 deg of center = ON TIME word; bat offset scales with spray angle; outcomes untouched; early/late coin still feeds tendencies; lefty-lineup test). Row R170.
 - D197 RULED 16 Dec: shortstop's DP turn = (c): mirror the owner's k_dp_2b clip now behind a switch, ONLY if it reads good/smooth/athletic/well timed; replace with the owner's own shortstop capture when he films it (owner owes; mocap list). Row R168.
 - D196 RULED 16 Dec: CpuSteals test upper bound 3 -> 3.2 steals a game. With HOT BALLS ONLY on, one club (bugz) lands at exactly 3.00 over 40 games, on the old 'less than 3' line; total steals actually drop (732 -> 694). Fable 1 cuts the one-line test change + .md. Row R167.
