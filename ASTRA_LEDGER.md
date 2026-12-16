@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 16 Dec ~12:45 am ET (MASTER 8, PR #1): tower case 4b34cc82 = mast occlusion -> Fable. R145 ladder/pools 869506df accepted (unwired, placeholder words). Assigned R47 pacing sheet (read-only + Proof/astra/R47/pacing.md incl. R76 claim options) until 5:00 am hand-off.
 - 16 Dec ~12:35 am ET (MASTER 8, PR #1): PASS for phone R147 1aac58cb + 892cca58 (trail cam holds to RF patio landing; board/sign first frame), held for disk (34.2 GiB). Fable: patioL framing through steel, tower case 133, halo, impact flash. Next: case 133 cull-vs-occlusion diag, then R145 ladder with placeholder words.
 - 15 Dec ~11:55 pm ET (MASTER 8, PR #1): R117 camp audit f4551048 + live 08c2e63d HOLD for Fable 1 (camped clips never play: generic catch overrides 54/54). Next R147 until 5:00 am ET hand-off.
 - 15 Dec ~11:35 pm ET (MASTER 8, PR #1): dive reach d1109e5d + low catch WIP b17bce7f accepted for Fable hand-off only (Editor trials). Hand-off block due by 5:00 am.
