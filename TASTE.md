@@ -196,3 +196,5 @@ His words: "(a) I don't want to alter the ball fielding circle in response. (b) 
 "Let's not mess up how swings in the box and ball flight look for human batters with the changes to the running out the box animation. If you recall we had to revert some changes last week bc it hurt presentation on hitting."
 - Any change near the batter must leave the human swing untouched, along with the contact frame, the follow-through, the ball's flight and the cameras off the bat.
 - It goes to the CPU batter first. The human version gets its own row, OFF by default.
+
+- GEM BATS = THE WHOLE BAT IS THE GEM (owner 16 Dec, on the ruby v2 inlay stills): "not too impressed... a decent design for a bat, but I like the full gemstone covered look of the current gemstone bats." Upgrade the material (real facets, depth, glints), keep the full coverage; inlaid stones on wood are not a gem bat.
