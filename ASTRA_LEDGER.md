@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~10 pm ET (MASTER 8, PR #1): U1215.2132-ASTRA installed. Tunnel V4 revisions HELD (owner returned drawn hook). Off-center finishes: own Pause row, -ASTRA default REDUCED spread; no-stick K 5.4/13.2/23.2% -> R124 19 Dec sheet.
 - 15 Dec ~9:35 pm ET (MASTER 8, PR #1): U1215.2051-ASTRA installed (tunnel V3). PASS for phone through 541d7b08 TUNNEL V4 (direct FB, late branch; outcomes + batting coords unchanged) pending green smoke + 36 GiB. Owner returned 'hump and hook' on V3.
 - 15 Dec ~9 pm ET (MASTER 8, PR #1): PASS for phone through 24feee4d (tunnel V3) pending green smoke + bitwise CPU pitch compare; batting path confirmed separate. Owner OK'd 36 GiB overnight export (floor 20). Final balance max K delta 0.7 pp (CB/CH loft in CPU read) -> 19 Dec balance sheet.
 - 15 Dec ~8:50 pm ET (MASTER 8, PR #1): TUNNEL V3 64314b1b..24feee4d PASS for phone conditional: smoke clean + disk + proof that PitchingDuel never builds the owner's batting pitches (HittingLoop.PosAt touched, gated by TunnelV3&&TunnelShape set only in PitchingDuel). CPU outcomes identical.
