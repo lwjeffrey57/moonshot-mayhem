@@ -80,7 +80,7 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 10. **Batch the builds:** the Foreman installs ONE build per proven batch (not one per patch), except an owner 'asap' or a major change shipped alone. Lanes stand down the moment they push; no idle check-ins.
 
 ## RULE (owner, 16 Dec): ROI ON EVERY TOKEN
-"Let's think in terms of roi for our burned tokens. Not to chase sunk cost fallacy but I don't want to burn tokens just for the sake of 'knowledge'. Knowledge and research is important for accuracy but implementation is what gets things launched." No measurement pages or research passes unless the owner has to pick between options or the result changes the build. Targets get one quick sketch at most. Lane reports stay at 5 lines; master reports stay short.
+"Let's think in terms of roi for our burned tokens. Not to chase sunk cost fallacy but I don't want to burn tokens just for the sake of 'knowledge'. Knowledge and research is important for accuracy but implementation is what gets things launched." Measurement pages and research are fine WHEN NECESSARY: when the owner has to pick between options, or when they speed up the build or make it more accurate. Never for knowledge's sake (owner clarified, 16 Dec). Targets get one quick sketch at most. Lane reports stay at 5 lines; master reports stay short.
 
 ## RULE (owner, 16 Dec): THE PHONE IS THE TEST BENCH FOR SWITCHED WORK
 NEW SWITCHED WORK IS ON BY DEFAULT in the latest phone build (owner, 16 Dec, same rule he gave Astra): OFF = the old behavior, kept for his A/B. The release build sets every test switch by the R154 launch sheet.
