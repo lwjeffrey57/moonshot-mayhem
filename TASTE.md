@@ -2,6 +2,8 @@
 
 Every lane reads this before designing anything the player sees or feels. Add a line whenever the owner says he likes or hates something, with the date and his words. Newest at the top of each section. Dispatcher keeps it current.
 
+**PITCH LOOK RULE (owner, 16 Dec):** pitches break MORE than real life (outside Juice pitches too), but must still feel believable: sharp, nasty bite/life/break that the eye registers as a REAL pitch, never 'a low-poly 3D ball model gliding across a screen'. Exaggerate the break, never the cartoon: real ball read (size, seams, spin, motion blur/streak, speed-up feel), late sharp break, no floaty constant pace, no drawn-looking curves. Juice pitches may go further.
+
 ## PITCHING AND DEFENSE AS SMOOTH AS HITTING (owner, 14 Dec)
 "Would love this game to feel as smooth on pitching and defense as it does hitting. Would have something really special if and when that happens." Hitting is the bar; every pitching and defense job is judged against how hitting feels.
 
