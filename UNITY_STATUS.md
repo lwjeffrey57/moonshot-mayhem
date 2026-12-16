@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 07:36: FABLE 2, hit_cam_low for the Foreman (Unity 204af26f)
+
+- **hit_cam_low** (D154 part 1): a sixth batting camera, LOW (TEST): dead center, 1.15 m up, 4.7 m behind the plate, so the whole batter is in an upright picture. Test builds only (a release build's CAMERA row stops at FAR). The default stays STRIKE ZONE (center, 1.3 m up, 2.9 m back), the web build's own; the aim and the zone are untouched.
+- The rig compiles off the editor; no frame seen; no target frame yet; not in a build.
+
 ## 16 Dec 07:30: FABLE 2 (shows), aerial_beats for the Foreman (Unity d5833292)
 
 - **aerial_beats** (R161, owner's playtest note: the overhead homer shots feel rushed): the views from the air keep the ball, then its landing spot, in the picture (no pan to center field while it flies; the above-the-ball view no longer lifts its eye to center after the landing); they come up 1.7 s before the wall (the web build's 1.15); the rocket leaves its pad just after the ball is down and no view turns to it sooner. A CHANGE FROM THE WEB BUILD (its views go to their fixed aims). One switch; shot lengths unchanged.
