@@ -113,6 +113,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 | Date | Ruling (his words where we have them) | Where |
 |---|---|---|
+| 16 Dec | D189 ASTRA WORK LANDS ON MASTER PASS (no owner playtest gate): 'we can assume you can build on top of what Astra did and we can fix whatever it didn't get right so we keep production moving'. Foreman lands PASSed Astra jobs on main in batches (one [ASTRA] commit each) at the morning shift; owner feedback = fix or revert. First batch: 5f3e982d..02c395d6 (= build 2231). | master chat |
 | 15 Dec | D188 EDITOR SHIFTS from Wed: Claude Foreman has the Mac's Unity 6 am-6 pm ET, Astra 6 pm-6 am, one Unity open at a time, written hand-offs on PR #1 with disk checks. Owner: 'Shifts seems reasonable if it's the most effective and efficient method and it's smooth between hand offs and the Mac is cycling storage dumps correctly and there's no miscommunication'. Protocol in RULED_TO_BUILD R148. | master chat |
 | 15 Dec | D173 SMART SKIP: YES ("sure. would love the skips to be as smooth and well timed as possible"). Tap 1 = jump to the result (runners on final bases) + a short celly beat at the bag; tap 2 skips that; never a runner between bases, never a cut celly; transitions eased, no hard pops. | RULED_TO_BUILD R45 |
 | 15 Dec | D186 CRATER BATTER'S EYE: YES, behind a switch and/or as a FIELD VARIANT cosmetic (like the planned variable dimensions, R38). A crater that doubles as the batter's eye with a feature that goes off on every homer; he picks the feature from 3 Canva mocks. | master chat |
