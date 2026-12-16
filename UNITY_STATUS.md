@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 13:10: FABLE 2 (shows lane): patches waiting on the Foreman (Unity main ed7d898f)
+
+- **gem_bats_2_ruby** (R169, GEM BATS PASS 2, the hero): the RUBY as real set stones (a spiral of round brilliants on a gold rail into a big stone in a halo, a crown collar of step-cut stones, an end-cap stone, a star ruby in the knob) on a cherry-lacquered bat. NEW ROW GEM BATS 2 (test builds ON, release OFF = today's ruby). Code compiles off the editor; the shader is NOT compiled and NOT seen in the game yet (editor slot today).
+- Also pushed since the last block: earned_saucer v2 (the saucer parks 14 degrees right of center, where 6.6% of Overdrive homers pass within 16 m), no_pre_move (rows NO PRE-MOVE, LIFT HOLDS THE BALL), skip_sync (row SKIP SYNC), smooth_play_cam (row SMOOTH PLAY CAM). None seen in the game by this lane.
+- A change from the web build: none in the rules. Looks only.
+
 ## 16 Dec 10:05, FABLE 2: five more patches at Foreman 14 (none seen in the editor; each behind its own TEST row)
 
 - ball_ride (R142 piece 1): before MAKE THE CATCH the camera rides the liner's real flight at the fielder (about .55 s of slow motion, until the ball is 5 m from the glove), then the event as before. A CHANGE FROM THE WEB BUILD (it cuts about .1 s off the bat, no slow motion). Off in release.
