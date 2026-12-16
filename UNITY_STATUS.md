@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 09:01, FABLE 2 (shows lane): four more camera / show patches waiting on the Foreman, none seen in the editor
+
+- spray_show v1 (0b36cfbf, R153 step 2): the HR Challenge chart's high camera live on an Overdrive homer that lands outside, arc in blue fire; row SPRAY SHOW (TEST).
+- landing_side v1 (c8fb72e0, R122): the side landing shot the owner took out on 10 Dec, redone (the held s12h ported); row LANDING SHOT (TEST).
+- eruption v1 (3012a919, R156): an Overdrive homer that really strikes the volcano wakes it (rumble, blast, fire column, bombs, smoke, wide camera, call ERUPTION!); row ERUPTION (TEST). Not in the web build. Built blind.
+- Apply order: ground_cam, spray_show, landing_side, eruption. All rows ON in test builds, off in release.
+
 ## 16 Dec 08:37, FABLE 2 (shows lane): patches waiting on the Foreman, none seen in the editor
 
 - tunnel view page for the v2 pitch paths (836d6cb8): gap from the fastball at the hitter's decision point per pitch; a model.
