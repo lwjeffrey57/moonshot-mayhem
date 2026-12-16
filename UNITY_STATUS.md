@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 13:45: FABLE 2 (shows lane): zone ball 3-way, ruby v3, CROWN JEWEL (patches)
+
+- zone_ball_3way (R171, in build #10): row ZONE BALL OLD / SOONER / MOVING + ZONE RING LATE. SOONER (test default) = the one fixed spot shown from release; release build = OLD (the web build's 22% / 42%). A CHANGE FROM THE WEB BUILD only in test builds. No rules file touched; the ring lands on the target 0.000 ms from the PERFECT center in every mode (numbers in the private repo). Not seen in the game by me.
+- gem_bats_3_ruby (R169 v3, patch only, not landed): the ruby bat cut all over as one stone; a bat-only plate sheen. Shader not compiled, not seen.
+- gem_bats_3_ruby_crown (R173, patch only, not landed): CROWN JEWEL, a new EPIC bat skin at ladder level 19 (the ruby pass-2 inlay as its own bat). Not seen.
+
 ## 16 Dec 13:10: FABLE 2 (shows lane): patches waiting on the Foreman (Unity main ed7d898f)
 
 - **gem_bats_2_ruby** (R169, GEM BATS PASS 2, the hero): the RUBY as real set stones (a spiral of round brilliants on a gold rail into a big stone in a halo, a crown collar of step-cut stones, an end-cap stone, a star ruby in the knob) on a cherry-lacquered bat. NEW ROW GEM BATS 2 (test builds ON, release OFF = today's ruby). Code compiles off the editor; the shader is NOT compiled and NOT seen in the game yet (editor slot today).
