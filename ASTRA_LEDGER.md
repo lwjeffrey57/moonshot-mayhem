@@ -1,3 +1,5 @@
+> **RULE (owner, 16 Dec): ASTRA NEVER TOUCHES REVENUE** (ads, purchases, the MVP Pass, accounts, keys, privacy/compliance). "I trust claude more than astra for things that will impact my finances." Claude lanes only.
+
 # ASTRA LEDGER (the master keeps this; the one place that says who did what)
 
 ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Claude team is out of usage (owner, 13 Dec). This stays a Claude project; Astra stops before the 29 Dec freeze at the latest. Onboarding: `OUTSIDE_AGENT.md`, `OUTSIDE_AGENT_CODE_MAP.md`.

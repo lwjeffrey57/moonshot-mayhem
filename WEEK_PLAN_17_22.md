@@ -4,7 +4,6 @@ Budget: 36% used at 6:30 pm Wed 16 Dec. About 60% left to the Wed 23 Dec 6 am re
 
 ## Split by strength (D185)
 - ASTRA (Codex usage, not Claude's): every job with a clear spec and a pass/fail test. Moved here this week:
-  - REVENUE READY: ad SDK wiring with test ads + the placeholder counter, MVP Pass purchase flow in sandbox, Small Business Program checklist, privacy policy + app-ads.txt drafts (MONEY_GUIDE.md).
   - SWEEPS: CPU chases 2-strike outside pitches (49/59), S vs F CPU power, ADVANCE/HOLD buttons late, runners teleporting (after R176), comebacker snag clarity, CPU OF throw with no animation, R154 launch-defaults sheet, Level 0 check prep, QA smoke/soak, text freeze + Spanish strings (22 Dec).
 - CLAUDE FABLES (2 at a time, the Mac limit): taste and feel only, the screens players see every pitch first:
   1. Field surface + wall (R179/R178): owner picks from the 5 options, then ONE polish pass.
@@ -14,6 +13,9 @@ Budget: 36% used at 6:30 pm Wed 16 Dec. About 60% left to the Wed 23 Dec 6 am re
   5. Ruby/gem bats rollout only on the owner's go.
 - FOREMAN: 2-3 batched builds a day (morning, mid-afternoon, evening), not 6+; stills + a motion check on each.
 - MASTER: lean: relays only when a lane can't reach another; no big reads; owner notes in one message per build.
+
+## REVENUE = CLAUDE ONLY (owner, 16 Dec: "i trust claude more than astra for things that will impact my finances")
+Ad SDK wiring (test ads + counter), MVP Pass purchase flow (sandbox), Small Business Program checklist, privacy policy + app-ads.txt, ad guardrails and compliance (family-safe, Apple rules): a Claude (Opus) lane, spec by the master, reviewed by the master, landed by the Foreman. Astra never touches revenue code, accounts or keys. Owner does accounts + real keys after D38.
 
 ## Cut waste (today's lessons)
 - Looks = 2-3 options as stills first (no more built-then-rejected looks).
