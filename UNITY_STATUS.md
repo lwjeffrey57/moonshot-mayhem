@@ -10,6 +10,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 09:28, FABLE 2: apex_cut, earned_shows part 1, crowd_defense, icon_from_hand waiting on Foreman 14 (none seen or heard in the editor)
+
+- apex_cut v1 (0413d265, R122): one cut at the top of the arc to the side view on about 1 in 4 ordinary homers; row APEX CUT (TEST).
+- earned_shows v1 (e71183d4): A RULES CHANGE behind two test rows, off in release: APOLLO is never aimed (fires when the real Overdrive flight lands on the site); LIGHTS OUT only on a real lamp-head strike (.61% of Overdrive homers). UNITY_FIRST row owed by Design. EARTH / IN ORBIT / SATELLITE / SAUCER not yet.
+- crowd_defense v1 (ca30c4c4, R96): the home crowd pulls for the pitcher; existing sounds only; row CROWD ON DEFENSE (TEST). Not in the web build.
+- icon_from_hand v1 (01f8f76c, owner option B): the hitting ball icon appears at release and tracks to the true spot by the decision point; row ICON FROM THE HAND (TEST). A change from the web build (its icon appears at 22% on the final spot).
+- Apply order: eruption, apex_cut, earned_shows, crowd_defense, icon_from_hand.
+
 ## 16 Dec 09:01, FABLE 2 (shows lane): four more camera / show patches waiting on the Foreman, none seen in the editor
 
 - spray_show v1 (0b36cfbf, R153 step 2): the HR Challenge chart's high camera live on an Overdrive homer that lands outside, arc in blue fire; row SPRAY SHOW (TEST).
