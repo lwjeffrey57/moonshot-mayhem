@@ -421,3 +421,4 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 407 | Pitcher's glove too big, maybe on the wrong hand | Fielding / Gloves | Still wrong | Astra (Glove Fit v2) + Fable review | 16 Dec: glove too big on the pitcher, maybe wrong-handed | F3, R116 |
 | 408 | Grounder to the pitcher, double play: pitcher throws to the 2B standing in his normal spot, not to the bag; turn at second not smooth | Fielding | Open | FABLE 1 | 16 Dec (U1216.0844): auto play. Turn smoothness later | R142 |
 | 409 | Comebackers and hard-hit balls fielded BAREHANDED (Astra's comebacker work) | Fielding | Open | FABLE 1 | 16 Dec: must be the glove, never the bare hand | R142 |
+| 410 | Overdrive homer shows still feel FORCED (flight steered to the prop / show fires when not earned) | Homers | Open | FABLE 2 | 16 Dec: shows must be earned by the real trajectory (ERUPTION: earned only, no loosening) | R156, R86 |
