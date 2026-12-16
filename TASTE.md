@@ -4,6 +4,17 @@ Every lane reads this before designing anything the player sees or feels. Add a 
 
 **PITCH LOOK RULE (owner, 16 Dec):** pitches break MORE than real life (outside Juice pitches too), but must still feel believable: sharp, nasty bite/life/break that the eye registers as a REAL pitch, never 'a low-poly 3D ball model gliding across a screen'. Exaggerate the break, never the cartoon: real ball read (size, seams, spin, motion blur/streak, speed-up feel), late sharp break, no floaty constant pace, no drawn-looking curves. Juice pitches may go further.
 
+## NORTH STAR FOR PLAYERS: real athletes (owner, 16 Dec)
+"Up until now it hasn't really felt like these are baseball players on the field, like absolute athletes. It feels like random 3D models rigged to do some baseball animations ... I really want the game to get to where it looks like a genuine, high level, smooth, fast-paced, high octane, athletic game of baseball being played with character models that just happen to not be real world baseball players but move and feel like superstar baseball players ... I want ball knowers to be like 'yeah, they used real athletes, real baseball players to do the motion capture for the players'."
+Every motion job is judged against this.
+- **Grounded:** no skating, floating or sliding.
+- **Explosive first steps and reads:** a ready stance, a hop or split step at contact, reacting to the ball's real line.
+- **Real body mechanics:** hips lead, the throw is on one line, catches come with give.
+- **Real speed and timing:** one clock.
+- **No dead pauses or snaps between clips:** smooth and fast.
+- **Swagger:** the right celly or reaction for the moment.
+If a ball knower would call a motion "a rig playing an animation", it isn't done.
+
 ## PITCHING AND DEFENSE AS SMOOTH AS HITTING (owner, 14 Dec)
 "Would love this game to feel as smooth on pitching and defense as it does hitting. Would have something really special if and when that happens." Hitting is the bar; every pitching and defense job is judged against how hitting feels.
 
