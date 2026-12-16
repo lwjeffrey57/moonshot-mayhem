@@ -180,3 +180,8 @@ His words: "(a) I don't want to alter the ball fielding circle in response. (b) 
 - The ball's path and the fielding circle are never touched.
 - The body turns and leans, and the glove arm reaches, so the pocket meets the ball on its real line.
 - The ball stays visible all the way into the pocket.
+
+## Never hurt human hitting to fix something else (owner, 16 Dec)
+"Let's not mess up how swings in the box and ball flight look for human batters with the changes to the running out the box animation. If you recall we had to revert some changes last week bc it hurt presentation on hitting."
+- Any change near the batter must leave the human swing untouched, along with the contact frame, the follow-through, the ball's flight and the cameras off the bat.
+- It goes to the CPU batter first. The human version gets its own row, OFF by default.
