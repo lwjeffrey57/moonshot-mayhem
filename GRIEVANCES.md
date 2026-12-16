@@ -256,7 +256,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 242 | Homer distance label should sit at the landing spot in overhead shots | Presentation | Open | Shows | Prelaunch list | PL91 |
 | 243 | MAKE THE CATCH! shows too late on defensive comebacker QTEs | Fielding | Open | Screens | Prelaunch list | PL92 |
 | 244 | Callouts inconsistent: JUICE PITCH! + pitch name hard to read, jumps mid-pitch | Presentation | Open | Screens | Prelaunch list | PL93 |
-| 245 | Lost-in-the-lights error plays an awkward pick-up-off-the-ground clip | Fielding | Open | Fable 1 | Prelaunch list | PL96 |
+| 245 | Lost-in-the-lights error plays an awkward pick-up-off-the-ground clip | Fielding | Being built | Fable 1 | Prelaunch list 16 Dec owner: the OF does the pick-up-off-the-ground frame while the ball is still hitting him in the head; Fable 1 today (row LOST IN LIGHTS V2). | PL96 |
 | 246 | Ball size on homers inconsistent across views | Presentation | Open | Shows | Prelaunch list | PL99 |
 | 247 | Needle timing QTE on defensive throws | Fielding | Open | Fielding lane | Prelaunch list | PL100 |
 | 248 | Theme song and theme sting not found yet | Sound | Open | You + Sound | Prelaunch list | PL104 |
