@@ -10,6 +10,16 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 09:45, FABLE 2: six more show patches at Foreman 14 (none seen in the editor; each behind its own TEST row)
+
+- earned_shows_2: EARTH only when hit within 5 degrees of the real Earth (no sky turn); IN ORBIT only at 1,739 ft and up. RULES CHANGE behind rows, off in release.
+- show_polish: the homer horn / roar wait for the show's own hit on EARTH / ORBIT / SATELLITE / SAUCER; IN ORBIT ring seen from 12 degrees.
+- od_openers_2 (replaces od_openers): the web build's ball-driven opener off the bat is the default on special Overdrive homers; the behind-the-batter shot is off.
+- homer_pacing: overhead shots up to .7 s sooner, no pan off the landing, the rocket after the ball is down.
+- celly_beat: no-doubter hitter beat 1.5 s with the celebration from .3 s (was .9 / 1.25); never in the HR Challenge. Off in release.
+- no_forced_sat: the placed satellite / saucer shows are out of the roll until they make a real pass. A CHANGE FROM THE WEB BUILD (its shows are all rolled and placed); owner's rule of 16 Dec: shows are earned by the real flight.
+- Apply order after eruption, apex_cut, earned_shows, crowd_defense, icon_from_hand: earned_shows_2, show_polish, od_openers_2, homer_pacing, celly_beat, no_forced_sat.
+
 ## 16 Dec 09:28, FABLE 2: apex_cut, earned_shows part 1, crowd_defense, icon_from_hand waiting on Foreman 14 (none seen or heard in the editor)
 
 - apex_cut v1 (0413d265, R122): one cut at the top of the arc to the side view on about 1 in 4 ordinary homers; row APEX CUT (TEST).
