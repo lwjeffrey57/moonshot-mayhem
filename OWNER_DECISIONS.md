@@ -4,6 +4,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
+- D191 LOWER HITTING CAMERA (R155/D154; Fable 2 16 Dec): today's default is already centered, 1.3 m up, but the batter gets cut off at the edges on an upright phone. Low + close to the zone + whole batter can't all fit; pick two (or send a reference frame). Test camera LOW (TEST) built: 1.15 m up, 4.7 m back, whole batter, zone ~62% of today's size. Rec: whole batter + low, accept the smaller zone; the 1 Jan friends' test picks.
+
 - D190 WALL BALLS: OUTFIELDER MEETS THE CAROM? (R159, Fable 1 measured 16 Dec, 3,150 wall balls: every one is a double; he reaches the spot at 4.17 s and waits ~.76 s for the ball to roll to him.) Option: he goes and gets it, about .4-.8 s sooner, capped so an average runner still gets his double and only the slowest runners' doubles become long singles. Rec: YES (reads like a ballplayer; small hit to slow-runner doubles). Meanwhile a picture-only fix (he keeps closing instead of standing, same clock) is approved.
 
 - D187 BAT SHAPES (owner 15 Dec: 'not sure if it makes sense to use more than one type of bat model/shape'): one shape or several? Rec: YES, 3-4 cosmetic shapes (classic, big-barrel, long/thin, retro/flared), look only: same swing, contact, hit box and timing, so nothing is pay-to-win; more variety for the Locker and rarity. Row R144.
