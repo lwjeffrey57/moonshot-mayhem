@@ -161,3 +161,11 @@ Both Moon fields look solid from afar but rough up close, worst from the hitting
 
 ## The glove goes to the ball, never the ball to the glove (owner, 16 Dec)
 "It looks like the ball quickly teleports into his mitt from the location it lands in ... instead of it looking like he beat the ball to the spot. This takes away from the pitch break/life." Rule for every catch (catcher, fielders, camped): the ball stays on its true path and clock to the catch frame; the glove/pocket arrives FIRST (or exactly on time) and the ball enters the pocket along its own line. No snapping, blending or warping the ball toward the glove. If they miss by a few cm, move the GLOVE (reach, frame), not the ball.
+
+## Pitch paths: sharp, fast, snap off the table (owner, 16 Dec, on Fable 2's target v1)
+"I don't want the off speed pitches to feel slow or loopy unless it's a purposefully slow pitch like an eephus or change. Cb can be slower since it's got a pretty high apex. Sweeper can be slower too I suppose. But I want sliders to feel both sharp but also have wicked break at the end. The depth of the trajectories helps with the implied break but I don't want to take away from the velo or sharpness of pitches either. And for most offspeeds that have break I want them to have a pretty nasty snap off the table feel whenever possible."
+Rules that follow from it:
+- **No corners.** The curve tightens late in one smooth path.
+- **Short early drift** for the slider, cutter, splitter, sinker and 2-seamer. Their flight times stay fast.
+- **Allowed slower:** the curve (with its high hump), the sweeper, the change and the eephus.
+- **A late snap** on every breaking or off-speed pitch.
