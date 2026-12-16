@@ -169,3 +169,8 @@ Rules that follow from it:
 - **Short early drift** for the slider, cutter, splitter, sinker and 2-seamer. Their flight times stay fast.
 - **Allowed slower:** the curve (with its high hump), the sweeper, the change and the eephus.
 - **A late snap** on every breaking or off-speed pitch.
+More from the owner the same day: "I want cutters to feel sharp and like they ride in on the hands of lefties. I want sinkers to have nasty run and sink. I want 2 seamers to follow suit. I want to avoid the feeling of 'flat' fastballs or pitches in general."
+- **Cutter:** a short, hard, late cut that bores in on a lefty's hands.
+- **Sinker:** run and sink together.
+- **2-seamer:** the same family as the sinker.
+- **No flat pitch, ever:** the four-seamer rides, and no pitch reads as a straight line.
