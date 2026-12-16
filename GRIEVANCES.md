@@ -86,7 +86,7 @@ Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Sti
 | 72 | Placards cover the pitcher / the ump (righty vs righty, lefty batter) | Pitching | On your phone: check it | Astra |  | R59, R54 |
 | 73 | Lefty pitcher cut off at the left edge of the pitching cam | Pitching | Open | Pitching lane |  | Theme 7 |
 | 74 | Delivery pauses before release instead of throwing gas | Pitching | On your phone: check it | Astra (Drive delivery) |  | P15, D160 |
-| 75 | Catcher receiving doesn't feel like playing catch (mitt drifts, stiff low catches) | Pitching | Still wrong | Astra (V3 finish) | 16 Dec: better (Astra's spine/hips fix) but needs way more work | P5 |
+| 75 | Catcher receiving doesn't feel like playing catch (mitt drifts, stiff low catches) | Pitching | Still wrong | Astra (V3 finish) | 16 Dec: better (Astra's spine/hips fix) but needs way more work 16 Dec (U1216.0742): ball NOT in the mitt, palm clipping through (port/look/phone_270.jpg); glove angle not believable, ball goes through the laces instead of the pocket (phone_271.jpg). | P5 |
 | 76 | CPU batters: an S-power hitter feels the same as an F | CPU batters | Open | Pitching lane |  | Theme 2 |
 | 77 | CPU batters: rushed strike reactions, robotic takes | CPU batters | Open | Pitching lane (Fable feel) |  | R92 |
 | 78 | CPU batters' bats should catch fire on Juice/Overdrive (see the threat from the mound) | CPU batters | Open | Shows |  | R42b |
