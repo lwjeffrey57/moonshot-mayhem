@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~8:50 pm ET (MASTER 8, PR #1): TUNNEL V3 64314b1b..24feee4d PASS for phone conditional: smoke clean + disk + proof that PitchingDuel never builds the owner's batting pitches (HittingLoop.PosAt touched, gated by TunnelV3&&TunnelShape set only in PitchingDuel). CPU outcomes identical.
 - 15 Dec ~8:15 pm ET (MASTER 8, PR #1): PASS for phone through b09f23ab (held for disk): 4df4da2b R115 tag read (no stray 2nd ball at 3B), b09f23ab R116 wall-hand glove fit (6 right gloves). Open: defensive tags, roster-wide throw mirroring.
 - 15 Dec ~8 pm ET (MASTER 8, PR #1): U1215.1918-ASTRA installed (tunnel V2 on). PASS for phone through 703e7bf9 (held for disk): bd040332 Tunnel Buzz haptic, 703e7bf9 R115 1B foot on bag. NEW for Fable 1: runner and 1B pass through each other at first (pre-existing).
 - 15 Dec ~7:05 pm ET (MASTER 8, PR #1): PASS for phone through 2c18c6f3. TUNNEL V2 default ON on -ASTRA (CPU outcomes identical, 300 PA x 5 arms). CONTACT PAN recheck OK (ball centered in last frames) but default OFF until Fable 1 review Wed.
