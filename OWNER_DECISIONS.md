@@ -4,6 +4,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
+- D198 (16 Dec, Fable 1): CPU swings are never ON TIME. HitterBrain.cs 257-258 makes every CPU swing EARLY or LATE on one coin, so a ball dead up the middle can say EARLY and show an early bat. Proposal: an ON TIME band (ball within ~8 deg of center = ON TIME word; bat offset scales with the spray angle); no new luck draw, outcomes untouched, the early/late coin still feeds tendencies; plus a lefty-lineup test. REC yes (fits D195 'on time or a bit early').
+
 
 - D193 CPU PITCHES WHEN YOU BAT, same new paths as the mound? (16 Dec) Owner: "I'd have to playtest. Part of it depends on if we do end up properly balancing the mix between prospi and mlb the show hitting and what feels good/fun/fair/balanced." Built behind its own test row, default OFF, for his A/B at the plate. Rec: yes if the plate still feels fair.
 
