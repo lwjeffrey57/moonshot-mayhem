@@ -4,6 +4,8 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## OPEN (waiting on the owner)
 
+- D193 CPU PITCHES WHEN YOU BAT, same new paths as the mound? (16 Dec) Owner: "I'd have to playtest. Part of it depends on if we do end up properly balancing the mix between prospi and mlb the show hitting and what feels good/fun/fair/balanced." Built behind its own test row, default OFF, for his A/B at the plate. Rec: yes if the plate still feels fair.
+
 - D187 BAT SHAPES (owner 15 Dec: 'not sure if it makes sense to use more than one type of bat model/shape'): one shape or several? Rec: YES, 3-4 cosmetic shapes (classic, big-barrel, long/thin, retro/flared), look only: same swing, contact, hit box and timing, so nothing is pay-to-win; more variety for the Locker and rarity. Row R144.
 
 - D184 MIXAMO PLAYERS AT LAUNCH (owner 15 Dec: 'i also don't know if we should launch with mixamo players if it looks/feels cheap even though many of them look better than most tripo models'): keep / disguise / replace? Rec: the real risk is RECOGNITION (stock Mixamo faces are known; reviews call it an asset flip), not quality. So DISGUISE the good ones: our uniform (D183), new hair/face/skin, caps/gear and color per team, so no one is the stock character; replace only the ones that still read as stock. Decide from the same one-player test (add one Mixamo player to it). License is fine for a paid game (D92). Row R126.
