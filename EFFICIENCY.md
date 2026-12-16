@@ -80,6 +80,7 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 10. **Batch the builds:** the Foreman installs ONE build per proven batch (not one per patch), except an owner 'asap' or a major change shipped alone. Lanes stand down the moment they push; no idle check-ins.
 
 ## RULE (owner, 16 Dec): THE PHONE IS THE TEST BENCH FOR SWITCHED WORK
+NEW SWITCHED WORK IS ON BY DEFAULT in the latest phone build (owner, 16 Dec, same rule he gave Astra): OFF = the old behavior, kept for his A/B. The release build sets every test switch by the R154 launch sheet.
 "It feels like we often get stuck in the editor trying to reproduce things that are hard to find." Anything behind its own test switch (OFF = today's game) gets compile + class tests + ONE quick still if the kit shot comes up in 2 tries, then it ships, and the owner judges it on the phone. Each item gets at most 10 minutes of editor time. A moment that won't reproduce isn't hunted: it ships with a note ("not seen in editor, check X"). Full proof is only for changes to the default game with no switch.
 
 ## WASTE (add lines as they happen)
