@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~11:10 pm ET (MASTER 8, PR #1): wall trials 31e45881 (pickup drift 23.7->0.81 cm, FielderBodies.TestWallCrouch) + 690d9d0b (wall view cam) accepted Editor-only for Fable hand-off. 2231 (02c395d6) exported, NOT installed (<36 GiB); 2132 stays on phone.
 - 15 Dec ~10:25 pm ET (MASTER 8, PR #1): PASS for phone through 02c395d6 (ORIGINAL BREAK retry + NATURAL AIM reduced, separate Pause rows; first-throw height fixed) pending smoke + disk. Arm0-1 still small end hook on ACE SL (owner judges). Back to defense after install.
 - 15 Dec ~10 pm ET (MASTER 8, PR #1): U1215.2132-ASTRA installed. Tunnel V4 revisions HELD (owner returned drawn hook). Off-center finishes: own Pause row, -ASTRA default REDUCED spread; no-stick K 5.4/13.2/23.2% -> R124 19 Dec sheet.
 - 15 Dec ~9:35 pm ET (MASTER 8, PR #1): U1215.2051-ASTRA installed (tunnel V3). PASS for phone through 541d7b08 TUNNEL V4 (direct FB, late branch; outcomes + batting coords unchanged) pending green smoke + 36 GiB. Owner returned 'hump and hook' on V3.
