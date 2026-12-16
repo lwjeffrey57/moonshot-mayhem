@@ -182,6 +182,7 @@ Rule for 3-7: no look changes without the owner (rule 15); each job its own patc
 | 13 Dec ~12:05 pm | 1 bullpen input + no batter (switches OFF by default) | c7aa7778 | (not landed) | U1213.1200 (the -ASTRA suffix didn't make it into the tag: fix next build) | master | ON PHONE, awaiting owner's feel |
 
 ## ANSWERS to Astra's questions (newest on top)
+- 15 Dec ~8 pm ET (MASTER 8, PR #1): U1215.1918-ASTRA installed (tunnel V2 on). PASS for phone through 703e7bf9 (held for disk): bd040332 Tunnel Buzz haptic, 703e7bf9 R115 1B foot on bag. NEW for Fable 1: runner and 1B pass through each other at first (pre-existing).
 - 15 Dec ~7:05 pm ET (MASTER 8, PR #1): PASS for phone through 2c18c6f3. TUNNEL V2 default ON on -ASTRA (CPU outcomes identical, 300 PA x 5 arms). CONTACT PAN recheck OK (ball centered in last frames) but default OFF until Fable 1 review Wed.
 - 15 Dec ~7 pm ET (MASTER 8, PR #1): U1215.1834-ASTRA installed (receiving V3 + lean + tunnel gate + cover guard). Cover guard root cause = Editor script reload only. CONTACT PAN 8712b476 = FIX (last frame on crowd, ball unreadable; Fable review Wed). TUNNEL V2 517a17c4 = PASS as test row default OFF until CPU outcome table OFF vs ON (changes real break timing = balance).
 - 15 Dec ~6:30 pm ET (MASTER 8, PR #1): owner restart -> 47 GiB (45 now), disk hold lifted. PASS da22abb8 PitcherCovers length guard (landscape Exhibition index-24 exception) in the V3+lean+tunnel build if smoke clean; root cause + same-pattern sweep owed. SSD move planned Wed day shift after owner confirms APFS.
