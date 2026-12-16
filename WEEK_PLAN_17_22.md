@@ -24,3 +24,12 @@ Ad SDK wiring (test ads + counter), MVP Pass purchase flow (sandbox), Small Busi
 
 ## Owner-only, launch critical (no usage, biggest drag)
 D38 Apple account (blocks TestFlight 1 Jan, store, ads, Pass); mocap list (SS turn, dive get-up, cellies); trademark filing (31 Dec); social handles + first teaser; tester list (5-10, 3 new).
+
+## Lane plan Thu 17 - Tue 22 (master 10, owner: "I leave it in your hands", 16 Dec)
+- FABLE 2: KEEP. Field surface (round 2 pick + polish) + MISSION wall; next week: crater area / batter's eye / scoreboard.
+- FABLE 4: KEEP. Mound-half camera jerk (jump log) first, dive-miss cam (R180), retire CLASSIC, defense cam polish (R175), trail_cam_planned fix.
+- FABLE 3: R176 runner pace 0.80 (one clock; liner-to-RF headline case) + tag fix + k_of_dead slide proof, then STAND DOWN (~Fri).
+- FABLE 1: Thu morning stills for its HOLDs (throw release fit, 1B foot on bag, glove part 2 rework), then STAND DOWN until next week's sprint (hands on the bat).
+- OPUS lane (new, Thu/Fri): REVENUE (ads test-mode + counter, MVP Pass sandbox, Small Business checklist, privacy + app-ads.txt), spec by the master. Claude only.
+- ASTRA: non-money sweeps + fixes (see list above). Never revenue.
+- Max 2 Fables compiling; 2-3 batched builds a day; ~9%/day.
