@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 16 Dec 08:15: FABLE 2, pitch paths (late_bite v2 patch + target pages; awaiting the Foreman)
+
+- Pushed to the Unity repo (42be83eb): `Proof/pitching/paths_target/` (target pages v1 and v2 with numbers) and `Handover/patches/late_bite.*`.
+- Two pause test rows, both OFF by default (OFF = the web formula): LATE BITE (your pitches on the mound) and LATE BITE (AT THE PLATE) (the CPU's pitches). ON = one smooth path that snaps later; slider, cutter and splitter leave nearer the zone; the four-seam rides more. Same landing spot and same time to the plate.
+- Checked off the editor: compile clean, 4 new tests and the plate-crossing tests pass. NOT seen in the game. Break-size changes sit behind the rows: the owner's call.
+
 ## 16 Dec 07:36: FABLE 2, hit_cam_low for the Foreman (Unity 204af26f)
 
 - **hit_cam_low** (D154 part 1): a sixth batting camera, LOW (TEST): dead center, 1.15 m up, 4.7 m behind the plate, so the whole batter is in an upright picture. Test builds only (a release build's CAMERA row stops at FAR). The default stays STRIKE ZONE (center, 1.3 m up, 2.9 m back), the web build's own; the aim and the zone are untouched.
