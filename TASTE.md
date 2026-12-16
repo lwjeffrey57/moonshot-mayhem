@@ -174,3 +174,9 @@ More from the owner the same day: "I want cutters to feel sharp and like they ri
 - **Sinker:** run and sink together.
 - **2-seamer:** the same family as the sinker.
 - **No flat pitch, ever:** the four-seamer rides, and no pitch reads as a straight line.
+
+## Running catches: the fielder does the work (owner, 16 Dec)
+His words: "(a) I don't want to alter the ball fielding circle in response. (b) I'd like it to be as accurate as possible, but the biggest thing is rn it's like the ball flies into the chest and disappears instead of going into the glove with the fielder angling themselves naturally and appropriately to make the catch. I don't want the ball flight to warp to go into the glove."
+- The ball's path and the fielding circle are never touched.
+- The body turns and leans, and the glove arm reaches, so the pocket meets the ball on its real line.
+- The ball stays visible all the way into the pocket.
