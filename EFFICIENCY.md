@@ -50,6 +50,7 @@ Owner's chat version: 3-5 lines (shipped, cost, biggest mistake + its fix) + tom
 7. **TOMORROW (Sat) PLAN, owner: "fixes or strategy so we don't run out of usage":** budget ~5%/day to the Wed 6 am reset (79% now). Awake: the Foreman (stills fixes from 15i/15j only) + the master. Lanes stand by; a lane wakes only for a fix the owner reports or a still shows broken (tiny patches). Master strategy work (cheap): Canva mocks (payout page 16 dopamine pass, Home deck slides, Neon Mode, fans, outer world), the Wed push plan (mode-by-mode audit, Gauntlet fairness, results/payout, camera variety, FROST, gem bats, fireworks, ship-clean + ship-it lanes, D148 divisions), and walking the owner through open decisions (D149 numbers + perfect-perfect floor, D150 B, D147 B, D143, D121, D142, D144). Cut first if hot: Canva mocks.
 
 ## Scorecard (one row a day)
+- Wed 16 Dec (MASTER 9, to noon): about 18% used; 7 phone builds (0742 to 1053) carrying about 35 switched patches from Fables 1-4. Lessons: the phone is the test bench for switched work; ROI on every token; the Mac caps the number of lanes (max 2 compiling); target pages paid off when the owner picked from them, research-only pages did not; one master helper cost about 155k tokens (do sheet syncs in a batch).
 Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (fixes, features, looks), not patches written.
 
 | Day | Usage used | Phone builds | Felt items shipped | Felt per 1% | Reworked / reverted | Hours blocked (disk, perms, waiting on owner) | Notes |
