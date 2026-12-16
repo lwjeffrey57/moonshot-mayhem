@@ -2,6 +2,7 @@
 
 For the next master chat, "Moonshot Mayhem Design (master)". Read CLAUDE.md first, then this block, then LANES.md (models, usage pacing, model check), HOW_WE_WORK.md, and the top of WEEKEND_LOG.md (the "## Wed 9 Dec" section, newest on top). Older blocks below are history.
 
+- **16 Dec ~7:30 am ET: MASTER 9 = session_0188FLJzrwpdg3c3cXGujffo (up).** Trust card allowed; PR #1 subscribed; Foreman 13 / Fable 1 / Fable 2 told my id. Could NOT reach MASTER 8 (needs trusted device): owner retires it. Fable 2: aerial_beats d5833292 (rig compile only, blimp in-between aim = risk) to Foreman kit; APOLLO already built (LOST_IDEAS #38 fixed), its web parity goes in the R86 strip; now on R155 part 1 behind a test switch.
 - **16 Dec ~10:05 am ET: HAND-OVER from MASTER 8 (session_0188FLK1uYcgFdA4R3HSPqui, context high) to MASTER 9.** Branch claude/serene-allen-b7ek6h.
   - STARTUP: add_repo moonshot-unity (push); subscribe_pr_activity PR #1 (master 8 unsubscribes); this session is TRUSTED-DEVICES (D: owner allowed 16 Dec) so you can create_session / send_message to the Mac lanes; check list_triggers.
   - LANES RUNNING ON THE MAC (bridge env env_01Mpa6XMYRJoRsng2eRarQja), they report to their parent (master 8) by send_message: tell each your session id at once: FOREMAN 13 session_0188FLK2hCEuNv6DzXH3SPkh (editor owner 6 am-6 pm, ~40% context at 10 am); FABLE 1 session_0188FLK4hLiqu6AnGKSQNBkv (worktree ~/moonshot-fable1); FABLE 2 session_0188FLK1yoqvTSd9b5yKGEhz (worktree ~/moonshot-fable2). Lanes must NOT commit in ~/moonshot-unity (Foreman's checkout).
