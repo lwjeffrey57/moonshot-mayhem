@@ -149,6 +149,7 @@ NEW SWITCHED WORK IS ON BY DEFAULT in the latest phone build (owner, 16 Dec, sam
 ### 17 Dec afternoon (MASTER 12): owner: "look at how much we've burned and gotten shit completely wrong"
 Waste today: (1) GLOVE TRUE HAND shipped on one fly-catch still and broke tags / DP / comebacker gloves that were right in #16; (2) his pitcher finger turn (asked ~8 times) silently dropped when R207 jumped the queue; (3) master misread "front camera" (built a camera he never asked for) and "early/late" (look vs the CPU's real decision); (4) the glove "root cause" told to him three different ways in one afternoon.
 RULES IN FORCE (added 17 Dec):
+- D214: early clips to his phone as soon as a change can be seen (one plain question each); LOOK NOW pings when he is at the Mac. A wrong read must cost minutes, not hours.
 - A change that touches EVERY player or play (glove, pose, camera, timing) ships only after a still of EACH moment it touches, side by side with the last build. No "seen on one play".
 - His ask, in his words, stays open until a still shows it done. Nothing jumps ahead of an open ask without telling him in one line what got pushed.
 - Before work starts on a vague ask, master repeats it back in one plain sentence ("you mean X, not Y?").
