@@ -1,6 +1,8 @@
 # Unity port: status (written by the Unity session at every push)
 
 The owner asked (1 Dec) that the web session always know what the Unity build has. This file is the short answer; the long one, with proof and questions, is `REVIEW_REPLIES.md` in the private `moonshot-unity` repo. Latest on top. Nothing else in this repo is edited from the Unity side except `UNITY_PLAYTEST_QUEUE.md` (Done moves).
+- **16 Dec (MASTER 10 for Foreman 15-17):** phone builds today U1216.0742 ... #13 U1216.1929 (main 4224e45d). Landed: R164 catch turn, R165 side-change ease, R166 ONE FLIGHT, R171 ZONE BALL OLD/SOONER/MOVING (ring synced to PERFECT), R167 steals bound 3.2, DP turn v2, throw-in cover, mocap delivery re-bake, pitcher glove tuck, broadcast defense + DP pictures + speed budget + high-home lens, calls clear (R177), Ruby v3 + Crown Jewel (R169/R173), bat round light (R172), backstop MISSION + DOMED home field (R178/R179; test builds start on DOMED). Held for 17 Dec: throw release fit, 1B foot on bag, glove part 2, classic_no_body (CLASSIC to be retired), plate tag, charge_through_dead proof, trail_cam_planned. Performance #13: 113.4 fps avg, low 1% 58.8, 402 MB.
+
 
 
 
