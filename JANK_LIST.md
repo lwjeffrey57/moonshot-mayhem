@@ -1,0 +1,21 @@
+# JANK LIST: the road to THE CLEAN GAME (owner D211, 17 Dec)
+
+GOAL: the owner plays a full 3-inning game on his phone and nothing pulls him out of it. Until then, only jank gets worked on; new features and campaign work wait (BACKLOG.md).
+
+How it runs:
+- Rank = how often it shows up in a 3-inning game x how hard it pulls you out. Top of the list gets the editor first.
+- A row closes only when the owner has played past it on his phone.
+- Every build note lists the jank rows it closes.
+- Sources: owner notes, the Foreman's full-game watch (a whole 3-inning game, both halves, every play), Astra's JANK REEL when it exists.
+
+| # | Jank (what pulls him out) | Seen | Row | Lane | Status |
+|---|---|---|---|---|---|
+| 1 | Pitcher arm whips (3.3x film speed at release) | every pitch | R182 | FABLE 1 | fix today (1.3x fit, D209) |
+| 2 | Glove fingers through the throwing hand at the set/lift; lefty palm clip | every pitch | R182 | FABLE 1 | fix today |
+| 3 | CPU swing not believable (timing, bat speed, ball off the bat) | every CPU swing | R92/D205 | FABLE 3 | in editor now |
+| 4 | Outfielders jerky on grounders and balls that bounce in front | most innings | R193 | FABLE 3 + FABLE 4 | tonight or first build tomorrow |
+| 5 | Infielders charge balls they shouldn't (5-9 m) | most innings | R203/R208 | FABLE 3 | built OFF, motion look today |
+| 6 | Throws die into the glove (159 mph out, 4 mph in) | every throw | R209 | FABLE 3 | built OFF, motion look today |
+| 7 | Fielders' glove backwards (mirrored left-hand glove) | every catch | R207 | FABLE 1 | after the pitcher |
+| 8 | White fielder in a T-pose in the intro | every game start | - | FOREMAN 17 | looking |
+| 9 | Glove flat ring at the belt in the intro walk-in | every game start | R182 | FABLE 1 | in v4 |
