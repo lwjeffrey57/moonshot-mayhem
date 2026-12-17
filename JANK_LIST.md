@@ -24,3 +24,15 @@ How it runs:
 | 12 | OVERDRIVE hits feel "nerfed pretty hard" (owner, started 16 Dec, still 17 Dec). Cause unknown: Foreman tracing every exit-speed/contact/Juice/OD change since 16 Dec | every OD swing | - | FOREMAN 17 | TRACED (no deliberate nerf): suspects 1. ONE SWING 40fcaf1f (glancing band caps exit ~80 mph, no carry, no tape-measure; launch ON) 2. EARNED APOLLO 48116081 (no forced moonshot) 3. R21 Juice start bars. Owner A/B: Pause > TEST, ONE SWING off, then EARNED APOLLO off. OWNER 17 Dec: PARKED, "OD is not supposed to make you infallible"; only some OD balls lack exit velo; he keeps tabs; one more OD polish before launch (BACKLOG). Not ahead of pitching/fielding. |
 | 13 | CPU batters look as early or as late as possible on almost every pitch (no real on-time band) | every CPU swing | R170 | FABLE 3 quick fix (3c98f376) + ASTRA real skill (D213) | quick fix in the gate (hits +1.7%, K -3%, runs +0.7%; ON TIME 41%, WAY 5%), #18 if the look passes |
 | 14 | CATCHER MITT pose/angle wrong: pitches clip through the webbing he tries to frame instead of landing in the pocket. Target = owner photo (17 Dec): mitt up in front of the chest, pocket square to the pitcher; "catchers catch balls differently ... this is your model to follow". Mitt left out of R207 (true-hand change made it edge-on) | every pitch | R152 | FABLE 1 | FIRST in its next slot (after tonight's arm fit) |
+
+### Owner notes on #17 U1217.1550 (17 Dec ~4:30 pm, 4 screenshots)
+| # | Jank | Seen | Row | Lane | Status |
+|---|---|---|---|---|---|
+| 15 | PITCHER glove fingers not turned toward the 3B dugout: throwing hand clips through the glove at the set. Asked ~8 times today; v4 was dropped when R207 jumped the queue (master's sequencing miss) | every pitch | R182 | FABLE 1 | NEXT editor job |
+| 16 | Glove still BACKWARDS on the 1B (DP catch at the bag) and the SS on a QTE comebacker: GLOVE TRUE HAND misses some paths. 1B glove also looks too small, clips through his wrist | most innings | R207 | FOREMAN finds the path, then fix | #18 target |
+| 17 | Camera after contact not smooth, jarring | every ball in play | R175 | FABLE 4 / FOREMAN | numbers first |
+| 18 | Comebacker camera shows the SS running toward the ball off the bat | comebackers | R191 | FABLE 4 (8_comebacker) | queued |
+| 19 | CPU routine grounders not hit sharply enough (broadcast cam) | most innings | R203 | ASTRA? numbers first | open |
+| 20 | CPU bat speed still looks very slow | every CPU swing | R92 | FABLE 3 | open |
+| - | Delivery feels stiff overall: owner lives with it until next week | every pitch | R182 | BACKLOG / mocap | next week |
+J1 arm: owner "feels fine I guess" (keep). J8 T-pose + J9 intro glove ring: STILL THERE in #17.
