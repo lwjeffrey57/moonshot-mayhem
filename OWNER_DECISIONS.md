@@ -115,6 +115,7 @@ One list both sides read. If it is under OPEN, nobody builds it on a guess. When
 
 ## DECIDED (newest first)
 
+- D200 RULED 16 Dec night: (1) CAMPAIGN = build the 10-STOP structure first (9 stops + boss, mini-boss checkpoint at stop 5, per his 14 Dec board ruling), THEN the D169 board on it; behind a switch, rates/difficulty checked in the 19 Dec review. (2) R9 TUNNEL STREAK (Astra 2df7c3e7, Broadcast 100, projected fade, divergent unlit) OK to go into a build for him to feel. Rows R184/R185.
 - D199 RULED 16 Dec: RUNNER REAL SPEED uses a PACE SETTING: real proportions by speed tier (ref: fastest triple ~10.8 s, Elly De La Cruz), with one pace factor shortening the WHOLE play together (runner, throw, fielder on one clock) for mobile pacing; never runners alone. OWNER OK'd FACTOR 0.80 (16 Dec): home-to-1st 3.68 slowest / 3.38 avg / 3.12 fastest; triple 10.56 / 9.54 / 8.64 s; ball-before-foot OUT, tie SAFE; test row to feel 0.80/0.90/1.00. Row R176.
 - D198 RULED 16 Dec: CPU ON TIME band, YES but not pressing: goes in NEXT WEEK'S FABLE SPRINT (ball within ~8 deg of center = ON TIME word; bat offset scales with spray angle; outcomes untouched; early/late coin still feeds tendencies; lefty-lineup test). Row R170.
 - D197 RULED 16 Dec: shortstop's DP turn = (c): mirror the owner's k_dp_2b clip now behind a switch, ONLY if it reads good/smooth/athletic/well timed; replace with the owner's own shortstop capture when he films it (owner owes; mocap list). Row R168.
