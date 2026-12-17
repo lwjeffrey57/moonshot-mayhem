@@ -28,7 +28,7 @@ How it runs:
 ### Owner notes on #17 U1217.1550 (17 Dec ~4:30 pm, 4 screenshots)
 | # | Jank | Seen | Row | Lane | Status |
 |---|---|---|---|---|---|
-| 15 | PITCHER glove fingers not turned toward the 3B dugout: throwing hand clips through the glove at the set. Asked ~8 times today; v4 was dropped when R207 jumped the queue (master's sequencing miss) | every pitch | R182 | FABLE 1 | NEXT editor job |
+| 15 | PITCHER glove fingers toward 3B dugout so the throwing hand stops clipping | every pitch | R182 | FABLE 1 | v4 REJECTED on first clip (hands separated, hand through glove); reversed; PARKED by owner: next try keeps hands together, no hand through the leather |
 | 16 | Glove still BACKWARDS on the 1B (DP catch at the bag), the SS on a QTE comebacker and the 2B at a TAG at the bag (caught stealing): OWNER: "the glove was right before" = #17 GLOVE TRUE HAND REGRESSED these plays; #18 ships it OFF; side-by-side #16 vs TRUE HAND stills of every glove moment before it is ON again; GLOVE TRUE HAND misses some paths. 1B glove also looks too small, clips through his wrist | most innings | R207 | FOREMAN finds the path, then fix | #18 target |
 | 17 | Camera after contact not smooth, jarring | every ball in play | R175 | FABLE 4 / FOREMAN | numbers first |
 | 18 | Comebacker camera shows the SS running toward the ball off the bat | comebackers | R191 | FABLE 4 (8_comebacker) | queued |
