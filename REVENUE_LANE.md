@@ -3,6 +3,8 @@
 Owner, 17 Dec: "revenue is NOT SMALL or an afterthought. it's EXTREMELY important that this thing makes money. we need to have a superior product and make it clear that's what we went for instead of just a cash grab, especially since our marketing is clipping gameplay on social media."
 Owner, 16 Dec: "i trust claude more than astra for things that will impact my finances." CLAUDE ONLY. Astra never touches money code.
 
+**Scope 17 Dec (owner): gameplay/loop/presentation first, then a HARD pivot to money + marketing. Until the master calls the pivot: job 1 (audit) only.**
+
 ## The model (ruled 5 Dec, MONEY_GUIDE.md)
 1. Optional rewarded ads (double XP/coins, League continue, free shop pick).
 2. Interstitials only on FINAL -> Home / RUN IT BACK, never mid-play, none on day one, at most one per 8-10 min (AdPacing).
