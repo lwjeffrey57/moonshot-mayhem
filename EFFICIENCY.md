@@ -79,6 +79,7 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - **Estimates:** mine ran 1.5 h fast in the morning; lanes' own guesses were closer.
 
 ## RULES IN FORCE (start Fri 11 Dec)
+- **TRY THESE first (17 Dec, owner: "so many damn test switches I don't know what most of them mean or what to test"):** every build note opens with at most 3 things to try, each with exact steps in plain words and no switch code names. New switches for things he asked for default ON. Astra's SWITCH SHEET gets the menu down to 5 or fewer live tests once he rules on the cuts.
 1. **Budget:** about 8% a day until the Wed 16 Dec reset (~40% left on Thu night; Thu overshot the owner's 50% line by ~8). At most 3 lanes awake at once, plus the Foreman. Stop new work at the day's budget unless the owner says push.
 2. **Build slots:** about noon, 5 pm and 9 pm. A job joins the next slot. Only the owner's "asap" or a broken build gets a build of its own.
 3. **Owner's reports first:** anything he reported from his phone beats new features in the queue (best value per token).
