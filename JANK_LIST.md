@@ -36,3 +36,4 @@ How it runs:
 | 20 | CPU bat speed still looks very slow | every CPU swing | R92 | FABLE 3 | open |
 | - | Delivery feels stiff overall: owner lives with it until next week | every pitch | R182 | BACKLOG / mocap | next week |
 J1 arm: owner "feels fine I guess" (keep). J8 T-pose + J9 intro glove ring: STILL THERE in #17.
+| 21 | Fielder spins after a catch (R164): CATCH TURN OFF = the old spin (230 deg/s, glove up); ON = the stepping "Flintstones" version. Neither is right; owner chose OFF as the lesser. Real fix = turn from planted feet after the glove is down | many catches | R164 | FABLE 1 (after glove work) | open |
