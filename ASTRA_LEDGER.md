@@ -97,7 +97,7 @@ Astra builds from `~/moonshot-astra` (tag ends `-ASTRA`) after the master replie
 | 19 | R78 SPRAY CHART: keep the new thick trails + labels; no ring on the ball or at landings; real 3D ball in flight instead of the 2D icon | PR #1 15 Dec ~5:10 am (owner stills phone_258/259) | OPEN, right after the R72 fix (before R77) |
 | 18 | R77 TERRAIN V2: break the ground repeat (multi-scale + albedo noise) + 6-10 big deep craters baked into the existing mesh, no frame cost, row TERRAIN V2 | PR #1 15 Dec ~5 am (owner screenshot phone_257) | OPEN, after the R72 fix, before R58 |
 | 17 | R33: Tripo contact sheet, every body + prop, front/side, Proof/astra/tripo_sheet/ (read-only) | same post | OPEN |
-| 12 | CAMPAIGN BOARD TEST (D169, owner 14 Dec): League map shows a board image (port/look/campaign_board moon/Mars/ice drafts) with code-drawn stop markers, marker hop after a win, behind OFF row BOARD MAP (TEST); no rule changes | PR #1 14 Dec 13:3x UTC | OPEN, queued at Astra's first natural gap (owner: don't disrupt the queue, but sooner than later) |
+| 12 | CAMPAIGN BOARD TEST (D169, owner 14 Dec): League map shows a board image (port/look/campaign_board moon/Mars/ice drafts) with code-drawn stop markers, marker hop after a win, behind OFF row BOARD MAP (TEST); no rule changes | PR #1 14 Dec 13:3x UTC | GO (owner OK 16 Dec night; spec posted on PR #1: build to the v2 boards, 10 stops, no rule changes, OFF test row, stills before landing) |
 
 ## Model and effort per task (suggestions for Astra's own picks; Astra runs its top model)
 | Task | Model | Effort |
