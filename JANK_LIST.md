@@ -16,7 +16,7 @@ How it runs:
 | 4 | Outfielders jerky on grounders and balls that bounce in front | most innings | R193 | FABLE 3 + FABLE 4 | tonight or first build tomorrow |
 | 5 | Infielders charge balls they shouldn't (5-9 m) | most innings | R203/R208 | FABLE 3 | built OFF, motion look today |
 | 6 | Throws die into the glove (159 mph out, 4 mph in) | every throw | R209 | FABLE 3 | built OFF, motion look today |
-| 7 | Fielders' glove backwards (mirrored left-hand glove) | every catch | R207 | FABLE 1 | after the pitcher |
+| 7 | Glove backwards on EVERY player (one mirrored left-hand glove for all; Gloves.Attach) | every catch | R207 | FABLE 1 | AT THE SOURCE, first slot 18 Dec (2.5 h), test row OFF |
 | 8 | White fielder in a T-pose in the intro (likely fielders not posed during the entrance) | every game start | - | FOREMAN 17 | looking |
 | 9 | Glove flat ring at the belt in the intro walk-in | every game start | R182 | FABLE 1 | in v4 |
 | 10 | Walk-up double camera cut (17 of 49 walk-ups in the 17 Dec cam-jump log) | ~1 in 3 at-bats | - | FABLE 4 (walk-up clean cut, queued) | queued |
