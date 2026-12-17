@@ -1,5 +1,7 @@
 # Usage plan, Thu 17 to Tue 22 Dec (master 10, 16 Dec, owner asked)
 
+**Thu 17 Dec ~7:50 am (owner): 42% used, about 6% ahead of the 9%/day line (plan: 45% by end of Thu). Thu = ONE batched build, Fable 3 pace only, CPU swing measure moved to Fri, lanes idle after their slots. Catch up over the weekend (Sat/Sun one build each).**
+
 Budget: 36% used at 6:30 pm Wed 16 Dec. About 60% left to the Wed 23 Dec 6 am reset over 6 days: ~9% a day, plus ~6% reserve for phone-breaking faults. Stop line 95%.
 
 Astra (Codex): 54% of its week left at ~7 pm Wed 16 Dec (owner). Pace it ~8-9%/day to its reset; spec-and-test sweeps first.
