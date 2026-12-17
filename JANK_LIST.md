@@ -6,7 +6,7 @@ How it runs:
 - Rank = how often it shows up in a 3-inning game x how hard it pulls you out. Top of the list gets the editor first.
 - A row closes only when the owner has played past it on his phone.
 - Every build note lists the jank rows it closes.
-- Sources: owner notes, the Foreman's full-game watch (a whole 3-inning game, both halves, every play), Astra's JANK REEL when it exists.
+- Sources: the OWNER's own playthrough is the feel list (a human eye; screen recording + notes is easiest). The Foreman's full-game pass is a MEASURED sweep only (T-poses, clips, sliding/floating feet, camera jumps, ball not in glove, calls over players), counts per game. Astra's JANK REEL when it exists.
 
 | # | Jank (what pulls him out) | Seen | Row | Lane | Status |
 |---|---|---|---|---|---|
