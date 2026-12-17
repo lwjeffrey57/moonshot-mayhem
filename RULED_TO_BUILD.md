@@ -204,3 +204,4 @@ BACKFILL (not done yet): rulings in OWNER_DECISIONS.md DECIDED AND rulings recor
 | R187 | owner 17 Dec (D202) | CAMPAIGN BOARD before in-box celly: D169 board 12d0853e + R184 in build #14 (playtest ON); R183 celly next build. | FOREMAN 17 lands [ASTRA] | 17 Dec | QUEUED |
 | R188 | owner 17 Dec (D203) | Arrows QTE prompt "ARROWS IN ORDER!" -> "MAKE THE PLAY!" (PitchingDuel.cs DoThis + EventPanel.cs sideways wrap). | FOREMAN 17 at the build step | 17 Dec | QUEUED |
 | R189 | owner 17 Dec (observation) | PITCHER FIELDS COMEBACKERS BAREHANDED: should field with the glove hand. | FABLE 1 after today's slot | 18 Dec | QUEUED |
+| R190 | owner 17 Dec (D204) | ONE SWING inner-circle fallback: inner aim + timing in green but outside red = CONTACT hit, not a whiff; power-window swings unchanged; switch ON; sim numbers for the 19 Dec review. | ASTRA (spec + tests), master gate | 18 Dec | QUEUED |
