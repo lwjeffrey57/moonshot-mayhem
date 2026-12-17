@@ -7,6 +7,8 @@ ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Clau
 Current master: MASTER 12 = session_0188FLK131o81vCmRnmwSgUy (from 17 Dec ~1 pm ET; master 11 session_0188FLK2FKk2x3b7NYMfC9ey retired at 58% context). Channel: PR #1.
 
 
+
+ASTRA JOB ADDED 17 Dec ~3 pm (MASTER 12, D211 jank, clear pass/fail): BALL OFF THE BAT PICTURE SPEED. FABLE 3 measured CPU contacts in Unity at 9.6 m out at 0.1 s, 18 m at 0.2 s, 27 m at 0.3 s = ~200 mph, twice real. Rule (port/BALL_FLIGHT.md "Hang times"): the flight is played back at EXACTLY real time. Job: log 20 CPU + 20 human contacts: rules exit speed (m/s) vs on-screen ball distance at 0.1/0.2/0.3 s; find where the picture runs fast (playback rate, slow-mo exit catch-up, a second integration...). PASS = picture within 5% of the rules speed. Report cause + a fix behind a switch OFF. No editor time without the Foreman. Ahead of logPose/logHandThrough.
 ASTRA JOB ADDED 17 Dec (MASTER 12, D211 THE CLEAN GAME): two missing jank logs, clear pass/fail, off-editor code, land behind a switch OFF by default: (1) logPose: flag any body whose Animator has no clip playing or sits in bind/T-pose for > 2 frames (fielders during the mound entrance first); (2) logHandThrough: hand/glove through-line count for every fielder at each catch (same thick-hand method as FABLE 1 pitcher count). Output: counts per 3-inning game. Queue: after the JANK REEL.
 
 ## ASTRA SELF-REVIEW 13-14 Dec (owner pasted, 15 Dec) + master 6 read
