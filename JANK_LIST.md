@@ -10,13 +10,13 @@ How it runs:
 
 | # | Jank (what pulls him out) | Seen | Row | Lane | Status |
 |---|---|---|---|---|---|
-| 1 | Pitcher arm whips (3.3x film speed at release) | every pitch | R182 | FABLE 1 | fix today (1.3x fit, D209) |
+| 1 | Pitcher arm whips (3.3x film speed at release) | every pitch | R182 | FABLE 1 | IN #17 (MOUND ARM EVEN, live flip; ~1.3x on-time, ~2x early tap; NOT seen in motion) |
 | 2 | Glove fingers through the throwing hand at the set/lift; lefty palm clip | every pitch | R182 | FABLE 1 | fix today |
-| 3 | CPU swing not believable (timing, bat speed, ball off the bat) | every CPU swing | R92/D205 | FABLE 3 | in editor now |
+| 3 | CPU swing not believable (timing, bat speed, ball off the bat) | every CPU swing | R92/D205 | FABLE 3 | IN #17 (cpu_swing_fast v2) |
 | 4 | Outfielders jerky on grounders and balls that bounce in front (motion + the follow cam STOPS DEAD at the pickup, up to 27 m/s in one frame, every OF grounder) | most innings | R193 | FABLE 3 (charge_through on every OF grounder) + FABLE 4 (9_bdfollow) | #18 tonight ~7:45-8 pm |
 | 5 | Infielders charge balls they shouldn't (5-9 m) | most innings | R203/R208 | FABLE 3 | built OFF, motion look today |
 | 6 | Throws die into the glove (159 mph out, 4 mph in) | every throw | R209 | FABLE 3 | built OFF, motion look today |
-| 7 | Fielders' glove backwards (other hand's glove + open back to the ball) | every catch | R207 | FABLE 1 | FIX IN TREE (GLOVE TRUE HAND, launch 0): fielders wear the pitcher's glove; owner: "facing the right way"; fit rule "extension of his hand, in line with the forearm" (wrist cock max 20 deg); revised sheet ~16:15; catcher left out (J14) |
+| 7 | Fielders' glove backwards (other hand's glove + open back to the ball) | every catch | R207 | FABLE 1 | FIX IN TREE (GLOVE TRUE HAND, launch 0): fielders wear the pitcher's glove; owner: "facing the right way"; fit rule "extension of his hand, in line with the forearm" (wrist cock max 20 deg); IN #17 (GLOVE TRUE HAND ON in playtest; one OF fly catch seen; wrist cap not in); catcher left out (J14) |
 | 8 | White fielder in a T-pose in the intro (likely fielders not posed during the entrance) | every game start | - | FOREMAN 17 | looking |
 | 9 | Glove flat ring at the belt in the intro walk-in | every game start | R182 | FABLE 1 | in v4 |
 | 10 | Walk-up double camera cut (17 of 49 walk-ups, 17 Dec log) | ~1 in 3 at-bats | - | FABLE 4 6_walkcut (rides with 9_bdfollow) | #18 tonight |
