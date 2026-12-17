@@ -29,7 +29,7 @@ How it runs:
 | # | Jank | Seen | Row | Lane | Status |
 |---|---|---|---|---|---|
 | 15 | PITCHER glove fingers not turned toward the 3B dugout: throwing hand clips through the glove at the set. Asked ~8 times today; v4 was dropped when R207 jumped the queue (master's sequencing miss) | every pitch | R182 | FABLE 1 | NEXT editor job |
-| 16 | Glove still BACKWARDS on the 1B (DP catch at the bag) and the SS on a QTE comebacker: GLOVE TRUE HAND misses some paths. 1B glove also looks too small, clips through his wrist | most innings | R207 | FOREMAN finds the path, then fix | #18 target |
+| 16 | Glove still BACKWARDS on the 1B (DP catch at the bag), the SS on a QTE comebacker and the 2B at a TAG at the bag (caught stealing): likely old compensations tuned to the backwards glove; GLOVE TRUE HAND misses some paths. 1B glove also looks too small, clips through his wrist | most innings | R207 | FOREMAN finds the path, then fix | #18 target |
 | 17 | Camera after contact not smooth, jarring | every ball in play | R175 | FABLE 4 / FOREMAN | numbers first |
 | 18 | Comebacker camera shows the SS running toward the ball off the bat | comebackers | R191 | FABLE 4 (8_comebacker) | queued |
 | 19 | CPU routine grounders not hit sharply enough (broadcast cam) | most innings | R203 | ASTRA? numbers first | open |
