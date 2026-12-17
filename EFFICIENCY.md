@@ -145,3 +145,11 @@ NEW SWITCHED WORK IS ON BY DEFAULT in the latest phone build (owner, 16 Dec, sam
 - 15 Dec (master 7): grievances sheet status dropdown only covered rows 2-120, so rows I appended later showed plain text. Fixed: dropdown now spans C2:C600. Lesson: when appending rows to a formatted sheet, check the format range reaches them.
 - 15 Dec ~11:50 am (master 7): handed over to MASTER 8 on a GUESS that context was high; get_session afterward showed 33% used (the earlier compaction had reset it). Kept the hand-over (clean, fresh master before Wed's big day) rather than churn back. RULE: read context_usage from get_session BEFORE any hand-over; never estimate.
 - 17 Dec ~4 pm: FABLE weekly usage hit 90% by Thu afternoon (reset Wed 23 Dec). Lesson: spread Fable across the week; sims and numbers go to Astra by default, Fable only for look and feel that needs it.
+
+### 17 Dec afternoon (MASTER 12): owner: "look at how much we've burned and gotten shit completely wrong"
+Waste today: (1) GLOVE TRUE HAND shipped on one fly-catch still and broke tags / DP / comebacker gloves that were right in #16; (2) his pitcher finger turn (asked ~8 times) silently dropped when R207 jumped the queue; (3) master misread "front camera" (built a camera he never asked for) and "early/late" (look vs the CPU's real decision); (4) the glove "root cause" told to him three different ways in one afternoon.
+RULES IN FORCE (added 17 Dec):
+- A change that touches EVERY player or play (glove, pose, camera, timing) ships only after a still of EACH moment it touches, side by side with the last build. No "seen on one play".
+- His ask, in his words, stays open until a still shows it done. Nothing jumps ahead of an open ask without telling him in one line what got pushed.
+- Before work starts on a vague ask, master repeats it back in one plain sentence ("you mean X, not Y?").
+- Don't relay a cause to him until a still or a number proves it.
