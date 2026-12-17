@@ -45,3 +45,4 @@ Next: Unity's count of what exists vs what's missing (D66) adds the rest: stance
 - 16 Dec (D197/R168): SHORTSTOP DOUBLE-PLAY TURN: take the feed at second, cross or drag the bag, throw to first. Replaces the mirrored 2B clip. Owner owes.
 
 - 16 Dec (R180): DIVE GET-UP, glove on the LEFT hand, 2 takes each, ~1 s from the ground to the second step: (1) dive flat on the belly, arms out, then up right away (hands under, knee, up) and three hard running steps straight ahead; (2) the same, getting up turning to your LEFT and running that way; (3) the same turning to your RIGHT. Owner owes.
+- (17 Dec, owner offer, only if R193 bouncers can't look right with current clips) OF fielding a BOUNCING ball hit right at him: charge, play the hop, crow hop, throw.
