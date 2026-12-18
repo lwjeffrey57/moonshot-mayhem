@@ -79,19 +79,19 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - **Estimates:** mine ran 1.5 h fast in the morning; lanes' own guesses were closer.
 
 ## EDITOR TOOLS SPRINT (owner 18 Dec: "this is extremely important for our efficiency model")
-Owner: find what we keep doing too slowly or with too many tokens in the editor and build a tool for it (like ScenarioKit, and the Foreman's stills tool). Sources: FOREMAN 17 top 5 (18 Dec), master's read of WASTE/LESSONS (Handover/foreman.md etc.), Fable 1 + 3 lists (pending). Ranked by how often x cost.
+Owner: find what we keep doing too slowly or with too many tokens in the editor and build a tool for it (like ScenarioKit, and the Foreman's stills tool). Sources: FOREMAN 17 top 5 (18 Dec), master's read of WASTE/LESSONS (Handover/foreman.md etc.), Fable 1 + 3 lists (pending). Ranked by how often x cost. OWNER 18 Dec ~10:15 am: "i need all of these inefficiencies fixed today." Order: Foreman T2-T4 now, his local helper T10/T5/T6 in parallel, then J22/J16/#20, then T1/T8/T9 + land T7 this afternoon; report by 4 pm anything that cannot make today.
 | # | Chore (how often, cost) | Tool | Who | When |
 |---|---|---|---|---|
 | T1 | Stills: every still boots the game, plays to the moment (10-30/day, 3-10 min each, A/B doubles); kit lines hang on tags no code prints | POSE STAND (built 18 Dec, fielders) -> pitcher + catcher -> ONE-BOOT SESSION (many moments + live switch flips per play run) + kit dry-run lint (tag/hold/switch checked before playing) | FOREMAN 17 | now |
 | T2 | Compile check after every edit (10-20/day, 1-7 min); editor silently keeps OLD code (F13) | build_check.sh: force reload, wait, ONE line: compiled/failed + errors + dll newer than the last source edit (refuse stills/tests otherwise) | FOREMAN 17 | today (small) |
 | T3 | Waiting + log reading (sleep loops, console tail 6000 greps every run) = tokens | every run writes Logs/run_<name>.log + wait_for.sh blocks on a done-marker file | FOREMAN 17 | today (small) |
 | T4 | Edits to Assets/ while the editor is in play mode (twice 18 Dec) | lock hook refuses Assets/ edits while playing | FOREMAN 17 | today (tiny) |
-| T5 | Full EditMode run hangs past 1500 s, loses results; stale statics give false fails (25-40 min + reruns) | tests_touched.sh: changed files -> test classes, forced reload first, cap per class, results to an XML file read after | ASTRA (clear spec) | after R211 |
-| T6 | Lane patches not applying on the Foreman tree (hand merges, once Safe Mode) | land_queue: apply patches in order on the live tree, rows + kit lines by name, compile, PASS/REJECT per patch | ASTRA | after T5 |
+| T5 | Full EditMode run hangs past 1500 s, loses results; stale statics give false fails (25-40 min + reruns) | tests_touched.sh: changed files -> test classes, forced reload first, cap per class, results to an XML file read after | FOREMAN 17 local helper (moved off Astra: owner "all fixed today") | today |
+| T6 | Lane patches not applying on the Foreman tree (hand merges, once Safe Mode) | land_queue: apply patches in order on the live tree, rows + kit lines by name, compile, PASS/REJECT per patch | FOREMAN 17 local helper | today |
 | T7 | Owner clips (~25 min a pair, 3-6/day; slowed clips were wrong to 17 Dec) | ADOPT Astra's JANK REEL (986b5dc0, PASSED: fixed-step capture, OFF/ON side by side, 1x + 0.25x, one command); no new build | FOREMAN uses it from #20 on | now (land it) |
 | T8 | Fixing by eye (camera/glove/distance guessed, reruns) | probe: print body/glove/ball/camera pose at a held frame as JSON (rides on the pose stand) | FOREMAN 17 | with T1 |
 | T9 | Every-player changes checked on one play (glove broke tags/DPs/comebackers) | regression pack: ~12 standard moments, stills vs last build in one run | FOREMAN 17 | after T1 one-boot |
-| T10 | Disk full (2.5 h + 3 h + 6 h lost), owner pastes rm lines | pre-approved cleanup script, whitelisted paths, runs below 35 GiB | FOREMAN 17 writes it (dry-run list first); OWNER APPROVED 18 Dec (D217) | after T2-T4 |
+| T10 | Disk full (2.5 h + 3 h + 6 h lost), owner pastes rm lines | pre-approved cleanup script, whitelisted paths, runs below 35 GiB | FOREMAN 17 local helper (dry-run list to master first); OWNER APPROVED 18 Dec (D217) | today |
 | T11 | Relays: master re-reads context to pass lane news ($40-80/day "mostly relays") | lanes post one line to a shared LANE_STATUS.md; master reads that, relays only what the owner must hear | MASTER | now |
 
 ## RULES IN FORCE (start Fri 11 Dec)
