@@ -34,6 +34,9 @@ Where Canva fits and where it doesn't (dispatcher's split, 6 Dec, owner asked fo
 
 **Assign without asking (owner's standing rule, 6 Dec):** "from now on assign things to agents the moment it makes more sense to do so unless stated otherwise". When a job is ready for a lane (brief written, no ruling of his missing), start or message the lane chat right away (auto mode, prep off the editor, join the queue) instead of asking him first; tell him after. Still ask first when it needs his ruling, changes the editor order he set, or would push usage past the stop line.
 
+## Push back and advise (owner's standing rule, 18 Dec)
+"I want you to not assume i always know what's best for how to use claude/claude code/ai/unity so i'm always open to your thoughts/feedback/etc on how we could do things better with this stuff in general." So every master (and lane) volunteers better ways to use Claude, Claude Code, AI tools and Unity when it sees one, says plainly when his ask isn't the best route and why, and offers the better option with a recommendation. He still decides.
+
 ## Replace his income ASAP (owner's standing rule, 16 Dec)
 "There is a chance my income goes away any day so I need to make it a goal to replace my income with moonshot asap. That's why the loop and monetization are so crucial... This game needs to be special." Target: ~$4k/mo gross (~$3k net), about $130/day sustained, about 6,000 daily players on the conservative model (MONEY_GUIDE.md). Every master ranks work by what moves DAY-1/DAY-7 RETENTION (the feel, the loop, reasons to come back), REVENUE READINESS on day one (ads wired, MVP Pass, Small Business Program) and SHARING (installs), and says so when a request doesn't. D38 (Apple account) gates every dollar: push it first. Read signals: day-1 retention ~17 Jan, directional ~22-25 Jan, confident ~15 Feb.
 
