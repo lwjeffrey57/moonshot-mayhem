@@ -9,6 +9,7 @@ Updated 18 Dec ~1 pm ET by MASTER 13 (FOREMAN 20 handed over after ~45 min). One
 DONE 18 Dec pm (FOREMAN 22): J27 DP RUNNER mound half 87de30d9; launch-1 release gates fixed c703ac47 (EYE HOLD, HOMER CAM LEVEL); HUD CLEARANCE ink into release 17b80439 + guard test LaunchOnRowsAreNotStrippedFromRelease (release player compile 0 errors; release-define play still NOT done). DISK 12 GiB at hand-over: disk_clean first.
 
 ## Now, in order
+0. J27 DP RUNNER: owner OK'd the stills ("Yes, that's right"). Film j27_dp_off/on (1x + 0.25x), helper checks it, then flip DP RUNNER to launch 1 and add it to the OnlyTheOwnerOkdRowsAreOnAtLaunch allowlist.
 DONE today: 0 HittingTests 28/28 + WallBall re-baseline (5c2d7a83); 1 kit_fix (a9e2b816), M1 checker (91be63d6), glove read (60cd8240: throwing hand never in the glove; glove-hand fingers poke OUT 3.8 cm righty / 4.2 lefty at set + release = likely the owner's J2); J28 HOMER CAM LEVEL (46d5c9c8, owner OK'd); J26 body landed OFF (259bd3c4) NOT proved.
 1. J28b BATTER'S EYE HOMERS (owner's real J28): homers to CF / right-center that stay in the stadium hit the batter's eye; the trail cam lets go just before the hit and the chase camera sits on the CF wall/grass ~2 s. Repro: reel_j28_cf_off. Fix behind its own TEST row; proof = OFF vs ON reel.
 2. J27 DP RUNNER ALREADY ON 1B: lines + proposed edits in Handover/foreman.md live block. Runners advance on the play clock during the DP event; batter-runner re-timed to the real DP throw arrival. Proof: still at the out call, runner short of the bag.
