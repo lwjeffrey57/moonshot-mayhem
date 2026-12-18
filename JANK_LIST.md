@@ -46,7 +46,7 @@ OF generally look better (OF PICK CARRY on #19).
 | # | Jank | Seen | Row | Lane | Status |
 |---|---|---|---|---|---|
 | 25 | OF BOUNCE HANG: open-field bounces (not the wall), the ball hangs in the air after the bounce until the outfielder comes and meets it. Owner wants: field it on the bounce or as it comes down, the OF "knowing" the route ahead like off-the-wall caroms (D190), smooth and simple. Owner 18 Dec: "all one smooth thing": the bounce and the ball path after it, the fielder's approach, the fielding and the throw-in as ONE continuous motion (no hang, no stop, no snap between beats) | most OF hits that bounce | - | FABLE 3 (grounding) | owner GO 18 Dec; Fable 3 woken, brief sent |
-| 26 | DP in the hole, BROADCAST cam: SS throw to 2B not shown; looked like he threw to 1B | DPs | - | FOREMAN 17 (body aim) + DP cam angle unassigned | queued after J16 |
+| 26 | DP in the hole, BROADCAST cam: SS throw to 2B not shown; looked like he threw to 1B | DPs | - | FOREMAN 21 | BODY was fine (SS feed already faces 2B, measured afd30a4b; body row removed). Real cause = DP CAMERA angle (2B and 1B line up behind the SS): J26-cam queued after J27 |
 | 27 | DP: batter-runner already standing on 1B when called out (QTE slow-mo vs normal-speed runner?) | DPs with a QTE | - | FOREMAN 17 | queued after J16 |
 | 28 | HOMER CAM pans down to the ground after the ball leaves the park, mostly no-doubters | some homers | - | FOREMAN 20 | BUILT 46d5c9c8, TEST row HOMER CAM LEVEL ON in playtest (launch 0): held heading levelled over .6 s once the first touch is outside the park; aim OFF -8.8 m into the ground vs ON >= 2.7 m up; OFF vs ON clips with owner; not seen sideways/phone/PLANNED trail |
 
