@@ -55,3 +55,53 @@ OF generally look better (OF PICK CARRY on #19).
 - **26 DP throw looks like it goes to 1B.** FielderBodies.cs:1430-1439: grounder fielded and no throw yet -> target = FirstBase and the throw clip starts; during the feed QTE PlayThrow is null until TurnTwoDone (PitchingDuel.cs:722), so SS sits squared to 1B, then snaps to 2B at 600 deg/s. Plus the DP cam (BattingPractice.DefenseCams.cs:128-170) sits behind the fielder where 2B and 1B line up within ~30 deg. FIX: while d.TurnTwoOn default target = SecondBase; SS feed cam off the 2B-1B line (or the wide view).
 - **27 Runner already on 1B when called out.** Not slow-mo: the DP FREEZES the play clock per input (TurnTwoHead/HoldAtArrive/HoldThen, PitchingDuel.cs:720-737, 1457) but runners move on gdt = real frame time (BattingPractice.Pitching.cs:502-505), hidden during the Event (HideAll :506). His run is set once at contact (RaceToFirst, :489), out is decided by time (Arrive2T/_lateAt), and the removal rule (:504) only fires while S < 1. FIX: runners advance on the play clock (frozen during the DP event); re-time the batter-runner to the real DP throw arrival.
 - **28 Homer cam to the ground.** Homer flight runs 2 s past the wall (HittingLoop.cs:373/885, OutsideBounceSeconds); the trail cam keeps the incoming heading after the first touch and with NO PRE-MOVE (default on) it is NOT levelled (BattingPractice.cs:4117-4122; TrailPlan.Build level=false, TrailPlan.cs:39/47); look = ball + dir*14 m -> into the ground on steep no-doubters. FIX: level the held heading when the first touch is outside the park (tc > F.OutT), or hold the look >= ~1.5 m up after OutT.
+
+### From the grievances sheet (folded in 18 Dec, owner OK: this jank list is now his ONE scoreboard; the sheet and GRIEVANCES.md are frozen as backlog)
+Only the live rows came over: STILL WRONG and ON YOUR PHONE: CHECK IT (sheet export of 15 Dec; statuses may be stale, confirm on the phone). The ~345 OPEN grievances stay in GRIEVANCES.md as BACKLOG; one comes here only when it pulls him out of a game (D211).
+| G# | Grievance | Area | Status (15 Dec) | Who | Row |
+|---|---|---|---|---|---|
+| G31 | CPU batter loads and swings: timing not believable | Pitching | Still wrong | Pitching lane (Fable feel) | R92 |
+| G32 | Pitch preview path bows away from the real flight | Pitching | Still wrong | Astra (its research) | R9 |
+| G45 | Playing surface ugly up close on mobile (pitching view) | Look | Still wrong | Fable | R48 |
+| G64 | Pitches don't look alive / nasty out of the hand; no 2-seamer | Pitching | Still wrong | Astra (phase 2) + Fable feel | P7, P8 |
+| G75 | Catcher receiving doesn't feel like playing catch (mitt drifts, stiff low catches) | Pitching | Still wrong | Astra (V3 finish) | P5 |
+| G86 | 1B floating / not planted on force outs; stretch not timed to the ball | Fielding | Still wrong | Astra (phase 2) | F2, job 8 |
+| G87 | Gloves: improved by Astra but need another pass: angle on the hand, the RIGHT-HANDED glove for the hand it's on (lefty vs righty), size, 1B hand clipping the glove | Fielding | Still wrong | Astra (Glove Fit v2) + Fable review | F3, R116 |
+| G111 | Pitching feedback (PERFECT! etc.) hard to see; use the room freed by the placard fades | Pitching | Still wrong | Pitching lane (Screens help) | R102 |
+| G204 | Chasing PERFECT isn't a hook yet: a small miss should visibly separate aim from result | Pitching | Still wrong | Astra (graded miss, hollow ring) | P14c, R9 |
+| G226 | TUNNELED! call when two pitches tunnel back to back (trails merge) | Pitching | Still wrong | Astra (R9 tunnel lane) | PL22 |
+| G280 | With Overdrive on, the bigger green timing ring covers the ball icon (feels like a disadvantage) | Hitting | Still wrong | Astra (with R110) | R110 |
+| G360 | Pitching: selecting a Juice pitch needs the same sharper haptic (below Overdrive) | Haptics / Pitching | Still wrong | Astra | R129 |
+| G361 | Pitching: the ball in the pitcher's hand should light on fire when a Juice pitch is selected, like the bat does for hitting | Pitching / Flames | Still wrong | Astra (then the fire pass) | R129, R118 |
+| G363 | BIG: the playing surface is SO ugly up close, worst from the mound view (smeared grey swirl, no grass/dirt read, blocky lines). Moved to the top of Astra's line | Field / Look | Still wrong | Astra (U1215.0856: technical pass; color pass after the Wed target) | R48 |
+| G402 | Unaimed pitches: just pressing pitch buttons without a location gets away with too much, but default trajectories should still feel nasty | Pitching | Still wrong | Astra (P14) + Pitching lane | P14 |
+| G407 | Pitcher's glove too big, maybe on the wrong hand | Fielding / Gloves | Still wrong | Astra (Glove Fit v2) + Fable review | F3, R116 |
+| G411 | Stretch delivery at the SET (U1216.0906): back foot NOT on the rubber (a balk); glove looks wrong (size/angle); throwing hand not in the glove, ball visible outside it | Pitching | Still wrong | FABLE 1 | R149 |
+| G2 | Swung at a ball out of the zone and it was called BALL | Hitting | On your phone: check it | Astra | R46 |
+| G3 | Contact buzz missing or too weak on homers | Haptics | On your phone: check it | Astra | R82, R70 |
+| G6 | Skipped homer: stand-in dot, line and puff instead of the real fireball | HR Challenge | On your phone: check it | Astra | R72 |
+| G7 | Skipped trail lingers into the next pitch after it landed | HR Challenge | On your phone: check it | Astra | R72 |
+| G8 | Fire trail stops at the first bounce (concourse, seats) | Homers | On your phone: check it | Astra | R93 |
+| G10 | Overhead homer trail too thick / doesn't match the trail cam | Homers | On your phone: check it | Astra | R79 |
+| G11 | Locker trail preview sucks: flat ball, no real trail | Locker | On your phone: check it | Astra | R24 |
+| G33 | Speed-change reward only counts four-seamers | Pitching | On your phone: check it | Astra (its research) | R10 |
+| G63 | Pitching controls placement (two-thumb, floating stick, wheel up-left) | Pitching | On your phone: check it | Astra (V2) | P11 |
+| G71 | GASSED too quiet; count hard to keep track of | Pitching | On your phone: check it | Screens | Theme 6 |
+| G72 | Placards cover the pitcher / the ump (righty vs righty, lefty batter) | Pitching | On your phone: check it | Astra | R59, R54 |
+| G74 | Delivery pauses before release instead of throwing gas | Pitching | On your phone: check it | Astra (Drive delivery) | P15, D160 |
+| G140 | HR Challenge start tap leaked into a swing | HR Challenge | On your phone: check it | Astra | R57 |
+| G141 | Scripted opener replayed outside the first game | Flow | On your phone: check it | Astra | R26 |
+| G142 | Pause menu: couldn't reach MAIN MENU | Menus | On your phone: check it | Astra | R73 |
+| G143 | Spray chart arcs hard to see | HR Challenge | On your phone: check it | Astra | R52 |
+| G150 | Completing a challenge played PLAY BALL! with Razor back in the box | Lunar League | On your phone: check it | Astra | R63 |
+| G157 | Behind-the-batter OD cam showed the waiting spaceship/satellite (felt scripted) | OD shows | On your phone: check it | Astra | R36a |
+| G158 | OD shows cut before the ball rises up and out of the stadium | OD shows | On your phone: check it | Astra | R36b, R85 |
+| G159 | Air props move into the ball's path / hit boxes too big (felt rigged) | OD shows | On your phone: check it | Astra | R66B |
+| G169 | OD buzz / haptics during shows | Haptics | On your phone: check it | Astra | OD buzz |
+| G185 | Floating BACK button covered list rows (Trophies) | Menus | On your phone: check it | Astra | R76 |
+| G206 | Hold-to-Juice: which Juice pitch pairs with each regular pitch, and how to cancel, still open | Pitching | On your phone: check it | Astra | P13 |
+| G208 | Pitching haptics: Juice power-up, pick tick, PERFECT location vs power | Haptics | On your phone: check it | Astra | P13b-e |
+| G328 | Menu music: the switches between songs aren't smooth (bad mixing). Fallback: each song plays whole, back to back, with a clean transition | Sound | On your phone: check it | Screens / sound lane | R120 |
+| G359 | Hitting: Juice activated needs a sharper haptic (less than Overdrive's, but you should clearly feel it) | Haptics | On your phone: check it | Astra | R129 |
+| G404 | Lefty Juice pitches | Pitching | On your phone: check it | Astra | P13 |
+| G406 | Saved settings carry over between sessions | Settings | On your phone: check it | Astra | Settings |

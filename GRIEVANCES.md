@@ -1,4 +1,4 @@
-# Grievances (mirror of the owner's sheet)
+# Grievances (FROZEN 18 Dec: BACKLOG only. Owner OK: JANK_LIST.md is the one scoreboard; live rows moved there. Do not update this file or the sheet.)
 
 Source of truth for the OWNER is the sheet: https://claude.ai/artifact/KAZ3qiL2BevSUF2i2k9HPq . This file mirrors it for the agents (Claude master/lanes and ASTRA 1). Exported 2026-12-15 at sheet revision 90 (statuses synced from Astra 15 Dec ~5 pm); 16 Dec playtest verdicts synced at sheet revision 94 (rows touched: 31, 32, 34, 39, 45, 64, 75, 86, 87, 111, 204, 226, 279, 280, 305, 328, 359-361, 363, 390; new rows 401-407). Rows not touched may lag the sheet.
 Status values: Open, Being built, On your phone: check it, Fixed (you OK'd), Still wrong, After launch.
