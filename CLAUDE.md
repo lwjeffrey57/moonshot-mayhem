@@ -64,7 +64,7 @@ He wants efficiency to be a running theme: more of what matters shipped, fewer t
 
 ## Every change
 
-**WEB UPKEEP RETIRED (owner, 18 Dec, D218):** Unity is the game. The steps below apply ONLY if `index.html` itself is changed (rare). No new UNITY_REVIEW items, artifact publishes or web perf work otherwise; the web perf check runs weekly (Mon ~2 pm ET). One work scoreboard: JANK_LIST.md (the grievances sheet and GRIEVANCES.md are frozen backlog).
+**WEB UPKEEP RETIRED (owner, 18 Dec, D218):** Unity is the game. The steps below apply ONLY if `index.html` itself is changed (rare). No new UNITY_REVIEW items, artifact publishes or web perf work otherwise; the web perf check should run weekly (Mon ~2 pm ET): this master could not reschedule it (session chain limit); still twice daily until the owner or a newer session changes trig_0187r779eQFcHcmuvmPddJqt. One work scoreboard: JANK_LIST.md (the grievances sheet and GRIEVANCES.md are frozen backlog).
 
 
 1. Edit `index.html` only with exact, count-checked replacements. Do not break anything; do not disturb the hitting feel.
