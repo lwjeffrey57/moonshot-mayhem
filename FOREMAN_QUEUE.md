@@ -1,20 +1,21 @@
 # FOREMAN QUEUE (master keeps it; the Foreman reads THIS for what's next, not old hand-overs)
-Updated 18 Dec ~12:45 pm ET by MASTER 13. One line back to the master per item done.
+Updated 18 Dec ~1 pm ET by MASTER 13 (FOREMAN 20 handed over after ~45 min). One line back to the master per item done.
 
 ## Rules for every item
 - TEST row per change, ON in playtest, launch 0 until the owner OKs. Proof = held still or jank-reel clip of the exact moment (1x + 0.25x, OFF vs ON). No clip, no ON for anything visible. Regression pack (regress.sh) on any body/glove/camera patch.
 - Keep your own context lean: heavy runs and long output go to a helper; hand over at ~65% with a live-only block.
+- CONTEXT RULE (Foremen 17-20 lasted 45 min - 2 h): NEVER open stills/frames/contact sheets in your own context. A helper opens them and returns a 3-line verdict + numbers; you only forward the files to the owner.
 
 ## Now, in order
-0. a) RUN HittingTests now (they never ran in the 371 run; tests_touched fixed 7b3da0c1): the crown jewel, must be green before anything lands. b) WallBallPickupTests.FlatOutOnceItIsPastHim (2606 vs 2588): NOT J25; fails since f0932f38 (R56 BackupOnMiss, owner-approved). MASTER PICK: confirm the 18-unit change comes only from R56's backup-on-miss (run with R56 off: test passes), then re-baseline the test to the R56 behavior with a comment naming R56 + f0932f38. Never loosen the check itself.
-1. Land kit_fix (the 96 bad kit lines) + M1 MOCAP CHECKER first (owner); FLAG IT (T12, incl. hitting) right before the next phone build (owner).
-2. J28 HOMER CAM TO THE GROUND (mostly no-doubters): after the ball leaves the park the trail cam keeps the ball's steep incoming heading, un-levelled with NO PRE-MOVE on (BattingPractice.cs ~4117-4122; TrailPlan.Build level=false, TrailPlan.cs:39/47); look = ball + dir*14 m -> into the ground. FIX: level the held heading once the first touch is outside the park (tc > F.OutT), or keep the look >= ~1.5 m up after OutT. PROOF: no-doubter clip, horizon stays up.
-3. J27 DP RUNNER ALREADY ON 1B WHEN CALLED OUT: the DP freezes the play clock per input (TurnTwoHead/HoldAtArrive/HoldThen, PitchingDuel.cs ~720-737, 1457) but runners move on gdt = real frame time (BattingPractice.Pitching.cs ~502-505, hidden in the Event :506); his run is set once at contact (RaceToFirst :489); out decided by time (Arrive2T/_lateAt); removal rule (:504) only while S < 1. FIX: runners advance on the play clock during the DP event; re-time the batter-runner to the real DP throw arrival. PROOF: still at the out call, runner short of the bag.
-4. J26 (body part only) DP IN THE HOLE LOOKS LIKE A THROW TO 1B: FielderBodies.cs ~1430-1439: fielded + no throw yet -> target = FirstBase; during the feed QTE PlayThrow is null until TurnTwoDone (PitchingDuel.cs:722), so the SS sits squared to 1B then snaps to 2B. FIX: while d.TurnTwoOn default target = SecondBase. PROOF: still of the SS during the feed QTE squared to 2B. (The DP CAM angle part is a camera job: later.)
-5. M2 REFERENCE STRIP land (helper).
-6. J2 HAND THROUGH THE GLOVE (righty + lefty; owner kept the new lefty glove): MEASURE first with M1 (depth both sides, set + release), then the smallest fix; full IK is the next Fable sprint (M4).
-7. J25 leftovers: the 26 cm step after the pickup (4.56 s), film a gap ball + RF + landscape.
-8. Then the JANK_LIST order (J4 RF blip / CF mid-run jump, J24 trail cam scoreboard, J14 catcher mitt with the owner's new Tripo mitt in Drive).
+DONE today: 0 HittingTests 28/28 + WallBall re-baseline (5c2d7a83); 1 kit_fix (a9e2b816), M1 checker (91be63d6), glove read (60cd8240: throwing hand never in the glove; glove-hand fingers poke OUT 3.8 cm righty / 4.2 lefty at set + release = likely the owner's J2); J28 HOMER CAM LEVEL (46d5c9c8, owner OK'd); J26 body landed OFF (259bd3c4) NOT proved.
+1. J28b BATTER'S EYE HOMERS (owner's real J28): homers to CF / right-center that stay in the stadium hit the batter's eye; the trail cam lets go just before the hit and the chase camera sits on the CF wall/grass ~2 s. Repro: reel_j28_cf_off. Fix behind its own TEST row; proof = OFF vs ON reel.
+2. J27 DP RUNNER ALREADY ON 1B: lines + proposed edits in Handover/foreman.md live block. Runners advance on the play clock during the DP event; batter-runner re-timed to the real DP throw arrival. Proof: still at the out call, runner short of the bag.
+3. J26 proof redo: OFF and ON stills at the SAME camera (pose stand / one-boot session, fixed camera), SS squared to 2B during the feed QTE. Then film J26 + J27 as one DP reel.
+4. J2 glove-hand fingers poking out (3.8 / 4.2 cm): smallest fix (finger curl / glove fit) behind a row, proven by M1 numbers + a still; full IK = M4 next sprint.
+5. M2 REFERENCE STRIP land (helper). FLAG IT lands right before the next phone build (owner).
+6. J25 leftovers: 26 cm step after the pickup (4.56 s), gap ball + RF + landscape.
+7. Then the JANK_LIST order (J4 RF blip / CF mid-run jump, J24 trail cam scoreboard, J14 catcher mitt with the owner's new Tripo mitt in Drive).
+8. Before the next phone build: tools/disk_clean.sh --dry-run, list + GiB to the master. Builds OK today at >= 20 GiB free.
 
 ## Waiting on the owner (don't build yet)
 - Test-switch audit (read-only list first, Astra cleanup after).
