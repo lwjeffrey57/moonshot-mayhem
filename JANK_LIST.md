@@ -105,3 +105,5 @@ Only the live rows came over: STILL WRONG and ON YOUR PHONE: CHECK IT (sheet exp
 | G359 | Hitting: Juice activated needs a sharper haptic (less than Overdrive's, but you should clearly feel it) | Haptics | On your phone: check it | Astra | R129 |
 | G404 | Lefty Juice pitches | Pitching | On your phone: check it | Astra | P13 |
 | G406 | Saved settings carry over between sessions | Settings | On your phone: check it | Astra | Settings |
+
+- 18 Dec ~11:40 am OWNER FYI for J14 / R152 (catcher mitt + receiving), AFTER the glove work and the efficiency work: he put a NEW CATCHER'S MITT from Tripo in Drive ("Moonshot Mayhem") to try if a different model makes the receiving angle easier. He wants the mitt to SQUEEZE so it looks like the catcher caught and stuck the pitch. Note: a Tripo mesh is one solid shape (no hinge), so a squeeze needs either an open + closed version of the mitt blended, or a simple hinge rig on the mitt; ask Tripo for a matching CLOSED mitt when the job starts. Lane: whoever owns J14 then (Fable).
