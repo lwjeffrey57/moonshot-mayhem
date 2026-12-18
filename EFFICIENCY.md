@@ -78,6 +78,18 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - **What landed best:** fixes he reported himself, shipped the same day (swell, field up close, zone spin, menu bug). Those are worth the most per token.
 - **Estimates:** mine ran 1.5 h fast in the morning; lanes' own guesses were closer.
 
+## PROCESS REVIEW (owner 18 Dec: "analyze any other inefficiencies ... and any of our processes in general")
+Measured by master 13, 18 Dec:
+| # | Inefficiency (evidence) | Fix | Status |
+|---|---|---|---|
+| P1 | CHAT CHURN: 5 masters (9-13) and 6 Foremen (13-18) in 3 days; each hand-over = big startup reads, lost sends, re-learning, mistakes | live-only hand-over (T14 done); big reads only through helpers; one-line tool output (T3); lanes report one line to LANE_STATUS; TARGET: a master and a Foreman each last a full working day | in force 18 Dec |
+| P2 | DOC SPRAWL: 56 docs, 2.7 MB (UNITY_REVIEW 750 KB, WEEKEND_LOG 200 KB, RULED_TO_BUILD 147 KB, UNITY_STATUS 143 KB, OWNER_DECISIONS 140 KB, UNITY_QUESTIONS 100 KB); one item logged in 3-5 places (JANK_LIST, RULED_TO_BUILD, OWNER_DECISIONS, GRIEVANCES file + sheet, SWITCHES, ledger) | live files hold OPEN rows only, closed rows to *_ARCHIVE.md; one tracker per purpose: JANK_LIST = the work list, RULED_TO_BUILD = rulings, OWNER_DECISIONS = open questions; grievances sheet folded into JANK_LIST (owner OK needed) | proposed |
+| P3 | WEB-BUILD UPKEEP still in CLAUDE.md (UNITY_REVIEW items, artifact publish, twice-daily web perf check) though Unity is the game | retire web upkeep: perf check off (or weekly), no new UNITY_REVIEW items unless the web build changes | owner OK needed |
+| P4 | SWITCH DEBT: 149 entries in LaunchDefaults.cs, 103 rows in SWITCHES.md; each doubles judging, and the release build flips them all (launch risk) | 48-h verdict: every switch on the phone goes on the daily decision card; on his verdict the code is kept (switch deleted) or removed; weekly sweep until the 29 Dec freeze | proposed |
+| P5 | 4 dead scheduled check-ins bound to retired masters firing and failing daily | turned OFF 18 Dec (trig_014ghCE9, trig_01MRMDqc, trig_01CLEiU8, trig_01TZXvMD); rule: a master that retires switches off its own reminders | done |
+| P6 | 6-8 phone builds a day; owner burned out on playtesting; most items unjudged | 2-3 builds a day (about noon / 5 pm / 9 pm), each with a 3-item "try these" note (T13) | owner OK needed |
+| P7 | Unity repo Handover/ is 60 MB of proof media, every worktree ~2 GB, disk pressure | proof clips/stills stay local or on an artifact, not in git (except the 1-3 the owner judges) | proposed to Foreman |
+
 ## FABLE WEEK POST-MORTEM (owner 18 Dec: "a little disappointed in fable this week compared to last")
 Facts (master 13 review of 16-18 Dec): 18 Fable jobs, 10 owner-said-wrong or 3+ rounds (pitcher set/glove 6 rounds then parked; TRUE HAND broke 1B/SS/2B gloves; catch turn "Flintstones"; field surface; ruby bats; defense cams; mound jerk fixed on the wrong half; CPU swing; runner pace table; OF charge-through on one lucky draw). Fable at 90% of its week by Thu 4 pm. Last week worked because each job had a real TARGET (web build parity), a written brief with his notes, and a traced cause before the fix.
 Root lesson: the right rules were ALREADY written (11 Dec, 16 Dec) and broken under speed. Text rules don't hold; GATES do. So each lesson becomes a check that blocks the step, not a line to remember:
