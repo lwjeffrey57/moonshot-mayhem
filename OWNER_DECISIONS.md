@@ -3,6 +3,7 @@
 One list both sides read. If it is under OPEN, nobody builds it on a guess. When the owner answers, the web-build session moves it to DECIDED with the date and his words. (His own to-do list of things only he can give is the Google Doc named in `CLAUDE.md`; this file is only about rulings.)
 
 ## OPEN (waiting on the owner)
+- D228 OPEN 18 Dec ~8 pm: CLUB NAME "THE 'BORGZ" (cyborg club, Rosters.cs:214, "DRAFT NAMES"; players SERVO etc.). "Borg" is strongly tied to another franchise (Star Trek): rename before launch to keep everything original. Master rec: rename (e.g. THE CHROME CRUSHERS, THE CIRCUITS, THE SERVOS); body ids can stay internal. Also: leftover placeholder portraits BORG 1..14.png (6 Dec) + XENON.png re-render in the Foreman tree (not in git): owner OK to delete or commit (asked in FOREMAN 26 chat).
 
 
 
