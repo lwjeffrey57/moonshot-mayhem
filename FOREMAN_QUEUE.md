@@ -24,6 +24,7 @@ DONE today: 0 HittingTests 28/28 + WallBall re-baseline (5c2d7a83); 1 kit_fix (a
 6. J25 leftovers: 26 cm step after the pickup (4.56 s), gap ball + RF + landscape.
 6b. J29 homer trot cam (umpire in front of the runner, fielder through the lens). 6c. regress.sh: reset scene lighting between runs (14-22% drift on every moment = leftover lighting, makes the gate noisy) + pin the jet flyover roll in proof reels.
 7. Then the JANK_LIST order (J4 RF blip / CF mid-run jump, J24 trail cam scoreboard, J14 catcher mitt with the owner's new Tripo mitt in Drive).
+7b. TOMORROW (19 Dec): R179 DOMED SURFACE: 2 free CC0 PBR sets (Poly Haven / ambientCG: grass + dirt/clay, color + normal + roughness) as FIELD SURFACE options + raking light + crisp clay path edge; stills OLD vs each at plate cam, broadcast, overhead for the owner (helper judges first).
 8. Before the next phone build: tools/disk_clean.sh --dry-run, list + GiB to the master. Builds OK today at >= 20 GiB free.
 
 ## Waiting on the owner (don't build yet)
