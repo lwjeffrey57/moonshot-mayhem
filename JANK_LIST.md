@@ -45,7 +45,7 @@ J1 arm: owner "feels fine I guess" (keep). J8 T-pose + J9 intro glove ring: STIL
 OF generally look better (OF PICK CARRY on #19).
 | # | Jank | Seen | Row | Lane | Status |
 |---|---|---|---|---|---|
-| 25 | OF BOUNCE HANG: open-field bounces (not the wall), the ball hangs in the air after the bounce until the outfielder comes and meets it. Owner wants: field it on the bounce or as it comes down, the OF "knowing" the route ahead like off-the-wall caroms (D190), smooth and simple | most OF hits that bounce | - | FABLE 3 (grounding) | cause being traced (master 13) |
+| 25 | OF BOUNCE HANG: open-field bounces (not the wall), the ball hangs in the air after the bounce until the outfielder comes and meets it. Owner wants: field it on the bounce or as it comes down, the OF "knowing" the route ahead like off-the-wall caroms (D190), smooth and simple. Owner 18 Dec: "all one smooth thing": the bounce and the ball path after it, the fielder's approach, the fielding and the throw-in as ONE continuous motion (no hang, no stop, no snap between beats) | most OF hits that bounce | - | FABLE 3 (grounding) | cause being traced (master 13) |
 | 26 | DP in the hole, BROADCAST cam: SS throw to 2B not shown; looked like he threw to 1B | DPs | - | FABLE 4 (DP cam) | cause being traced |
 | 27 | DP: batter-runner already standing on 1B when called out (QTE slow-mo vs normal-speed runner?) | DPs with a QTE | - | FABLE 3 (real race at the bag) | cause being traced |
 | 28 | HOMER CAM pans down to the ground after the ball leaves the park, mostly no-doubters | some homers | - | FABLE 2 (shows) | cause being traced |
