@@ -6,6 +6,8 @@ ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Clau
 
 Current master: MASTER 13 = session_0188FLK45vzVR5TYZk6jRCdL (from 18 Dec ~7:30 am ET; master 12 session_0188FLK131o81vCmRnmwSgUy retired). Channel: PR #1.
 
+ASTRA JOB ADDED 18 Dec ~9 am (MASTER 13, owner OK): R210 SPRAY CHART LONGEST HOMER. Tonight after the Foreman hands the editor back. Owner: give the longest homer on the HR Challenge 3D spray chart a slower animation so it's highlighted and doesn't land at the same time as the others. Spec in RULED_TO_BUILD R210 (SprayChart.cs ArcSpan/StartAt/SeqScale/NextStart). Pass/fail: in 4, 10 and 15-homer rounds the longest starts after every other arc has landed, its span is ~1.5x its normal one and is not reduced by SeqScale, a first tap does not skip it, and it keeps the gold arc. Behind a test row (ON in playtest, launch 0). Proof: clip of a 10-homer round OFF vs ON + targeted EditMode tests. Status: OPEN.
+
 REVIEW GATE 18 Dec (MASTER 13) on outside/astra overnight: main has no direct Astra pushes (4 [ASTRA] commits on main carry ASTRA 1 as author but committer = Foreman landings); none of the 3 touch ProjectSettings/Packages/Scenes/owner.
 - 986b5dc0 JANK REEL: PASS. Editor-only capture (RecordingReel/RigDelta under #if UNITY_EDITOR; release path still unscaledDeltaTime). Result: OF PICK CARRY on cuts head sway at pickup 23 cm -> 6 cm on the LF fixture (one fixture only).
 - b5c77301 XP SPOTLIGHT audition: PASS (switch OFF, launch 0). Stills level.jpg/ordinary.jpg opened: clean, game fonts/colors. Takes over at 1.04 s vs 1.65 s. OWNER 7:40 am: "only incrementally better" = NOT a pass for the look; keep OFF. Round 2 only with a Canva target, waiting on his OK.
