@@ -107,6 +107,10 @@ TOOLS STATUS 18 Dec 09:47 (FOREMAN 18): claude/tools-1 merged 4ab66f2e and REAL-
 | T9 | Every-player changes checked on one play (glove broke tags/DPs/comebackers) | regression pack: ~12 standard moments, stills vs last build in one run | FOREMAN 17 | after T1 one-boot |
 | T10 | Disk full (2.5 h + 3 h + 6 h lost), owner pastes rm lines | pre-approved cleanup script, whitelisted paths, runs below 35 GiB | FOREMAN 17 local helper (dry-run list to master first); OWNER APPROVED 18 Dec (D217) | today |
 | T11 | Relays: master re-reads context to pass lane news ($40-80/day "mostly relays") | lanes post one line to a shared LANE_STATUS.md; master reads that, relays only what the owner must hear | MASTER | now |
+| T12 | Owner's phone notes need back-and-forth (which half, moment, camera; mound jerk fixed on the wrong half) | FLAG IT button in playtest builds: screenshot + moment + states + replay seed -> ScenarioKit replay in the editor | FOREMAN 18 helper | after #20 (owner OK 18 Dec) |
+| T13 | Hand-written build notes every build (master + Foreman tokens) | build_note.py drafts the note from landed commits + switches + rows | FOREMAN 18 helper | after #20 |
+| T14 | Every hand-over reads a 115 KB file | DISPATCHER_HANDOVER.md = LIVE block only (<6 KB), history in HANDOVER_ARCHIVE.md | MASTER | DONE 18 Dec |
+| T15 | Owner questions scattered all day | ONE daily decision card each morning, most blocking first, with recommendations | MASTER | from 19 Dec |
 
 ## RULES IN FORCE (start Fri 11 Dec)
 - **NO JANKY BUILDS (owner 17 Dec: 'perfect the gameplay/loop/presentation as fast as possible so we can then pivot hard to monetization and marketing... builds coming back janky after investing so much usage is frustrating'):** the Foreman runs a JANK CHECK before every install (one half-inning each side + every TRY THESE item); anything new that looks worse than the phone ships OFF; the build note opens with what was watched, what was turned off and any known ugly thing. Order of the work: gameplay/loop/presentation to 'sick', THEN pivot hard to money + marketing (REVENUE 1 does only its audit until then).
