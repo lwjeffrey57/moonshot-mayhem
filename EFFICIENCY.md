@@ -138,7 +138,7 @@ TOOLS STATUS 18 Dec 09:47 (FOREMAN 18): claude/tools-1 merged 4ab66f2e and REAL-
 | T15 | Owner questions scattered all day | ONE daily decision card each morning, most blocking first, with recommendations | MASTER | from 19 Dec |
 
 ## USAGE BUDGET TO THE WED 23 DEC 6 AM RESET (master 13, 18 Dec ~2 pm; owner: 64% used, "still have some Astra")
-Used 64% in ~2.3 days since the Wed 16 reset (~28%/day). Left: 36% for ~4.7 days = ~7%/day. So: TODAY stop line 68%; Sat-Tue ~7%/day.
+Used 64% in ~2.3 days since the Wed 16 reset (~28%/day). Left: 36% for ~4.7 days = ~7%/day. So: TODAY stop line 70% (owner: "good with getting to 70% today if we get some good stuff done and it's efficient"); Sat-Tue ~6-7%/day.
 - Claude: ONE Foreman at a time on jank only (helpers open images); NO Fable until the reset unless the owner calls one; master short, no extra helper agents.
 - Astra (Codex, its own meter) takes every clear-spec job: tonight R210 + R211; next nights the switch cleanup, J27-style logic fixes, sims.
 - Weekend = owner playtest of the day's build + rulings via the decision card + a mocap session with the checklist (no Claude cost).
