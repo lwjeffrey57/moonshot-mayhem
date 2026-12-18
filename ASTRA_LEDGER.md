@@ -4,7 +4,12 @@
 
 ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Claude team is out of usage (owner, 13 Dec). This stays a Claude project; Astra stops before the 29 Dec freeze at the latest. Onboarding: `OUTSIDE_AGENT.md`, `OUTSIDE_AGENT_CODE_MAP.md`.
 
-Current master: MASTER 12 = session_0188FLK131o81vCmRnmwSgUy (from 17 Dec ~1 pm ET; master 11 session_0188FLK2FKk2x3b7NYMfC9ey retired at 58% context). Channel: PR #1.
+Current master: MASTER 13 = session_0188FLK45vzVR5TYZk6jRCdL (from 18 Dec ~7:30 am ET; master 12 session_0188FLK131o81vCmRnmwSgUy retired). Channel: PR #1.
+
+REVIEW GATE 18 Dec (MASTER 13) on outside/astra overnight: main has no direct Astra pushes (4 [ASTRA] commits on main carry ASTRA 1 as author but committer = Foreman landings); none of the 3 touch ProjectSettings/Packages/Scenes/owner.
+- 986b5dc0 JANK REEL: PASS. Editor-only capture (RecordingReel/RigDelta under #if UNITY_EDITOR; release path still unscaledDeltaTime). Result: OF PICK CARRY on cuts head sway at pickup 23 cm -> 6 cm on the LF fixture (one fixture only).
+- b5c77301 XP SPOTLIGHT audition: PASS (switch OFF, launch 0). Stills level.jpg/ordinary.jpg opened: clean, game fonts/colors. Takes over at 1.04 s vs 1.65 s. OWNER VERDICT OWED on the look before ON.
+- 44fca695 R170 CPU SEQUENCE: PASS to land behind its OFF switch; HOLD on turning it ON. Risks to owner: repeat pitch = near-on-time 99.4% (too predictable), All-Star K +16.4%, Rookie runs -13 to -14%, Pro runs +11.5% (per-tier slices outside 10%; pooled within 10%). Needs variety on repeats before any phone test.
 
 
 
