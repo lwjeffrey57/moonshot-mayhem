@@ -40,3 +40,12 @@ J1 arm: owner "feels fine I guess" (keep). J8 T-pose + J9 intro glove ring: STIL
 | 22 | Gloves BACKWARDS in the PITCHING CHANGE animation and the PITCHER OVERDRIVE-ON animation (#18); check every pitcher moment (intro, set, OD on, change, celly) | each pitching change | R207 | FABLE 1 (or Opus) | FIRST glove job 18 Dec: one pass over every pitcher moment, righty + lefty, stills beside #18 before build. Code read says same in #16 (not a #18 regression); unproven |
 | 23 | (LOW: owner had the phone under a comforter) Phone dropped to 30 FPS (slowest frame 33 ms) at HEAT 2 ("serious") on #18. The game asks for 120 FPS in live play and only drops itself at heat 3, so iOS is throttling a hot phone (or Low Power Mode). Need: how fast the phone heats in a normal game, and what to cut so it stays cooler | long sessions | perf | perf reports | WATCH only (heat from the comforter); recheck in normal play |
 | 24 | TRAIL CAM (offense): owner 17 Dec on #18: OLD "still works"; PLANNED helps the camera pan-up over the halo board but is "a little weird by the scoreboard area". Keep OLD. Idea: bring only PLANNED's halo climb into OLD, fix the scoreboard part first. Needs a clip of what "weird" is | balls hit toward the halo / scoreboard | R175 | FABLE 4 (when Fable allows) or FOREMAN | open |
+
+### Owner notes 18 Dec ~8:30 am (phone #19 U1217.2300)
+OF generally look better (OF PICK CARRY on #19).
+| # | Jank | Seen | Row | Lane | Status |
+|---|---|---|---|---|---|
+| 25 | OF BOUNCE HANG: open-field bounces (not the wall), the ball hangs in the air after the bounce until the outfielder comes and meets it. Owner wants: field it on the bounce or as it comes down, the OF "knowing" the route ahead like off-the-wall caroms (D190), smooth and simple | most OF hits that bounce | - | FABLE 3 (grounding) | cause being traced (master 13) |
+| 26 | DP in the hole, BROADCAST cam: SS throw to 2B not shown; looked like he threw to 1B | DPs | - | FABLE 4 (DP cam) | cause being traced |
+| 27 | DP: batter-runner already standing on 1B when called out (QTE slow-mo vs normal-speed runner?) | DPs with a QTE | - | FABLE 3 (real race at the bag) | cause being traced |
+| 28 | HOMER CAM pans down to the ground after the ball leaves the park, mostly no-doubters | some homers | - | FABLE 2 (shows) | cause being traced |
