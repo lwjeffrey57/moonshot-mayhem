@@ -3,6 +3,7 @@
 One list both sides read. If it is under OPEN, nobody builds it on a guess. When the owner answers, the web-build session moves it to DECIDED with the date and his words. (His own to-do list of things only he can give is the Google Doc named in `CLAUDE.md`; this file is only about rulings.)
 
 ## OPEN (waiting on the owner)
+- D216 OPEN 18 Dec ~9:15 am: PROGRESSION FEELS LIKE A GRIND (owner: "honestly progression does feel like a grind"). Today (Unity Career.cs): levels 2-6 come fast, from level 10 every level is a flat 2,250 XP = ~15 games at ~150 XP a game (owner rule 10 Dec, "no level takes more than ~15 games"). Master rec: (1) cut the flat step so a level comes every ~5-6 games to level 20 (~850 XP), then ramp; (2) a reward on EVERY level, not only titles; (3) XP you see during the game (homers, big plays) so the bar moves while you play. Asked him which part feels the grind: the wait between levels, or that leveling gives nothing worth it. Retention-critical (day-1/day-7).
 
 
 
