@@ -17,7 +17,6 @@ Updated 18 Dec ~12:45 pm ET by MASTER 13. One line back to the master per item d
 8. Then the JANK_LIST order (J4 RF blip / CF mid-run jump, J24 trail cam scoreboard, J14 catcher mitt with the owner's new Tripo mitt in Drive).
 
 ## Waiting on the owner (don't build yet)
-- J25 rules effect: ~3% of singles become doubles (keep, or OF a step faster).
 - Test-switch audit (read-only list first, Astra cleanup after).
 
 ## Tonight
