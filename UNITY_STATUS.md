@@ -10,6 +10,14 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 18 Dec 15:25: FOREMEN 21-24 catch-up (Unity main 763da9e1; build #22 building)
+- FOREMAN 21: J28b EYE HOLD (homer off the batter's eye: camera holds and looks at the hit, owner OK). J26 SS feed measured (already faces 2B). HOMER CAM LEVEL + EYE HOLD ON at launch.
+- FOREMAN 22: J27 DP RUNNER (mound half: the hitter is re-paced to the real relay, short of the bag at the out call). Launch-1 rows now really on in release too.
+- FOREMAN 23: DP RUNNER ON at launch (clip PASS). J30 FIRST COVER (TEST row, launch 0): on a DP the 1B starts on the mound half, the pitcher covers first.
+- FOREMAN 24: J31 DP FORCE (R214, D222; TEST row, launch 0; A CHANGE FROM THE WEB BUILD): on a double play the forced men move up; loaded, the run scores unless the DP is out 3. J32 DP PACE (TEST row): the man from first reaches the peel-off as the feed reaches second. Reels PASS on the mound half; batting half unit tests only.
+- J26-CAM PIVOT SWING: row landed OFF; the event play uses another camera. Owner: his glitch was on a ball deep in the hole toward 3B. Open.
+- FLAG IT (pause row, playtest only) landed. Build #22 carries all of the above; phone still #21 until it installs.
+
 ## 18 Dec 12:55: FOREMAN 20: items 1-2, hand-over (Unity main 4f748699)
 - kit_fix landed (kit_lint 96 -> 4). M1 mocap checker + glove read: throwing hand in glove 0.0 cm; glove-hand fingers out of the glove 3.8 / 4.2 cm (J2).
 - J28 HOMER CAM LEVEL (TEST row, playtest ON, release OFF; owner OK'd the clip): after a no-doubter lands on the Moon the trail cam levels, eased .6 s.
