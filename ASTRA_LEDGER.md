@@ -6,6 +6,8 @@ ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Clau
 
 Current master: MASTER 13 = session_0188FLK45vzVR5TYZk6jRCdL (from 18 Dec ~7:30 am ET; master 12 session_0188FLK131o81vCmRnmwSgUy retired). Channel: PR #1.
 
+ASTRA JOB ADDED 18 Dec ~9:30 am (MASTER 13, owner ruled D216): R211 PROGRESSION NOT A GRIND. After R210 tonight. Spec + pass/fail in RULED_TO_BUILD R211. Never touch revenue (MVP Pass/ads code); payout lines in the existing payout style (no new look). Proof: new-player 7-day sim + payout stills (great vs bad game). Status: OPEN.
+
 ASTRA JOB ADDED 18 Dec ~9 am (MASTER 13, owner OK): R210 SPRAY CHART LONGEST HOMER. Tonight after the Foreman hands the editor back. Owner: give the longest homer on the HR Challenge 3D spray chart a slower animation so it's highlighted and doesn't land at the same time as the others. Spec in RULED_TO_BUILD R210 (SprayChart.cs ArcSpan/StartAt/SeqScale/NextStart). Pass/fail: in 4, 10 and 15-homer rounds the longest starts after every other arc has landed, its span is ~1.5x its normal one and is not reduced by SeqScale, a first tap does not skip it (ON ITS OWN SEPARATE switch: owner "I'll have to see about a tap doesn't skip but I like the idea"), and it keeps the gold arc. Behind a test row (ON in playtest, launch 0). Proof: clip of a 10-homer round OFF vs ON + targeted EditMode tests. Status: OPEN.
 
 REVIEW GATE 18 Dec (MASTER 13) on outside/astra overnight: main has no direct Astra pushes (4 [ASTRA] commits on main carry ASTRA 1 as author but committer = Foreman landings); none of the 3 touch ProjectSettings/Packages/Scenes/owner.
