@@ -78,6 +78,19 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - **What landed best:** fixes he reported himself, shipped the same day (swell, field up close, zone spin, menu bug). Those are worth the most per token.
 - **Estimates:** mine ran 1.5 h fast in the morning; lanes' own guesses were closer.
 
+## FABLE WEEK POST-MORTEM (owner 18 Dec: "a little disappointed in fable this week compared to last")
+Facts (master 13 review of 16-18 Dec): 18 Fable jobs, 10 owner-said-wrong or 3+ rounds (pitcher set/glove 6 rounds then parked; TRUE HAND broke 1B/SS/2B gloves; catch turn "Flintstones"; field surface; ruby bats; defense cams; mound jerk fixed on the wrong half; CPU swing; runner pace table; OF charge-through on one lucky draw). Fable at 90% of its week by Thu 4 pm. Last week worked because each job had a real TARGET (web build parity), a written brief with his notes, and a traced cause before the fix.
+Root lesson: the right rules were ALREADY written (11 Dec, 16 Dec) and broken under speed. Text rules don't hold; GATES do. So each lesson becomes a check that blocks the step, not a line to remember:
+| Miss pattern | GATE (who enforces) |
+|---|---|
+| Built before a target / before his pick | NO TARGET, NO BRIEF: the master sends a Fable job only with the target attached (owner photo/clip, Canva mock, reference) and his pick made. (MASTER) |
+| Judged from stills or numbers, not motion | NO CLIP, NO ON: a visible change lands ON only with a jank-reel clip (1x + 0.25x, OFF vs ON) in the patch; land_queue (T6) REJECTS a visible patch without the clip file. (FOREMAN + T6) |
+| Every-player change checked on one play | the regression pack (T9, ~12 standard moments) runs on any body/glove/camera patch before landing. (FOREMAN + T9) |
+| Symptoms patched before the cause | CAUSE FIRST: a bug job's first deliverable is the proven cause (probe T8 numbers or a trace at the frame), sent to the master; the owner hears the cause ONCE, only when proven; no patch before. (LANE + MASTER) |
+| Owner's words misread (mound vs batting half) | READ-BACK: the lane restates the ask in one line (which half, which moment, which camera) before code. (LANE, master checks) |
+| Too wide, too many lanes, editor jam | ONE JOB PER FABLE at a time, max 2 Fables awake, Fable only for feel/look/motion; numbers, sims, tables -> Astra or Opus. (MASTER) |
+| Usage burned by Thursday | FABLE DAILY CAP ~ 1/5 of its week; a second pass on the same job waits for the next day's cap. (MASTER checks rate status at noon and 6 pm) |
+
 ## EDITOR TOOLS SPRINT (owner 18 Dec: "this is extremely important for our efficiency model")
 Owner: find what we keep doing too slowly or with too many tokens in the editor and build a tool for it (like ScenarioKit, and the Foreman's stills tool). Sources: FOREMAN 17 top 5 (18 Dec), master's read of WASTE/LESSONS (Handover/foreman.md etc.), Fable 1 + 3 lists (pending). Ranked by how often x cost. OWNER 18 Dec ~10:15 am: "i need all of these inefficiencies fixed today." Order: Foreman T2-T4 now, his local helper T10/T5/T6 in parallel, then J22/J16/#20, then T1/T8/T9 + land T7 this afternoon; report by 4 pm anything that cannot make today.
 | # | Chore (how often, cost) | Tool | Who | When |
