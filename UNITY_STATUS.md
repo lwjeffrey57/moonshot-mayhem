@@ -10,6 +10,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 18 Dec 12:20: FOREMAN 20: queue item 0 (Unity main 5c2d7a83)
+- HittingTests ran alone: 27/28; NoStringOnAnyScreen_SaysOD caught the test row "OD TAG UP TOP", renamed "OVERDRIVE TAG UP TOP". Now 28/28.
+- WallBallPickupTests.FlatOutOnceItIsPastHim re-baselined to R56 (BackupOnMiss, f0932f38): R56 off gives 2490 = 2490; missed-dive backup plays counted apart (98 / 116). Pass.
+- No game change. Phone still #21.
+
 ## 16 Dec 15:49: FABLE 2 (shows lane): bat round light seen, calls-clear patch
 
 - BAT ROUND LIGHT (R172, test row): every bat skin lit as a round barrel. Seen in the editor on all 20 skins, on vs off: none broke; MOLTEN, NEBULA, ECLIPSE, WORMHOLE lose a white wash. Handed to the foreman for the next build with the gem sparkle levers (two numbers, no look change). Not seen: a swing, sideways, the phone.
