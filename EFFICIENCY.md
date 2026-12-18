@@ -91,7 +91,7 @@ Owner: find what we keep doing too slowly or with too many tokens in the editor 
 | T7 | Owner clips (~25 min a pair, 3-6/day; slowed clips were wrong to 17 Dec) | ADOPT Astra's JANK REEL (986b5dc0, PASSED: fixed-step capture, OFF/ON side by side, 1x + 0.25x, one command); no new build | FOREMAN uses it from #20 on | now (land it) |
 | T8 | Fixing by eye (camera/glove/distance guessed, reruns) | probe: print body/glove/ball/camera pose at a held frame as JSON (rides on the pose stand) | FOREMAN 17 | with T1 |
 | T9 | Every-player changes checked on one play (glove broke tags/DPs/comebackers) | regression pack: ~12 standard moments, stills vs last build in one run | FOREMAN 17 | after T1 one-boot |
-| T10 | Disk full (2.5 h + 3 h + 6 h lost), owner pastes rm lines | pre-approved cleanup script, whitelisted paths, runs below 35 GiB | needs OWNER's allow for that one script | ask owner |
+| T10 | Disk full (2.5 h + 3 h + 6 h lost), owner pastes rm lines | pre-approved cleanup script, whitelisted paths, runs below 35 GiB | FOREMAN 17 writes it (dry-run list first); OWNER APPROVED 18 Dec (D217) | after T2-T4 |
 | T11 | Relays: master re-reads context to pass lane news ($40-80/day "mostly relays") | lanes post one line to a shared LANE_STATUS.md; master reads that, relays only what the owner must hear | MASTER | now |
 
 ## RULES IN FORCE (start Fri 11 Dec)
