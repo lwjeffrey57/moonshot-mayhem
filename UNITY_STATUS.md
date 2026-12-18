@@ -10,6 +10,12 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 18 Dec 12:55: FOREMAN 20: items 1-2, hand-over (Unity main 4f748699)
+- kit_fix landed (kit_lint 96 -> 4). M1 mocap checker + glove read: throwing hand in glove 0.0 cm; glove-hand fingers out of the glove 3.8 / 4.2 cm (J2).
+- J28 HOMER CAM LEVEL (TEST row, playtest ON, release OFF; owner OK'd the clip): after a no-doubter lands on the Moon the trail cam levels, eased .6 s.
+- Owner's J28 case is the batter's eye: the chase camera sits on the CF grass ~2 s after an eye hit. Open, next Foreman.
+- J26 DP feed facing: row landed OFF, not proved. Phone still #21.
+
 ## 18 Dec 12:20: FOREMAN 20: queue item 0 (Unity main 5c2d7a83)
 - HittingTests ran alone: 27/28; NoStringOnAnyScreen_SaysOD caught the test row "OD TAG UP TOP", renamed "OVERDRIVE TAG UP TOP". Now 28/28.
 - WallBallPickupTests.FlatOutOnceItIsPastHim re-baselined to R56 (BackupOnMiss, f0932f38): R56 off gives 2490 = 2490; missed-dive backup plays counted apart (98 / 116). Pass.
