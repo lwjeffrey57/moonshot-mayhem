@@ -8,7 +8,7 @@ Current master: MASTER 13 = session_0188FLK45vzVR5TYZk6jRCdL (from 18 Dec ~7:30 
 
 REVIEW GATE 18 Dec (MASTER 13) on outside/astra overnight: main has no direct Astra pushes (4 [ASTRA] commits on main carry ASTRA 1 as author but committer = Foreman landings); none of the 3 touch ProjectSettings/Packages/Scenes/owner.
 - 986b5dc0 JANK REEL: PASS. Editor-only capture (RecordingReel/RigDelta under #if UNITY_EDITOR; release path still unscaledDeltaTime). Result: OF PICK CARRY on cuts head sway at pickup 23 cm -> 6 cm on the LF fixture (one fixture only).
-- b5c77301 XP SPOTLIGHT audition: PASS (switch OFF, launch 0). Stills level.jpg/ordinary.jpg opened: clean, game fonts/colors. Takes over at 1.04 s vs 1.65 s. OWNER VERDICT OWED on the look before ON.
+- b5c77301 XP SPOTLIGHT audition: PASS (switch OFF, launch 0). Stills level.jpg/ordinary.jpg opened: clean, game fonts/colors. Takes over at 1.04 s vs 1.65 s. OWNER 7:40 am: "only incrementally better" = NOT a pass for the look; keep OFF. Round 2 only with a Canva target, waiting on his OK.
 - 44fca695 R170 CPU SEQUENCE: PASS to land behind its OFF switch; HOLD on turning it ON. Risks to owner: repeat pitch = near-on-time 99.4% (too predictable), All-Star K +16.4%, Rookie runs -13 to -14%, Pro runs +11.5% (per-tier slices outside 10%; pooled within 10%). Needs variety on repeats before any phone test.
 
 
