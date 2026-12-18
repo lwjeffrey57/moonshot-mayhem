@@ -34,4 +34,4 @@ DONE today: 0 HittingTests 28/28 + WallBall re-baseline (5c2d7a83); 1 kit_fix (a
 - Test-switch audit (read-only list first, Astra cleanup after).
 
 ## Tonight
-- Hand the editor to ASTRA around 6 pm for R210 (spray chart longest homer) then R211 (progression A-E); post the time + free disk on PR #1.
+- Hand the editor to ASTRA when the week hits 70% (owner 18 Dec: NOT at 6 pm; Claude works until the line) for R210, R211 (A-F), then the unlanded-patch triage; post the time + free disk on PR #1.
