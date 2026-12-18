@@ -34,7 +34,7 @@ DONE today: 0 HittingTests 28/28 + WallBall re-baseline (5c2d7a83); 1 kit_fix (a
 8. Before the next phone build: tools/disk_clean.sh --dry-run, list + GiB to the master. Builds OK today at >= 20 GiB free.
 
 ## Waiting on the owner (don't build yet)
-- Test-switch audit (read-only list first, Astra cleanup after).
+- Test-switch audit: PARKED by the owner 18 Dec ("don't worry about the switch audit for now"). Do not start.
 
 ## Tonight
 - Hand the editor to ASTRA when the week hits 70% (owner 18 Dec: NOT at 6 pm; Claude works until the line) for R210, R211 (A-F), then the unlanded-patch triage; post the time + free disk on PR #1.
