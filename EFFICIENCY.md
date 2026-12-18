@@ -137,6 +137,7 @@ TOOLS STATUS 18 Dec 09:47 (FOREMAN 18): claude/tools-1 merged 4ab66f2e and REAL-
 | T14 | Every hand-over reads a 115 KB file | DISPATCHER_HANDOVER.md = LIVE block only (<6 KB), history in HANDOVER_ARCHIVE.md | MASTER | DONE 18 Dec |
 | T15 | Owner questions scattered all day | ONE daily decision card each morning, most blocking first, with recommendations | MASTER | from 19 Dec |
 
+WASTE 18 Dec: a finished Fable 2 patch (domed_depth + player_shadows, with proof stills) sat unlanded 30+ h after Fable 2 was archived; and R176 runner pace sat 2 days. Lesson: when a lane is archived, the master lists every patch/branch it left and either lands, parks or closes each one the same day.
 WASTE 18 Dec: jank reel left 10 GB of raw frames in Library/reel-* in one day (disk 24 -> 13 GiB; owner ran 5 rounds of Terminal pastes). Fix queued (00 in FOREMAN_QUEUE). Lesson: every tool that writes big files deletes them itself; the cleanup script covers every tool's output folder.
 
 ## USAGE BUDGET TO THE WED 23 DEC 6 AM RESET (master 13, 18 Dec ~2 pm; owner: 64% used, "still have some Astra")
