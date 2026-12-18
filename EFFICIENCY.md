@@ -78,6 +78,18 @@ Usage is the owner's weekly %. "Felt" = things he can see or feel on his phone (
 - **What landed best:** fixes he reported himself, shipped the same day (swell, field up close, zone spin, menu bug). Those are worth the most per token.
 - **Estimates:** mine ran 1.5 h fast in the morning; lanes' own guesses were closer.
 
+## MOCAP REVIEW (owner 18 Dec: "inefficiencies and frustrations with mocap too. pitching has been a big headache")
+Facts (master 13 review): pitcher set/glove 6 rounds then parked ("tired of dealing with this"); arm 3.1-3.3x film speed, re-cut to 0.55-0.69x, now ~1.3x/2x early, unseen in motion; delivery v5-v7 + a new side take; mirrored left-hand glove broke pockets (TRUE HAND then broke 1B/SS/2B); lefty hands through glove; catcher spine/stab/webbing; fielder catch turn, SS DP turn can't mirror, OF sprint 1.5x choppy.
+Root causes: (1) NO RETARGET: MocapConvert copies bone rotations by name onto every body (thick bodies push hands through the chest); (2) NO HAND/FINGER/GLOVE handling (fingertips dropped, glove a mirrored left-hand model); (3) CLIP SPEED FORCED TO THE GAME CLOCK (game fastball 0.76 s vs 1.14 s on film -> the arm whip); (4) captures not aimed at the target (90-120 deg off) -> per-clip turn/slide; (5) lefties mirrored, not captured; (6) every clip is hand work (time lists in mocap_merge.py, a bake script per clip, files moved by hand from Drive); (7) judged from stills/numbers, no side-by-side with his raw footage.
+| # | Fix | Who | Status |
+|---|---|---|---|
+| M1 | MOCAP CHECKER: one command measures any clip in the game: hands through body/glove, glove pocket/fingers direction, foot slide, arm speed at release vs film, facing vs the throw line (feet/shoulders/ball/target), per body type; PASS/FAIL report. Runs on every clip change (gate with T9) | FOREMAN 18 helper (rides the probe T8) | proposed |
+| M2 | REFERENCE STRIP: his raw footage next to the game clip at the same framing and speed, one command (jank reel + the .mov) = the TARGET every mocap job is judged against | FOREMAN 18 helper | proposed |
+| M3 | TIME THE GAME TO THE CLIP: keep the arm at film speed; start the windup earlier so release lands on the game's release moment; ball flight after release unchanged (verify human batter timing cue unchanged before ON) | design check first (master + Fable 1) | proposed |
+| M4 | REAL RETARGET + IK: Unity humanoid retarget per body type; hand/glove IK at the set and catch (glove pinned in front of the chest, fingers to 3B dugout), foot IK for grounding; ONE right- and ONE left-hand glove model (no mirrored scale) | Fable lane, next sprint after the reset | proposed |
+| M5 | CAPTURE CHECKLIST for the owner: face a marked target, 60 fps, a clap to sync, one move per file named by the list, real lefty takes for moves that can't mirror (SS turn) + ONE import command (auto trim, auto face-target, pivot foot on the spot) instead of a bake script per clip | MASTER writes the checklist; helper the import | proposed |
+| M6 | LICENSED PRO BASEBALL MOCAP PACK for the pitching delivery (and fielding basics): may cost less than more rounds; pull 2-3 options with prices for his OK (budget open since 16 Dec) | MASTER | proposed |
+
 ## PROCESS REVIEW (owner 18 Dec: "analyze any other inefficiencies ... and any of our processes in general")
 Measured by master 13, 18 Dec:
 | # | Inefficiency (evidence) | Fix | Status |
