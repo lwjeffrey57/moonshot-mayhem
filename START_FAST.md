@@ -18,3 +18,20 @@ You are MASTER <n> of Moonshot Mayhem, taking over from MASTER <n-1> (<session i
 ## Foreman kickoff prompt
 You are FOREMAN <n> of the Moonshot Unity editor, taking over from FOREMAN <n-1> (<session id>). Master: <master session id>; send it your id first, then every ship line and question. Read only the LIVE block of Handover/foreman.md, then start the first queue item. Look up anything else with grep when the job needs it.
 (create_session: environment_id env_01Mpa6XMYRJoRsng2eRarQja (the Mac), permission_mode "auto".)
+
+## FAST PATH + LEAN FOREMAN (owner, 19 Dec ~4:35 pm: "ok do the fast path and leaner foremen")
+Why: Astra ships right after its own checks and works one long list; Foremen lost time to heavy proof per fix, hand-offs (28 -> 29 -> 30 in one day), landing Astra one job at a time, and relays.
+
+FAST PATH (small, low-risk fixes):
+- Qualifies only if ALL: about 50 changed lines or fewer, one area, NOT hitting feel / swing timing / ball physics, NOT a rule or number the owner ruled, NOT save format, NOT economy/XP pay.
+- Steps: compile -> the focused test class(es) for that area -> one glance at a still or clip -> SHIP (batch 2-3 fast fixes per build) -> ship line to the master. The full suite runs AFTER the ship; if it goes red, the fix is the first job of the next build.
+- Everything else keeps the full check (measured proof, full suite before ship).
+- Astra landings: batch all PASSed Astra jobs into one [ASTRA] commit per build, not one by one.
+
+LEAN FOREMAN:
+- Start: CLAUDE.md + the LIVE block of Handover/foreman.md only. grep, never whole files.
+- Long output goes to a file; only `tail`/`grep` it. Measurements go in Proof/<you>/...txt; the master gets a 3-line summary.
+- At most one helper per build (stills/reels), only when a still must be judged.
+- One full suite per build, not per fix.
+- Owner questions: short answer, then back to the job.
+- Hand over at ~60% context, not later; the outgoing Foreman starts the next one itself (auto mode).
