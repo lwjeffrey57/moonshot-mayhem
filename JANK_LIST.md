@@ -8,6 +8,9 @@ How it runs:
 - Every build note lists the jank rows it closes.
 - Sources: the OWNER's own playthrough is the feel list (a human eye; screen recording + notes is easiest). The Foreman's full-game pass is a MEASURED sweep only (T-poses, clips, sliding/floating feet, camera jumps, ball not in glove, calls over players), counts per game. Astra's JANK REEL when it exists.
 
+**STATUS SWEEP 19 Dec evening (FOREMAN 31, offline vs Unity main): see JANK_SWEEP_19DEC.md — the per-row Status cells below are OLDER than it; trust the sweep.** 22 rows LANDED (most ON in playtest / launch 0 -> owner check + launch flip via R154); 46, 47 parked patches for #28; NOT STARTED: 6, 8, 9, 10, 14, 17, 19, 29, 34, 42, 48 (38 waits on the owner's ear on #27). Close-on-owner-check: 4, 7, 13, 27, 28, 35, 36, 37, 41, 43, 45.
+
+
 | # | Jank (what pulls him out) | Seen | Row | Lane | Status |
 |---|---|---|---|---|---|
 | 1 | Pitcher arm whips (3.3x film speed at release) | every pitch | R182 | FABLE 1 | IN #17 (MOUND ARM EVEN, live flip; ~1.3x on-time, ~2x early tap; NOT seen in motion) |
