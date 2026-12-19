@@ -7,7 +7,7 @@ Why starts were slow (MASTER 14 found, 19 Dec):
 4. The owner started chats by hand when the old master hit the session-chain limit.
 
 ## The rules now
-- The OUTGOING chat starts the next one itself (create_session), with permission_mode "auto" and the kickoff prompt below filled in. The owner only pins/approves cards. A master at chain depth 7+ hands the job to the newest Foreman's card instead.
+- Exactly ONE chat starts the next one: the OUTGOING chat itself (never also the master or the owner; check list_sessions for a newer same-name chat first; a duplicate FOREMAN 28 happened 19 Dec). It starts it (create_session), with permission_mode "auto" and the kickoff prompt below filled in. The owner only pins/approves cards. A master at chain depth 7+ hands the job to the newest Foreman's card instead.
 - The new chat reads ONLY: CLAUDE.md (auto-loaded) + the LIVE block of its hand-over file. Everything else is looked up with grep when a job needs it (OWNER_DECISIONS: grep the D number; ASTRA_LEDGER: head -40; EFFICIENCY: the RULES IN FORCE section only). No whole-file reads at start.
 - Do the start steps in ONE parallel batch, then report. No clone unless a job needs Unity files: read them with `gh api repos/lwjeffrey57/moonshot-unity/contents/<path>`; if a clone is needed, `git clone --depth 1 --filter=blob:none --sparse` and add only the folders needed.
 - Goal: a new master or Foreman is working within ~5 minutes and ~15k tokens.
