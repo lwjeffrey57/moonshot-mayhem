@@ -18,3 +18,12 @@ Method: every one of the 791 lane patches in Unity Handover/patches/ checked aga
 
 Also to check: uncommitted work in the lane worktrees (~/moonshot-fable1, ~/moonshot-fable4 report dirty trees; fable3 already parked on fable3-runner-pace-park).
 NEXT: ASTRA triage night (clear spec): for each patch, find whether later main work superseded it, compile, run its tests, report KEEP+LAND / CLOSE with one line why. Owner hears only the keep list.
+
+## ASTRA TRIAGE (18 Dec night, a429cda4, Proof/astra/UNLANDED/triage.md; master read)
+KEEP+LAND candidates (each a separate reviewed change, Claude Foreman lands, own test/proof):
+- shows_trot_shots: first 0.9 s of the trot stays on the hitter (check vs J29 trot cam + cellies).
+- baserunning_392_394: owner-picked umpire spots at 2B/3B (check runner occlusion + callout clearance).
+- screens_85b: rating outline to the display edges (check notch, home bar, OD layering).
+- screens_fte2a: staged hitting coach tips (only with the existing intro, no duplicate prompts).
+- screens_whiff_tag: miss label moved off the swing ring (both orientations, long pitch names).
+CLOSED (9): campaign_R1R2 + campaign_L8b (no longer compile), fielding_357_glovecam (camera ids taken), d135e_perfect_nudge (changes live difficulty), screens_badges (stack overflow), screens_fte1 (second onboarding track), screens_qte_h_pressdiag (unguarded logging), screens_tag_timing (owner reversed 12 Dec), art_memory_step2 (risky ProjectSettings).
