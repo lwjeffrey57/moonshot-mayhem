@@ -4,7 +4,7 @@
 
 ASTRA 1 = an outside (non-Claude) coding agent used as a BRIDGE on days the Claude team is out of usage (owner, 13 Dec). This stays a Claude project; Astra stops before the 29 Dec freeze at the latest. Onboarding: `OUTSIDE_AGENT.md`, `OUTSIDE_AGENT_CODE_MAP.md`.
 
-Current master: MASTER 14 (being started by the owner 19 Dec ~11 am ET; MASTER 13 session_0188FLK45vzVR5TYZk6jRCdL retiring). Channel: PR #1.
+Current master: MASTER 14 = session_0188FLK38Np7JaRsogVzBFuG (started 19 Dec ~11 am ET; subscribed to PR #1; trust card allowed). MASTER 13 session_0188FLK45vzVR5TYZk6jRCdL retired. Channel: PR #1.
 
 [MOVED to FOREMAN 17's helper 18 Dec ~10:15, owner wants it today; Astra does NOT do T5/T6] ASTRA JOBS ADDED 18 Dec ~10 am (MASTER 13, owner's TOOLS SPRINT, EFFICIENCY.md T5/T6), AFTER R210 + R211, only if time remains, else next night: T5 tests_touched.sh = changed files -> EditMode test classes; force a real domain reload first (dll newer than the edit); cap each class; results to an XML file read after (never through a CLI timeout); PASS = a 3-file patch runs only its classes in < 5 min and a stale-dll run is refused. T6 land_queue = apply lane patches in order on the live tree, land test rows + kit lines by name, compile, print PASS/REJECT per patch with the reason; PASS = replays the last 5 landed lane patches cleanly on a scratch copy. tools/ only; no game code. Status: OPEN.
 
