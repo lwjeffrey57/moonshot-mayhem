@@ -4,6 +4,8 @@ Original arcade baseball game in one file: `index.html` (three.js r128). This re
 
 ## NEW CHAT STARTS HERE (hand-over written 3 Dec, BUILD 1066 live)
 
+**FAST START (owner, 19 Dec): a new master or Foreman reads ONLY `START_FAST.md` and the LIVE block of its hand-over at start; the list below is look-up-when-needed, never read whole at start.**
+
 The chat that built this ran too long and was retired. Everything it knew is in this repo. Read in this order:
 
 1. This file.

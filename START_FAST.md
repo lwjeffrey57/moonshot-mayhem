@@ -1,0 +1,20 @@
+# Start fast (owner, 19 Dec: "feels like it takes forever for new foremans and masters to start. let's fix this")
+
+Why starts were slow (MASTER 14 found, 19 Dec):
+1. Reading: the master's read list was ~390 KB (OWNER_DECISIONS 146 KB, ASTRA_LEDGER 78 KB, EFFICIENCY 52 KB...), a Foreman's ~50 KB. Most of it is history.
+2. Permission prompts: a new chat started in default mode stops on its first command until the owner taps Approve (FOREMAN 28 sat blocked on 19 Dec).
+3. Hand steps: trust card, a full clone of moonshot-unity (minutes), subscribe, pings.
+4. The owner started chats by hand when the old master hit the session-chain limit.
+
+## The rules now
+- The OUTGOING chat starts the next one itself (create_session), with permission_mode "auto" and the kickoff prompt below filled in. The owner only pins/approves cards. A master at chain depth 7+ hands the job to the newest Foreman's card instead.
+- The new chat reads ONLY: CLAUDE.md (auto-loaded) + the LIVE block of its hand-over file. Everything else is looked up with grep when a job needs it (OWNER_DECISIONS: grep the D number; ASTRA_LEDGER: head -40; EFFICIENCY: the RULES IN FORCE section only). No whole-file reads at start.
+- Do the start steps in ONE parallel batch, then report. No clone unless a job needs Unity files: read them with `gh api repos/lwjeffrey57/moonshot-unity/contents/<path>`; if a clone is needed, `git clone --depth 1 --filter=blob:none --sparse` and add only the folders needed.
+- Goal: a new master or Foreman is working within ~5 minutes and ~15k tokens.
+
+## Master kickoff prompt (fill the <> and send as create_session prompt)
+You are MASTER <n> of Moonshot Mayhem, taking over from MASTER <n-1> (<session id>). Work only on branch <branch> of lwjeffrey57/moonshot-mayhem. Read START_FAST.md and the LIVE block of DISPATCHER_HANDOVER.md, nothing else at start. In one batch: set_session_title "Moonshot Mayhem Design (master)"; add_repo lwjeffrey57/moonshot-unity (push); subscribe_pr_activity(lwjeffrey57, moonshot-unity, 1) (never merge); send your session id to the running Foreman (if refused, confirm_repository_trust with the digest, then resend). Update the ASTRA_LEDGER "Current master" line, push, tell the owner in 3 lines what's on today and to pin you.
+
+## Foreman kickoff prompt
+You are FOREMAN <n> of the Moonshot Unity editor, taking over from FOREMAN <n-1> (<session id>). Master: <master session id>; send it your id first, then every ship line and question. Read only the LIVE block of Handover/foreman.md, then start the first queue item. Look up anything else with grep when the job needs it.
+(create_session: environment_id env_01Mpa6XMYRJoRsng2eRarQja (the Mac), permission_mode "auto".)
