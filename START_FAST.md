@@ -66,3 +66,10 @@ Targets: a before/after clip in <=15 min of editor time; a small fix from start 
 
 ## HARD RULE: MASTERY COMPOUNDS (owner, 20 Dec: "the foreman and lanes should be masters at using the unity the more they work in it")
 UNITY_PLAYBOOK.md (this repo; FOREMAN copies it to moonshot-unity Handover/UNITY_PLAYBOOK.md and keeps that copy current) is read by grep before every job and gets 1-3 new lines after every job. Tools it names live in tools/ with a test. The master checks at each hand-over that the outgoing Foreman added its lines.
+
+## ONE MAIN, BOTH SIDES IN SYNC (owner, 20 Dec: "plug and play ... both sides exactly in sync, entangled")
+- GitHub main is the ONLY phone baseline. Nobody ships from a local-only branch. Whoever holds the editor builds from main HEAD.
+- Ready work lands on MAIN when its tests are green, even if no build follows yet (a Foreman applies Claude patches; Astra pushes codex/* + MANIFEST, fast-lane items get merged). Nothing waits in a chat or on a Desktop.
+- Handover/NEXT_BUILD.md (moonshot-unity) is the shared queue: what's on main but not yet on the phone, what's ready to apply (patch path), how to try each. Every lander updates it.
+- At EVERY hand-off the receiving side's first job is: pull main, build, install (3-6 min), so the phone always has everything finished by the other side. Astra builds Claude's landed work in the evening; the Foreman builds Astra's at 6 am.
+- The build tag says who built it; the build note tags every item [CLAUDE: lane] or [ASTRA] by author, not by builder.
