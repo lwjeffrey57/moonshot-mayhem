@@ -231,3 +231,7 @@ RULES IN FORCE (added 17 Dec):
 - His ask, in his words, stays open until a still shows it done. Nothing jumps ahead of an open ask without telling him in one line what got pushed.
 - Before work starts on a vague ask, master repeats it back in one plain sentence ("you mean X, not Y?").
 - Don't relay a cause to him until a still or a number proves it.
+
+## 20 Dec am, owner: "It's kinda insane this is a full days work when they feel like minor tweaks"
+WASTE: Foremen idled waiting on Astra's Unity to quit and on hand-offs; one build per 1-2 fixes; 20-30-sample proof soaks and helper stills on small fixes; three Foreman hand-offs on 19 Dec.
+RULES ADDED (in force now): batch 3-4 fixes per build; proof cap 10 samples + one still per fix; a stalled fix (>45 min) is parked as a patch and the rest ships; full suite after install on the fast path; report only at ship time; the editor hand-off has a hard rule: the outgoing side's Unity must be QUIT before its HAND-OFF post (Astra left it running 19-20 Dec).
