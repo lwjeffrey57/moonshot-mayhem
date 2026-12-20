@@ -235,3 +235,10 @@ RULES IN FORCE (added 17 Dec):
 ## 20 Dec am, owner: "It's kinda insane this is a full days work when they feel like minor tweaks"
 WASTE: Foremen idled waiting on Astra's Unity to quit and on hand-offs; one build per 1-2 fixes; 20-30-sample proof soaks and helper stills on small fixes; three Foreman hand-offs on 19 Dec.
 RULES ADDED (in force now): batch 3-4 fixes per build; proof cap 10 samples + one still per fix; a stalled fix (>45 min) is parked as a patch and the rest ships; full suite after install on the fast path; report only at ship time; the editor hand-off has a hard rule: the outgoing side's Unity must be QUIT before its HAND-OFF post (Astra left it running 19-20 Dec).
+
+## SCORECARD 19 Dec (MASTER 14 -> 15) + 20 Dec am
+- Shipped: #25, #26, #27 (19 Dec), #28 (20 Dec 11:14) + re-signed install; 34 Astra commits landed as one batch.
+- Rulings logged: D233-D252 (~20); rows R223-R232.
+- Wins: 17 min Unity-free to installed on #28 (export+Xcode+install 4.3 min); offline prep lanes kept Claude busy while Astra held the editor; jank status sweep found 22 rows already fixed but OFF for players (R154/D248).
+- Waste: three Foreman hand-offs on 19 Dec; editor idle waiting on Astra's Unity (twice); one build per 1-2 fixes; Xcode DerivedData deleted by disk cleanups (cold builds); a 6:05 am wake reminder that never fired; Astra branch local-only (relay needed).
+- Lessons -> rules (in START_FAST / OUTSIDE_AGENT 3a): batch 3-4 fixes per build; proof cap 10 + one still; keep DerivedData warm on the SSD; outgoing side quits Unity before HAND-OFF; Astra pushes + rebases + MANIFEST; PRESENTATION fast lane.
