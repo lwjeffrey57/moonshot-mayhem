@@ -59,3 +59,7 @@ LEAN FOREMAN:
 5. BATCH MOMENTS IN ONE BOOT (one-boot session tool): many moments per play-mode start.
 6. TOOL PARITY: any editor package a tool needs (e.g. the reel tool's) is added to the main project once, by a Foreman, so both editors have it.
 Targets: a before/after clip in <=15 min of editor time; a small fix from start to shipped in <=45 min.
+
+## LEARN WITHOUT BEING ASKED (owner, 20 Dec: "learn from stuff like this that takes up editor time/usage")
+- After EVERY build, the shipping Foreman (and Astra after its builds) adds 3 lines to EFFICIENCY.md: the biggest time/usage sink in that build, its root cause, and the rule or tool that prevents it. Anything that cost 10+ min of editor time or a rerun counts.
+- The master reads them at each build note, turns repeats into RULES IN FORCE / START_FAST rules the same day, and tells the owner in one line when a new rule lands. The owner should never have to be the one who spots the waste.
