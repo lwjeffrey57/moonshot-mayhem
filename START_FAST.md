@@ -49,7 +49,7 @@ LEAN FOREMAN:
 - Owner, 20 Dec: "the foreman has permission to ping me moving forward if it needs guidance on visuals": the Foreman asks him DIRECTLY (its own chat / a push notification) when visuals are ready or it needs a visual call, with the folder path; it sends the master a one-line copy so the records stay whole. Rulings he gives still get logged by the master.
 - Send to the master when ready; the master tells the owner. Wait up to ~20 min for his guidance before shipping; no reply = ship, he judges on the phone.
 
-## EDITOR SCHEDULE (owner standing rule, 20 Dec): Claude Foreman has the Unity editor through the day/afternoon (main jank/feel work + landing Astra's pushed fast-lane items); evening HAND-OFF to Astra ~6 pm ET for its offline work + its own plug-and-play builds, then overnight; Astra hands back 5:30-6:00 am.
+## EDITOR SCHEDULE (owner standing rule, 20 Dec; amended 1:15 pm: hand off WHEN CLAUDE'S EDITOR QUEUE IS DONE, not by the clock): Claude Foreman has the Unity editor through the day until its queue is done (main jank/feel work + landing Astra's pushed fast-lane items); HAND-OFF to Astra (today ~4 pm) for its offline work + its own plug-and-play builds, then overnight; Astra hands back 5:30-6:00 am.
 
 ## EDITOR TIME RULES (FOREMAN 32's own review, 20 Dec; owner: "we're trying too hard and it's taking too long to get specific outcomes in the editor")
 1. FIND THE PLAY OFFLINE: the rules are deterministic; use the offline sim / seed finder (tools/) to get the seed for "CPU grounder under 76 mph" etc. in seconds, then ONE editor run per clip. Never hunt seeds in play mode. The owner's FLAG file comes first when there is one.
