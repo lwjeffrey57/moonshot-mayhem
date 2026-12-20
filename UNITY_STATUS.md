@@ -10,6 +10,13 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+
+## 20 Dec 12:35: FOREMAN 32: builds #28 and #29 (Unity main 2d3dc006)
+- #28 (tag U1220.1109): the Astra 27 merge (34 commits) + its free-takes hunks; J47; R231 sky shuffle uses owned skies only; R192 HBP walk to first by outcome (a lost brawl limps too); J46 one call after contact on the mound. Full suite after: 596 pass, 0 fail (9 classes rerun singly).
+- Re-signed install of #28 at 12:06 (free signing renewed).
+- #29: J42 IF GROUNDER FLOW (TEST row, playtest ON, launch 0): the infielder's one-frame 54 cm jump into the grounder pick-up is gone; D252: he takes the ball square to its path (was 73 degrees side-on) and turns onto the throw by the transfer (shoulder line at the release unchanged). Owner OK'd the before/after.
+- #29: J19 CPU GROUNDER PACE (D250, rules, TEST row, playtest ON, launch 0; A CHANGE FROM THE WEB BUILD, whose CPU exit speed is v = 22 + 25 * qq): CPU ground balls come off at least 34 m/s plus 0-4 of luck (median 76 -> 82 mph). Over 400 games per tier the CPU scores 8-18% more and gets 8-16% more hits in 7 of 8 tiers; strikeouts flat. Offset choice pending.
+
 ## 18 Dec 15:25: FOREMEN 21-24 catch-up (Unity main 763da9e1; build #22 building)
 - FOREMAN 21: J28b EYE HOLD (homer off the batter's eye: camera holds and looks at the hit, owner OK). J26 SS feed measured (already faces 2B). HOMER CAM LEVEL + EYE HOLD ON at launch.
 - FOREMAN 22: J27 DP RUNNER (mound half: the hitter is re-paced to the real relay, short of the bag at the out call). Launch-1 rows now really on in release too.
