@@ -42,3 +42,7 @@ LEAN FOREMAN:
 - Incremental export: iOS build in append mode into the existing Xcode project; keep DerivedData / Builds/iOS-derived WARM (it lives on the SSD now: disk cleanup must not delete it there).
 - Verify: log success, signing, installed version on the device.
 - Every ship line gives the time split: prep | integration/QA | export | Xcode | install.
+
+## BEFORE/AFTER FOR FIELDING (owner standing rule, 20 Dec: "Similar to other fielder cams and animations have the foreman show me the before and afters so I can provide guidance")
+- Every fielder camera / animation / motion fix: same play, seed and camera (broadcast + the view he flagged), BEFORE vs AFTER, side by side: 5-10 s MP4s + one still each, in ~/Desktop/Moonshot Review/<row>/ with README.txt and a Review.html that plays them side by side.
+- Send to the master when ready; the master tells the owner. Wait up to ~20 min for his guidance before shipping; no reply = ship, he judges on the phone.
