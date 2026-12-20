@@ -50,3 +50,12 @@ LEAN FOREMAN:
 - Send to the master when ready; the master tells the owner. Wait up to ~20 min for his guidance before shipping; no reply = ship, he judges on the phone.
 
 ## EDITOR SCHEDULE (owner standing rule, 20 Dec): Claude Foreman has the Unity editor through the day/afternoon (main jank/feel work + landing Astra's pushed fast-lane items); evening HAND-OFF to Astra ~6 pm ET for its offline work + its own plug-and-play builds, then overnight; Astra hands back 5:30-6:00 am.
+
+## EDITOR TIME RULES (FOREMAN 32's own review, 20 Dec; owner: "we're trying too hard and it's taking too long to get specific outcomes in the editor")
+1. FIND THE PLAY OFFLINE: the rules are deterministic; use the offline sim / seed finder (tools/) to get the seed for "CPU grounder under 76 mph" etc. in seconds, then ONE editor run per clip. Never hunt seeds in play mode. The owner's FLAG file comes first when there is one.
+2. ONE MEASURING TOOL PER JOB TYPE, kept in tools/ with a test on a known log (motion jump reader, body watch, spray/EV logger). Reuse it; never rewrite one mid-job.
+3. CAUSE FROM THE LOG BEFORE CODE: one run to measure, read the log fully, one run to prove the fix. No guess-patches.
+4. FORCED RELOAD before tests after any play-mode/kit run (stuck settings fake failures).
+5. BATCH MOMENTS IN ONE BOOT (one-boot session tool): many moments per play-mode start.
+6. TOOL PARITY: any editor package a tool needs (e.g. the reel tool's) is added to the main project once, by a Foreman, so both editors have it.
+Targets: a before/after clip in <=15 min of editor time; a small fix from start to shipped in <=45 min.

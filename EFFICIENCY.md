@@ -242,3 +242,5 @@ RULES ADDED (in force now): batch 3-4 fixes per build; proof cap 10 samples + on
 - Wins: 17 min Unity-free to installed on #28 (export+Xcode+install 4.3 min); offline prep lanes kept Claude busy while Astra held the editor; jank status sweep found 22 rows already fixed but OFF for players (R154/D248).
 - Waste: three Foreman hand-offs on 19 Dec; editor idle waiting on Astra's Unity (twice); one build per 1-2 fixes; Xcode DerivedData deleted by disk cleanups (cold builds); a 6:05 am wake reminder that never fired; Astra branch local-only (relay needed).
 - Lessons -> rules (in START_FAST / OUTSIDE_AGENT 3a): batch 3-4 fixes per build; proof cap 10 + one still; keep DerivedData warm on the SSD; outgoing side quits Unity before HAND-OFF; Astra pushes + rebases + MANIFEST; PRESENTATION fast lane.
+
+## 20 Dec pm lesson (FOREMAN 32 self-review, owner asked): editor time lost to seed hunting in play mode, measuring tools rewritten mid-job (3 bugs, ~5 reruns), guess-patches before the cause was proven (~3 cycles), stuck settings faking test failures (~15 min), a missing package. RULES IN FORCE added: START_FAST 'EDITOR TIME RULES' 1-6.
