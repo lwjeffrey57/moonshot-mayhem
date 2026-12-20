@@ -63,3 +63,6 @@ Targets: a before/after clip in <=15 min of editor time; a small fix from start 
 ## LEARN WITHOUT BEING ASKED (owner, 20 Dec: "learn from stuff like this that takes up editor time/usage")
 - After EVERY build, the shipping Foreman (and Astra after its builds) adds 3 lines to EFFICIENCY.md: the biggest time/usage sink in that build, its root cause, and the rule or tool that prevents it. Anything that cost 10+ min of editor time or a rerun counts.
 - The master reads them at each build note, turns repeats into RULES IN FORCE / START_FAST rules the same day, and tells the owner in one line when a new rule lands. The owner should never have to be the one who spots the waste.
+
+## HARD RULE: MASTERY COMPOUNDS (owner, 20 Dec: "the foreman and lanes should be masters at using the unity the more they work in it")
+UNITY_PLAYBOOK.md (this repo; FOREMAN copies it to moonshot-unity Handover/UNITY_PLAYBOOK.md and keeps that copy current) is read by grep before every job and gets 1-3 new lines after every job. Tools it names live in tools/ with a test. The master checks at each hand-over that the outgoing Foreman added its lines.

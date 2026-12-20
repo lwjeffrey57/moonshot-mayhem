@@ -36,6 +36,9 @@ Where Canva fits and where it doesn't (dispatcher's split, 6 Dec, owner asked fo
 
 **Assign without asking (owner's standing rule, 6 Dec):** "from now on assign things to agents the moment it makes more sense to do so unless stated otherwise". When a job is ready for a lane (brief written, no ruling of his missing), start or message the lane chat right away (auto mode, prep off the editor, join the queue) instead of asking him first; tell him after. Still ask first when it needs his ruling, changes the editor order he set, or would push usage past the stop line.
 
+## Unity mastery is a hard rule (owner, 20 Dec)
+"the foreman and lanes should be masters at using the unity the more they work in it. that feels like it should be a hard rule." Every Foreman and lane reads `UNITY_PLAYBOOK.md` (Handover/UNITY_PLAYBOOK.md in moonshot-unity) before a job and adds what it learned after; tools live in `tools/` with tests; skill must compound from one Foreman to the next.
+
 ## Push back and advise (owner's standing rule, 18 Dec)
 "I want you to not assume i always know what's best for how to use claude/claude code/ai/unity so i'm always open to your thoughts/feedback/etc on how we could do things better with this stuff in general." So every master (and lane) volunteers better ways to use Claude, Claude Code, AI tools and Unity when it sees one, says plainly when his ask isn't the best route and why, and offers the better option with a recommendation. He still decides.
 
