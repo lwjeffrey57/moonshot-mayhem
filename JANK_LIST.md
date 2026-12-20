@@ -37,7 +37,7 @@ How it runs:
 | 16 | Glove still BACKWARDS on the 1B (DP catch at the bag), the SS on a QTE comebacker and the 2B at a TAG at the bag (caught stealing): OWNER: "the glove was right before" = #17 GLOVE TRUE HAND REGRESSED these plays; #18 ships it OFF; side-by-side #16 vs TRUE HAND stills of every glove moment before it is ON again; GLOVE TRUE HAND misses some paths. 1B glove also looks too small, clips through his wrist | most innings | R207 | FOREMAN finds the path, then fix | #18 target |
 | 17 | Camera after contact not smooth, jarring | every ball in play | R175 | FABLE 4 / FOREMAN | numbers first |
 | 18 | Comebacker camera shows the SS running toward the ball off the bat | comebackers | R191 | FABLE 4 (8_comebacker) | queued |
-| 19 | CPU routine grounders not hit sharply enough (broadcast cam) | most innings | R203 | ASTRA? numbers first | open |
+| 19 | CPU routine grounders not hit sharply enough (broadcast cam) | most innings | R203 | ASTRA? numbers first | open [D250 20 Dec: owner chose A, exit-speed floor 34 m/s on CPU grounders, switch CPU GROUNDER PACE; FOREMAN 32, #29] |
 | 20 | CPU bat speed still looks very slow | every CPU swing | R92 | FABLE 3 | open |
 | - | Delivery feels stiff overall: owner lives with it until next week | every pitch | R182 | BACKLOG / mocap | next week |
 J1 arm: owner "feels fine I guess" (keep). J8 T-pose + J9 intro glove ring: STILL THERE in #17.
