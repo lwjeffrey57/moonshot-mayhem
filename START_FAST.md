@@ -48,3 +48,5 @@ LEAN FOREMAN:
 - Every fielder camera / animation / motion fix: same play, seed and camera (broadcast + the view he flagged), BEFORE vs AFTER, side by side: 5-10 s MP4s + one still each, in ~/Desktop/Moonshot Review/<row>/ with README.txt and a Review.html that plays them side by side.
 - Owner, 20 Dec: "the foreman has permission to ping me moving forward if it needs guidance on visuals": the Foreman asks him DIRECTLY (its own chat / a push notification) when visuals are ready or it needs a visual call, with the folder path; it sends the master a one-line copy so the records stay whole. Rulings he gives still get logged by the master.
 - Send to the master when ready; the master tells the owner. Wait up to ~20 min for his guidance before shipping; no reply = ship, he judges on the phone.
+
+## EDITOR SCHEDULE (owner standing rule, 20 Dec): Claude Foreman has the Unity editor through the day/afternoon (main jank/feel work + landing Astra's pushed fast-lane items); evening HAND-OFF to Astra ~6 pm ET for its offline work + its own plug-and-play builds, then overnight; Astra hands back 5:30-6:00 am.
