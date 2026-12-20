@@ -9,6 +9,7 @@ Owner, 20 Dec: "the foreman and lanes should be masters at using the unity the m
 The master checks at every hand-over that the outgoing Foreman added its lines. Skill must compound: a later Foreman should be faster than an earlier one at the same job.
 
 ## Find a play (offline first)
+- **FORCE IT, DON'T HUNT (owner, 20 Dec: "shouldn't the foreman know what will make a certain scenario since it's built the game").** ScenarioKit rows can force the exact batted ball: debugShot* params (speed m/s, launch deg, debugShotPhi direction; see the d241_1b_grounder row), MAKE THE PLAY forcing, debugHoldMoundPlay / debugHoldThrowIn holds for stills. Any scenario (grounder to the pitcher, liner to the gap, wall ball) = one kit row, one run. Seeds only when the outcome must come from the real rules (then the offline seed finder).
 - The rules are deterministic. Find the seed for a play OFFLINE (seed finder in tools/, FOREMAN 33) instead of hunting in play mode (~25 s per try). The owner's FLAG IT file comes first when there is one (replay works since 8ee56b17).
 - The offline core sim runs 400 games per tier in about 4 min (Handover/motion_tools/runcore.sh; PREP LANE 1's ev_soak_harness in Proof/prep1/).
 
