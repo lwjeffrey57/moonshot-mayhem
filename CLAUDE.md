@@ -39,6 +39,9 @@ Where Canva fits and where it doesn't (dispatcher's split, 6 Dec, owner asked fo
 ## Unity mastery is a hard rule (owner, 20 Dec)
 "the foreman and lanes should be masters at using the unity the more they work in it. that feels like it should be a hard rule." Every Foreman and lane reads `UNITY_PLAYBOOK.md` (Handover/UNITY_PLAYBOOK.md in moonshot-unity) before a job and adds what it learned after; tools live in `tools/` with tests; skill must compound from one Foreman to the next.
 
+## Force, don't hunt (owner hard rule, 20 Dec)
+Never recreate a scenario by playing until it happens. Force it: a ScenarioKit row with debugShot* (speed, launch, direction), forced events / MAKE THE PLAY, forced count/runners/outs/score, holds for stills; or replay the owner's FLAG IT file. If no hook exists for what you need, ADD the debug hook first (small, playtest-only, stripped from release), then use it forever. Budget: 5 minutes to get any scenario on screen; past that, stop and build the hook. Random/seeded plays only to check behavior under the real rules, and those are found OFFLINE (seed finder), never in play mode.
+
 ## Push back and advise (owner's standing rule, 18 Dec)
 "I want you to not assume i always know what's best for how to use claude/claude code/ai/unity so i'm always open to your thoughts/feedback/etc on how we could do things better with this stuff in general." So every master (and lane) volunteers better ways to use Claude, Claude Code, AI tools and Unity when it sees one, says plainly when his ask isn't the best route and why, and offers the better option with a recommendation. He still decides.
 
