@@ -35,3 +35,10 @@ LEAN FOREMAN:
 - One full suite per build, not per fix.
 - Owner questions: short answer, then back to the job.
 - Hand over at ~60% context, not later; the outgoing Foreman starts the next one itself (auto mode).
+
+## BUILD SPEED (Astra's tips, 20 Dec; its tag-to-installed is 3-6 min)
+- Compile editor + release variants OFFLINE first (Unity's Roslyn: csc @<rsp>) against the hand-off SHA; the editor then only refreshes and checks.
+- After refresh, confirm the loaded assembly has the change (no silent old build after a failed compile).
+- Incremental export: iOS build in append mode into the existing Xcode project; keep DerivedData / Builds/iOS-derived WARM (it lives on the SSD now: disk cleanup must not delete it there).
+- Verify: log success, signing, installed version on the device.
+- Every ship line gives the time split: prep | integration/QA | export | Xcode | install.
