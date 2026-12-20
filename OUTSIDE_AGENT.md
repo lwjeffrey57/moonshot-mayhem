@@ -82,6 +82,16 @@ You may split work across helpers, but: ONE Unity editor and ONE worktree (`~/mo
 - **What you may change on your branch:** anything under `Assets/Game` and `Handover/` that your job needs. Keep changes as small as the job allows. Each job's changes must also come out as a patch file (section 5) so the Foreman can land it on `main` on Wednesday.
 - **Never touch:** `ProjectSettings/`, `Packages/` (no new packages or SDKs without the owner's OK), `Assets/Scenes/Main.unity` unless the job truly needs it (say so in the patch note), `owner/` (private, never copied anywhere), anything in the design repo other than your mailbox file, the owner's phone (until section 7 allows it).
 
+## 3a. FAST HAND-OFF TO CLAUDE (owner, 20 Dec: make plugging Astra's screens/UI/presentation in 'even more seamless/quick/efficient/accurate')
+1. **Push every candidate to GitHub at once** (codex/<name> branch), never local-only. The master gates from GitHub directly; a local branch adds a relay (19-20 Dec: codex/astra-27-live was 404 and a Foreman had to push a review copy).
+2. **Rebase on current main before every HAND-OFF**, so landing is one clean merge (20 Dec: JANK 46 had to be re-cut against your PitchingHud change).
+3. **One MANIFEST per hand-off** (Proof/astra/<batch>/MANIFEST.md): per commit: hash | what the player sees | files | class | ruled row (R/D number, or NEW IDEA) | tests run.
+   Class is one of: PRESENTATION (screens, art, copy, motion; no numbers or rules), RULES/NUMBERS (economy, pacing, odds, AI), HITTING (anything in the player's swing path), SAVE.
+4. **Tag every commit [ASTRA] + its row** in the subject, e.g. "[ASTRA][R225] ...". A commit that undoes or changes a ruling says so in the subject ("[ASTRA][CHANGES D239] ...").
+5. **Real in-game stills before hand-off** for every PRESENTATION commit: phone upright + sideways, plus tablet, at the standard framing, in ~/Desktop/Moonshot Review/astra_<batch>/ with a Review.html. No browser prototypes (owner, 20 Dec).
+6. **Quit Unity before posting the HAND-OFF** (pgrep -x Unity empty); say so in the block.
+FAST LANE: a PRESENTATION commit with its row, green tests and stills can be landed by the Foreman right away; the master reviews after. RULES/NUMBERS, HITTING and SAVE wait for the master's gate, and NEW IDEA / CHANGES-a-ruling wait for the owner.
+
 ## 3b. Mac disk cleanups (safe and accurate; the disk filled three times last week and stopped builds)
 **OWN-CLEANUP + SSD (owner, 19 Dec: 'make sure astra knows how to clean up after itself safely'; ~/moonshot-astra grew 6.9 -> 9.4 GB in one day):**
 - After EVERY phone build, capture or sim batch, delete only your own rebuildable output inside `~/moonshot-astra`: `Builds/` (all but the build now on the phone), `Library/reel-*`, `Temp/` captures, your own scratch/log dirs. Then `df -h ~` and `du -sh ~/moonshot-astra` and put both numbers in your next PR #1 status line.
