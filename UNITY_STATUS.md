@@ -13,6 +13,11 @@ The owner asked (1 Dec) that the web session always know what the Unity build ha
 
 
 
+## 21 Dec 09:55: build #45 U1221.0941 on the phone (FOREMAN 35)
+- main 9dd2043c = prime-45 ff7982e4 (Astra: plate 7c443af0, nd-rear 8e647d8a, PA LA CALLE! f47fcbfd, derby-steady c71a9e67, park c48f8ef5 + PLAZA CONTACT 8b64e073 launch 0, rail ca203261, box ac090797, trails 362e154a + 3887970d; EDGE STRIKES playtest ON launch 0; J34 ON; J20/J48 80c8193c; J52/53 POP-UP ROUTE 79858ea1) landed as a462ca66; J50 THROW RELEASE FIT OFF (5c8c63d9: debugThrowAudit does not measure throw_cap); owner rows CALL PRIORITY + POP-UP CHASE (8c6338d5, D266, TEST rows playtest ON, launch 0).
+- Checks: compile 0 errors; focused tests 31 pass, 1 fail (LaunchDefaults BACKSTOP LOOK launch 3, since #36, owner asked); CallPriorityTests 2/2; 20 s play 0 errors. Not seen: sideways, sound, phone frame time (benchmark asked).
+- Owner after seeing CALL PRIORITY: the priority man takes it only if nobody is camped under it (#46 first fix).
+
 ## 11 Dec 17:13: OD SHOWS, two more patches for the Foreman (Unity e2cd6768, a5fdc410)
 
 - **od_trail_only** (owner: a special Overdrive homer wears the blue fire and ONLY the blue fire): no equipped homer trail and no mastery layer on any homer whose call is an Overdrive show, whatever swing hit it; ordinary homers keep their equipped trail. A rules-side test lists the cases.
