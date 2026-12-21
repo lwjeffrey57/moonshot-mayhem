@@ -78,3 +78,6 @@ UNITY_PLAYBOOK.md (this repo; FOREMAN copies it to moonshot-unity Handover/UNITY
 
 ## PRIME WHILE YOU WAIT (owner, 21 Dec: Astra "did a solid job of getting stuff primed for when it had the editor")
 A Foreman (or lane) without the editor never idles: pre-land others' work in a git worktree and push to a foreman/prime-<build> branch, write + compile fixes offline (Core kit), pre-write ScenarioKit rows for every before/after, write ONE run script for the editor session, send the master a READY line with editor minutes needed. Editor time = run the list.
+
+## LIGHT GATE (owner OK 21 Dec: "yes that's fine")
+QUICK LANE (one still, straight to the phone on its TEST row): looks, menus, text, colors, cosmetics, sounds. FULL GATE (kit rows, OFF vs ON clips, tests, master review): hitting, timing, fielding, pitching, rules, saves, anything that changes a launch value.
