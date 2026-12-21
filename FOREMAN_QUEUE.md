@@ -1,6 +1,12 @@
 # FOREMAN QUEUE (master keeps it; the Foreman reads THIS for what's next, not old hand-overs)
 Updated 18 Dec ~1 pm ET by MASTER 13 (FOREMAN 20 handed over after ~45 min). One line back to the master per item done.
 
+## PLAN OWNER OK'd 21 Dec ~1:10 pm (MASTER 17; "fine for now and we can adjust as needed")
+- TONIGHT (FOREMAN 35, ~1-1.5 h, Claude ~85-92%): 1 TEXT FREEZE (D86, due Tue 22) -> 2 land Astra #48 bc9679b3 [ASTRA] -> 3 R251 + R253 + CPU bat fire on main from lane patches (check PR #1 for what Astra installed) -> 4 owed films only if budget.
+- WED 23 (reset): FOREMAN jank J33 DP pivot, J50 throw line, J39 RF-stands homer cam, J21 catch spin; FABLE A pop-up feel -> broadcast cams (Cinemachine pilot, contact turn; covers J17) -> OD shows; FABLE B R80 trio -> R241 grips; MONEY (Claude): ads wired with test ads, Starter Pack, MVP Pass screen, age gate (live money needs D38).
+- THU 24 - MON 28: money done + phone-tested; R236 pitching attributes; Fable rows land one at a time with clips; CPU bat fire + Juice pitch launch values once owner OKs on phone; full-game jank sweep 27/28 for a clean freeze build.
+- OWNER OWES: BACKSTOP LOOK launch value, 90 s benchmark, D38. AFTER LAUNCH unless he says: Spanish, R252 B (more CPU Juice).
+
 ## Rules for every item
 - TEST row per change, ON in playtest, launch 0 until the owner OKs. Proof = held still or jank-reel clip of the exact moment (1x + 0.25x, OFF vs ON). No clip, no ON for anything visible. Regression pack (regress.sh) on any body/glove/camera patch.
 - Keep your own context lean: heavy runs and long output go to a helper; hand over at ~65% with a live-only block.
