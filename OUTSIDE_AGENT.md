@@ -293,3 +293,6 @@ Read `EFFICIENCY.md` in the design repo once (the daily scorecards and "RULES IN
 
 ## 10. Wednesday hand-back (by 6:00 am Eastern Wed 16 Dec)
 Commit and push your branch, finish your mailbox STATUS, quit your Unity editor, and tell the owner your worktree path (`~/moonshot-astra`). Don't delete it; the team clears it after review. From then on you keep working only on jobs the master assigns, in your worktree, and never while you'd collide with the Foreman's editor.
+
+## LOOK BAR (owner D267, 21 Dec)
+Target modern console-quality visuals (lighting, PBR materials, shadows, post, animation) in our own original style, within mobile limits and the 60 fps budget. Not PS2, not nostalgia. Every look job names a modern reference and posts frame cost.
