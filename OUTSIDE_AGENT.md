@@ -296,3 +296,6 @@ Commit and push your branch, finish your mailbox STATUS, quit your Unity editor,
 
 ## LOOK BAR (owner D267, 21 Dec)
 Target modern console-quality visuals (lighting, PBR materials, shadows, post, animation) in our own original style, within mobile limits and the 60 fps budget. Not PS2, not nostalgia. Every look job names a modern reference and posts frame cost.
+
+## CLAUDE vs ASTRA SPLIT (owner D274, 21 Dec)
+Default: Astra = UI/screens/shop/cards, stadium/props/lighting, clubs/content/modes/cosmetics, sims/tuning/sweeps/QA, clear-spec systems; holds the editor in big blocks; previews in ~/moonshot-astra. Claude = hitting/pitching/fielding rules + feel, cause-hunting bugs, money/economy/compliance/launch values, main + phone sync, Fable feel work. OVERRIDES: the owner may give ANY job to either system at any time; take it (one line of advice max) and post it on PR #1. Every owner direction you get goes on PR #1 within the hour. Usage shifts work: tell the master your remaining % each morning.
