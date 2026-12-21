@@ -236,6 +236,13 @@ RULES IN FORCE (added 17 Dec):
 WASTE: Foremen idled waiting on Astra's Unity to quit and on hand-offs; one build per 1-2 fixes; 20-30-sample proof soaks and helper stills on small fixes; three Foreman hand-offs on 19 Dec.
 RULES ADDED (in force now): batch 3-4 fixes per build; proof cap 10 samples + one still per fix; a stalled fix (>45 min) is parked as a patch and the rest ships; full suite after install on the fast path; report only at ship time; the editor hand-off has a hard rule: the outgoing side's Unity must be QUIT before its HAND-OFF post (Astra left it running 19-20 Dec).
 
+## SCORECARD 20 Dec pm (MASTER 15 -> 16, ~3 pm - ~6:45 pm)
+- Shipped to the phone: #30 U1220.1522, #31 U1220.1541, #32 U1220.1628, #33 U1220.1819 (all by Astra; #31/#32 ungated, #33 gated PASS). Felt items ~25 (J49, J14, J26, R235 x5 rows, R125, HUD pass, League ten-stop + twists, walls, Locker/Exhibition/Challenges, recap). Usage: ~76% at 3 pm -> est ~79-80% now (master estimate, owner to read the real number).
+- Rulings logged: D257 (pitching progression before freeze, 100% start), D258 (four owner-direct calls via Astra). Rows R236, R237; JANK 50 new, JANK 39 reopened; R125 moved Astra -> Prep 1 and DONE same evening.
+- Wins: Prep 1 turned R236 review + R125 patch + sims in ~1 h each offline; Astra pushed all local work and proved tap timing 60/60 once asked in the right channel; R125 (slipped 2 days) built and on the phone the same evening it was caught.
+- Waste: (1) Astra's GitHub connector 404'd on PR #1, so ~2 h of master messages went unread and Astra installed #31/#32 ungated -> RULE: a new master/Foreman confirms Astra can READ PR #1 (ack line) before relying on it; until acked, post the same block in Handover/NEXT_BUILD.md. (2) Owner rulings given to Astra directly never reached our record (D239, D257, location timing, HR walls) -> RULE: Astra posts every owner direction on PR #1 the same hour, verbatim with time; the master logs it. (3) R125 sat 2 days past due with no one chasing -> RULE: the daily decision card lists every ASSIGNED row past its date by name. (4) Master 15 unreachable from master 16 (trusted-device card needed first) -> confirm_repository_trust BEFORE the first send, in the start batch. (5) Two AskUserQuestion cards lost to worker restarts -> put owner questions in the closing message too.
+- Lesson: the outside agent is fast but drifts from the gate when it can't hear us; the channel check is the cheapest fix.
+
 ## SCORECARD 19 Dec (MASTER 14 -> 15) + 20 Dec am
 - Shipped: #25, #26, #27 (19 Dec), #28 (20 Dec 11:14) + re-signed install; 34 Astra commits landed as one batch.
 - Rulings logged: D233-D252 (~20); rows R223-R232.
