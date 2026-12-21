@@ -25,5 +25,6 @@ Rule (owner OK 18 Dec): this file holds ONLY what is live now, one LIVE block re
 - 20 Dec ~9:10 pm: #37 U1220.2105 INSTALLED (Target Practice ten outs, 47 targets, moving hexes, banks; 10 After Dark bats; source codex/astra-37-source 3b957095). #35 EDGE STRIKES test-row FIX still NOT done (ContactChase + clipShare unconditional) -> blocks landing on main. Astra skips gates when the owner directs it: raise with owner.
 - 20 Dec 9:23 pm: #38 U1220.2120 INSTALLED (Target Practice carry fix: target hits 665 -> 1,293 of 3,566 HR; HR Challenge HUD; source codex/astra-38-source 973d3761). #35 EDGE STRIKES FIX STILL NOT DONE (asked twice; Contact.cs:216 unconditional). Blocks landing #35+ on main.
 - 20 Dec 9:37 pm: #39 U1220.2134 INSTALLED (5 playtest homer trails, Locker preview fixes, 10 new bats relit; cosmetics only; codex/astra-39-source fbc97a5b). #35 edge-strike fix still owed.
+- 21 Dec am: OWNER lets Astra hold the editor longer this morning ("will keep you posted"). Foreman stays idle until he says.
 - MASTER OWES: #30 build note when Astra installs (tags by author; how to try the 5 hitting rows); gate Astra's encore fix + de56c601 fix + UI cleanup (HITTING-UI class); ask owner the open rulings above; EOD score in EFFICIENCY.md; morning: wake Foreman after Astra's hand-back (reminders don't fire into this chat).
 
