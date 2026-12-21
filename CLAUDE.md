@@ -36,6 +36,9 @@ Where Canva fits and where it doesn't (dispatcher's split, 6 Dec, owner asked fo
 
 **Assign without asking (owner's standing rule, 6 Dec):** "from now on assign things to agents the moment it makes more sense to do so unless stated otherwise". When a job is ready for a lane (brief written, no ruling of his missing), start or message the lane chat right away (auto mode, prep off the editor, join the queue) instead of asking him first; tell him after. Still ask first when it needs his ruling, changes the editor order he set, or would push usage past the stop line.
 
+## The look bar: modern, not retro (owner standing rule, 21 Dec)
+"the real aim should be to make it as close to a modern day console game quality as possible without killing frames and keeping the mobile limitations in mind. I don't want an ugly game. i want a great looking game even if it's on mobile. I don't want people to think the appeal is nostalgia. nostalgia, if it's there at all, is secondhand. the allure isn't 'lets try to make the game look 20 years old'." The arcade spirit is in the gameplay, never in dated visuals. So every look job targets a MODERN console-quality reference (lighting, materials, shadows, post, animation), our own original style, at the frame budget (60 fps on his iPhone, measured every build). "PS2-like" is retired as a target. Retro-looking choices need a reason other than nostalgia.
+
 ## Unity mastery is a hard rule (owner, 20 Dec)
 "the foreman and lanes should be masters at using the unity the more they work in it. that feels like it should be a hard rule." Every Foreman and lane reads `UNITY_PLAYBOOK.md` (Handover/UNITY_PLAYBOOK.md in moonshot-unity) before a job and adds what it learned after; tools live in `tools/` with tests; skill must compound from one Foreman to the next.
 
