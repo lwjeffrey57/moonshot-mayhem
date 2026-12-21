@@ -81,3 +81,6 @@ A Foreman (or lane) without the editor never idles: pre-land others' work in a g
 
 ## LIGHT GATE (owner OK 21 Dec: "yes that's fine")
 QUICK LANE (one still, straight to the phone on its TEST row): looks, menus, text, colors, cosmetics, sounds. FULL GATE (kit rows, OFF vs ON clips, tests, master review): hitting, timing, fielding, pitching, rules, saves, anything that changes a launch value.
+
+## SHIP FIRST (owner, 21 Dec: "astra is so much faster ... let's learn from this")
+Freeze the build list at the editor start (new asks go to the next build). Install first; films and cause-measurements after, with the phone TEST switch as the A/B. One OFF/ON pair per row at 1x by default. Target 45 min from editor start to phone install; at 45 min ship what is done. Foreman hand-offs happen before an editor turn, never at its start.

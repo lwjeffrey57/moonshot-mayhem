@@ -236,6 +236,16 @@ RULES IN FORCE (added 17 Dec):
 WASTE: Foremen idled waiting on Astra's Unity to quit and on hand-offs; one build per 1-2 fixes; 20-30-sample proof soaks and helper stills on small fixes; three Foreman hand-offs on 19 Dec.
 RULES ADDED (in force now): batch 3-4 fixes per build; proof cap 10 samples + one still per fix; a stalled fix (>45 min) is parked as a patch and the rest ships; full suite after install on the fast path; report only at ship time; the editor hand-off has a hard rule: the outgoing side's Unity must be QUIT before its HAND-OFF post (Astra left it running 19-20 Dec).
 
+## 21 Dec am LESSON: #45 "taking forever" vs Astra (owner: "this is what i mean by it feels like astra is so much faster. let's learn from this")
+What happened: the editor went to the Foreman at 7:59; #45 was promised for ~10:15, then 10:30, and it was still filming at ~9:45. Causes: (1) SCOPE CREEP: I (master) kept adding to #45 after the handoff (Astra's trail follow-up, rail, box45) and the owner's two mid-build notes (pop-up chase, call priority) were built inside it; (2) FILMS GATED THE INSTALL: 4 pop-up pairs at 1x + 1/4, and a whole set re-shot because it started on the wrong moment; (3) CAUSE MEASUREMENTS (J33, J50) ran before the build instead of after it; (4) a Foreman hand-off right at the editor start (34 -> 35) needing the owner to tap a card. Astra's way: build, install, then post proof, with the phone switches as the A/B.
+RULES IN FORCE (now, START_FAST "SHIP FIRST"):
+1. FREEZE THE BUILD at the editor start: the master sends one list; anything new (owner notes included) goes to the NEXT build unless it's a one-line quick-lane change. Ship what's ready.
+2. SHIP FIRST, FILM AFTER: for TEST rows that are ON in playtest, the install doesn't wait for films; the owner's phone switch is the A/B. Films follow while he plays.
+3. ONE PAIR PER ROW at 1x by default; more only if the owner asks or the first pair doesn't settle it. Check the first frame of a film before rendering the set.
+4. MEASURE AFTER INSTALL: cause runs (like J33/J50) happen after the build ships, not in front of it.
+5. TIME BOX: editor start -> phone install target 45 min. At 45 min, ship what's done and move the rest.
+6. Foreman hand-offs happen BEFORE an editor turn starts, never at its start.
+
 ## SCORECARD 20 Dec pm (MASTER 15 -> 16, ~3 pm - ~6:45 pm)
 - Shipped to the phone: #30 U1220.1522, #31 U1220.1541, #32 U1220.1628, #33 U1220.1819 (all by Astra; #31/#32 ungated, #33 gated PASS). Felt items ~25 (J49, J14, J26, R235 x5 rows, R125, HUD pass, League ten-stop + twists, walls, Locker/Exhibition/Challenges, recap). Usage: ~76% at 3 pm -> est ~79-80% now (master estimate, owner to read the real number).
 - Rulings logged: D257 (pitching progression before freeze, 100% start), D258 (four owner-direct calls via Astra). Rows R236, R237; JANK 50 new, JANK 39 reopened; R125 moved Astra -> Prep 1 and DONE same evening.
