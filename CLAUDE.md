@@ -100,6 +100,7 @@ He wants efficiency to be a running theme: more of what matters shipped, fewer t
 - Mobile first (iPhone), PC too.
 - Pace of play: everything skippable quickly, no dead waits.
 - Text and callouts never cover players or controls.
+- **Show, don't tell (owner, 21 Dec):** "i don't like how much the game explains things with words vs images. like 'x is juiced' should be obvious when you see their bat on fire. its fine for bigger things but the little things get on my nerves." Small states and events are shown with visuals (fire, glow, color, motion, icons, sound), not text; words are for big moments (homers, shows, big calls, results) and first-time explanations only where a picture can't do it.
 - A player who wins an event must never get the wrong result or the wrong call.
 - Avoid "I've seen everything": variety in ball paths, cameras, callouts.
 - Ball size and look stay consistent across views.

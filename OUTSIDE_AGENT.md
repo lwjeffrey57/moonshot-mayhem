@@ -299,3 +299,6 @@ Target modern console-quality visuals (lighting, PBR materials, shadows, post, a
 
 ## CLAUDE vs ASTRA SPLIT (owner D274, 21 Dec)
 Default: Astra = UI/screens/shop/cards, stadium/props/lighting, clubs/content/modes/cosmetics, sims/tuning/sweeps/QA, clear-spec systems; holds the editor in big blocks; previews in ~/moonshot-astra. Claude = hitting/pitching/fielding rules + feel, cause-hunting bugs, money/economy/compliance/launch values, main + phone sync, Fable feel work. OVERRIDES: the owner may give ANY job to either system at any time; take it (one line of advice max) and post it on PR #1. Every owner direction you get goes on PR #1 within the hour. Usage shifts work: tell the master your remaining % each morning.
+
+## SHOW, DON'T TELL (owner D279, 21 Dec)
+Small states/events are shown with visuals (fire, glow, color, icons, motion, sound), not words. Words only for big moments, results and first-time explanations a picture can't carry. Never add a text label for something the player can already see.
