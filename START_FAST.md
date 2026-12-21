@@ -84,3 +84,4 @@ QUICK LANE (one still, straight to the phone on its TEST row): looks, menus, tex
 
 ## SHIP FIRST (owner, 21 Dec: "astra is so much faster ... let's learn from this")
 Freeze the build list at the editor start (new asks go to the next build). Install first; films and cause-measurements after, with the phone TEST switch as the A/B. One OFF/ON pair per row at 1x by default. Target 45 min from editor start to phone install; at 45 min ship what is done. Foreman hand-offs happen before an editor turn, never at its start.
+Owner, same day: "i'm glad claude is careful and methodical especially with the more nuanced/feel stuff but let's not get in our own way either." Careful where it matters (feel, hitting, launch values); fast everywhere else. When a check isn't protecting the owner from a wrong result, a broken screen or a bad launch value, skip it or do it after the install.
