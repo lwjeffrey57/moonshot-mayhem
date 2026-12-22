@@ -1,6 +1,12 @@
 # FOREMAN QUEUE (master keeps it; the Foreman reads THIS for what's next, not old hand-overs)
 Updated 18 Dec ~1 pm ET by MASTER 13 (FOREMAN 20 handed over after ~45 min). One line back to the master per item done.
 
+## SETUP JOB, WED 23 DEC FIRST THING (owner 22 Dec: "implement whatever is useful", from the Claude Code best-practices article, claude.dev/blog/rethinking-claude-code-best-practices). ~30-40 min, no editor needed
+1. `tools/check.sh` in moonshot-unity: fast offline checks only (cscheck playtest + release, LaunchDefaultsTests minus the known BACKSTOP fail, a grep for unseeded Random/Time in Core, a grep for unwrapped player-visible strings, a secret scan of the diff). Target under 2 min; must work with Unity closed.
+2. A Stop hook in moonshot-unity `.claude/settings.json` that runs it ONLY when Assets/ changed since the last pass (exit 2 = keep working, exit 0 = done; hooks are cancelled at 10 min). Keep the existing deny list + editor_lock hook as they are. Test it with one deliberate break before relying on it.
+3. Gates use `/code-review` in a fresh session + REVIEW.md (moonshot-unity main c748012) for any diff touching Core/Hitting or Core/Pitching.
+4. MASTER: run `/doctor prompt-audit` on both CLAUDE.md files; bring the owner the proposed cuts. No owner rule is removed without his OK; history moves to docs.
+
 ## PLAN OWNER OK'd 21 Dec ~1:10 pm (MASTER 17; "fine for now and we can adjust as needed")
 - TONIGHT (FOREMAN 35, ~1-1.5 h, Claude ~85-92%): 1 TEXT FREEZE (D86, due Tue 22) -> 2 land Astra #48 bc9679b3 [ASTRA] -> 3 R251 + R253 + CPU bat fire on main from lane patches (check PR #1 for what Astra installed) -> 4 owed films only if budget.
 - WED 23 (reset): FOREMAN jank J33 DP pivot, J50 throw line, J39 RF-stands homer cam, J21 catch spin; FABLE A pop-up feel -> broadcast cams (Cinemachine pilot, contact turn; covers J17) -> OD shows; FABLE B R80 trio -> R241 grips; MONEY (Claude): ads wired with test ads, Starter Pack, MVP Pass screen, age gate (live money needs D38).
