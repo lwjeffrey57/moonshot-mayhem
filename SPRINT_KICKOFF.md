@@ -57,3 +57,4 @@ Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edi
 - DISK: owner OK'd both deletions directly to FOREMAN 35; both done (film frames, prime45). 10.3 GB free before prime45 came off. Foreman re-checks 9:13 pm.
 - FABLE C ranks and films with the six EARNED rows ON (that's what the owner plays and what launches).
 - **NEW WORK ARRIVES ON HIS PHONE TURNED ON** (owner, 22 Dec: "how am i supposed to feel a difference if its off and i gotta remember to go digging thru the menu to turn it on"). OFF only while being built and filmed; after a good clip + master PASS, playtest value = ON in the next phone build; launch value stays 0 until he has played it and says yes. Max three noticeable new things per build, named in the note. Replaces "OFF in playtest until he has seen the clip".
+- MAC LOAD (22 Dec 2:33 pm: load 77, 16.5 GB free): lanes push only at finished steps, one at a time; never skip the secrets scan. Put this in every new lane prompt.
