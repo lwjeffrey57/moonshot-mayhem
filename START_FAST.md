@@ -12,6 +12,15 @@ Why starts were slow (MASTER 14 found, 19 Dec):
 - Do the start steps in ONE parallel batch, then report. No clone unless a job needs Unity files: read them with `gh api repos/lwjeffrey57/moonshot-unity/contents/<path>`; if a clone is needed, `git clone --depth 1 --filter=blob:none --sparse` and add only the folders needed.
 - Goal: a new master or Foreman is working within ~5 minutes and ~15k tokens.
 
+## Job brief template (owner OK 22 Dec, from the Opus 5.6 guide: claude.dev/blog/getting-the-most-out-of-opus-5-6)
+Every job to a lane or Foreman carries these five lines; leave HOW open:
+1. THE PROBLEM, whole: the owner's words, what he sees, why it matters. Attach his screenshot, clip or FLAG IT file itself; don't just describe it.
+2. DONE MEANS: a check the lane can run itself (a test, a number, a before/after still).
+3. DON'T TOUCH: protected files, and what must stay identical.
+4. TIME: "aim for about N minutes", plus the usage stop line.
+5. TESTING CAP: "Run the tests for what you changed, once. Run the full suite once at the end." (On #53 the full suite timed out at 25 min: give it its own slot, never inside a ship window.)
+Expect one follow-up round on look and feel work. Opus 5.6 checks more by default, so jobs can run longer: compare time and usage per job against 5.5 before moving every lane.
+
 ## Master kickoff prompt (fill the <> and send as create_session prompt)
 You are MASTER <n> of Moonshot Mayhem, taking over from MASTER <n-1> (<session id>). Work only on branch <branch> of lwjeffrey57/moonshot-mayhem. Read START_FAST.md and the LIVE block of DISPATCHER_HANDOVER.md, nothing else at start. In one batch: set_session_title "Moonshot Mayhem Design (master)"; add_repo lwjeffrey57/moonshot-unity (push); subscribe_pr_activity(lwjeffrey57, moonshot-unity, 1) (never merge); send your session id to the running Foreman (if refused, confirm_repository_trust with the digest, then resend). Update the ASTRA_LEDGER "Current master" line, push, tell the owner in 3 lines what's on today and to pin you.
 

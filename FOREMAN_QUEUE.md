@@ -5,6 +5,7 @@ Updated 18 Dec ~1 pm ET by MASTER 13 (FOREMAN 20 handed over after ~45 min). One
 1. `tools/check.sh` in moonshot-unity: fast offline checks only (cscheck playtest + release, LaunchDefaultsTests minus the known BACKSTOP fail, a grep for unseeded Random/Time in Core, a grep for unwrapped player-visible strings, a secret scan of the diff). Target under 2 min; must work with Unity closed.
 2. A Stop hook in moonshot-unity `.claude/settings.json` that runs it ONLY when Assets/ changed since the last pass (exit 2 = keep working, exit 0 = done; hooks are cancelled at 10 min). Keep the existing deny list + editor_lock hook as they are. Test it with one deliberate break before relying on it.
 3. Gates use `/code-review` in a fresh session + REVIEW.md (moonshot-unity main c748012) for any diff touching Core/Hitting or Core/Pitching.
+5. OPUS 5.6 TRIAL: one Prep lane runs its Wed job on 5.6, the other stays on 5.5; log minutes, weekly % and redo count in EFFICIENCY.md, then decide for all lanes. The owner switches a running chat with /model; new chats the master starts can name the model.
 4. MASTER: run `/doctor prompt-audit` on both CLAUDE.md files; bring the owner the proposed cuts. No owner rule is removed without his OK; history moves to docs.
 
 ## PLAN OWNER OK'd 21 Dec ~1:10 pm (MASTER 17; "fine for now and we can adjust as needed")
