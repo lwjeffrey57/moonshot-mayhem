@@ -1,0 +1,44 @@
+# SPRINT, Wed 23 Dec 6 am to Thu 24 Dec night: what we want, and the prompts to start it
+Owner, 22 Dec ~1:45 pm: "get us significantly closer to launch, if not at least make the game meaningfully better, more playable, replayable ... treat this as an absolute sprint." Hours, usage and rules: BLITZ_23_24_DEC.md. D285 holds: see it before approving, at most 2 builds a day, fixing before new features.
+
+## The three results (Thu night, judged on HIS PHONE)
+1. **THE PLAYER VERSION IS THE REAL GAME.** A release-form build with the Lunar League, the 117 approved rows and the store (row 0) that he plays through a League run. Launch gate PASSED in the Editor first.
+2. **IT FEELS BETTER IN THE FIRST INNING.** Three things he notices without being told: the camera after contact, fielders who don't slide, homers worth watching.
+3. **A REASON TO PLAY AGAIN TOMORROW.** A fresh pair of eyes plays the first 10 minutes and day 2 as a new player and we fix the top 5 problems found. Day-1 retention is what replaces his income; new modes don't.
+If time runs short, cut from the bottom of each lane, never result 1.
+
+## Ready before 6 am (tonight)
+- [ ] Owner: this master chat in AUTO mode (needed to start chats).
+- [ ] FOREMAN 35, overnight: FILM SLOT: a second Unity project copy (~/moonshot-film, own Library, imported overnight) so Fable lanes can take stills and films while someone else has the main editor. Measure RAM/disk and say if two editors run well together.
+- [ ] PREP 2: refresh every file:line in Handover/fable_briefs/*.md against foreman/land-55 (#48-#55 moved the park, cameras and show code) and list what is already fixed.
+- [ ] Owner, optional, 10 minutes: play #55 and screen-record anything that bugs him (after contact, a fielder, a homer show). Clips beat words for Fable.
+
+## Chats at 6 am (Mac env env_01Mpa6XMYRJoRsng2eRarQja, permission auto)
+Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edit ~/moonshot-unity; films and stills only in the film slot, one lane at a time (lock file). Read REVIEW.md and your brief first, nothing else. TEST row per change, launch 0, OFF byte-identical; no hitting, contact or flight rules. Run the tests for what you changed, once; tools/check.sh before each push. Say 'built' until it has been seen running. Report on PR #1 as '<LANE> -> MASTER: ...' plus Handover/reports/<lane>.md. Owner's rule: every look or motion job ends with a before/after clip at 1x."
+
+**FABLE A, after contact (claude-fable-5-2).** Brief: Handover/fable_briefs/cameras.md. Problem, his words: the camera after contact is "not smooth, jarring" (J17), most innings. Build the contact turn two ways, HAND and CINE (Cinemachine), behind one row, on 12 real flights. Done means: pan never over 60 deg/s, ball always in frame, a 1x clip of each beside today's; pick one and say why. Then the hand-offs to fielder and throw. About 4 h.
+
+**FABLE B, bodies (claude-fable-5-2).** Briefs: fielder_locomotion.md, then hands_on_bats.md. Problem, his words: fielders "skating in place and unbelievable gaining ground are 'very bad'" (R80); the spin after a catch (J21). Done means: foot slide under 3 cm while planted, no one-frame starts or stops, clips of a routine grounder, a gap ball and a catch-turn-throw. Then the gassed pitcher's body (R258), obvious from the plate without text. About 5 h.
+
+**FABLE C, homer and Overdrive shows (claude-fable-5-2).** Brief: od_homer_shows.md. Problem, his words: the OD shows "still need a lot of work. i mean a lot of work" (R240). Film every show first in one contact sheet and rank them worst to best. Fix the three he'll see most, one at a time: a target frame, the show, a before/after. Every show skippable on the first tap; the ball always readable; it never covers the call. About 5 h.
+
+**PREP 3, player version (claude-opus-5-6).** Handover: top of Handover/reports/prep1.md. Finish the League's release values and the launch gate until it PASSES with the Foreman, then the TASTE TEST page (R265). Spec for R265: RULED_TO_BUILD row R265.
+
+**PREP 2 (running).** R257 pitch strength + confidence visuals data, seeded check of every build before it ships, R236 numbers.
+
+**FRESH EYES (claude-opus-5-6), one pass, then stops.** You have never seen this game. From the film slot's release-form build: a new save, the first 10 minutes, a loss, a League stop, quit, and day 2. Write the 10 moments a new player gets confused, bored, stuck or has no reason to come back, each with a still, ranked by how many players hit it. No fixes. The master turns the top 5 into jobs.
+
+**FOREMAN 36 (claude-opus-5-5).** LIVE block of Handover/foreman.md. Window 6 am - 2 pm: (1) #56 = money + League in release + rows, after the PASS; run the launch gate; (2) the release-form build on his phone; (3) afternoon hand-off to Astra. Films for the lanes only when nothing is waiting to ship.
+
+**REVIEWER.** A fresh agent per diff in Core, money or release code, with REVIEW.md.
+
+## Clock
+| When (ET) | Must be true |
+|---|---|
+| Wed 9 am | all lanes have posted a first finding; anything blocked is unblocked |
+| Wed 2 pm | #56 on his phone; launch gate walked |
+| Wed 9 pm | first Fable clips to him (A and C); top-5 list from FRESH EYES |
+| Thu 2 pm | release-form build on his phone; he plays a League run |
+| Thu 9 pm | #58 with the clips he liked; everything else stays behind its switch |
+| Thu ~10 pm | he uses the banked reset; lanes carry on overnight with fixes only |
+| Fri 25 | nobody needs him. Christmas. |
