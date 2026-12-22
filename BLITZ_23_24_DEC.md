@@ -28,7 +28,7 @@ Lanes post "PREP 1 -> MASTER 17: ..." on PR #1 (a PR comment wakes the master; t
 Wed 2 pm ~20, Wed 10 pm ~40, Thu 2 pm ~65, Thu 10 pm = whatever it is. Behind pace: start another Fable lane only if it has a job off the editor and off the other lanes' files. Never burn for its own sake.
 
 ## Order of value
-1. Money: the real store. 2. Pitching R257. 3. The cameras and shows players see most. 4. Fielder movement. 5. Jank left on the list.
+0. THE LEAGUE IN A RELEASE BUILD (found missing 22 Dec) + the launch defaults ruling. 1. Money: the real store. 2. Pitching R257. 3. The cameras and shows players see most. 4. Fielder movement. 5. Jank left on the list.
 
 ## Owner calls that unblock it
 R257 in or out; editor hours above; Mission backstop at launch; ad package + tracking question; D38.
