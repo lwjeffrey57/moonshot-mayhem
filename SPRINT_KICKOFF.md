@@ -42,3 +42,10 @@ Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edi
 | Thu 9 pm | #58 with the clips he liked; everything else stays behind its switch |
 | Thu ~10 pm | he uses the banked reset; lanes carry on overnight with fixes only |
 | Fri 25 | nobody needs him. Christmas. |
+
+
+## UPDATE 22 Dec ~2:35 pm ET (overrides anything above that differs)
+- STARTED (auto, Mac): PREP LANE 3 = session_0188FLK1SsF4ooE1kxMVNSPM; FABLE A = session_0188FLK4nBCAHaxTfptwEEPH; FABLE B = session_0188FLK3qx8Jfewsi3UfKVcZ; FABLE C = session_0188FLK2vrmXfa3L3hKfk29G. The Fable chats only plan tonight, then set their own wait to Wed 6:05 am ET. Still to start after the reset: FOREMAN 36, FRESH EYES.
+- OWNER, today: (1) camera after contact: the PITCHING side needs the most work (ball put in play off his pitch), so Fable A does MoundCamera first, his at-bats second. (2) "we need to get fielding animations signicantly better": Fable B's first and biggest job. (3) "overdrive shows need to get exponentially better": Fable C rebuilds the worst ones from scratch, Overdrive before regular homers. (4) "prob can do another pass at hands/bats too": Fable B, firm, right after fielding, before the gassed pitcher.
+- NO FILM SLOT: Mac has 8 GB memory and ~4 GB disk free (98% full). Instead a FILM QUEUE: Fable lanes push branches + film lists, the Foreman films in Claude's hours (10 pm to 2 pm).
+- DISK: lanes leave Proof out of their worktrees (sparse checkout, ~1.5 GB each). Owner given a cleanup message for the Foreman (16 Library/reel-* folders 6.0 GB + ~/moonshot-prime45 2.4 GB). Foreman's line for a phone build: 20 GB free. Check before 10 pm.
