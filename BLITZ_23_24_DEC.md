@@ -3,7 +3,7 @@
 Why: weekly resets Wed 6 am ET; all use counts half until 3 Jan (Fable too); the owner's banked reset expires Thu 24 Dec 11:59 pm PT (2:59 am ET Fri). He taps it Thu ~10-11 pm ET, whatever the meter says.
 Bottleneck = ONE editor and ONE phone, not usage. So lanes work offline in parallel, patches queue compiled, and the editor only merges, films and ships.
 
-## Editor (PROPOSED, owner to OK; tell Astra on PR #1)
+## Editor (OWNER OK 22 Dec: "Split works")
 | ET | Wed 23 | Thu 24 |
 |---|---|---|
 | 6 am - 2 pm | CLAUDE | CLAUDE |
