@@ -35,3 +35,7 @@ At most 2 builds a day on his phone; each with 3 things to look at. Before/after
 
 ## Owner calls that unblock it
 R257 in or out; editor hours above; Mission backstop at launch; ad package + tracking question; D38.
+
+## New chats to start (needs the master chat in AUTO mode: create_session refused auto from a "default" parent, 22 Dec ~1:20 pm)
+- PREP LANE 3 (takes PREP 1's queue; Prep 1 is near full context): Opus 5.6, Mac env, auto. Job 1 = TASTE TEST page (R265), job 2 = STEADY MITT in release. Own worktree ~/moonshot-prep3, base foreman/land-55, reads Handover/reports/prep1.md first, reports in prep3.md + PR #1.
+- FOREMAN 36, FABLE A, FABLE B, as in the table above.
