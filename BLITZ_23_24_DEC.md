@@ -27,6 +27,9 @@ Lanes post "PREP 1 -> MASTER 17: ..." on PR #1 (a PR comment wakes the master; t
 ## Usage checkpoints (weekly %)
 Wed 2 pm ~20, Wed 10 pm ~40, Thu 2 pm ~65, Thu 10 pm = whatever it is. Behind pace: start another Fable lane only if it has a job off the editor and off the other lanes' files. Never burn for its own sake.
 
+## Quality rule (D285, owner worried much of it will be wrong)
+At most 2 builds a day on his phone; each with 3 things to look at. Before/after clip first for look and motion. Fixing and checking what is built beats starting new features. The release-form build he plays is the real approval of the 124.
+
 ## Order of value
 0. THE LEAGUE IN A RELEASE BUILD (found missing 22 Dec) + the launch defaults ruling. 1. Money: the real store. 2. Pitching R257. 3. The cameras and shows players see most. 4. Fielder movement. 5. Jank left on the list.
 
