@@ -275,4 +275,15 @@ Sources: commit times on moonshot-unity, build tags, hand-over notes. Commits ar
 GAPS (Claude): (1) look-and-fix loop: Astra 1 to 1.5 min per picture, ours a recompile and a re-run; (2) hand-offs: 40 of the 45 min the owner waited for catcher pictures on 23 Dec were queue, not work; (3) builds held for films and proof; (4) the owner sees Claude work late.
 GAPS (Astra): wide, unswitched changes that need a second pass; protected ground touched twice; one lane.
 CLAUDE AHEAD: number of jobs at once, cause-hunting, tests, League, money and store work.
+### BY WHAT WAS BUILT (owner, 23 Dec ~8:50 am: "compare by what was implemented not just number of builds"). THE SCORECARD FROM NOW ON.
+Counted from commit messages, not from playing each one; items are not equal in size.
+| | Astra, 22 Dec 1:36 to 10:23 pm (~9 h, one lane) | Fable, 23 Dec 6:08 to 8:30 am (~2.5 h, up to seven lanes) |
+|---|---|---|
+| New things to play | ~9 HR Challenge events (Low Gravity, Alien Invasion, Eruption, Jet Stream, Aftershock, Vortex, Gold Rush, Zapp Bounty, Supercharge), Target Practice boards and modifiers | none |
+| Homer shows and cameras | ~8 built or rebuilt (eruption, orbit, rocket, two drone trots, Earth, satellite, saucer, LIGHTS OUT) | 3 (common Overdrive homer in four shots, scoreboard, LIGHTS OUT), plus 4 camera fixes (mound contact, own hits, after the homer, infield throws) |
+| Bodies and motion | trot jog | 5 (catcher, glove twirl, fielders' feet, planted turn, hands on the bat) |
+| Looks | player and field lighting, grass, crowd, ball seams, LOW HALO | none |
+| On the phone | LOW HALO (#55) | 0; catcher due in #56 |
+| Landed on main | 0 of the 54 commits; piece (a) back for two small fixes | most, behind OFF rows; several not seen running |
+Score per item from now on: owner's words, first picture, on the phone, owner said yes or no. DONE = on the phone AND a yes. Count DONE items by size (small fix, new look, new thing to play), never commits or builds.
 TARGETS from today: first picture within 30 min of the owner's words once a lane has the editor, under 60 min from the words themselves; 2 builds a day (D285), each with work the owner asked for that day; a log line per item: words, first picture, phone, yes/no.
