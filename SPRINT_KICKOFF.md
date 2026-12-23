@@ -157,3 +157,4 @@ Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edi
 - **R271 FABLE G (broadcast cameras on defense), created; R272 homer pans -> FABLE A** (R104 and J39c move from PREP 2).
 - **R272 corrected by the owner:** the bad homer pans are AFTER the homer, worst when skipping. FABLE A: after-the-homer first, in-flight pans second.
 - **FABLE G, 8:05 am, top 10 posted:** worst = the high-home view on infield balls when he pitches (about 7 a game): turns at a flat 90 deg/s with no ease, reverses 2 to 6 times, zoom pumps. GO on those three. Owner asked: see the throw reach first, or stay on the fielder? (today the out at first is off screen on 36 of 38 throws).
+- **R273:** test switches: ~108 save, ~116 forget on close (counted from code); old saves can mask new builds. PREP 3 fixes first, for #57. Until then judge a build only after BACK TO RECOMMENDED / RESTORE TEST DEFAULTS.
