@@ -60,9 +60,9 @@ const pick=i=>{cancelAnimationFrame(raf);const x=items[i];stage.textContent='';c
   /* the old picture lies over the new one: the grip sits on top of both */ stage.append(n,o);o.style.pointerEvents='none';g.style.zIndex=3;o.style.zIndex=1;o.style.order=-1;
   const move=e=>{const r=g.getBoundingClientRect();cut((e.clientX-r.left)/r.width*100)};g.onpointerdown=e=>{g.setPointerCapture(e.pointerId);move(e)};g.onpointermove=e=>{if(g.hasPointerCapture(e.pointerId))move(e)};
   vids=ov&&nv?[ov,nv]:[];$('play').hidden=$('seek').hidden=!vids.length;cut(50);$('did').textContent=x.did||'';$('left').textContent=x.left||'';$('ask').textContent=x.ask||'';
-  [...$('views').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));if(vids.length){speed(rate);run(!matchMedia('(prefers-reduced-motion:reduce)').matches);tick()}};
+  [...$('views').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));if(vids.length){mode('side');speed(rate);run(!matchMedia('(prefers-reduced-motion:reduce)').matches);tick()}else mode('split')};
 items.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x.name;b.onclick=()=>pick(i);$('views').append(b)});if(items.length<2)$('views').hidden=true;
 document.querySelectorAll('#modes button').forEach(b=>b.onclick=()=>mode(b.dataset.m));document.querySelectorAll('#play [data-r]').forEach(b=>b.onclick=()=>speed(+b.dataset.r));
 $('go').onclick=()=>run(!on);$('back').onclick=()=>{run(false);jump(vids[1].currentTime-1/FPS)};$('next').onclick=()=>{run(false);jump(vids[1].currentTime+1/FPS)};
-$('seek').oninput=e=>{run(false);jump(e.target.value/1000*vids[1].duration)};mode('split');pick(0);
+$('seek').oninput=e=>{run(false);jump(e.target.value/1000*vids[1].duration)};pick(0);
 }</script></body></html>
