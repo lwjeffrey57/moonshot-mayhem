@@ -1,35 +1,31 @@
 # Dispatcher hand-over: LIVE STATE ONLY
 Rule (owner OK 18 Dec): this file holds ONLY what is live now, one LIVE block rewritten at each hand-over, under ~6 KB. History: HANDOVER_ARCHIVE.md. At start read only START_FAST.md and this block. Look up when needed (grep, never whole): LANE_STATUS.md, FOREMAN_QUEUE.md, OPEN_ROWS_TRIAGE.md (THE work list), JANK_LIST.md, EFFICIENCY.md RULES IN FORCE, ASTRA_LEDGER top, OWNER_DECISIONS OPEN.
 
-## LIVE: MASTER 18 = session_0188FLK39Qq3FFgGYWPTjMmU (since Wed 23 Dec, 8:32 am ET; updated 8:40)
-**MOVE THE MASTER CHAT TO THE MAC (owner's yes, 23 Dec: "alright let's do that then, i'm tired of all these unneccessary slowdowns, roadblocks"): once #56 is on the phone, MASTER 19 starts on the Mac in the moonshot-unity project, not in the cloud.** It reads clips straight off the disk, no uploads or detours. It must still have this repo (rulings, hand-over) and PR #1. Bundle commands: approval cards are the owner's top complaint. Until then MASTER 18 stays here; its direct messages to the Mac's chats work.
-**Done 8:40:** catcher clips sent to the owner in chat (round one, fableD). Their notes are with FABLE D for round two (worst: glove angle down and in; middle pitch wrist; low mitt; head tracking). RECEIVING REBUILD (round one) is ON in #56 playtest (D295: if it's there to try, it's ON). They may do a mocap; they decide from the round two clip. FOREMAN 37 cuts #56 about 9:15.
-**Clip traps:** upright clips come saved squashed at 1112x540 (scale to 720x1564); clips are LFS files on the unity repo: ask the LFS batch API for them, never `git lfs fetch` in a blobless clone.
-**Reviews 8:30:** Astra 75966d32 FIX (Moon ground plane, salsa turn need OFF rows). Player patch 42fe0beb FIX (merge only). PREP 3 switches b9f61536 in review. PREP 2B: ball flight bat to wall did NOT change (0 of 40,000).
-**Rulings from other chats:** sounds: remake or cut only the riskiest 25 (RIGHTS). Spanish ships in January (WORDS); the loader and language setting have no owner yet.
-**New questions for the owner:** (a) ball clipping the top of the wall: bring back the 50/50 hop? (rec: yes, 1 line) (b) homer that hits the Cove or the board: show where it hit, or full carry? (rec: full carry)
+## LIVE: hand-over MASTER 18 -> MASTER 19 (Wed 23 Dec; MASTER 19 runs ON THE MAC, moonshot-unity project, env_01Mpa6XMYRJoRsng2eRarQja)
+MASTER 18 = session_0188FLK39Qq3FFgGYWPTjMmU (cloud, retires at this hand-over). **Why the Mac (owner):** "tired of all the approvals and slow downs". Clips come straight off the disk: SendUserFile from ~/moonshot-unity/Proof and Logs. This repo (rulings, hand-over) must be cloned beside it; work on branch claude/serene-allen-b7ek6h. Do not run Unity yourself: the Foreman owns the editor.
 
-### From MASTER 17's hand-over (8:32 am)
-MASTER 17 = session_0188FLJzaUsZESUJFpc3b8hF (retired: chat too long, and its direct messages to the Mac's chats have been refused since 8:28, after it connected to the owner's Mac folder). **MASTER 18: do NOT connect a computer folder; you need direct messages more.** Details of anything here: the bottom of SPRINT_KICKOFF.md (grep, don't read whole).
+**HOW THE OWNER WANTS IT (all said today):** one chat for everything; clips sent in chat, zoomed in, at true shape; plain ballplayer words, no switch or lane names; few approval cards (batch commands); if it's there to try, it's ON (D295); playtest builds ship before tests (D302); tell them what the Mac is doing without being asked (tools/now.sh page is open on their Mac; keep it true). Still ask first: deleting their files, spending money, hitting feel, ball flight, rules.
 
-**THE OWNER IS AWAKE, sprinting, and impatient with waiting.** Rules in their words, all today: "i need us to be able to get things built as fast as astra"; ONE CHAT (every picture, clip and question reaches them in the master chat; never send them to a lane, folder or link); clips sent straight in chat; "all these damn approval cards slow us down" (batch commands, don't ask for what isn't needed; still ask before deleting their files, spending money, or changing hitting feel or ball flight). Plain words, ballplayer talk, no row names or SHAs, end with a clock line. How we work now: START_FAST.md, SHOW IT FAST, rules 1 to 11.
+**THE MAC LINE:** #56 (FOREMAN 37, ON: new catcher round one, glove twirl fix, long Overdrive homer with the bat flip; seats homer OFF), then FABLE D (catcher round two, live tuning, merge b6943109), ASTRA (V4 lighting look first, robot umpire, then piece (a)), FABLE F (hands and bats), FABLE B (pop-ups), FABLE G (throw to first), FABLE A (after the homer), FABLE E (LIGHTS OUT), FABLE C (seats, scoreboard). FOREMAN 37 is near 65% context: it hands to FOREMAN 38 right after the #56 install.
+**#57 tonight:** player patch 3b1ce1ad (PASS; add LOW HALO at 1, D296), then R273 switches that stick b9f61536 (needs REVIEW's PASS), catcher round two, hands and bats, cameras, speed fixes 22609683, short test page (PREP 3), WORDS 64a4d436 only if green.
 
-**DO FIRST**
-1. Subscribe to PR #1 (moonshot-unity; never merge it). Read its comments since 13:25 UTC. Message every running lane below your session id: "MASTER 18 now, report on PR #1". Lanes can't message a master directly; they post on PR #1.
-2. Catcher clips: DONE 8:40.
-3. Answer the owner's catcher notes only from D289 (OWNER_DECISIONS.md): thumb down except two pitches, no chicken wing, everything in the pocket (the web), mitt beats the pitch to the spot, head tracks the ball, ball at real size and never dragged. The last three were sent to FABLE D at 8:20 to 8:25 and are not in round one.
+**OWED TO THE OWNER, first to last**
+1. **Catcher round two clip** ("send me the round two catcher clip when its ready"): slow motion, round one beside round two, big plain labels, plus full speed. Must show down and in, middle, low. They decide on a mocap from it.
+2. #56 on the phone: say so at once, with what's ON and 3 things to try.
+3. Glove clips, Proof/fableB/glove_steady (239d80bc), zoomed on the glove.
+4. Astra's V4 pictures and robot umpire clips. One question on V4: worth testing on the phone?
+5. HR Challenge and Target Practice balance (PREP 2B, first numbers about 10:45): three changes at most, plain words.
+6. Pop-ups (D299, D301): before and after clip; hits per game off and on before the rule goes ON.
 
-**THE MAC LINE** (one editor, 8 GB; FOREMAN 37 runs it): FABLE D now, FABLE C (long Overdrive homer and SEATS), FABLE B (glove twirl on flies AND pop-ups, plus one nobody-on running catch for the owner to rule on), then **BUILD #56 before 2 pm** (those three ON in playtest if clean, AIM PAN CAP off, TASTE TEST page in, launch values unchanged). Then ASTRA (piece (a) 75966d32: eruption, rocket, drone, its audition homer), FABLE G, FABLE E, FABLE A, FABLE F, FABLE C (scoreboard), second League walk. **BUILD #57 tonight:** broadcast cameras, scoreboard, LIGHTS OUT, after-the-homer, contact camera, hands, switches that stick, speed fixes 22609683, player notes from #56. No fixed blocks (D293). Phone build needs 10 GB free (14.6 GB at 7:53).
-Your PASS is needed for anything turned ON, and always for hitting feel, ball flight, rules, saves, money.
+**WAITING ON THE OWNER** (one at a time)
+1. Apple account, D38: enroll as an INDIVIDUAL; approved by Wed 30 Dec (friends) / Sat 2 Jan (Apple). The LLC is for consulting: don't use it.
+2. Top of the wall: the 50/50 hop is gone in left and on the ramp (8 of 40,000 calls). Asked at 8:40, no answer. Rec: bring it back.
+3. A homer that hits the Cove or the board: show where it hit, or full carry? Rec: full carry.
+4. Which old sounds came from Slugfest or another game (RIGHTS list of 25 to remake or cut). 5. Older iPhone (12 or 13). 6. Usage reset: use it Thu 24 Dec about 10 pm ET. 7. Mocap M8 (bat flips, drops, admires) by Sat 26 Dec.
+8. YOUR CALL switches, five left: hitters laying off, close plays at first, edge strikes, how a CPU takes a strike, Ghost pitch. After #57 ask once about the 82 that are on with no complaint.
 
-**RUNNING (Mac):** FOREMAN 37 session_0188FLK2Uz2ZgdNqGCyoC7oJ. FABLE A session_0188FLK4nBCAHaxTfptwEEPH (AFTER THE HOMER built 7bd6db01; now homer pans in flight). FABLE B session_0188FLK3qx8Jfewsi3UfKVcZ. FABLE C session_0188FLK2vrmXfa3L3hKfk29G. FABLE D session_0188FLK2hKgFY2Sn6aiwA5HX. FABLE E session_0188FLK1p5TPMenkC7QtotPq (LIGHTS OUT 853acc4c). FABLE F session_0188FLK2AjfVB5kCa26UJ44R (hands on the bat 8aa08644). FABLE G session_0188FLK4SUGjAR5UfQdeUYQt (HIGH HOME SOFT d336a26c; follows the throw to first, D294). PREP 3 session_0188FLK1SsF4ooE1kxMVNSPM (R273 switches that stick first, then R270 settings check, old-versus-new pairs to film tonight). REVIEW LANE session_0188FLK2WbmDbjC7eCTcMTEc (Astra 75966d32, then the player patch 42fe0beb).
-**RUNNING (cloud):** PREP 2B session_0188FLK1Pu9unzy85ZFMdtVa (did ball flight change with no switch 20 to 22 Dec? PROTECTED: tell the owner in feet and homers either way). WORDS session_0188FLK14PQEBbpyGhzNrnit (Spanish, text freeze). Done: SPEED, STORE (branch store/launch-page), RIGHTS (branch rights/clear-to-ship).
-**ASTRA 1** (outside agent, PR #1 only): also has the new home plate robot umpire, R274; file in /Volumes/SSK SSD/moonshot/incoming/.
-
-**WAITING ON THE OWNER** (one at a time, most blocking first)
-1. **Apple account, D38: enroll as an INDIVIDUAL today.** They're talking it through: worries are name public, being sued, taxes; they have an LLC, but for financial consulting (don't use it). A company can't make 1 or 5 Jan. Must be approved by Wed 30 Dec (friends) / Sat 2 Jan (Apple).
-2. **57 old sounds have no known rights** and can't go to Apple; some Bugz caps look like real clubs' marks. They said "Let's talk first". Offer: old sound stays until a remake wins by ear; their own voice for the umpire calls. Five questions in CLEAR_TO_SHIP.md.
-3. Notes on the orbit, Earth, satellite and saucer shows (D290: scoreboard and LIGHTS OUT were the worst).
-4. An older iPhone (12 or 13) to test on. 5. Banked usage reset expires Thu 24 Dec 11:59 pm PT: use it Thu about 10 pm ET.
-
-**STATE:** phone = #55 (benchmark good: 113 fps, worst hitch 25 ms). League walk PASSED 49/0 at 7:49 (no doubleheader in that deal); LUNAR LEAGUE stays 0 until a second pass. Players get exactly what the owner plays (D292; 60-row patch in review), values locked 29 Dec. Player version to the owner about Thu 2 pm. Track idea to first picture to phone, in minutes, both sides (EFFICIENCY.md, 23 Dec scorecard; the owner wants Claude to beat Astra).
+**RUNNING (Mac):** FOREMAN 37 session_0188FLK2Uz2ZgdNqGCyoC7oJ. FABLE A session_0188FLK4nBCAHaxTfptwEEPH. FABLE B session_0188FLK3qx8Jfewsi3UfKVcZ. FABLE C session_0188FLK2vrmXfa3L3hKfk29G. FABLE D session_0188FLK2hKgFY2Sn6aiwA5HX. FABLE E session_0188FLK1p5TPMenkC7QtotPq. FABLE F session_0188FLK2AjfVB5kCa26UJ44R. FABLE G session_0188FLK4SUGjAR5UfQdeUYQt. PREP 3 session_0188FLK1SsF4ooE1kxMVNSPM. REVIEW session_0188FLK2WbmDbjC7eCTcMTEc.
+**RUNNING (cloud):** PREP 2B session_0188FLK1Pu9unzy85ZFMdtVa. WORDS session_0188FLK14PQEBbpyGhzNrnit (Spanish ships in January; owns the loader and language setting; at-bat and mound files after #57 is cut).
+**ASTRA 1:** PR #1 only; may push its own branches and clips (D300). Reply to every post.
+**Clip traps:** upright film can come out squashed at 1112x540 (true shape 720x1564); check the label says the real speed.
+**Rulings today:** D295 to D302 in OWNER_DECISIONS.md; rows R275 to R280.
