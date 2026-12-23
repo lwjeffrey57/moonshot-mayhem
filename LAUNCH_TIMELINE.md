@@ -142,3 +142,4 @@ Rules: no firm public date until the build is sent to Apple (8 Jan). Clips come 
 - 22 Dec ~2:35 pm ET: sprint chats started (Prep 3, Fable A/B/C). Risk: Mac disk ~4 GB free, below the 20 GB line for a phone build; cleanup waiting on the owner and lanes. No film slot (memory); films go through the Foreman in Claude hours.
 - 22 Dec ~2:50 pm ET: League-in-release pieces and the TASTE TEST page built a day early (Prep 3), code reviewed, not run. Gate walk = first editor job Wed.
 - 23 Dec 12:40 am ET: #55 landed on main; suite 1,621 pass / 15 old fails, one looks like a real bug (OFF THE PLATE can bounce foul), to Prep 2 at 6:10 am.
+- 23 Dec 6:35 am ET: League package landed; first full League walk in player form: 34 of 38 checks, stuck on quit-to-menu (slow or hang, unknown). LUNAR LEAGUE stays 0 until it passes.
