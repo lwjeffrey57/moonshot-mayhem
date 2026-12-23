@@ -51,7 +51,7 @@ Next: Unity's count of what exists vs what's missing (D66) adds the rest: stance
 | M32 | 2B UNDERHAND FLIP to the SS covering second (same play from the other side: 4-6-3 when he fields it near the bag) | DP feeds near the bag | 18 Dec | TO CAPTURE |
 | M33 | LOW LINER / SHORT HOP CATCH, forehand and backhand (steps below the table) | the ugly catches below the belt: the game owns no low catch for a ball in the air | 23 Dec | TO CAPTURE, first with M8, by Sat 26 Dec to make launch |
 | M34 | OUTFIELD FEET: getting under a fly (steps below; ranked, most seen first) | every fly ball and pop-up: the one turn rule (R283) has him moving one way while he faces the other, and the game owns no backpedal, shuffle, crossover or drop step | 23 Dec | PROPOSED for Sat 26 Dec, not agreed by the owner yet |
-| M35 | RUNNER POPS UP OUT OF A SLIDE (steps below) | every slide: today he lies frozen on the last frame | 23 Dec | PROPOSED for Sat 26 Dec, not agreed by the owner yet |
+| M35 | RUNNER POPS UP OUT OF A SLIDE (steps below) | every slide: today he freezes half risen | 23 Dec | NOT NEEDED FOR NOW (23 Dec 3:44 pm): we own it. The slide clip `q_slide` already pops up; the game stopped it at .95 s. Fix SLIDE UP written, not seen (PR #1 comment 8008184740). Film it only if that looks wrong |
 | M36 | GETTING UP OFF HIS BACK (steps below) | rare: after the ball off his head, before he could go get it himself | 23 Dec | PROPOSED for Sat 26 Dec, not agreed by the owner yet |
 
 ### M33, the low liner catch: how to film it (owner, 23 Dec)
@@ -70,17 +70,16 @@ What every catch needs: start in an infielder's ready crouch, short first step a
 
 12 short takes, about 20 minutes. If you only have 10 minutes: one good take each of a, b, c and f. No lefty takes needed; these can be mirrored.
 
-### M34 to M36, how to film them (drafted 23 Dec; the owner has not agreed to these yet)
+### M34 and M36, how to film them (drafted 23 Dec; the owner has not agreed to these yet)
 Same setup as M33: 60 fps, clap once, stand still half a second, real game speed, end still half a second, one move per file, phone video with the whole body in frame. Ranked by how often a game shows them.
 
 | Rank | File name | What you do | Takes |
 |---|---|---|---|
 | 1 | M34_a_square_up | Turn and run back 6 to 8 strides, then square up over the last 3 or 4 strides while you slow down. End facing home, glove up, still | 2 |
 | 2 | M34_b_drop_step | From your ready position, drop step and go back 5 hard strides. One file over your glove side, one over your throwing side | 2 each side |
-| 3 | M35_slide_pop_up | Feet-first slide, pop straight up to your feet on the bag, look around | 2 |
-| 4 | M34_c_shuffle | Facing home, shuffle sideways 4 or 5 steps, slow down, stop under it. One file each way | 2 each side |
-| 5 | M34_d_backpedal | Facing home, backpedal 4 or 5 steps, slow down, stop under it, glove up | 2 |
-| 6 | M34_e_over_shoulder | Run straight back 8 strides looking up over your shoulder. One file over each shoulder | 2 each side |
-| 7 | M36_off_your_back | Flat on your back, arms out. Roll to a side, hand and knee down, up, shake it off, one jog step | 2 |
+| 3 | M34_c_shuffle | Facing home, shuffle sideways 4 or 5 steps, slow down, stop under it. One file each way | 2 each side |
+| 4 | M34_d_backpedal | Facing home, backpedal 4 or 5 steps, slow down, stop under it, glove up | 2 |
+| 5 | M34_e_over_shoulder | Run straight back 8 strides looking up over your shoulder. One file over each shoulder | 2 each side |
+| 6 | M36_off_your_back | Flat on your back, arms out. Roll to a side, hand and knee down, up, shake it off, one jog step | 2 |
 
-20 short takes. If time is short: ranks 1, 2 and 3. The slide needs grass or a mat; skip it if there is no safe place. Glove on for M34 and M36.
+18 short takes. If time is short: ranks 1 and 2. Glove on for all. M35 (slide) is off the list for now, see its row.
