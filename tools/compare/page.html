@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TITLE_HERE</title>
+<meta name="claude:search" content="SEARCH_HERE">
+<style>
+/* Moonshot before/after page. The idea of one picture with a drag handle is Astra's (tools/Astra/V4/compare.html); video, slow motion and frame steps added. */
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:dark;--bg:#0a1024;--ink:#f3f7ff;--soft:#b9c6e4;--line:#33436b;--key:#1a2747;--ice:#7fe3ff;--volt:#ffe14d}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Saira Condensed","Arial Narrow",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
+h1{font:400 clamp(28px,6vw,42px)/1.05 "Russo One",Impact,sans-serif;margin:0 0 6px;text-wrap:balance}
+p{margin:0;max-width:62ch}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
+button{font:inherit;font-size:17px;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--key);color:var(--ink);cursor:pointer;flex:none}
+button:focus-visible{outline:3px solid var(--volt);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ice);border-color:var(--ice);color:#071226;font-weight:600}
+#stage{display:grid;grid-template-columns:1fr;justify-items:center;margin:0 auto}
+#stage.side{grid-template-columns:1fr 1fr;gap:8px}
+.pane{position:relative;grid-area:1/1;width:fit-content;max-width:100%}
+#stage.side .pane{grid-area:auto}
+.pane>img,.pane>video{display:block;max-width:100%;max-height:66svh;border-radius:10px;background:#000}
+#stage.split .old{clip-path:inset(0 calc(100% - var(--cut,50%)) 0 0)}
+#stage.onlyold .new,#stage.onlynew .old{visibility:hidden}
+.tag{position:absolute;bottom:10px;padding:3px 10px;border-radius:7px;background:#071226d9;font-size:15px;font-weight:600}
+.old .tag{left:10px}.new .tag{right:10px;color:var(--volt)}
+#grip{position:absolute;inset:0;touch-action:pan-y;cursor:ew-resize;display:none}
+#stage.split #grip{display:block}
+#grip i{position:absolute;top:0;bottom:0;left:var(--cut,50%);width:2px;background:#fff}
+#grip i::after{content:"";position:absolute;top:50%;left:-21px;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:var(--volt) linear-gradient(90deg,#071226 2px,#0000 2px 8px,#071226 8px) 17px 14px/10px 16px no-repeat}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+input[type=range]{width:100%;accent-color:var(--volt);height:32px;margin-top:8px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:6px 28px;margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+h2{font-size:19px;margin:0;color:var(--ice)}#ask{font-size:21px;color:var(--volt);grid-column:1/-1}
+[hidden]{display:none!important}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Saira+Condensed:wght@400;600&display=swap"></head><body>
+<main>
+<h1>TITLE_HERE</h1><p>INTRO_HERE</p>
+<nav id="views" aria-label="Pick a play"></nav>
+<div id="stage" class="split"></div>
+<input id="seek" type="range" min="0" max="1000" value="0" aria-label="Move through the clip">
+<div class="row" id="play"><button id="go">Pause</button><button id="back" aria-label="Back one frame">Back a frame</button><button id="next" aria-label="Forward one frame">Next frame</button><button data-r="1">Full speed</button><button data-r="0.5">Half</button><button data-r="0.25">Quarter</button></div>
+<div class="row" id="modes"><button data-m="split">Drag to compare</button><button data-m="side">Side by side</button><button data-m="onlyold">Before</button><button data-m="onlynew">After</button></div>
+<section><div><h2>What changed</h2><p id="did"></p></div><div><h2>Still wrong</h2><p id="left"></p></div><p id="ask"></p></section>
+</main>
+<script>{
+const items=ITEMS_HERE,$=i=>document.getElementById(i),stage=$('stage'),FPS=30;
+let vids=[],rate=1,on=true,raf=0;
+const pane=(kind,src,word)=>{const d=document.createElement('div');d.className='pane '+kind;const v=/\.mp4$/.test(src),m=document.createElement(v?'video':'img');m.src=src;
+  if(v){m.muted=m.loop=m.playsInline=true;m.preload='auto';m.setAttribute('muted','');m.setAttribute('playsinline','')}else m.alt=word;m.draggable=false;
+  const t=document.createElement('span');t.className='tag';t.textContent=word;d.append(m,t);return [d,v?m:null]};
+const cut=n=>{n=Math.max(0,Math.min(100,n));stage.style.setProperty('--cut',n+'%')};
+const mode=m=>{stage.className=m;document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m))};
+const speed=r=>{rate=r;vids.forEach(v=>v.playbackRate=r);document.querySelectorAll('#play [data-r]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===r))};
+const run=p=>{on=p;$('go').textContent=p?'Pause':'Play';vids.forEach(v=>p?v.play().catch(()=>{on=false;$('go').textContent='Play'}):v.pause());if(!p)sync(true)};
+const sync=hard=>{const [a,b]=vids;if(a&&b&&Math.abs(a.currentTime-b.currentTime)>(hard?.001:.05))a.currentTime=Math.min(b.currentTime,a.duration||1e9)};
+const jump=t=>{vids.forEach(v=>v.currentTime=Math.max(0,Math.min(t,(v.duration||0)-.001)))};
+const tick=()=>{const b=vids[1];if(b&&b.duration){if(on){sync(false);$('seek').value=b.currentTime/b.duration*1000}}raf=requestAnimationFrame(tick)};
+const pick=i=>{cancelAnimationFrame(raf);const x=items[i];stage.textContent='';const [o,ov]=pane('old',x.before,'Before'),[n,nv]=pane('new',x.after,'After'),g=document.createElement('div');g.id='grip';g.append(document.createElement('i'));n.append(g);
+  /* the old picture lies over the new one: the grip sits on top of both */ stage.append(n,o);o.style.pointerEvents='none';g.style.zIndex=3;o.style.zIndex=1;o.style.order=-1;
+  const move=e=>{const r=g.getBoundingClientRect();cut((e.clientX-r.left)/r.width*100)};g.onpointerdown=e=>{g.setPointerCapture(e.pointerId);move(e)};g.onpointermove=e=>{if(g.hasPointerCapture(e.pointerId))move(e)};
+  vids=ov&&nv?[ov,nv]:[];$('play').hidden=$('seek').hidden=!vids.length;cut(50);$('did').textContent=x.did||'';$('left').textContent=x.left||'';$('ask').textContent=x.ask||'';
+  [...$('views').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));if(vids.length){speed(rate);run(!matchMedia('(prefers-reduced-motion:reduce)').matches);tick()}};
+items.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x.name;b.onclick=()=>pick(i);$('views').append(b)});if(items.length<2)$('views').hidden=true;
+document.querySelectorAll('#modes button').forEach(b=>b.onclick=()=>mode(b.dataset.m));document.querySelectorAll('#play [data-r]').forEach(b=>b.onclick=()=>speed(+b.dataset.r));
+$('go').onclick=()=>run(!on);$('back').onclick=()=>{run(false);jump(vids[1].currentTime-1/FPS)};$('next').onclick=()=>{run(false);jump(vids[1].currentTime+1/FPS)};
+$('seek').oninput=e=>{run(false);jump(e.target.value/1000*vids[1].duration)};mode('split');pick(0);
+}</script></body></html>
