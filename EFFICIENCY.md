@@ -285,5 +285,15 @@ Counted from commit messages, not from playing each one; items are not equal in 
 | Looks | player and field lighting, grass, crowd, ball seams, LOW HALO | none |
 | On the phone | LOW HALO (#55) | 0; catcher due in #56 |
 | Landed on main | 0 of the 54 commits; piece (a) back for two small fixes | most, behind OFF rows; several not seen running |
+**BEST DAY vs BEST DAY (owner, same morning: "astras best day vs claudes best day not yesterday vs today").** Picked by what was built: Claude = Thu 10 Dec (not 17 Dec, which had 6 builds of fielding and glove fixes), Astra = Sun 20 Dec (15 Dec had more builds, about 20, but mostly pitch-guide tuning).
+| | Claude 10 Dec, 5 am to 8:33 pm, many lanes | Astra 20 Dec, 3:28 to 9:34 pm, one lane |
+|---|---|---|
+| Builds installed | at least 9 (U1210.0500 to .2033) | about 9 (#30 to #39, #36 install never confirmed) |
+| New things to play | Lunar League hub, map, end, shop and moments; Daily card, streak and result; HR Challenge v4/v5 with Juice modes; KNOCKOUT | Target Practice (ten outs, 47 targets); random ten-stop League map with twists; HR difficulty sheet |
+| Progression | levels and unlock ladder, card frames, badges, player card | XP / level-up / unlock screens, trophy XP |
+| Looks | cratered Moon field and Locker fields, bat fires, homer trails, chains, props outside the park | wall finishes, 10 bats, 5 homer trails, HUD pass |
+| Sound | full menu themes, owner-picked sounds | none logged |
+| Went wrong | build 9 broke Exhibition callouts; the new contact sound was reverted | #31, #32 installed ungated; edge strikes had no switch for two days |
+Caveat: 10 Dec was early (big empty spaces to fill) and used many chats; 20 Dec was one agent in about 6 hours. Per hour and per agent, Astra is faster.
 Score per item from now on: owner's words, first picture, on the phone, owner said yes or no. DONE = on the phone AND a yes. Count DONE items by size (small fix, new look, new thing to play), never commits or builds.
 TARGETS from today: first picture within 30 min of the owner's words once a lane has the editor, under 60 min from the words themselves; 2 builds a day (D285), each with work the owner asked for that day; a log line per item: words, first picture, phone, yes/no.
