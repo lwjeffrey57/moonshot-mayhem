@@ -19,6 +19,7 @@ Why starts were slow (MASTER 14 found, 19 Dec):
 4. Blind look = one helper, one pass, 5 min at most (replaces the two-round version below).
 5. While the owner is awake, what they can look at goes ahead of logs and suites.
 6. Every turn ends with something they can see. The master passes visuals on the minute they land.
+7. ONE CHAT (owner, 23 Dec: "i don't want to have to keep going to the foreman or lanes to be able to see stuff. with astra its literally just one chat"): the owner sees everything, and is asked everything, in the MASTER chat. Lanes and the Foreman commit the clip or picture and post its path on PR #1; the master sends the file itself in chat and carries the answer back. No Desktop folders, no links to other chats, no direct pings. This replaces the 20 Dec "the Foreman pings him directly" line below.
 Measure: idea to first picture, in minutes, per item (log it in SPRINT_KICKOFF.md).
 
 ## Job brief template (owner OK 22 Dec, from the Opus 5.6 guide: claude.dev/blog/getting-the-most-out-of-opus-5-6)
@@ -65,7 +66,7 @@ LEAN FOREMAN:
 ## BEFORE/AFTER FOR FIELDING (owner standing rule, 20 Dec: "Similar to other fielder cams and animations have the foreman show me the before and afters so I can provide guidance")
 - Owner, 20 Dec: 'as always with the fielding/camera work (and in general)': ANY change he can see gets before/after videos or images for his feedback, not only fielding.
 - Every fielder camera / animation / motion fix: same play, seed and camera (broadcast + the view he flagged), BEFORE vs AFTER, side by side: 5-10 s MP4s + one still each, in ~/Desktop/Moonshot Review/<row>/ with README.txt and a Review.html that plays them side by side.
-- Owner, 20 Dec: "the foreman has permission to ping me moving forward if it needs guidance on visuals": the Foreman asks him DIRECTLY (its own chat / a push notification) when visuals are ready or it needs a visual call, with the folder path; it sends the master a one-line copy so the records stay whole. Rulings he gives still get logged by the master.
+- (REPLACED 23 Dec by ONE CHAT, above.) Owner, 20 Dec: "the foreman has permission to ping me moving forward if it needs guidance on visuals": the Foreman asks him DIRECTLY (its own chat / a push notification) when visuals are ready or it needs a visual call, with the folder path; it sends the master a one-line copy so the records stay whole. Rulings he gives still get logged by the master.
 - Send to the master when ready; the master tells the owner. Wait up to ~20 min for his guidance before shipping; no reply = ship, he judges on the phone.
 
 ## EDITOR SCHEDULE (owner standing rule, 20 Dec; amended 1:15 pm: hand off WHEN CLAUDE'S EDITOR QUEUE IS DONE, not by the clock): Claude Foreman has the Unity editor through the day until its queue is done (main jank/feel work + landing Astra's pushed fast-lane items); HAND-OFF to Astra (today ~4 pm) for its offline work + its own plug-and-play builds, then overnight; Astra hands back 5:30-6:00 am.
