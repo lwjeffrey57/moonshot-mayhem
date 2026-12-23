@@ -19,6 +19,7 @@ Every job to a lane or Foreman carries these five lines; leave HOW open:
 3. DON'T TOUCH: protected files, and what must stay identical.
 4. TIME: "aim for about N minutes", plus the usage stop line.
 5. TESTING CAP: "Run the tests for what you changed, once. Run the full suite once at the end." (On #53 the full suite timed out at 25 min: give it its own slot, never inside a ship window.)
+BLIND LOOK (23 Dec, same guide): before a look or motion clip goes to the owner, a fresh helper that did not build it watches old and new WITHOUT being told which is which, picks the better one and names the worst thing left. The builder fixes that once (two rounds at most). If the new one does not win, it does not go to the owner as finished.
 Expect one follow-up round on look and feel work. Opus 5.6 checks more by default, so jobs can run longer: compare time and usage per job against 5.5 before moving every lane.
 
 ## Master kickoff prompt (fill the <> and send as create_session prompt)
