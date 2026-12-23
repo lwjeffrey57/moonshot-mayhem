@@ -96,3 +96,4 @@ Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edi
 - 6:11 am: FOREMAN 36 = session_0188FLK3W3Yr7jSrt7N36W1y created (waits for FOREMAN 35, ~75% context, to land stack-57 630ceedc and walk the gate, then takes the lock). Still to start: FRESH EYES (after a release-form build has run).
 - DISK SETTLED (6:15 am): a phone build needs ~10 GB free, not 20 (builds go to the SSK SSD, 865 GB free). Raw film frames move to the SSD too. Real risk = swap (9.2 GB in use, 8 GB Mac): never Xcode + film/tests together. Astra could free ~14 GB; ask it at 2 pm. The 0.7 GB of old captures no longer matters: do not ask the owner again.
 - 6:22 am: GLOVE STEADY (Fable B, d8afc98f) PASS to land and film, row OFF. First film job after the gate.
+- 6:25 am: OD HOMER FABLE (Fable C, 4609d24e) PASS to land and film, row OFF; second film job after GLOVE STEADY. Owner gets a side-by-side with today.
