@@ -88,3 +88,7 @@ Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edi
 - 12:40 am ET: #55 LANDED on main. Suite class by class: 1,621 pass, 15 fail, none new. PREP 2 triages them from 6:10 am (prep2/suite-green); OFF THE PLATE bouncing foul = real bug first. Films, then baseline logs running.
 - 2 am ET: Overdrive reel (proof/fable-c-before) sent to the owner in chat; master notes on PR #1 (readout never leaves, ends on empty ground, same picture throughout). Baselines done: Proof/baseline/. Taste-test stills OK. CORRECTION: the orbit lap DOES play in his build.
 - 2:20 am ET: R104 AIM PAN CAP needs a fix (0.04 s flash of wall) before the next phone build, else playtest 0. J39c unproven with LOW HALO on. Prep 2 order: OFF THE PLATE foul, R104, J39c, other tests, Ghost row. Light towers OK sideways; upright the right one runs off the edge.
+
+## WED 23 DEC
+- 6:07 am ET: reset done; FABLES A to D awake. Fable B measured the glove: the twirl is BEFORE the catch (running fly: about 160 degrees in 0.13 s, clip blend), building GLOVE STEADY.
+- NEW: REVIEW LANE = session_0188FLK2WbmDbjC7eCTcMTEc (Opus 5.6, Mac): Astra visual-v3 in pieces, parts 1 to 3 aimed at 11 am. PREP 3 next after the stack: un-gate the owner's fielding fixes for release. PREP 2: suite-green + R104.
