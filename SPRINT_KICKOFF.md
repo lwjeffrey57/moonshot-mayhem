@@ -92,3 +92,4 @@ Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edi
 ## WED 23 DEC
 - 6:07 am ET: reset done; FABLES A to D awake. Fable B measured the glove: the twirl is BEFORE the catch (running fly: about 160 degrees in 0.13 s, clip blend), building GLOVE STEADY.
 - NEW: REVIEW LANE = session_0188FLK2WbmDbjC7eCTcMTEc (Opus 5.6, Mac): Astra visual-v3 in pieces, parts 1 to 3 aimed at 11 am. PREP 3 next after the stack: un-gate the owner's fielding fixes for release. PREP 2: suite-green + R104.
+- 6:10 am: FABLE C storyboard OK ("How far is that?": the park shrinks behind the ball, the landing always shown, a moon-dust plume on the horizon as the payoff; Handover/reports/fableC_storyboard.md on fable/c-shows). Building the 1,031 ft homer first, clip aimed at this afternoon.
