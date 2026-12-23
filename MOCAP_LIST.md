@@ -53,6 +53,7 @@ Next: Unity's count of what exists vs what's missing (D66) adds the rest: stance
 | M34 | OUTFIELD FEET: getting under a fly (steps below; ranked, most seen first) | every fly ball and pop-up: the one turn rule (R283) has him moving one way while he faces the other, and the game owns no backpedal, shuffle, crossover or drop step | 23 Dec | PROPOSED for Sat 26 Dec, not agreed by the owner yet |
 | M35 | RUNNER POPS UP OUT OF A SLIDE (steps below) | every slide: today he freezes half risen | 23 Dec | NOT NEEDED FOR NOW (23 Dec 3:44 pm): we own it. The slide clip `q_slide` already pops up; the game stopped it at .95 s. Fix SLIDE UP written, not seen (PR #1 comment 8008184740). Film it only if that looks wrong |
 | M36 | GETTING UP OFF HIS BACK (steps below) | rare: after the ball off his head, before he could go get it himself | 23 Dec | PROPOSED for Sat 26 Dec, not agreed by the owner yet |
+| M37 | GASSED PITCHER between pitches, 2 short takes (steps below) | your pitcher when the arm is gassed: easy to miss today, the game owns no tired clip. Plays only while the player is already waiting; one tap skips it | 23 Dec | PROPOSED for Sat 26 Dec, not agreed by the owner yet |
 
 ### M33, the low liner catch: how to film it (owner, 23 Dec)
 Same for every take: glove on your real glove hand, 60 fps, clap once, stand still half a second in your ready position, make the catch at real game speed, end still half a second. One catch per file. Phone video from the front and a little to the side, whole body and feet in the picture. A real or soft ball tossed firm from about 20 feet is best; if you go without a ball, tape a mark on the wall or have someone point, so your eyes and glove go to a real spot.
@@ -70,7 +71,7 @@ What every catch needs: start in an infielder's ready crouch, short first step a
 
 12 short takes, about 20 minutes. If you only have 10 minutes: one good take each of a, b, c and f. No lefty takes needed; these can be mirrored.
 
-### M34 and M36, how to film them (drafted 23 Dec; the owner has not agreed to these yet)
+### M34, M36 and M37, how to film them (drafted 23 Dec; the owner has not agreed to these yet)
 Same setup as M33: 60 fps, clap once, stand still half a second, real game speed, end still half a second, one move per file, phone video with the whole body in frame. Ranked by how often a game shows them.
 
 | Rank | File name | What you do | Takes |
@@ -80,6 +81,8 @@ Same setup as M33: 60 fps, clap once, stand still half a second, real game speed
 | 3 | M34_c_shuffle | Facing home, shuffle sideways 4 or 5 steps, slow down, stop under it. One file each way | 2 each side |
 | 4 | M34_d_backpedal | Facing home, backpedal 4 or 5 steps, slow down, stop under it, glove up | 2 |
 | 5 | M34_e_over_shoulder | Run straight back 8 strides looking up over your shoulder. One file over each shoulder | 2 each side |
-| 6 | M36_off_your_back | Flat on your back, arms out. Roll to a side, hand and knee down, up, shake it off, one jog step | 2 |
+| 6 | M37_a_hands_on_knees | Bent over, hands on your knees, breathing hard for 3 or 4 breaths, then stand up | 1 |
+| 7 | M37_b_slow_walk | Slow, tired walk of 5 or 6 steps back to the rubber, shoulders down, turn and face home | 1 |
+| 8 | M36_off_your_back | Flat on your back, arms out. Roll to a side, hand and knee down, up, shake it off, one jog step | 2 |
 
-18 short takes. If time is short: ranks 1 and 2. Glove on for all. M35 (slide) is off the list for now, see its row.
+20 short takes. If time is short: ranks 1 and 2, then the two M37 takes (one each). Glove on for all. M35 (slide) is off the list for now, see its row.
