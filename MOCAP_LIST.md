@@ -49,3 +49,20 @@ Next: Unity's count of what exists vs what's missing (D66) adds the rest: stance
 - OF SPRINT capture (17 Dec, Foreman): the outfielders' run looks choppy because the sprint clip has a short stride played at 1.5x. Real fix: a new full-speed sprint, straight and curving, owner on Rokoko.
 | M31 | SS UNDERHAND FLIP to 2B (DP feed when he fields it close to the bag): glove-hand side, short shovel/flip, the hand and ball on one line to the bag (follow-through toward 2B); righty; also a lefty-mirror check is NOT enough for the SS: capture it as a righty SS. Use MOCAP_CAPTURE_CHECKLIST.md (face a taped 2B, 60 fps, one move per file, phone video side-on) | DP feeds near the bag | 18 Dec | TO CAPTURE |
 | M32 | 2B UNDERHAND FLIP to the SS covering second (same play from the other side: 4-6-3 when he fields it near the bag) | DP feeds near the bag | 18 Dec | TO CAPTURE |
+| M33 | LOW LINER / SHORT HOP CATCH, forehand and backhand (steps below the table) | the ugly catches below the belt: the game owns no low catch for a ball in the air | 23 Dec | TO CAPTURE, first with M8, by Sat 26 Dec to make launch |
+
+### M33, the low liner catch: how to film it (owner, 23 Dec)
+Same for every take: glove on your real glove hand, 60 fps, clap once, stand still half a second in your ready position, make the catch at real game speed, end still half a second. One catch per file. Phone video from the front and a little to the side, whole body and feet in the picture. A real or soft ball tossed firm from about 20 feet is best; if you go without a ball, tape a mark on the wall or have someone point, so your eyes and glove go to a real spot.
+
+What every catch needs: start in an infielder's ready crouch, short first step at the ball, knees bend and your rear drops, chest over the ball, glove DOWN EARLY and out in front, eyes follow it into the glove, a little give, then come up through it with the glove to your chest. The glove goes beside or in front of the front foot, never back between your legs.
+
+| File name | The ball | What you do | Takes |
+|---|---|---|---|
+| M33_a_front_knee | Liner at your knees, right at you | Drop and catch it out front, fingers down | 2 |
+| M33_b_forehand_knee | Knee high, one step to your glove side | Step with the glove-side foot, reach low, catch it outside that foot | 2 |
+| M33_c_backhand_knee | Knee high, one step to your throwing side | Cross over, turn the glove over, thumb down, catch it outside the front foot | 2 |
+| M33_d_forehand_shoe | Shoe top, two steps to your glove side | Catch it on the move, then two easy steps to slow down | 2 |
+| M33_e_backhand_shoe | Shoe top, two steps to your throwing side | Same, backhand, stay low through it | 2 |
+| M33_f_short_hop | Bounces a foot in front of you | Glove down and out front, push THROUGH the hop, don't pull back | 2 |
+
+12 short takes, about 20 minutes. If you only have 10 minutes: one good take each of a, b, c and f. No lefty takes needed; these can be mirrored.
