@@ -6,15 +6,16 @@ MASTER 18 = session_0188FLK39Qq3FFgGYWPTjMmU (cloud, retires at this hand-over).
 
 **HOW THE OWNER WANTS IT (all said today):** one chat for everything; clips sent in chat, zoomed in, at true shape; plain ballplayer words, no switch or lane names; few approval cards (batch commands); if it's there to try, it's ON (D295); playtest builds ship before tests (D302); tell them what the Mac is doing without being asked (tools/now.sh page is open on their Mac; keep it true). Still ask first: deleting their files, spending money, hitting feel, ball flight, rules.
 
-**THE MAC LINE:** #56 (FOREMAN 37, ON: new catcher round one, glove twirl fix, long Overdrive homer with the bat flip; seats homer OFF), then ASTRA, 45 minutes (owner's call, ~9:20: "give astra the editor after the build so it can do the next console graphics pass then we give it back to claude"; V4 look first), then FABLE D (catcher round two, live tuning, merge b6943109), FABLE F (hands and bats), FABLE B (pop-ups), FABLE G (throw to first), FABLE A (after the homer), FABLE E (LIGHTS OUT), FABLE C (seats, scoreboard). FOREMAN 37 is near 65% context: it hands to FOREMAN 38 right after the #56 install.
-**#57 tonight:** player patch f8ffcb82 (3b1ce1ad had a PASS; LOW HALO added, REVIEW re-checks that part; look at a release start-up), then R273 switches that stick b9f61536 (needs REVIEW's PASS), catcher round two, hands and bats, cameras, speed fixes 22609683, short test page (PREP 3), WORDS 64a4d436 only if green.
+**PHONE = #56, tag U1223.0919, installed 9:36** (the owner is told). ON: catcher round one, glove twirl fix, long Overdrive homer with bat flip. Nobody has seen it running on the phone. Most unit tests still owed on 425c1db2. Collect the owner's notes on it.
+**THE MAC LINE:** ASTRA has Unity from 9:37 for 45 minutes (console graphics pass, V4 look first; longer only if the owner says), then FABLE D (catcher round two, live tuning), FABLE F (hands and bats), FABLE B (pop-ups), FABLE G (throw to first), FABLE A (after the homer), FABLE E, FABLE C. FOREMAN 37 (near 75% context) hands to FOREMAN 38, who builds foreman/prime-57 off the editor so Claude's turn is one merge (list: PR #1 comment 7996166026). Jank handed out off the editor: comment 7996218238. Quiet Mac during a phone build: comment 7996654071; nobody pushes or checks while Xcode runs.
+**#57 tonight:** player patch f8ffcb82 (3b1ce1ad had a PASS; LOW HALO added, REVIEW re-checks that part; look at a release start-up), pop-ups 8846e66f (who-takes-it row needs REVIEW's PASS; hits and runs identical off and on), then R273 switches that stick b9f61536 (needs REVIEW's PASS), catcher round two, hands and bats, cameras, speed fixes 22609683, short test page (PREP 3), WORDS 64a4d436 only if green.
 
 **OWED TO THE OWNER, first to last**
 1. **Catcher round two clip** ("send me the round two catcher clip when its ready"): slow motion, round one beside round two, big plain labels, plus full speed. Must show down and in, middle, low. They decide on a mocap from it.
-2. #56 on the phone: say so at once, with what's ON and 3 things to try.
+2. #56: told. Ask for notes.
 3. Glove clips, Proof/fableB/glove_steady (239d80bc), zoomed on the glove.
 4. Astra's V4 pictures and robot umpire clips. One question on V4: worth testing on the phone?
-5. HR Challenge and Target Practice balance (PREP 2B, first numbers about 10:45): three changes at most, plain words.
+5. HR Challenge balance (PREP 2B): two switches built, SOONER SPECIALS and EVENTS IN REACH, ON by default by the owner's word in that chat (patch on prep2b/flight-check 1599cb51, not compiled in Unity; the events themselves, HR EVENTS, are still OFF and that lane is asking the owner). See its 9:37 post on PR #1; it lands with or after review/visual-v3-fixes.
 6. Pop-ups (D299, D301): before and after clip; hits per game off and on before the rule goes ON.
 
 **WAITING ON THE OWNER** (one at a time)
