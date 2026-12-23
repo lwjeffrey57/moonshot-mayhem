@@ -12,6 +12,15 @@ Why starts were slow (MASTER 14 found, 19 Dec):
 - Do the start steps in ONE parallel batch, then report. No clone unless a job needs Unity files: read them with `gh api repos/lwjeffrey57/moonshot-unity/contents/<path>`; if a clone is needed, `git clone --depth 1 --filter=blob:none --sparse` and add only the folders needed.
 - Goal: a new master or Foreman is working within ~5 minutes and ~15k tokens.
 
+## SHOW IT FAST (owner, 23 Dec: "i need us to be able to get things built as fast as astra... taking ideas and implmenting quick and asking for feedback with visuals: videos/pics/before and afters etc")
+1. LOANED TURNS for anything judged by eye: the lane that built it holds the editor 30 to 40 min and does build, look, fix itself; the Foreman hands the lock over the normal way.
+2. FILM FIRST, MASTER REVIEWS AFTER for look and motion changes behind an OFF row (check.sh green is enough to land and film). Master PASS still comes before a row goes ON or onto the phone, and before landing for hitting feel, ball flight, rules, numbers, saves, money.
+3. ROUGH FIRST: no storyboards, no long reports. Before/after side by side, one line on what changed, one on what's still wrong, one question at most.
+4. Blind look = one helper, one pass, 5 min at most (replaces the two-round version below).
+5. While the owner is awake, what they can look at goes ahead of logs and suites.
+6. Every turn ends with something they can see. The master passes visuals on the minute they land.
+Measure: idea to first picture, in minutes, per item (log it in SPRINT_KICKOFF.md).
+
 ## Job brief template (owner OK 22 Dec, from the Opus 5.6 guide: claude.dev/blog/getting-the-most-out-of-opus-5-6)
 Every job to a lane or Foreman carries these five lines; leave HOW open:
 1. THE PROBLEM, whole: the owner's words, what he sees, why it matters. Attach his screenshot, clip or FLAG IT file itself; don't just describe it.
