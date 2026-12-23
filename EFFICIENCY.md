@@ -264,3 +264,15 @@ RULES IN FORCE (now, START_FAST "SHIP FIRST"):
 - #29 review (FOREMAN 32): (1) ~30 min JANK 42 reruns: guess-patch before reading the log + mid-job script with 3 bugs -> cause from one log first; kept reader tools/j42fast.py. (2) ~15 min on 2 false FieldingTests fails: kit statics + a no-change recompile without reload -> real reload before tests. (3) ~10 min seed hunting in play mode -> offline seed finder in tools/ (FOREMAN 33).
 
 - RULE IN FORCE (20 Dec, owner): FORCE, DON'T HUNT: scenarios are forced with ScenarioKit/debug hooks or FLAG IT replays, never recreated by play; 5-minute budget, else build the hook. Est. several hours lost this week to hunting.
+
+## SCORECARD 23 Dec: ASTRA vs CLAUDE, a full editor day (owner asked, 8:15 am)
+Sources: commit times on moonshot-unity, build tags, hand-over notes. Commits are not equal in size; no per-job usage numbers exist on either side; nobody logged "owner's words to phone".
+| | Astra 22 Dec (yesterday) | Astra 20 Dec (its best) | Claude 17 Dec (its best full day) | Claude 21 Dec am (its fastest) |
+|---|---|---|---|---|
+| Phone builds | 2 (#54, #55) | 10 (#30 to #39) in 6 h 12 min | 6 (#14 to #19), 8:43 am to 11 pm | 3 (#45 to #47) in 54 min, after 1 h 42 min on #45 |
+| Pace | 54 commits on one branch, 1:36 to 10:23 pm, about one every 10 min | a build about every 40 min | a build about every 3 h | #46 took 15 min from editor to phone |
+| State of it | none of the 54 landed: review said FIX (changed ball carry, missing switches); piece (a) refixed in ~50 min on 23 Dec | #31, #32 went on ungated; edge-strike fix owed for two days | glove change broke tags and double plays that were right in #16 | #46 and #47 clean |
+GAPS (Claude): (1) look-and-fix loop: Astra 1 to 1.5 min per picture, ours a recompile and a re-run; (2) hand-offs: 40 of the 45 min the owner waited for catcher pictures on 23 Dec were queue, not work; (3) builds held for films and proof; (4) the owner sees Claude work late.
+GAPS (Astra): wide, unswitched changes that need a second pass; protected ground touched twice; one lane.
+CLAUDE AHEAD: number of jobs at once, cause-hunting, tests, League, money and store work.
+TARGETS from today: first picture within 30 min of the owner's words once a lane has the editor, under 60 min from the words themselves; 2 builds a day (D285), each with work the owner asked for that day; a log line per item: words, first picture, phone, yes/no.
