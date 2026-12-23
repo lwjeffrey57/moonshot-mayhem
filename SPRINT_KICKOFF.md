@@ -110,3 +110,4 @@ Every prompt below also gets: "Own worktree ~/moonshot-<lane>; never open or edi
 - 6:52 am: Fable B found every catch triggers a picture-only throw back in .34 s later, turning him up to 600 deg/s: likely the real "spin". Ruling: bases empty or 3rd out = runs it out and carries it in, no throw drawn; runners on = still throws, feet-first turn (idea first, no Core change yet).
 - 6:36 am: EDITOR -> FOREMAN 36. FOREMAN 35 finished.
 - OPEN WITH THE OWNER (ask together when he's up): (1) players get exactly what he plays unless he turns it down? (2) baseball: running catch = run it out and curl in, glove side on a full turn? bases empty = carries it in, no throw? (3) his notes on the Overdrive reel, worst show; (4) phone free for the benchmark (#55, about 90 s); (5) his OK in FABLE D's chat for the mitt download.
+- 6:58 am: Core row NO THROW IN, NOBODY ON -> PREP 2 (after OFF THE PLATE and R104), same luck drawn, films with Fable B PLANTED TURN.
